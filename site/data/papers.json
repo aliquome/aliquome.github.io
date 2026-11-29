@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T12:47:44Z",
+  "generated_at": "2026-11-29T12:11:56Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -1057,34 +1057,6 @@
           "url": "https://doi.org/10.1093/nar/gkae1061"
         },
         {
-          "id": "MED:39758981",
-          "title": "Movi: A fast and cache-efficient full-text pangenome index.",
-          "method": "Movi",
-          "authors": "Zakeri M, Brown NK, Ahmed OY, Gagie T, Langmead B.",
-          "journal": "iScience",
-          "year": "2024",
-          "date": "2024-11-27",
-          "doi": "10.1016/j.isci.2024.111464",
-          "cited": 48,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11696632?pdf=render",
-          "keywords": [
-            "Genomic analysis",
-            "Biocomputational Method",
-            "Classification Of Bioinformatical Subject"
-          ],
-          "tasks": [
-            "pangenome",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Pangenome indexes are promising tools for many applications, including classification of nanopore sequencing reads. Move structure is a compressed-index data structure based on the Burrows-Wheeler Transform (BWT). It offers simultaneous O(1)-time queries and O(r) space, where r is the number of BWT runs (consecutive sequence of identical characters). We developed Movi based on the move structure for indexing and querying pangenomes. Movi scales very well for repetitive text as its size grows strictly by r. Movi computes sophisticated matching queries for classification such as pseudo-matching lengths and backward search up to 30 times faster than existing methods by minimizing the number of cache misses and using memory prefetching to attain a degree of latency hiding. Movi's fast constant-time query loop makes it well suited to real-time applications like adaptive sampling for nanopore sequencing, where decisions must be made in a small and predictable time interval.",
-          "url": "https://doi.org/10.1016/j.isci.2024.111464"
-        },
-        {
           "id": "MED:39730188",
           "title": "Combining DNA and protein alignments to improve genome annotation with LiftOn.",
           "method": "LiftOn",
@@ -1149,7 +1121,7 @@
           "year": "2025",
           "date": "2025-04-28",
           "doi": "10.1038/s41588-025-02170-w",
-          "cited": 33,
+          "cited": 38,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC12081311?pdf=render",
           "keywords": [
@@ -1429,6 +1401,35 @@
           "url": "https://doi.org/10.1186/s13059-025-03487-9"
         },
         {
+          "id": "MED:39694857",
+          "title": "Taurine pangenome uncovers a segmental duplication upstream of KIT associated with depigmentation in white-headed cattle.",
+          "method": "",
+          "authors": "Milia S, Leonard AS, Mapel XM, Bernal Ulloa SM, Drögemüller C, Pausch H.",
+          "journal": "Genome research",
+          "year": "2025",
+          "date": "2025-04-14",
+          "doi": "10.1101/gr.279064.124",
+          "cited": 24,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC12047182?pdf=render",
+          "keywords": [
+            "Hair Color",
+            "Proto-Oncogene Proteins c-kit",
+            "Segmental Duplications, Genomic"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cattle have been selectively bred for coat color, spotting, and depigmentation patterns. The assumed autosomal dominant inherited genetic variants underlying the characteristic white head of Fleckvieh, Simmental, and Hereford cattle have not been identified yet, although the contribution of structural variation upstream of the KIT gene has been proposed. Here, we construct a graph pangenome from 24 haplotype assemblies representing seven taurine cattle breeds to identify and characterize the white-head-associated locus for the first time based on long-read sequencing data and pangenome analyses. We introduce a pangenome-wide association mapping approach that examines assembly path similarities within the graph to reveal an association between two most likely serial alleles of a complex structural variant (SV) 66 kb upstream of KIT and facial depigmentation. The complex SV contains a variable number of tandemly duplicated 14.3 kb repeats, consisting of LTRs, LINEs, and other repetitive elements, leading to misleading alignments of short and long reads when using a linear reference. We align 250 short-read sequencing samples spanning 15 cattle breeds to the pangenome graph, further validating that the alleles of the SV segregate with head depigmentation. We estimate an increased count of repeats in Hereford relative to Simmental and other white-headed cattle breeds from the graph alignment coverage, suggesting a large under-assembly in the current Hereford-based cattle reference genome, which had fewer copies. Our work shows that exploiting assembly path similarities within graph pangenomes can reveal trait-associated complex SVs.",
+          "url": "https://doi.org/10.1101/gr.279064.124"
+        },
+        {
           "id": "MED:41324438",
           "title": "MarpolBase: genome database for Marchantia polymorpha featuring high quality reference genome sequences.",
           "method": "MarpolBase",
@@ -1510,6 +1511,40 @@
           ],
           "abstract": "The development of a comprehensive pig graph pangenome assembly encompassing 27 genomes represents the most extensive collection of pig genomic data to date. Analysis of this pangenome reveals the critical role of structural variations in driving adaptation and defining breed-specific traits. Notably, the study identifies BTF3 as a key candidate gene governing intramuscular fat deposition and meat quality in pigs. These findings underscore the power of pangenome approaches in uncovering novel genomic features underlying economically important agricultural traits. Collectively, these results demonstrate the value of leveraging large-scale, multi-genome analyses for advancing our understanding of livestock genomes and accelerating genetic improvement.",
           "url": "https://doi.org/10.1002/imt2.257"
+        },
+        {
+          "id": "MED:40910469",
+          "title": "The Mycobacterium tuberculosis complex pangenome is small and shaped by sub-lineage-specific regions of difference.",
+          "method": "",
+          "authors": "Behruznia M, Marin M, Whiley DJ, Farhat MR, Thomas JC, Domingo-Sananes MR, Meehan CJ.",
+          "journal": "eLife",
+          "year": "2025",
+          "date": "2025-09-05",
+          "doi": "10.7554/elife.97870",
+          "cited": 21,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12413193?pdf=render",
+          "keywords": [
+            "Mycobacterium tuberculosis",
+            "Microbiology",
+            "Virulence",
+            "Infectious disease",
+            "Evolutionary Biology",
+            "Lineages",
+            "Pangenome",
+            "Mycobacterium tuberculosis",
+            "Genome, Bacterial",
+            "Genetic Variation"
+          ],
+          "tasks": [
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The Mycobacterium tuberculosis complex (MTBC) is a group of bacteria causing tuberculosis (TB) in humans and animals. Understanding MTBC genetic diversity is crucial for insights into its adaptation and traits related to survival, virulence, and antibiotic resistance. While it is known that within-MTBC diversity is characterised by large deletions found only in certain lineages (regions of difference [RDs]), a comprehensive pangenomic analysis incorporating both coding and non-coding regions remains unexplored. We utilised a curated dataset representing various MTBC genomes, including under-represented lineages, to quantify the full diversity of the MTBC pangenome. The MTBC was found to have a small, closed pangenome with distinct genomic features and RDs both between lineages (as previously known) and between sub-lineages. The accessory genome was identified to be a product of genome reduction, showing both divergent and convergent deletions. This variation has implications for traits like virulence, drug resistance, and metabolism. The study provides a comprehensive understanding of the MTBC pangenome, highlighting the importance of genome reduction in its evolution, and underlines the significance of genomic variations in determining the pathogenic traits of different MTBC lineages.",
+          "url": "https://doi.org/10.7554/elife.97870"
         },
         {
           "id": "MED:40442108",
@@ -1631,35 +1666,6 @@
           "url": "https://doi.org/10.1128/msphere.00532-24"
         },
         {
-          "id": "MED:39694857",
-          "title": "Taurine pangenome uncovers a segmental duplication upstream of KIT associated with depigmentation in white-headed cattle.",
-          "method": "",
-          "authors": "Milia S, Leonard AS, Mapel XM, Bernal Ulloa SM, Drögemüller C, Pausch H.",
-          "journal": "Genome research",
-          "year": "2025",
-          "date": "2025-04-14",
-          "doi": "10.1101/gr.279064.124",
-          "cited": 20,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC12047182?pdf=render",
-          "keywords": [
-            "Hair Color",
-            "Proto-Oncogene Proteins c-kit",
-            "Segmental Duplications, Genomic"
-          ],
-          "tasks": [
-            "assembly",
-            "pangenome",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cattle have been selectively bred for coat color, spotting, and depigmentation patterns. The assumed autosomal dominant inherited genetic variants underlying the characteristic white head of Fleckvieh, Simmental, and Hereford cattle have not been identified yet, although the contribution of structural variation upstream of the KIT gene has been proposed. Here, we construct a graph pangenome from 24 haplotype assemblies representing seven taurine cattle breeds to identify and characterize the white-head-associated locus for the first time based on long-read sequencing data and pangenome analyses. We introduce a pangenome-wide association mapping approach that examines assembly path similarities within the graph to reveal an association between two most likely serial alleles of a complex structural variant (SV) 66 kb upstream of KIT and facial depigmentation. The complex SV contains a variable number of tandemly duplicated 14.3 kb repeats, consisting of LTRs, LINEs, and other repetitive elements, leading to misleading alignments of short and long reads when using a linear reference. We align 250 short-read sequencing samples spanning 15 cattle breeds to the pangenome graph, further validating that the alleles of the SV segregate with head depigmentation. We estimate an increased count of repeats in Hereford relative to Simmental and other white-headed cattle breeds from the graph alignment coverage, suggesting a large under-assembly in the current Hereford-based cattle reference genome, which had fewer copies. Our work shows that exploiting assembly path similarities within graph pangenomes can reveal trait-associated complex SVs.",
-          "url": "https://doi.org/10.1101/gr.279064.124"
-        },
-        {
           "id": "MED:41162711",
           "title": "A pangenome and pantranscriptome of hexaploid oat.",
           "method": "",
@@ -1689,38 +1695,38 @@
           "url": "https://doi.org/10.1038/s41586-025-09676-7"
         },
         {
-          "id": "MED:40910469",
-          "title": "The Mycobacterium tuberculosis complex pangenome is small and shaped by sub-lineage-specific regions of difference.",
+          "id": "MED:40050975",
+          "title": "Genome assembly of the maize B chromosome provides insight into its epigenetic characteristics and effects on the host genome.",
           "method": "",
-          "authors": "Behruznia M, Marin M, Whiley DJ, Farhat MR, Thomas JC, Domingo-Sananes MR, Meehan CJ.",
-          "journal": "eLife",
+          "authors": "Liu Q, Liu Y, Yi C, Gao Z, Zhang Z, Zhu C, Birchler JA, Han F.",
+          "journal": "Genome biology",
           "year": "2025",
-          "date": "2025-09-05",
-          "doi": "10.7554/elife.97870",
-          "cited": 19,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12413193?pdf=render",
+          "date": "2025-03-06",
+          "doi": "10.1186/s13059-025-03517-6",
+          "cited": 18,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11887103?pdf=render",
           "keywords": [
-            "Mycobacterium tuberculosis",
-            "Microbiology",
-            "Virulence",
-            "Infectious disease",
-            "Evolutionary Biology",
-            "Lineages",
-            "Pangenome",
-            "Mycobacterium tuberculosis",
-            "Genome, Bacterial",
-            "Genetic Variation"
+            "B chromosome",
+            "Centromere",
+            "R-loop",
+            "High-quality Genome",
+            "Epigenetic Characteristics",
+            "Chromosomes, Plant",
+            "Zea mays",
+            "Epigenesis, Genetic",
+            "Genome, Plant"
           ],
           "tasks": [
-            "pangenome"
+            "assembly",
+            "long-read"
           ],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "The Mycobacterium tuberculosis complex (MTBC) is a group of bacteria causing tuberculosis (TB) in humans and animals. Understanding MTBC genetic diversity is crucial for insights into its adaptation and traits related to survival, virulence, and antibiotic resistance. While it is known that within-MTBC diversity is characterised by large deletions found only in certain lineages (regions of difference [RDs]), a comprehensive pangenomic analysis incorporating both coding and non-coding regions remains unexplored. We utilised a curated dataset representing various MTBC genomes, including under-represented lineages, to quantify the full diversity of the MTBC pangenome. The MTBC was found to have a small, closed pangenome with distinct genomic features and RDs both between lineages (as previously known) and between sub-lineages. The accessory genome was identified to be a product of genome reduction, showing both divergent and convergent deletions. This variation has implications for traits like virulence, drug resistance, and metabolism. The study provides a comprehensive understanding of the MTBC pangenome, highlighting the importance of genome reduction in its evolution, and underlines the significance of genomic variations in determining the pathogenic traits of different MTBC lineages.",
-          "url": "https://doi.org/10.7554/elife.97870"
+          "abstract": "Background B chromosomes contribute to the genetic variation in numerous eukaryotes. Yet their genetic and epigenetic characteristics, as well as their effects on the host genome remain poorly understood. Results Here, we present a comprehensive genome assembly of diploid maize B73 with two copies of B chromosomes using long-read sequencing. We annotate a total of 1124 high-confidence protein-coding genes and 119,579,190 bp repeat elements representing 88.55% of the B chromosome assembly. Using CENH3 ChIP-seq data, we accurately determined the position of the B chromosome centromere, which features a unique monomer-composed satellite array distinct from that found on the chromosome arms. Our research provides detailed genetic and epigenetic maps of the B chromosome, shedding light on its molecular landscape, including DNA sequence composition, DNA methylation patterns, histone modifications, and R-loop distributions across various chromatin regions. Consistent with the cytological morphology of the B chromosome, the less condensed euchromatin regions displayed high levels of H3K4me3, H3K9ac, gene expression, and dense R-loop distributions. DNA methylation on the B chromosome was primarily observed at CG sites. The centromeric region is notably enriched with H3K4me3 and H3K9ac histone modifications and has lower CHG methylation compared to the pericentromeric regions. Moreover, our findings reveal that B chromosome accumulation affects R-loop formation on A chromosomes, and exerts tissue-specific influences on A chromosome gene expression. Conclusions The accurate assembly and detailed epigenetic maps of the maize B chromosome will help understand the drive mechanism, reveal its conflict with the host genome, and accelerate the construction of artificial chromosomes.",
+          "url": "https://doi.org/10.1186/s13059-025-03517-6"
         }
       ]
     },
@@ -6733,6 +6739,35 @@
           "url": "https://doi.org/10.1186/s12943-025-02426-3"
         },
         {
+          "id": "MED:40931012",
+          "title": "Integrated single-cell atlas of human atherosclerotic plaques.",
+          "method": "",
+          "authors": "Traeuble K, Munz M, Pauli J, Sachs N, Vafadarnejad E, Carrillo-Roa T, Maegdefessel L, Kastner P, Heinig M.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-09-10",
+          "doi": "10.1038/s41467-025-63202-x",
+          "cited": 69,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12423310?pdf=render",
+          "keywords": [
+            "Atherosclerosis",
+            "Plaque, Atherosclerotic",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "cell-annotation",
+            "integration",
+            "clustering"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Atherosclerosis, a major cause of cardiovascular diseases, is characterized by the buildup of lipids and chronic inflammation in the arteries, leading to plaque formation and potential rupture. Despite recent advances in single-cell transcriptomics (scRNA-seq), the underlying immune mechanisms and transformations in structural cells driving plaque progression remain incompletely defined. Existing datasets often lack comprehensive coverage and consistent annotations, limiting the utility of downstream analyses. Here, we present an integrated single-cell atlas of human atherosclerotic plaques, covering roughly 250k high-quality annotated cells. We achieve robust cell type annotations validated by expert consensus and surface protein measurements. Using this atlas, we introduce distinct markers for plaque neutrophils, identify a proangiogenic endothelial cell cluster enriched in advanced lesions, and specialized macrophage subsets. We also establish that fibromyocytes are exclusive to vascular tissue. This comprehensive atlas enables accurate automatic cell type annotation of new datasets, improves experimental design by guiding sample size and detection power, and supports the deconvolution of bulk RNA-seq data. An interactive WebUI makes these resources widely accessible.",
+          "url": "https://doi.org/10.1038/s41467-025-63202-x"
+        },
+        {
           "id": "MED:40903571",
           "title": "Single-cell transcriptomic and genomic changes in the ageing human brain.",
           "method": "",
@@ -6788,37 +6823,6 @@
           ],
           "abstract": "Aging affects human immune system functionality, increasing susceptibility to immune-mediated diseases. While gene expression programs accurately reflect immune function, their relationship with biological immune aging and health status remains unclear. Here we developed robust, cell-type-specific aging clocks (sc-ImmuAging) for the myeloid and lymphoid immune cell populations in circulation within peripheral blood mononuclear cells, using single-cell RNA-sequencing data from 1,081 healthy individuals aged from 18 to 97 years. Application of sc-ImmuAging to transcriptome data of patients with COVID-19 revealed notable age acceleration in monocytes, which decreased during recovery. Furthermore, inter-individual variations in immune aging induced by vaccination were identified, with individuals exhibiting elevated baseline interferon response genes showing age rejuvenation in CD8 + T cells after BCG vaccination. sc-ImmuAging provides a powerful tool for decoding immune aging dynamics, offering insights into age-related immune alterations and potential interventions to promote healthy aging.",
           "url": "https://doi.org/10.1038/s43587-025-00819-z"
-        },
-        {
-          "id": "MED:40830271",
-          "title": "A single-cell, spatial transcriptomic atlas of the Arabidopsis life cycle.",
-          "method": "",
-          "authors": "Lee TA, Illouz-Eliaz N, Nobori T, Xu J, Jow B, Nery JR, Ecker JR.",
-          "journal": "Nature plants",
-          "year": "2025",
-          "date": "2025-08-19",
-          "doi": "10.1038/s41477-025-02072-z",
-          "cited": 64,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12416547?pdf=render",
-          "keywords": [
-            "Arabidopsis",
-            "Gene Expression Regulation, Plant",
-            "Transcriptome",
-            "Single-Cell Gene Expression Analysis"
-          ],
-          "tasks": [
-            "integration",
-            "clustering",
-            "spatial",
-            "perturbation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Arabidopsis has been pivotal in uncovering fundamental principles of plant biology, yet a comprehensive, high-resolution understanding of its cellular identities throughout the entire life cycle remains incomplete. Here we present a single-nucleus and spatial transcriptomic atlas spanning ten developmental stages, encompassing over 400,000 nuclei from all organ systems and tissues-from seeds to developing siliques. Leveraging paired single-nucleus and spatial transcriptomic datasets, we annotate 75% of identified cell clusters, revealing striking molecular diversity in cell types and states across development. Our integrated approach identified conserved transcriptional signatures among recurrent cell types, organ-specific heterogeneity and previously uncharacterized cell-type-specific markers validated spatially. Moreover, we uncover dynamic transcriptional programs governing secondary metabolite production and differential growth patterns, exemplified by detailed spatial profiling of the compact yet complex apical hook structure; this profiling revealed transient cellular states linked to developmental progression and hormonal regulation, highlighting the hidden complexity underlying plant morphogenesis. Functional validation of genes uniquely expressed within specific cell contexts confirmed their essential developmental roles, underscoring the predictive power of our atlas. Collectively, this comprehensive resource provides an invaluable foundation for exploring cellular differentiation, environmental responses and genetic perturbations at high resolution, advancing our understanding of plant biology.",
-          "url": "https://doi.org/10.1038/s41477-025-02072-z"
         }
       ]
     },
@@ -7036,7 +7040,7 @@
           "year": "2015",
           "date": "2015-04-16",
           "doi": "10.1093/nar/gkv342",
-          "cited": 1974,
+          "cited": 1979,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4489253?pdf=render",
           "keywords": [
@@ -7728,6 +7732,37 @@
           "url": "https://doi.org/10.1038/s41587-025-02654-4"
         },
         {
+          "id": "MED:41273079",
+          "title": "AlphaFold Protein Structure Database 2025: a redesigned interface and updated structural coverage.",
+          "method": "",
+          "authors": "Bertoni D, Tsenkov M, Magana P, Nair S, Pidruchna I, Querino Lima Afonso M, Midlik A, Paramval U, Lawal D, Tanweer A, Last M, Patel R, Laydon A, Lasecki D, Dietrich N, Tomlinson H, Žídek A, Green T, Kovalevskiy O, Lau A, Kandathil S, Bordin N, Sillitoe I, Mirdita M, Jones D, Orengo C, Steinegger M, Fleming JR, Velankar S.",
+          "journal": "Nucleic acids research",
+          "year": "2026",
+          "date": "2026-01-01",
+          "doi": "10.1093/nar/gkaf1226",
+          "cited": 87,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12807749?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Protein Conformation",
+            "Databases, Protein"
+          ],
+          "tasks": [
+            "structure",
+            "complexes"
+          ],
+          "datasets": [
+            "db:alphafold",
+            "db:uniprot"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The AlphaFold Protein Structure Database (AFDB; https://alphafold.ebi.ac.uk), developed by EMBL-EBI and Google DeepMind, provides open access to hundreds of millions of high-accuracy protein structure predictions, transforming research in structural biology and the wider life sciences. Since its launch, AFDB has become a widely used bioinformatics resource, integrated into major databases, visualization platforms, and analysis pipelines. Here, we report the update of the database to align with the UniProt 2025_03 release, along with a comprehensive redesign of the entry page to enhance usability, accessibility, and structural interpretation. The new design integrates annotations directly with an interactive 3D viewer and introduces dedicated domains and summary tabs. Structural coverage has also been updated to include isoforms plus underlying multiple sequence alignments. Data are available through the website, FTP, Google Cloud, and updated APIs. Together, these advances reinforce AFDB as a sustainable resource for exploring protein sequence-structure relationships.",
+          "url": "https://doi.org/10.1093/nar/gkaf1226"
+        },
+        {
           "id": "MED:41495893",
           "title": "Protein structure-informed bacteriophage genome annotation with Phold.",
           "method": "Phold",
@@ -7791,21 +7826,51 @@
           "url": "https://doi.org/10.1038/s44320-025-00119-z"
         },
         {
-          "id": "MED:41273079",
-          "title": "AlphaFold Protein Structure Database 2025: a redesigned interface and updated structural coverage.",
-          "method": "",
-          "authors": "Bertoni D, Tsenkov M, Magana P, Nair S, Pidruchna I, Querino Lima Afonso M, Midlik A, Paramval U, Lawal D, Tanweer A, Last M, Patel R, Laydon A, Lasecki D, Dietrich N, Tomlinson H, Žídek A, Green T, Kovalevskiy O, Lau A, Kandathil S, Bordin N, Sillitoe I, Mirdita M, Jones D, Orengo C, Steinegger M, Fleming JR, Velankar S.",
-          "journal": "Nucleic acids research",
-          "year": "2026",
-          "date": "2026-01-01",
-          "doi": "10.1093/nar/gkaf1226",
-          "cited": 51,
+          "id": "MED:40211004",
+          "title": "PTM-Mamba: a PTM-aware protein language model with bidirectional gated Mamba blocks.",
+          "method": "PTM-Mamba",
+          "authors": "Peng FZ, Wang C, Chen T, Schussheim B, Vincoff S, Chatterjee P.",
+          "journal": "Nature methods",
+          "year": "2025",
+          "date": "2025-04-10",
+          "doi": "10.1038/s41592-025-02656-9",
+          "cited": 57,
           "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12807749?pdf=render",
+          "pdf": "https://europepmc.org/articles/PMC12074982?pdf=render",
           "keywords": [
             "Proteins",
-            "Protein Conformation",
-            "Databases, Protein"
+            "Computational Biology",
+            "Protein Processing, Post-Translational",
+            "Software"
+          ],
+          "tasks": [
+            "language-model",
+            "complexes"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Current protein language models (LMs) accurately encode protein properties but have yet to represent post-translational modifications (PTMs), which are crucial for proteomic diversity and influence protein structure, function and interactions. To address this gap, we develop PTM-Mamba, a PTM-aware protein LM that integrates PTM tokens using bidirectional Mamba blocks fused with ESM-2 protein LM embeddings via a newly developed gating mechanism. PTM-Mamba uniquely models both wild-type and PTM sequences, enabling downstream tasks such as disease association and druggability prediction, PTM effect prediction on protein-protein interactions and zero-shot PTM discovery. In total, our work establishes PTM-Mamba as a foundational tool for PTM-aware protein modeling and design.",
+          "url": "https://doi.org/10.1038/s41592-025-02656-9"
+        },
+        {
+          "id": "MED:40326518",
+          "title": "ProteinsPlus: a publicly available resource for protein structure mining.",
+          "method": "ProteinsPlus",
+          "authors": "Ehrt C, Schulze T, Graef J, Diedrich K, Pletzer-Zelgert J, Rarey M.",
+          "journal": "Nucleic acids research",
+          "year": "2025",
+          "date": "2025-07-01",
+          "doi": "10.1093/nar/gkaf377",
+          "cited": 45,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12230695?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Software",
+            "Databases, Protein",
+            "Data Mining"
           ],
           "tasks": [
             "structure",
@@ -7813,13 +7878,13 @@
           ],
           "datasets": [
             "db:alphafold",
-            "db:uniprot"
+            "db:pdb"
           ],
           "lists": [
             "recent"
           ],
-          "abstract": "The AlphaFold Protein Structure Database (AFDB; https://alphafold.ebi.ac.uk), developed by EMBL-EBI and Google DeepMind, provides open access to hundreds of millions of high-accuracy protein structure predictions, transforming research in structural biology and the wider life sciences. Since its launch, AFDB has become a widely used bioinformatics resource, integrated into major databases, visualization platforms, and analysis pipelines. Here, we report the update of the database to align with the UniProt 2025_03 release, along with a comprehensive redesign of the entry page to enhance usability, accessibility, and structural interpretation. The new design integrates annotations directly with an interactive 3D viewer and introduces dedicated domains and summary tabs. Structural coverage has also been updated to include isoforms plus underlying multiple sequence alignments. Data are available through the website, FTP, Google Cloud, and updated APIs. Together, these advances reinforce AFDB as a sustainable resource for exploring protein sequence-structure relationships.",
-          "url": "https://doi.org/10.1093/nar/gkaf1226"
+          "abstract": "The openly accessible ProteinsPlus web server at https://proteins.plus is a unique resource enabling protein structure mining and modeling, focussing on protein-ligand interactions. Since its launch in 2017, the number of tools is steadily increasing. Currently, the server comprises six methods for protein structure analysis, four tools for mining the Protein Data Bank (PDB), and five prediction approaches regarding protein-ligand complex modeling. Users can use experimental structures from the PDB or computationally predicted structures from the AlphaFold Protein Structure Database as starting points. Alternatively, they can upload individual structure files. Recent updates include novel methods for detecting binding sites and predicting solvent channels in crystallographic structures, as well as updates of tools for protein-ligand interaction depiction in 2D and binding site mining. Given these updates, we present a real-life application scenario that underpins the novelties and applicability of the web server's tools for modern structure-based design projects. It also highlights the next steps for the web server, which will be redesigned using a different technology stack to improve the inter-usability of the tools, ease maintainability, and make it future-proof.",
+          "url": "https://doi.org/10.1093/nar/gkaf377"
         },
         {
           "id": "MED:39906415",
@@ -7949,35 +8014,6 @@
           "url": "https://doi.org/10.1073/pnas.2506316122"
         },
         {
-          "id": "MED:40211004",
-          "title": "PTM-Mamba: a PTM-aware protein language model with bidirectional gated Mamba blocks.",
-          "method": "PTM-Mamba",
-          "authors": "Peng FZ, Wang C, Chen T, Schussheim B, Vincoff S, Chatterjee P.",
-          "journal": "Nature methods",
-          "year": "2025",
-          "date": "2025-04-10",
-          "doi": "10.1038/s41592-025-02656-9",
-          "cited": 38,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12074982?pdf=render",
-          "keywords": [
-            "Proteins",
-            "Computational Biology",
-            "Protein Processing, Post-Translational",
-            "Software"
-          ],
-          "tasks": [
-            "language-model",
-            "complexes"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Current protein language models (LMs) accurately encode protein properties but have yet to represent post-translational modifications (PTMs), which are crucial for proteomic diversity and influence protein structure, function and interactions. To address this gap, we develop PTM-Mamba, a PTM-aware protein LM that integrates PTM tokens using bidirectional Mamba blocks fused with ESM-2 protein LM embeddings via a newly developed gating mechanism. PTM-Mamba uniquely models both wild-type and PTM sequences, enabling downstream tasks such as disease association and druggability prediction, PTM effect prediction on protein-protein interactions and zero-shot PTM discovery. In total, our work establishes PTM-Mamba as a foundational tool for PTM-aware protein modeling and design.",
-          "url": "https://doi.org/10.1038/s41592-025-02656-9"
-        },
-        {
           "id": "MED:40248099",
           "title": "Protein structure prediction via deep learning: an in-depth review.",
           "method": "",
@@ -8034,38 +8070,6 @@
           ],
           "abstract": "Naturally existing enzymes have been adapted for a variety of molecular technologies, with enhancements or modifications to the enzymes introduced to improve the desired function; however, it is difficult to engineer variants with enhanced activity while maintaining specificity. Here we engineer the compact Obligate Mobile Element Guided Activity (OMEGA) RNA-guided endonuclease IscB and its guiding RNA (ωRNA) by combining ortholog screening, structure-guided protein domain design and RNA engineering, and deep learning-based structure prediction to generate an improved variant, NovaIscB. We show that the compact NovaIscB achieves up to 40% indel activity (~100-fold improvement over wild-type OgeuIscB) on the human genome with improved specificity relative to existing IscBs. We further show that NovaIscB can be fused with a methyltransferase to create a programmable transcriptional repressor, OMEGAoff, that is compact enough to be packaged in a single adeno-associated virus vector for persistent in vivo gene repression. This study highlights the power of combining natural diversity with protein engineering to design enhanced enzymes for molecular biology applications.",
           "url": "https://doi.org/10.1038/s41587-025-02655-3"
-        },
-        {
-          "id": "MED:40326518",
-          "title": "ProteinsPlus: a publicly available resource for protein structure mining.",
-          "method": "ProteinsPlus",
-          "authors": "Ehrt C, Schulze T, Graef J, Diedrich K, Pletzer-Zelgert J, Rarey M.",
-          "journal": "Nucleic acids research",
-          "year": "2025",
-          "date": "2025-07-01",
-          "doi": "10.1093/nar/gkaf377",
-          "cited": 28,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12230695?pdf=render",
-          "keywords": [
-            "Proteins",
-            "Software",
-            "Databases, Protein",
-            "Data Mining"
-          ],
-          "tasks": [
-            "structure",
-            "complexes"
-          ],
-          "datasets": [
-            "db:alphafold",
-            "db:pdb"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The openly accessible ProteinsPlus web server at https://proteins.plus is a unique resource enabling protein structure mining and modeling, focussing on protein-ligand interactions. Since its launch in 2017, the number of tools is steadily increasing. Currently, the server comprises six methods for protein structure analysis, four tools for mining the Protein Data Bank (PDB), and five prediction approaches regarding protein-ligand complex modeling. Users can use experimental structures from the PDB or computationally predicted structures from the AlphaFold Protein Structure Database as starting points. Alternatively, they can upload individual structure files. Recent updates include novel methods for detecting binding sites and predicting solvent channels in crystallographic structures, as well as updates of tools for protein-ligand interaction depiction in 2D and binding site mining. Given these updates, we present a real-life application scenario that underpins the novelties and applicability of the web server's tools for modern structure-based design projects. It also highlights the next steps for the web server, which will be redesigned using a different technology stack to improve the inter-usability of the tools, ease maintainability, and make it future-proof.",
-          "url": "https://doi.org/10.1093/nar/gkaf377"
         },
         {
           "id": "MED:40617831",
@@ -9070,7 +9074,7 @@
           "year": "2009",
           "date": "2009-05-27",
           "doi": "10.1186/1471-2105-10-161",
-          "cited": 1126,
+          "cited": 1129,
           "license": "cc by",
           "pdf": "http://www.biomedcentral.com/content/pdf/1471-2105-10-161.pdf",
           "keywords": [
@@ -11649,6 +11653,46 @@
           "url": "https://doi.org/10.3389/fphar.2025.1547131"
         },
         {
+          "id": "MED:41096653",
+          "title": "AI-Integrated QSAR Modeling for Enhanced Drug Discovery: From Classical Approaches to Deep Learning and Structural Insight.",
+          "method": "",
+          "authors": "Koirala M, Yan L, Mohamed Z, DiPaola M.",
+          "journal": "International journal of molecular sciences",
+          "year": "2025",
+          "date": "2025-09-25",
+          "doi": "10.3390/ijms26199384",
+          "cited": 34,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12525248?pdf=render",
+          "keywords": [
+            "Artificial intelligence",
+            "Molecular docking",
+            "Molecular dynamics",
+            "drug discovery",
+            "Machine Learning",
+            "Cheminformatics",
+            "Deep Learning",
+            "Admet Prediction",
+            "Qsar Modeling",
+            "Protacs",
+            "Graph Neural Networks",
+            "Quantitative Structure-Activity Relationship",
+            "Artificial Intelligence",
+            "Drug Discovery",
+            "Deep Learning"
+          ],
+          "tasks": [
+            "property",
+            "docking"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Integrating artificial intelligence (AI) with the Quantitative Structure-Activity Relationship (QSAR) has transformed modern drug discovery by empowering faster, more accurate, and scalable identification of therapeutic compounds. This review outlines the evolution from classical QSAR methods, such as multiple linear regression and partial least squares, to advanced machine learning and deep learning approaches, including graph neural networks and SMILES-based transformers. Molecular docking and molecular dynamics simulations are presented as cooperative tools that boost the mechanistic consideration and structural insight into the ligand-target interactions. Discussions on using PROTACs and targeted protein degradation, ADMET prediction, and public databases and cloud-based platforms to democratize access to computational modeling are well presented with priority. Challenges related to authentication, interpretability, regulatory standards, and ethical concerns are examined, along with emerging patterns in AI-driven drug development. This review is a guideline for using computational models and databases in explainable, data-rich and profound drug discovery pipelines.",
+          "url": "https://doi.org/10.3390/ijms26199384"
+        },
+        {
           "id": "MED:40698059",
           "title": "Recent advances in AI-based toxicity prediction for drug discovery.",
           "method": "",
@@ -11763,46 +11807,6 @@
           ],
           "abstract": "Apprehension of drug action mechanism is paramount for drug response prediction and precision medicine. The unprecedented development of machine learning and deep learning algorithms has expedited the drug response prediction research. However, existing methods mainly focus on forward encoding of drugs, which is to obtain an accurate prediction of the response levels, but omitted to decipher the reaction mechanism between drug molecules and genes. We propose the eXplainable Graph-based Drug response Prediction (XGDP) approach that achieves a precise drug response prediction and reveals the comprehensive mechanism of action between drugs and their targets. XGDP represents drugs with molecular graphs, which naturally preserve the structural information of molecules and a Graph Neural Network module is applied to learn the latent features of molecules. Gene expression data from cancer cell lines are incorporated and processed by a Convolutional Neural Network module. A couple of deep learning attribution algorithms are leveraged to interpret interactions between drug molecular features and genes. We demonstrate that XGDP not only enhances the prediction accuracy compared to pioneering works but is also capable of capturing the salient functional groups of drugs and interactions with significant genes of cancer cells.",
           "url": "https://doi.org/10.1038/s41598-024-83090-3"
-        },
-        {
-          "id": "MED:41096653",
-          "title": "AI-Integrated QSAR Modeling for Enhanced Drug Discovery: From Classical Approaches to Deep Learning and Structural Insight.",
-          "method": "",
-          "authors": "Koirala M, Yan L, Mohamed Z, DiPaola M.",
-          "journal": "International journal of molecular sciences",
-          "year": "2025",
-          "date": "2025-09-25",
-          "doi": "10.3390/ijms26199384",
-          "cited": 31,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12525248?pdf=render",
-          "keywords": [
-            "Artificial intelligence",
-            "Molecular docking",
-            "Molecular dynamics",
-            "drug discovery",
-            "Machine Learning",
-            "Cheminformatics",
-            "Deep Learning",
-            "Admet Prediction",
-            "Qsar Modeling",
-            "Protacs",
-            "Graph Neural Networks",
-            "Quantitative Structure-Activity Relationship",
-            "Artificial Intelligence",
-            "Drug Discovery",
-            "Deep Learning"
-          ],
-          "tasks": [
-            "property",
-            "docking"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Integrating artificial intelligence (AI) with the Quantitative Structure-Activity Relationship (QSAR) has transformed modern drug discovery by empowering faster, more accurate, and scalable identification of therapeutic compounds. This review outlines the evolution from classical QSAR methods, such as multiple linear regression and partial least squares, to advanced machine learning and deep learning approaches, including graph neural networks and SMILES-based transformers. Molecular docking and molecular dynamics simulations are presented as cooperative tools that boost the mechanistic consideration and structural insight into the ligand-target interactions. Discussions on using PROTACs and targeted protein degradation, ADMET prediction, and public databases and cloud-based platforms to democratize access to computational modeling are well presented with priority. Challenges related to authentication, interpretability, regulatory standards, and ethical concerns are examined, along with emerging patterns in AI-driven drug development. This review is a guideline for using computational models and databases in explainable, data-rich and profound drug discovery pipelines.",
-          "url": "https://doi.org/10.3390/ijms26199384"
         },
         {
           "id": "MED:41012523",
@@ -12766,7 +12770,7 @@
           "year": "2005",
           "date": "2005-10-13",
           "doi": "10.1093/nar/gki901",
-          "cited": 926,
+          "cited": 933,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC1258174?pdf=render",
           "keywords": [
@@ -13159,6 +13163,35 @@
           "url": "https://doi.org/10.1038/s41586-026-10781-4"
         },
         {
+          "id": "MED:39789010",
+          "title": "Alleviation of liver fibrosis by inhibiting a non-canonical ATF4-regulated enhancer program in hepatic stellate cells.",
+          "method": "",
+          "authors": "Yang LX, Qi C, Lu S, Ye XS, Merikhian P, Zhang DY, Yao T, Zhao JS, Wu Y, Jia Y, Shan B, Chen J, Mou X, You J, Li W, Feng YX.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-01-09",
+          "doi": "10.1038/s41467-024-55738-1",
+          "cited": 47,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11718104?pdf=render",
+          "keywords": [
+            "Liver Cirrhosis",
+            "Activating Transcription Factor 4",
+            "Hepatic Stellate Cells",
+            "Epithelial-Mesenchymal Transition"
+          ],
+          "tasks": [
+            "tf-binding",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Liver fibrosis is a critical liver disease that can progress to more severe manifestations, such as cirrhosis, yet no effective targeted therapies are available. Here, we identify that ATF4, a master transcription factor in ER stress response, promotes liver fibrosis by facilitating a stress response-independent epigenetic program in hepatic stellate cells (HSCs). Unlike its canonical role in regulating UPR genes during ER stress, ATF4 activates epithelial-mesenchymal transition (EMT) gene transcription under fibrogenic conditions. HSC-specific depletion of ATF4 suppresses liver fibrosis in vivo. Mechanistically, TGFβ resets ATF4 to orchestrate a unique enhancer program for the transcriptional activation of pro-fibrotic EMT genes. Analysis of human data confirms a strong correlation between HSC ATF4 expression and liver fibrosis progression. Importantly, a small molecule inhibitor targeting ATF4 translation effectively mitigates liver fibrosis. Together, our findings identify a mechanism promoting liver fibrosis and reveal new opportunities for treating this otherwise non-targetable disease.",
+          "url": "https://doi.org/10.1038/s41467-024-55738-1"
+        },
+        {
           "id": "MED:39689711",
           "title": "Multiome Perturb-seq unlocks scalable discovery of integrated perturbation effects on the transcriptome and epigenome.",
           "method": "",
@@ -13190,35 +13223,6 @@
           ],
           "abstract": "Single-cell CRISPR screens link genetic perturbations to transcriptional states, but high-throughput methods connecting these induced changes to their regulatory foundations are limited. Here, we introduce Multiome Perturb-seq, extending single-cell CRISPR screens to simultaneously measure perturbation-induced changes in gene expression and chromatin accessibility. We apply Multiome Perturb-seq in a CRISPRi screen of 13 chromatin remodelers in human RPE-1 cells, achieving efficient assignment of sgRNA identities to single nuclei via an improved method for capturing barcode transcripts from nuclear RNA. We organize expression and accessibility measurements into coherent programs describing the integrated effects of perturbations on cell state, finding that ARID1A and SUZ12 knockdowns induce programs enriched for developmental features. Modeling of perturbation-induced heterogeneity connects accessibility changes to changes in gene expression, highlighting the value of multimodal profiling. Overall, our method provides a scalable and simply implemented system to dissect the regulatory logic underpinning cell state. A record of this paper's transparent peer review process is included in the supplemental information.",
           "url": "https://doi.org/10.1016/j.cels.2024.12.002"
-        },
-        {
-          "id": "MED:39789010",
-          "title": "Alleviation of liver fibrosis by inhibiting a non-canonical ATF4-regulated enhancer program in hepatic stellate cells.",
-          "method": "",
-          "authors": "Yang LX, Qi C, Lu S, Ye XS, Merikhian P, Zhang DY, Yao T, Zhao JS, Wu Y, Jia Y, Shan B, Chen J, Mou X, You J, Li W, Feng YX.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-01-09",
-          "doi": "10.1038/s41467-024-55738-1",
-          "cited": 44,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11718104?pdf=render",
-          "keywords": [
-            "Liver Cirrhosis",
-            "Activating Transcription Factor 4",
-            "Hepatic Stellate Cells",
-            "Epithelial-Mesenchymal Transition"
-          ],
-          "tasks": [
-            "tf-binding",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Liver fibrosis is a critical liver disease that can progress to more severe manifestations, such as cirrhosis, yet no effective targeted therapies are available. Here, we identify that ATF4, a master transcription factor in ER stress response, promotes liver fibrosis by facilitating a stress response-independent epigenetic program in hepatic stellate cells (HSCs). Unlike its canonical role in regulating UPR genes during ER stress, ATF4 activates epithelial-mesenchymal transition (EMT) gene transcription under fibrogenic conditions. HSC-specific depletion of ATF4 suppresses liver fibrosis in vivo. Mechanistically, TGFβ resets ATF4 to orchestrate a unique enhancer program for the transcriptional activation of pro-fibrotic EMT genes. Analysis of human data confirms a strong correlation between HSC ATF4 expression and liver fibrosis progression. Importantly, a small molecule inhibitor targeting ATF4 translation effectively mitigates liver fibrosis. Together, our findings identify a mechanism promoting liver fibrosis and reveal new opportunities for treating this otherwise non-targetable disease.",
-          "url": "https://doi.org/10.1038/s41467-024-55738-1"
         },
         {
           "id": "MED:40789919",
@@ -13690,6 +13694,35 @@
           "url": "https://doi.org/10.1016/j.xgen.2025.100778"
         },
         {
+          "id": "MED:39979307",
+          "title": "Explainable artificial intelligence of DNA methylation-based brain tumor diagnostics.",
+          "method": "",
+          "authors": "Benfatto S, Sill M, Jones DTW, Pfister SM, Sahm F, von Deimling A, Capper D, Hovestadt V.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-02-20",
+          "doi": "10.1038/s41467-025-57078-0",
+          "cited": 31,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11842776?pdf=render",
+          "keywords": [
+            "Brain Neoplasms",
+            "DNA Methylation",
+            "Artificial Intelligence"
+          ],
+          "tasks": [
+            "accessibility",
+            "methylation",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "We have recently developed a machine learning classifier that enables fast, accurate, and affordable classification of brain tumors based on genome-wide DNA methylation profiles that is widely employed in the clinic. Neuro-oncology research would benefit greatly from understanding the underlying artificial intelligence decision process, which currently remains unclear. Here, we describe an interpretable framework to explain the classifier's decisions. We show that functional genomic regions of various sizes are predominantly employed to distinguish between different tumor classes, ranging from enhancers and CpG islands to large-scale heterochromatic domains. We detect a high degree of genomic redundancy, with many genes distinguishing individual tumor classes, explaining the robustness of the classifier and revealing potential targets for further therapeutic investigation. We anticipate that our resource will build up trust in machine learning in clinical settings, foster biomarker discovery and development of compact point-of-care assays, and enable further epigenome research of brain tumors. Our interpretable framework is accessible to the research community via an interactive web application ( https://hovestadtlab.shinyapps.io/shinyMNP/ ).",
+          "url": "https://doi.org/10.1038/s41467-025-57078-0"
+        },
+        {
           "id": "MED:40931062",
           "title": "Fluctuating DNA methylation tracks cancer evolution at clinical scale.",
           "method": "",
@@ -13743,42 +13776,6 @@
           ],
           "abstract": "DNA methylation-based classification of (brain) tumors has emerged as a powerful and indispensable diagnostic technique. Initial implementations used methylation microarrays for data generation, while most current classifiers rely on a fixed methylation feature space. This makes them incompatible with other platforms, especially different flavors of DNA sequencing. Here, we describe crossNN, a neural network-based machine learning framework that can accurately classify tumors using sparse methylomes obtained on different platforms and with different epigenome coverage and sequencing depth. It outperforms other deep and conventional machine learning models regarding accuracy and computational requirements while still being explainable. We use crossNN to train a pan-cancer classifier that can discriminate more than 170 tumor types across all organ sites. Validation in more than 5,000 tumors profiled on different platforms, including nanopore and targeted bisulfite sequencing, demonstrates its robustness and scalability with 99.1% and 97.8% precision for the brain tumor and pan-cancer models, respectively.",
           "url": "https://doi.org/10.1038/s43018-025-00976-5"
-        },
-        {
-          "id": "MED:40325471",
-          "title": "Recent advances on gene-related DNA methylation in cancer diagnosis, prognosis, and treatment: a clinical perspective.",
-          "method": "",
-          "authors": "Lavoro A, Ricci D, Gattuso G, Longo F, Spoto G, Vitale ACV, Giuliana MC, Falzone L, Libra M, Candido S.",
-          "journal": "Clinical epigenetics",
-          "year": "2025",
-          "date": "2025-05-05",
-          "doi": "10.1186/s13148-025-01884-2",
-          "cited": 29,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12054201?pdf=render",
-          "keywords": [
-            "Cancer",
-            "DNA methylation",
-            "5-azacytidine",
-            "Biomarker",
-            "therapeutic target",
-            "Epigenetics",
-            "Decitabine",
-            "Crispr-cas9",
-            "Epidrugs",
-            "Differential Methylated Region",
-            "Neoplasms",
-            "DNA Methylation"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Recent advances in screening programs and the development of innovative therapeutic strategies have significantly improved the clinical outcomes of cancer patients. However, many patients still experience treatment failure, primarily due to inherent or acquired drug resistance mechanisms. This challenge underscores the urgent need for novel therapeutic targets for the effective treatment of malignancies, as well as cancer-specific biomarkers to enhance early diagnosis and guide interventions. Epigenetic mechanisms, including DNA methylation, have recently garnered growing interest as key regulators of gene expression under both physiological and pathological conditions. Although epigenetic dysregulations are reliable tumor hallmarks, DNA methylation is still not routinely integrated into clinical practice, highlighting the need for further research to translate preclinical findings from the bench to the bedside. On these bases, the present review aims to illustrate the state of the art regarding the role of DNA methylation in cancer, describing the technologies currently available for DNA methylation profiling. Furthermore, the latest evidence on the application of DNA methylation hotspots in cancer diagnosis and prognosis, as well as the impact of epidrugs in cancer care, is discussed to provide a comprehensive overview of the potential clinical relevance of DNA methylation in advancing personalized medicine.",
-          "url": "https://doi.org/10.1186/s13148-025-01884-2"
         }
       ]
     },
@@ -14097,6 +14094,35 @@
           "url": "https://doi.org/10.1093/nar/gkz757"
         },
         {
+          "id": "MED:25724326",
+          "title": "Exosome and exosomal microRNA: trafficking, sorting, and function.",
+          "method": "Exosome and exosomal microRNA",
+          "authors": "Zhang J, Li S, Li L, Li M, Guo C, Yao J, Yao J, Mi S.",
+          "journal": "Genomics, proteomics & bioinformatics",
+          "year": "2015",
+          "date": "2015-02-24",
+          "doi": "10.1016/j.gpb.2015.02.001",
+          "cited": 1746,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC4411500?pdf=render",
+          "keywords": [
+            "Exosome",
+            "Cell-to-cell communication",
+            "Sorting",
+            "Circulating Microrna",
+            "Extracellular Microrna"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Exosomes are 40-100 nm nano-sized vesicles that are released from many cell types into the extracellular space. Such vesicles are widely distributed in various body fluids. Recently, mRNAs and microRNAs (miRNAs) have been identified in exosomes, which can be taken up by neighboring or distant cells and subsequently modulate recipient cells. This suggests an active sorting mechanism of exosomal miRNAs, since the miRNA profiles of exosomes may differ from those of the parent cells. Exosomal miRNAs play an important role in disease progression, and can stimulate angiogenesis and facilitate metastasis in cancers. In this review, we will introduce the origin and the trafficking of exosomes between cells, display current research on the sorting mechanism of exosomal miRNAs, and briefly describe how exosomes and their miRNAs function in recipient cells. Finally, we will discuss the potential applications of these miRNA-containing vesicles in clinical settings.",
+          "url": "https://doi.org/10.1016/j.gpb.2015.02.001"
+        },
+        {
           "id": "MED:15723116",
           "title": "Principles of microRNA-target recognition.",
           "method": "",
@@ -14118,35 +14144,6 @@
           ],
           "abstract": "MicroRNAs (miRNAs) are short non-coding RNAs that regulate gene expression in plants and animals. Although their biological importance has become clear, how they recognize and regulate target genes remains less well understood. Here, we systematically evaluate the minimal requirements for functional miRNA-target duplexes in vivo and distinguish classes of target sites with different functional properties. Target sites can be grouped into two broad categories. 5' dominant sites have sufficient complementarity to the miRNA 5' end to function with little or no support from pairing to the miRNA 3' end. Indeed, sites with 3' pairing below the random noise level are functional given a strong 5' end. In contrast, 3' compensatory sites have insufficient 5' pairing and require strong 3' pairing for function. We present examples and genome-wide statistical support to show that both classes of sites are used in biologically relevant genes. We provide evidence that an average miRNA has approximately 100 target sites, indicating that miRNAs regulate a large fraction of protein-coding genes and that miRNA 3' ends are key determinants of target specificity within miRNA families.",
           "url": "https://doi.org/10.1371/journal.pbio.0030085"
-        },
-        {
-          "id": "MED:25724326",
-          "title": "Exosome and exosomal microRNA: trafficking, sorting, and function.",
-          "method": "Exosome and exosomal microRNA",
-          "authors": "Zhang J, Li S, Li L, Li M, Guo C, Yao J, Yao J, Mi S.",
-          "journal": "Genomics, proteomics & bioinformatics",
-          "year": "2015",
-          "date": "2015-02-24",
-          "doi": "10.1016/j.gpb.2015.02.001",
-          "cited": 1684,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC4411500?pdf=render",
-          "keywords": [
-            "Exosome",
-            "Cell-to-cell communication",
-            "Sorting",
-            "Circulating Microrna",
-            "Extracellular Microrna"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Exosomes are 40-100 nm nano-sized vesicles that are released from many cell types into the extracellular space. Such vesicles are widely distributed in various body fluids. Recently, mRNAs and microRNAs (miRNAs) have been identified in exosomes, which can be taken up by neighboring or distant cells and subsequently modulate recipient cells. This suggests an active sorting mechanism of exosomal miRNAs, since the miRNA profiles of exosomes may differ from those of the parent cells. Exosomal miRNAs play an important role in disease progression, and can stimulate angiogenesis and facilitate metastasis in cancers. In this review, we will introduce the origin and the trafficking of exosomes between cells, display current research on the sorting mechanism of exosomal miRNAs, and briefly describe how exosomes and their miRNAs function in recipient cells. Finally, we will discuss the potential applications of these miRNA-containing vesicles in clinical settings.",
-          "url": "https://doi.org/10.1016/j.gpb.2015.02.001"
         },
         {
           "id": "MED:16845047",
@@ -14384,7 +14381,7 @@
           "year": "2010",
           "date": "2010-11-01",
           "doi": "10.2174/138920210793175895",
-          "cited": 1353,
+          "cited": 1356,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC3048316?pdf=render",
           "keywords": [
@@ -15537,7 +15534,7 @@
           "year": "2013",
           "date": "2013-04-22",
           "doi": "10.1371/journal.pone.0061217",
-          "cited": 15744,
+          "cited": 16118,
           "license": "cc by",
           "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0061217&type=printable",
           "keywords": [
@@ -15613,7 +15610,7 @@
           "year": "2016",
           "date": "2016-10-18",
           "doi": "10.7717/peerj.2584",
-          "cited": 6892,
+          "cited": 7400,
           "license": "cc by",
           "pdf": "https://peerj.com/articles/2584.pdf",
           "keywords": [
@@ -16398,32 +16395,6 @@
           "url": "https://doi.org/10.1136/gutjnl-2024-332398"
         },
         {
-          "id": "MED:39604623",
-          "title": "Gut physiology and environment explain variations in human gut microbiome composition and metabolism.",
-          "method": "",
-          "authors": "Procházková N, Laursen MF, La Barbera G, Tsekitsidi E, Jørgensen MS, Rasmussen MA, Raes J, Licht TR, Dragsted LO, Roager HM.",
-          "journal": "Nature microbiology",
-          "year": "2024",
-          "date": "2024-11-27",
-          "doi": "10.1038/s41564-024-01856-x",
-          "cited": 154,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11602727?pdf=render",
-          "keywords": [
-            "Gastrointestinal Tract",
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "profiling"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The human gut microbiome is highly personal. However, the contribution of gut physiology and environment to variations in the gut microbiome remains understudied. Here we performed an observational trial using multi-omics to profile microbiome composition and metabolism in 61 healthy adults for 9 consecutive days. We assessed day-to-day changes in gut environmental factors and measured whole-gut and segmental intestinal transit time and pH using a wireless motility capsule in a subset of 50 individuals. We observed substantial daily fluctuations, with intra-individual variations in gut microbiome and metabolism associated with changes in stool moisture and faecal pH, and inter-individual variations accounted for by whole-gut and segmental transit times and pH. Metabolites derived from microbial carbohydrate fermentation correlated negatively with the gut passage time and pH, while proteolytic metabolites and breath methane showed a positive correlation. Finally, we identified associations between segmental transit time/pH and coffee-, diet-, host- and microbial-derived metabolites. Our work suggests that gut physiology and environment are key to understanding the individuality of the human gut microbial composition and metabolism.",
-          "url": "https://doi.org/10.1038/s41564-024-01856-x"
-        },
-        {
           "id": "MED:39762435",
           "title": "Gut microbiome signatures of vegan, vegetarian and omnivore diets and associated health outcomes across 21,561 individuals.",
           "method": "",
@@ -16774,38 +16745,6 @@
           "url": "https://doi.org/10.4014/jmb.2412.12001"
         },
         {
-          "id": "MED:39604327",
-          "title": "Microbiome-centered therapies for the management of metabolic dysfunction-associated steatotic liver disease.",
-          "method": "",
-          "authors": "Saeed H, Díaz LA, Gil-Gómez A, Burton J, Bajaj JS, Romero-Gomez M, Arrese M, Arab JP, Khan MQ.",
-          "journal": "Clinical and molecular hepatology",
-          "year": "2025",
-          "date": "2024-11-28",
-          "doi": "10.3350/cmh.2024.0811",
-          "cited": 64,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11925441?pdf=render",
-          "keywords": [
-            "Non-alcoholic fatty liver disease",
-            "Gut Microbiota",
-            "Microbiome",
-            "Precision Medicine",
-            "Metabolic Dysfunction-associated Steatotic Liver Disease",
-            "Fatty Liver",
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "profiling",
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a significant global health issue, affecting over 30% of the population worldwide due to the rising prevalence of metabolic risk factors such as obesity and type 2 diabetes mellitus. This spectrum of liver disease ranges from isolated steatosis to more severe forms such as steatohepatitis, fibrosis, and cirrhosis. Recent studies highlight the role of gut microbiota in MASLD pathogenesis, showing that dysbiosis significantly impacts metabolic health and the progression of liver disease. This review critically evaluates current microbiome-centered therapies in MASLD management, including prebiotics, probiotics, synbiotics, fecal microbiota transplantation, and emerging therapies such as engineered bacteria and bacteriophage therapy. We explore the scientific rationale, clinical evidence, and potential mechanisms by which these interventions influence MASLD. The gut-liver axis is crucial in MASLD, with notable changes in microbiome composition linked to disease progression. For instance, specific microbial profiles and reduced alpha diversity are associated with MASLD severity. Therapeutic strategies targeting the microbiome could modulate disease progression by improving gut permeability, reducing endotoxin-producing bacteria, and altering bile acid metabolism. Although promising, these therapies require further research to fully understand their mechanisms and optimize their efficacy. This review integrates findings from clinical trials and experimental studies, providing a comprehensive overview of microbiome-centered therapies' potential in managing MASLD. Future research should focus on personalized strategies, utilizing microbiome features, blood metabolites, and customized dietary interventions to enhance the effectiveness of these therapies.",
-          "url": "https://doi.org/10.3350/cmh.2024.0811"
-        },
-        {
           "id": "MED:39916516",
           "title": "Early life gut microbiome and its impact on childhood health and chronic conditions.",
           "method": "",
@@ -16927,6 +16866,33 @@
           "url": "https://doi.org/10.1038/s41564-025-01959-z"
         },
         {
+          "id": "MED:39831120",
+          "title": "Advances in multi-omics integrated analysis methods based on the gut microbiome and their applications.",
+          "method": "",
+          "authors": "Duan D, Wang M, Han J, Li M, Wang Z, Zhou S, Xin W, Li X.",
+          "journal": "Frontiers in microbiology",
+          "year": "2024",
+          "date": "2025-01-03",
+          "doi": "10.3389/fmicb.2024.1509117",
+          "cited": 58,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11739165?pdf=render",
+          "keywords": [
+            "Host genome",
+            "metabolome",
+            "Intestinal Microbiota",
+            "Mgwas",
+            "Multi-omics Integrated Analysis"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The gut microbiota actually shares the host's physical space and affects the host's physiological functions and health indicators through a complex network of interactions with the host. However, its role as a determinant of host health and disease is often underestimated. With the emergence of new technologies including next-generation sequencing (NGS) and advanced techniques such as microbial community sequencing, people have begun to explore the interaction mechanisms between microorganisms and hosts at various omics levels such as genomics, transcriptomics, metabolomics, and proteomics. With the enrichment of multi-omics integrated analysis methods based on the microbiome, an increasing number of complex statistical analysis methods have also been proposed. In this review, we summarized the multi-omics research analysis methods currently used to study the interaction between the microbiome and the host. We analyzed the advantages and limitations of various methods and briefly introduced their application progress.",
+          "url": "https://doi.org/10.3389/fmicb.2024.1509117"
+        },
+        {
           "id": "MED:40335465",
           "title": "Machine learning-based meta-analysis reveals gut microbiome alterations associated with Parkinson's disease.",
           "method": "",
@@ -16953,6 +16919,39 @@
           ],
           "abstract": "There is strong interest in using the gut microbiome for Parkinson's disease (PD) diagnosis and treatment. However, a consensus on PD-associated microbiome features and a multi-study assessment of their diagnostic value is lacking. Here, we present a machine learning meta-analysis of PD microbiome studies of unprecedented scale (4489 samples). Within most studies, microbiome-based machine learning models accurately classify PD patients (average AUC 71.9%). However, these models are study-specific and do not generalise well across other studies (average AUC 61%). Training models on multiple datasets improves their generalizability (average LOSO AUC 68%) and disease specificity as assessed against microbiomes from other neurodegenerative diseases. Moreover, meta-analysis of shotgun metagenomes delineates PD-associated microbial pathways potentially contributing to gut health deterioration and favouring the translocation of pathogenic molecules along the gut-brain axis. Strikingly, microbial pathways for solvent and pesticide biotransformation are enriched in PD. These results align with epidemiological evidence that exposure to these molecules increases PD risk and raise the question of whether gut microbes modulate their toxicity. Here, we offer the most comprehensive overview to date about the PD gut microbiome and provide future reference for its diagnostic and functional potential.",
           "url": "https://doi.org/10.1038/s41467-025-56829-3"
+        },
+        {
+          "id": "MED:40299368",
+          "title": "Microbiome and Postbiotics in Skin Health.",
+          "method": "",
+          "authors": "Prajapati SK, Lekkala L, Yadav D, Jain S, Yadav H.",
+          "journal": "Biomedicines",
+          "year": "2025",
+          "date": "2025-03-25",
+          "doi": "10.3390/biomedicines13040791",
+          "cited": 57,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12025169?pdf=render",
+          "keywords": [
+            "Psoriasis",
+            "ACNE",
+            "Eczema",
+            "Skin Diseases",
+            "Dermatology",
+            "Skin Health",
+            "Skin Microbiome",
+            "Skin Barrier Function",
+            "Postbiotics"
+          ],
+          "tasks": [
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The skin microbiome, a diverse and dynamic ecosystem of microorganisms, plays a pivotal role in maintaining skin health by interacting with skin cells, immune components, and structural barriers. It is essential for skin homeostasis, immune defense, and protection against pathogenic colonization. Dysbiosis in the microbiome has been implicated in numerous dermatological conditions, including acne, eczema, psoriasis, and rosacea. Acne, the most prevalent skin condition, affects up to 85% of individuals at some point in their lives, while eczema and psoriasis impose significant public health and economic burdens. The composition of the skin microbiome varies across skin types and anatomical sites, with sebaceous, moist, and dry areas fostering distinct microbial communities. Emerging therapeutic strategies such as microbiome-targeted treatments offer novel avenues for addressing skin diseases. Among these approaches, postbiotics have gained significant attention for their safety and efficacy. Unlike probiotics, postbiotics are non-viable microbial cells or their metabolites, which reduce safety concerns while providing functional benefits such as UV protection and wound healing. This review consolidates current insights into the role of the skin microbiome in health and disease, emphasizing postbiotics as a promising therapeutic strategy by exploring the clinical and commercial potential of microbiome-based treatments, particularly postbiotics, and their ability to redefine dermatological care and improve patient outcomes.",
+          "url": "https://doi.org/10.3390/biomedicines13040791"
         },
         {
           "id": "MED:41571673",
@@ -17098,39 +17097,6 @@
           "url": "https://doi.org/10.3389/fmicb.2024.1516667"
         },
         {
-          "id": "MED:40299368",
-          "title": "Microbiome and Postbiotics in Skin Health.",
-          "method": "",
-          "authors": "Prajapati SK, Lekkala L, Yadav D, Jain S, Yadav H.",
-          "journal": "Biomedicines",
-          "year": "2025",
-          "date": "2025-03-25",
-          "doi": "10.3390/biomedicines13040791",
-          "cited": 53,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12025169?pdf=render",
-          "keywords": [
-            "Psoriasis",
-            "ACNE",
-            "Eczema",
-            "Skin Diseases",
-            "Dermatology",
-            "Skin Health",
-            "Skin Microbiome",
-            "Skin Barrier Function",
-            "Postbiotics"
-          ],
-          "tasks": [
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The skin microbiome, a diverse and dynamic ecosystem of microorganisms, plays a pivotal role in maintaining skin health by interacting with skin cells, immune components, and structural barriers. It is essential for skin homeostasis, immune defense, and protection against pathogenic colonization. Dysbiosis in the microbiome has been implicated in numerous dermatological conditions, including acne, eczema, psoriasis, and rosacea. Acne, the most prevalent skin condition, affects up to 85% of individuals at some point in their lives, while eczema and psoriasis impose significant public health and economic burdens. The composition of the skin microbiome varies across skin types and anatomical sites, with sebaceous, moist, and dry areas fostering distinct microbial communities. Emerging therapeutic strategies such as microbiome-targeted treatments offer novel avenues for addressing skin diseases. Among these approaches, postbiotics have gained significant attention for their safety and efficacy. Unlike probiotics, postbiotics are non-viable microbial cells or their metabolites, which reduce safety concerns while providing functional benefits such as UV protection and wound healing. This review consolidates current insights into the role of the skin microbiome in health and disease, emphasizing postbiotics as a promising therapeutic strategy by exploring the clinical and commercial potential of microbiome-based treatments, particularly postbiotics, and their ability to redefine dermatological care and improve patient outcomes.",
-          "url": "https://doi.org/10.3390/biomedicines13040791"
-        },
-        {
           "id": "MED:40155609",
           "title": "The regulatory framework for microbiome-based therapies: insights into European regulatory developments.",
           "method": "",
@@ -17216,6 +17182,40 @@
           ],
           "abstract": "Shotgun metagenomics has become a pivotal technology in microbiome research, enabling in-depth analysis of microbial communities at both the high-resolution taxonomic and functional levels. This approach provides valuable insights of microbial diversity, interactions, and their roles in health and disease. However, the complexity of data processing and the need for reproducibility pose significant challenges to researchers. To address these challenges, we developed EasyMetagenome, a user-friendly pipeline that supports multiple analysis methods, including quality control and host removal, read-based, assembly-based, and binning, along with advanced genome analysis. The pipeline also features customizable settings, comprehensive data visualizations, and detailed parameter explanations, ensuring its adaptability across a wide range of data scenarios. Looking forward, we aim to refine the pipeline by addressing host contamination issues, optimizing workflows for third-generation sequencing data, and integrating emerging technologies like deep learning and network analysis, to further enhance microbiome insights and data accuracy. EasyMetageonome is freely available at https://github.com/YongxinLiu/EasyMetagenome.",
           "url": "https://doi.org/10.1002/imt2.70001"
+        },
+        {
+          "id": "MED:40136712",
+          "title": "Impact of a High-Fat Diet on the Gut Microbiome: A Comprehensive Study of Microbial and Metabolite Shifts During Obesity.",
+          "method": "",
+          "authors": "Mamun MAA, Rakib A, Mandal M, Singh UP.",
+          "journal": "Cells",
+          "year": "2025",
+          "date": "2025-03-20",
+          "doi": "10.3390/cells14060463",
+          "cited": 48,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11940932?pdf=render",
+          "keywords": [
+            "Metabolites",
+            "Obesity",
+            "Gut Microbiota",
+            "Dysbiosis",
+            "Metabolic Profile",
+            "Obesity",
+            "Diet, High-Fat",
+            "Gastrointestinal Microbiome"
+          ],
+          "tasks": [
+            "profiling",
+            "functional",
+            "amplicon"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Over the last few decades, the prevalence of metabolic diseases such as obesity, diabetes, non-alcoholic fatty liver disease, hypertension, and hyperuricemia has surged, primarily due to high-fat diet (HFD). The pathologies of these metabolic diseases show disease-specific alterations in the composition and function of their gut microbiome. How HFD alters the microbiome and its metabolite to mediate adipose tissue (AT) inflammation and obesity is not well known. Thus, this study aimed to identify the changes in the gut microbiome and metabolomic signatures induced by an HFD to alter obesity. To explore the changes in the gut microbiota and metabolites, 16S rRNA gene amplicon sequencing and metabolomic analyses were performed after HFD and normal diet (ND) feeding. We noticed that, at taxonomic levels, the number of operational taxonomic units (OTUs), along with the Chao and Shannon indexes, significantly shifted in HFD-fed mice compared to those fed a ND. Similarly, at the phylum level, an increase in Firmicutes and a decrease in Bacteroidetes were noticed in HFD-fed mice. At the genus level, an increase in Lactobacillus and Ruminococcus was observed, while Allobaculum , Clostridium , and Akkermansia were markedly reduced in the HFD group. Many bacteria from the Ruminococcus genus impair bile acid metabolism and restrict weight loss. Firmicutes are efficient in breaking down complex carbohydrates into short-chain fatty acids (SCFAs) and other metabolites, whereas Bacteroidetes are involved in a more balanced or efficient energy extraction. Thus, an increase in Firmicutes over Bacteroidetes enhances the absorption of more calories from food, which may contribute to obesity. Taken together, the altered gut microbiota and metabolites trigger AT inflammation, which contributes to metabolic dysregulation and disease progression. Thus, this study highlights the potential of the gut microbiome in the development of therapeutic strategies for obesity and related metabolic disorders.",
+          "url": "https://doi.org/10.3390/cells14060463"
         }
       ]
     },
@@ -17799,6 +17799,35 @@
           "url": "https://doi.org/10.1093/bioinformatics/btae745"
         },
         {
+          "id": "MED:30026930",
+          "title": "The challenges of designing a benchmark strategy for bioinformatics pipelines in the identification of antimicrobial resistance determinants using next generation sequencing technologies.",
+          "method": "",
+          "authors": "Angers-Loustau A, Petrillo M, Bengtsson-Palme J, Berendonk T, Blais B, Chan KG, Coque TM, Hammer P, Heß S, Kagkli DM, Krumbiegel C, Lanza VF, Madec JY, Naas T, O'Grady J, Paracchini V, Rossen JWA, Ruppé E, Vamathevan J, Venturi V, Van den Eede G.",
+          "journal": "F1000Research",
+          "year": "2018",
+          "date": "2018-04-13",
+          "doi": "10.12688/f1000research.14509.2",
+          "cited": 34,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC6039958?pdf=render",
+          "keywords": [
+            "Bioinformatics",
+            "Antimicrobial resistance",
+            "Next-generation Sequencing",
+            "Benchmarking",
+            "High-Throughput Nucleotide Sequencing"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Next-Generation Sequencing (NGS) technologies are expected to play a crucial role in the surveillance of infectious diseases, with their unprecedented capabilities for the characterisation of genetic information underlying the virulence and antimicrobial resistance (AMR) properties of microorganisms. In the implementation of any novel technology for regulatory purposes, important considerations such as harmonisation, validation and quality assurance need to be addressed. NGS technologies pose unique challenges in these regards, in part due to their reliance on bioinformatics for the processing and proper interpretation of the data produced. Well-designed benchmark resources are thus needed to evaluate, validate and ensure continued quality control over the bioinformatics component of the process. This concept was explored as part of a workshop on \"Next-generation sequencing technologies and antimicrobial resistance\" held October 4-5 2017. Challenges involved in the development of such a benchmark resource, with a specific focus on identifying the molecular determinants of AMR, were identified. For each of the challenges, sets of unsolved questions that will need to be tackled for them to be properly addressed were compiled. These take into consideration the requirement for monitoring of AMR bacteria in humans, animals, food and the environment, which is aligned with the principles of a \"One Health\" approach.",
+          "url": "https://doi.org/10.12688/f1000research.14509.2"
+        },
+        {
           "id": "MED:40069299",
           "title": "A large-scale benchmark for network inference from single-cell perturbation data.",
           "method": "",
@@ -17827,35 +17856,6 @@
           ],
           "abstract": "Mapping biological mechanisms in cellular systems is a fundamental step in early-stage drug discovery that serves to generate hypotheses on what disease-relevant molecular targets may effectively be modulated by pharmacological interventions. With the advent of high-throughput methods for measuring single-cell gene expression under genetic perturbations, we now have effective means for generating evidence for causal gene-gene interactions at scale. However, evaluating the performance of network inference methods in real-world environments is challenging due to the lack of ground-truth knowledge. Moreover, traditional evaluations conducted on synthetic datasets do not reflect the performance in real-world systems. We thus introduce CausalBench, a benchmark suite revolutionizing network inference evaluation with real-world, large-scale single-cell perturbation data. CausalBench, distinct from existing benchmarks, offers biologically-motivated metrics and distribution-based interventional measures, providing a more realistic evaluation of network inference methods. An initial systematic evaluation of state-of-the-art causal inference methods using our CausalBench suite highlights how poor scalability of existing methods limits performance. Moreover, methods that use interventional information do not outperform those that only use observational data, contrary to what is observed on synthetic benchmarks. CausalBench subsequently enables the development of numerous promising methods through a community challenge, thus demonstrating its potential as a transformative tool in the field of computational biology, bridging the gap between theoretical innovation and practical application in drug discovery and disease understanding. Thus, CausalBench opens new avenues for method developers in causal network inference research, and provides to practitioners a principled and reliable way to track progress in network methods for real-world interventional data.",
           "url": "https://doi.org/10.1038/s42003-025-07764-y"
-        },
-        {
-          "id": "MED:30026930",
-          "title": "The challenges of designing a benchmark strategy for bioinformatics pipelines in the identification of antimicrobial resistance determinants using next generation sequencing technologies.",
-          "method": "",
-          "authors": "Angers-Loustau A, Petrillo M, Bengtsson-Palme J, Berendonk T, Blais B, Chan KG, Coque TM, Hammer P, Heß S, Kagkli DM, Krumbiegel C, Lanza VF, Madec JY, Naas T, O'Grady J, Paracchini V, Rossen JWA, Ruppé E, Vamathevan J, Venturi V, Van den Eede G.",
-          "journal": "F1000Research",
-          "year": "2018",
-          "date": "2018-04-13",
-          "doi": "10.12688/f1000research.14509.2",
-          "cited": 33,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC6039958?pdf=render",
-          "keywords": [
-            "Bioinformatics",
-            "Antimicrobial resistance",
-            "Next-generation Sequencing",
-            "Benchmarking",
-            "High-Throughput Nucleotide Sequencing"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Next-Generation Sequencing (NGS) technologies are expected to play a crucial role in the surveillance of infectious diseases, with their unprecedented capabilities for the characterisation of genetic information underlying the virulence and antimicrobial resistance (AMR) properties of microorganisms. In the implementation of any novel technology for regulatory purposes, important considerations such as harmonisation, validation and quality assurance need to be addressed. NGS technologies pose unique challenges in these regards, in part due to their reliance on bioinformatics for the processing and proper interpretation of the data produced. Well-designed benchmark resources are thus needed to evaluate, validate and ensure continued quality control over the bioinformatics component of the process. This concept was explored as part of a workshop on \"Next-generation sequencing technologies and antimicrobial resistance\" held October 4-5 2017. Challenges involved in the development of such a benchmark resource, with a specific focus on identifying the molecular determinants of AMR, were identified. For each of the challenges, sets of unsolved questions that will need to be tackled for them to be properly addressed were compiled. These take into consideration the requirement for monitoring of AMR bacteria in humans, animals, food and the environment, which is aligned with the principles of a \"One Health\" approach.",
-          "url": "https://doi.org/10.12688/f1000research.14509.2"
         },
         {
           "id": "MED:17142240",
@@ -18314,7 +18314,7 @@
           "year": "2026",
           "date": "2026-06-10",
           "doi": "10.1021/acs.jcim.6c01457",
-          "cited": 1,
+          "cited": 2,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC13292216?pdf=render",
           "keywords": [
