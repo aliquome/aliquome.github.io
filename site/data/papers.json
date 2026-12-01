@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:11:56Z",
+  "generated_at": "2026-12-01T21:32:55Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -293,7 +293,7 @@
           "year": "2021",
           "date": "2021-01-06",
           "doi": "10.1093/nargab/lqaa108",
-          "cited": 1757,
+          "cited": 1769,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC7787252?pdf=render",
           "keywords": [],
@@ -941,6 +941,36 @@
           "url": "https://doi.org/10.1038/s41588-025-02137-x"
         },
         {
+          "id": "MED:39558187",
+          "title": "The rice genome annotation project: an updated database for mining the rice genome.",
+          "method": "",
+          "authors": "Hamilton JP, Li C, Buell CR.",
+          "journal": "Nucleic acids research",
+          "year": "2025",
+          "date": "2025-01-01",
+          "doi": "10.1093/nar/gkae1061",
+          "cited": 64,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11701632?pdf=render",
+          "keywords": [
+            "Genome, Plant",
+            "Databases, Genetic",
+            "Molecular Sequence Annotation",
+            "Oryza"
+          ],
+          "tasks": [
+            "assembly",
+            "annotation",
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Rice (Oryza sativa L.) is a major cereal crop that provides calories across the world. With a small genome, rice has been used extensively as a model for genetic and genomic studies in the Poaceae. Since the release of the first rice genome sequence in 2002, an improved reference genome assembly, multiple whole genome assemblies, extensive gene expression profiles, and resequencing data from over 3000 rice accessions have been generated. To facilitate access to the rice genome for plant biologists, we updated the Rice Genome Annotation Project database (RGAP; https://rice.uga.edu) with new datasets including 16 whole genome rice assemblies and sequence variants generated from multiple rice pan-genome projects including the 3000 Rice Genomes Project. We updated gene expression abundance data with 80 RNA-sequencing datasets and to facilitate gene function discovery, performed gene coexpression resulting in 39 coexpression modules that capture highly connected sets of co-regulated genes. To facilitate comparative genome analyses, 32 335 syntelogs were identified between the Nipponbare reference genome and other rice genomes and 19 371 syntelogs were identified between Nipponbare and four other Poaceae genomes. Infrastructure improvements to the RGAP database include an upgraded genome browser and data access portals, enhanced website security and increased performance of the website.",
+          "url": "https://doi.org/10.1093/nar/gkae1061"
+        },
+        {
           "id": "MED:40389285",
           "title": "Verkko2 integrates proximity-ligation data with long-read De Bruijn graphs for efficient telomere-to-telomere genome assembly, phasing, and scaffolding.",
           "method": "",
@@ -1027,34 +1057,36 @@
           "url": "https://doi.org/10.1038/s41586-025-09065-0"
         },
         {
-          "id": "MED:39558187",
-          "title": "The rice genome annotation project: an updated database for mining the rice genome.",
+          "id": "MED:40271661",
+          "title": "Bakta Web - rapid and standardized genome annotation on scalable infrastructures.",
           "method": "",
-          "authors": "Hamilton JP, Li C, Buell CR.",
+          "authors": "Beyvers S, Jelonek L, Goesmann A, Schwengers O.",
           "journal": "Nucleic acids research",
           "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/nar/gkae1061",
-          "cited": 55,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11701632?pdf=render",
+          "date": "2025-07-01",
+          "doi": "10.1093/nar/gkaf335",
+          "cited": 52,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12230652?pdf=render",
           "keywords": [
-            "Genome, Plant",
-            "Databases, Genetic",
-            "Molecular Sequence Annotation",
-            "Oryza"
+            "Genomics",
+            "Genome, Bacterial",
+            "Software",
+            "Molecular Sequence Annotation"
           ],
           "tasks": [
-            "assembly",
-            "annotation",
-            "pangenome"
+            "annotation"
           ],
-          "datasets": [],
+          "datasets": [
+            "db:genbank",
+            "db:go",
+            "db:refseq"
+          ],
           "lists": [
             "recent"
           ],
-          "abstract": "Rice (Oryza sativa L.) is a major cereal crop that provides calories across the world. With a small genome, rice has been used extensively as a model for genetic and genomic studies in the Poaceae. Since the release of the first rice genome sequence in 2002, an improved reference genome assembly, multiple whole genome assemblies, extensive gene expression profiles, and resequencing data from over 3000 rice accessions have been generated. To facilitate access to the rice genome for plant biologists, we updated the Rice Genome Annotation Project database (RGAP; https://rice.uga.edu) with new datasets including 16 whole genome rice assemblies and sequence variants generated from multiple rice pan-genome projects including the 3000 Rice Genomes Project. We updated gene expression abundance data with 80 RNA-sequencing datasets and to facilitate gene function discovery, performed gene coexpression resulting in 39 coexpression modules that capture highly connected sets of co-regulated genes. To facilitate comparative genome analyses, 32 335 syntelogs were identified between the Nipponbare reference genome and other rice genomes and 19 371 syntelogs were identified between Nipponbare and four other Poaceae genomes. Infrastructure improvements to the RGAP database include an upgraded genome browser and data access portals, enhanced website security and increased performance of the website.",
-          "url": "https://doi.org/10.1093/nar/gkae1061"
+          "abstract": "The Bakta command line application is widely used and one of the most established tools for bacterial genome annotation. It balances comprehensive annotation with computational efficiency via alignment-free sequence identifications. However, the usage of command line software tools and the interpretation of result files in various formats might be challenging and pose technical barriers. Here, we present the recent updates on the Bakta web server, a user-friendly web interface for conducting and visualizing annotations using Bakta without requiring command line expertise or local computing resources. Key features include interactive visualizations through circular genome plots, linear genome browsers, and searchable data tables facilitating the interpretation of complex annotation results. The web server generates standard bioinformatics outputs (GFF3, GenBank, EMBL) and annotates diverse genomic features, including coding sequences, non-coding RNAs, small open reading frames (sORFs), and many more. The development of an auto-scaling cloud-native architecture and improved database integration led to substantially faster processing times and higher throughputs. The system supports FAIR principles via extensive cross-reference links to external databases, including RefSeq, UniRef, and Gene Ontology. Also, novel features have been implemented to foster sharing and collaborative interpretation of results. The web server is freely available at https://bakta.computational.bio.",
+          "url": "https://doi.org/10.1093/nar/gkaf335"
         },
         {
           "id": "MED:39730188",
@@ -1141,6 +1173,36 @@
           "url": "https://doi.org/10.1038/s41588-025-02170-w"
         },
         {
+          "id": "MED:39657783",
+          "title": "Comprehensive genome annotation of the model ciliate Tetrahymena thermophila by in-depth epigenetic and transcriptomic profiling.",
+          "method": "",
+          "authors": "Ye F, Chen X, Li Y, Ju A, Sheng Y, Duan L, Zhang J, Zhang Z, Al-Rasheid KAS, Stover NA, Gao S, Gao S.",
+          "journal": "Nucleic acids research",
+          "year": "2025",
+          "date": "2025-01-01",
+          "doi": "10.1093/nar/gkae1177",
+          "cited": 36,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11754650?pdf=render",
+          "keywords": [
+            "Tetrahymena thermophila",
+            "Epigenesis, Genetic",
+            "Genome, Protozoan",
+            "Molecular Sequence Annotation",
+            "Transcriptome"
+          ],
+          "tasks": [
+            "annotation",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The ciliate Tetrahymena thermophila is a well-established unicellular model eukaryote, contributing significantly to foundational biological discoveries. Despite its acknowledged importance, current studies on Tetrahymena biology face challenges due to gene annotation inaccuracy, particularly the notable absence of untranslated regions (UTRs). To comprehensively annotate the Tetrahymena macronuclear genome, we collected extensive transcriptomic data spanning various cell stages. To ascertain transcript orientation and transcription start/end sites, we incorporated data on epigenetic marks displaying enrichment towards the 5' end of gene bodies, including H3 lysine 4 tri-methylation (H3K4me3), histone variant H2A.Z, nucleosome positioning and N6-methyldeoxyadenine (6mA). Cap-seq data was subsequently applied to validate the accuracy of identified transcription start sites. Additionally, we integrated Nanopore direct RNA sequencing (DRS), strand-specific RNA sequencing (RNA-seq) and assay for transposase-accessible chromatin with high-throughput sequencing (ATAC-seq) data. Using a newly developed bioinformatic pipeline, coupled with manual curation and experimental validation, our work yielded substantial improvements to the current gene models, including the addition of 2,481 new genes, updates to 23,936 existing genes, and the incorporation of 8,339 alternatively spliced isoforms. Furthermore, novel UTR information was annotated for 26,687 high-confidence genes. Intriguingly, 20% of protein-coding genes were identified to have natural antisense transcripts characterized by high diversity in alternative splicing, thus offering insights into understanding transcriptional regulation. Our work will enhance the utility of Tetrahymena as a robust genetic toolkit for advancing biological research, and provides a promising framework for genome annotation in other eukaryotes.",
+          "url": "https://doi.org/10.1093/nar/gkae1177"
+        },
+        {
           "id": "MED:39962240",
           "title": "The Marchantia polymorpha pangenome reveals ancient mechanisms of plant adaptation to the environment.",
           "method": "",
@@ -1166,68 +1228,6 @@
           ],
           "abstract": "Plant adaptation to terrestrial life started 450 million years ago and has played a major role in the evolution of life on Earth. The genetic mechanisms allowing this adaptation to a diversity of terrestrial constraints have been mostly studied by focusing on flowering plants. Here, we gathered a collection of 133 accessions of the model bryophyte Marchantia polymorpha and studied its intraspecific diversity using selection signature analyses, a genome-environment association study and a pangenome. We identified adaptive features, such as peroxidases or nucleotide-binding and leucine-rich repeats (NLRs), also observed in flowering plants, likely inherited from the first land plants. The M. polymorpha pangenome also harbors lineage-specific accessory genes absent from seed plants. We conclude that different land plant lineages still share many elements from the genetic toolkit evolved by their most recent common ancestor to adapt to the terrestrial habitat, refined by lineage-specific polymorphisms and gene family evolution.",
           "url": "https://doi.org/10.1038/s41588-024-02071-4"
-        },
-        {
-          "id": "MED:39657783",
-          "title": "Comprehensive genome annotation of the model ciliate Tetrahymena thermophila by in-depth epigenetic and transcriptomic profiling.",
-          "method": "",
-          "authors": "Ye F, Chen X, Li Y, Ju A, Sheng Y, Duan L, Zhang J, Zhang Z, Al-Rasheid KAS, Stover NA, Gao S, Gao S.",
-          "journal": "Nucleic acids research",
-          "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/nar/gkae1177",
-          "cited": 32,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11754650?pdf=render",
-          "keywords": [
-            "Tetrahymena thermophila",
-            "Epigenesis, Genetic",
-            "Genome, Protozoan",
-            "Molecular Sequence Annotation",
-            "Transcriptome"
-          ],
-          "tasks": [
-            "annotation",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The ciliate Tetrahymena thermophila is a well-established unicellular model eukaryote, contributing significantly to foundational biological discoveries. Despite its acknowledged importance, current studies on Tetrahymena biology face challenges due to gene annotation inaccuracy, particularly the notable absence of untranslated regions (UTRs). To comprehensively annotate the Tetrahymena macronuclear genome, we collected extensive transcriptomic data spanning various cell stages. To ascertain transcript orientation and transcription start/end sites, we incorporated data on epigenetic marks displaying enrichment towards the 5' end of gene bodies, including H3 lysine 4 tri-methylation (H3K4me3), histone variant H2A.Z, nucleosome positioning and N6-methyldeoxyadenine (6mA). Cap-seq data was subsequently applied to validate the accuracy of identified transcription start sites. Additionally, we integrated Nanopore direct RNA sequencing (DRS), strand-specific RNA sequencing (RNA-seq) and assay for transposase-accessible chromatin with high-throughput sequencing (ATAC-seq) data. Using a newly developed bioinformatic pipeline, coupled with manual curation and experimental validation, our work yielded substantial improvements to the current gene models, including the addition of 2,481 new genes, updates to 23,936 existing genes, and the incorporation of 8,339 alternatively spliced isoforms. Furthermore, novel UTR information was annotated for 26,687 high-confidence genes. Intriguingly, 20% of protein-coding genes were identified to have natural antisense transcripts characterized by high diversity in alternative splicing, thus offering insights into understanding transcriptional regulation. Our work will enhance the utility of Tetrahymena as a robust genetic toolkit for advancing biological research, and provides a promising framework for genome annotation in other eukaryotes.",
-          "url": "https://doi.org/10.1093/nar/gkae1177"
-        },
-        {
-          "id": "MED:40271661",
-          "title": "Bakta Web - rapid and standardized genome annotation on scalable infrastructures.",
-          "method": "",
-          "authors": "Beyvers S, Jelonek L, Goesmann A, Schwengers O.",
-          "journal": "Nucleic acids research",
-          "year": "2025",
-          "date": "2025-07-01",
-          "doi": "10.1093/nar/gkaf335",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12230652?pdf=render",
-          "keywords": [
-            "Genomics",
-            "Genome, Bacterial",
-            "Software",
-            "Molecular Sequence Annotation"
-          ],
-          "tasks": [
-            "annotation"
-          ],
-          "datasets": [
-            "db:genbank",
-            "db:go",
-            "db:refseq"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The Bakta command line application is widely used and one of the most established tools for bacterial genome annotation. It balances comprehensive annotation with computational efficiency via alignment-free sequence identifications. However, the usage of command line software tools and the interpretation of result files in various formats might be challenging and pose technical barriers. Here, we present the recent updates on the Bakta web server, a user-friendly web interface for conducting and visualizing annotations using Bakta without requiring command line expertise or local computing resources. Key features include interactive visualizations through circular genome plots, linear genome browsers, and searchable data tables facilitating the interpretation of complex annotation results. The web server generates standard bioinformatics outputs (GFF3, GenBank, EMBL) and annotates diverse genomic features, including coding sequences, non-coding RNAs, small open reading frames (sORFs), and many more. The development of an auto-scaling cloud-native architecture and improved database integration led to substantially faster processing times and higher throughputs. The system supports FAIR principles via extensive cross-reference links to external databases, including RefSeq, UniRef, and Gene Ontology. Also, novel features have been implemented to foster sharing and collaborative interpretation of results. The web server is freely available at https://bakta.computational.bio.",
-          "url": "https://doi.org/10.1093/nar/gkaf335"
         },
         {
           "id": "MED:39874962",
@@ -1399,6 +1399,38 @@
           ],
           "abstract": "Museum collections harbor millions of samples, largely unutilized for long-read sequencing. Here, we use ethanol-preserved samples containing kilobase-sized DNA to show that amplification-free protocols can yield contiguous genome assemblies. Additionally, using a modified amplification-based protocol, employing an alternative polymerase to overcome PCR bias, we assemble the 3.1 Gb maned sloth genome, surpassing the previous 500 Mb protocol size limit. Our protocol also improves assemblies of other difficult-to-sequence molluscs and arthropods, including millimeter-sized organisms. By highlighting collections as valuable sample resources and facilitating genome assembly of tiny and challenging organisms, our study advances efforts to obtain reference genomes of all eukaryotes.",
           "url": "https://doi.org/10.1186/s13059-025-03487-9"
+        },
+        {
+          "id": "MED:39745367",
+          "title": "Decomposition of the pangenome matrix reveals a structure in gene distribution in the Escherichia coli species.",
+          "method": "",
+          "authors": "Chauhan SM, Ardalani O, Hyun JC, Monk JM, Phaneuf PV, Palsson BO.",
+          "journal": "mSphere",
+          "year": "2025",
+          "date": "2024-12-31",
+          "doi": "10.1128/msphere.00532-24",
+          "cited": 25,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11774025?pdf=render",
+          "keywords": [
+            "Shigella",
+            "Genome analysis",
+            "Genomics",
+            "computational biology",
+            "typing",
+            "Escherichia Coli",
+            "Escherichia coli",
+            "Genome, Bacterial"
+          ],
+          "tasks": [
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Thousands of complete genome sequences for strains of a species that are now available enable the advancement of pangenome analytics to a new level of sophistication. We collected 2,377 publicly available complete genomes of Escherichia coli for detailed pangenome analysis. The core genome and accessory genomes consisted of 2,398 and 5,182 genes, respectively. We developed a machine learning approach to define the accessory genes characterizing the major phylogroups of E. coli plus Shigella : A, B1, B2, C, D, E, F, G, and Shigella . The analysis resulted in a detailed structure of the genetic basis of the phylogroups' differential traits. This pangenome structure was largely consistent with a housekeeping-gene-based MLST distribution, sequence-based Mash distance, and the Clermont quadruplex classification. The rare genome (consisting of genes found in Importance The comprehensive analysis of the pangenome of Escherichia coli presented in this study marks a significant advancement in understanding bacterial genetic diversity. By employing machine learning techniques to analyze 2,377 complete E. coli genomes, the study provides a detailed mapping of core, accessory, and rare genes. This approach reveals the genetic basis for differential traits across phylogroups, offering insights into pathogenicity, antibiotic resistance, and evolutionary adaptations. The findings enhance the potential for genome-based diagnostics and pave the way for future studies aimed at achieving a global genetic definition of bacterial phylogeny.",
+          "url": "https://doi.org/10.1128/msphere.00532-24"
         },
         {
           "id": "MED:39694857",
@@ -1632,38 +1664,6 @@
           ],
           "abstract": "Pangenome methods have the potential to uncover hitherto undiscovered sequences missing from established reference genomes, making them useful to study evolutionary and speciation processes in diverse organisms. The cichlid fishes of the East African Rift Lakes represent one of nature's most phenotypically diverse vertebrate radiations, but single-nucleotide polymorphism (SNP)-based studies have revealed little sequence difference, with 0.1%-0.25% pairwise divergence between Lake Malawi species. These were based on aligning short reads to a single linear reference genome and ignored the contribution of larger-scale structural variants (SVs). We constructed a pangenome graph that integrates six new and two existing long-read genome assemblies of Lake Malawi haplochromine cichlids. This graph intuitively represents complex and nested variation between the genomes and reveals that the SV landscape is dominated by large insertions, many exclusive to individual assemblies. The graph incorporates a substantial amount of extra sequence across seven species, the total size of which is 33.1% longer than that of a single cichlid genome. Approximately 4.73% to 9.86% of the assembly lengths are estimated as interspecies structural variation between cichlids, suggesting substantial genomic diversity underappreciated in SNP studies. Although coding regions remain highly conserved, our analysis uncovers a significant proportion of SV sequences as transposable element (TE) insertions, especially DNA, LINE, and LTR TEs. These findings underscore that the cichlid genome is shaped both by small-nucleotide mutations and large, TE-derived sequence alterations, both of which merit study to understand their interplay in cichlid evolution.",
           "url": "https://doi.org/10.1101/gr.279674.124"
-        },
-        {
-          "id": "MED:39745367",
-          "title": "Decomposition of the pangenome matrix reveals a structure in gene distribution in the Escherichia coli species.",
-          "method": "",
-          "authors": "Chauhan SM, Ardalani O, Hyun JC, Monk JM, Phaneuf PV, Palsson BO.",
-          "journal": "mSphere",
-          "year": "2025",
-          "date": "2024-12-31",
-          "doi": "10.1128/msphere.00532-24",
-          "cited": 20,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11774025?pdf=render",
-          "keywords": [
-            "Shigella",
-            "Genome analysis",
-            "Genomics",
-            "computational biology",
-            "typing",
-            "Escherichia Coli",
-            "Escherichia coli",
-            "Genome, Bacterial"
-          ],
-          "tasks": [
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Thousands of complete genome sequences for strains of a species that are now available enable the advancement of pangenome analytics to a new level of sophistication. We collected 2,377 publicly available complete genomes of Escherichia coli for detailed pangenome analysis. The core genome and accessory genomes consisted of 2,398 and 5,182 genes, respectively. We developed a machine learning approach to define the accessory genes characterizing the major phylogroups of E. coli plus Shigella : A, B1, B2, C, D, E, F, G, and Shigella . The analysis resulted in a detailed structure of the genetic basis of the phylogroups' differential traits. This pangenome structure was largely consistent with a housekeeping-gene-based MLST distribution, sequence-based Mash distance, and the Clermont quadruplex classification. The rare genome (consisting of genes found in Importance The comprehensive analysis of the pangenome of Escherichia coli presented in this study marks a significant advancement in understanding bacterial genetic diversity. By employing machine learning techniques to analyze 2,377 complete E. coli genomes, the study provides a detailed mapping of core, accessory, and rare genes. This approach reveals the genetic basis for differential traits across phylogroups, offering insights into pathogenicity, antibiotic resistance, and evolutionary adaptations. The findings enhance the potential for genome-based diagnostics and pave the way for future studies aimed at achieving a global genetic definition of bacterial phylogeny.",
-          "url": "https://doi.org/10.1128/msphere.00532-24"
         },
         {
           "id": "MED:41162711",
@@ -2671,7 +2671,7 @@
           "year": "2025",
           "date": "2025-04-22",
           "doi": "10.1186/s13059-025-03575-w",
-          "cited": 58,
+          "cited": 60,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12016141?pdf=render",
           "keywords": [
@@ -2679,10 +2679,10 @@
             "Benchmark",
             "Vep",
             "Circularity",
-            "Variant Effect Predictor",
-            "Mave",
             "Acmg/amp",
             "Multiplexed Assay Of Variant Effect",
+            "Variant Effect Predictor",
+            "Mave",
             "Computational Biology",
             "Mutation, Missense"
           ],
@@ -3445,7 +3445,7 @@
           "year": "2015",
           "date": "2015-01-01",
           "doi": "10.5114/wo.2014.47136",
-          "cited": 2986,
+          "cited": 3109,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC4322527?pdf=render",
           "keywords": [
@@ -3771,7 +3771,7 @@
           "year": "2018",
           "date": "2018-02-28",
           "doi": "10.1038/nature25795",
-          "cited": 811,
+          "cited": 819,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC5854542?pdf=render",
           "keywords": [
@@ -4459,6 +4459,36 @@
           "url": "https://doi.org/10.3390/cells14080562"
         },
         {
+          "id": "MED:39558175",
+          "title": "scCancerExplorer: a comprehensive database for interactively exploring single-cell multi-omics data of human pan-cancer.",
+          "method": "scCancerExplorer",
+          "authors": "Huang C, Liu Z, Guo Y, Wang W, Yuan Z, Guan Y, Pan D, Hu Z, Sun L, Fu Z, Bian S.",
+          "journal": "Nucleic acids research",
+          "year": "2025",
+          "date": "2025-01-01",
+          "doi": "10.1093/nar/gkae1100",
+          "cited": 44,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11701644?pdf=render",
+          "keywords": [
+            "Neoplasms",
+            "DNA Methylation",
+            "Databases, Genetic",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "prognosis"
+          ],
+          "datasets": [
+            "db:gdc"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Genomic, epigenomic and transcriptomic alterations are hallmarks of cancer cells, and are closely connected. Especially, epigenetic regulation plays a critical role in tumorigenesis and progression. The growing single-cell epigenome data in cancer research provide new opportunities for data mining from a more comprehensive perspective. However, there is still a lack of databases designed for interactively exploring the single-cell multi-omics data of human pan-cancer, especially for the single-cell epigenome data. To fill in the gap, we developed scCancerExplorer, a comprehensive and user-friendly database to facilitate the exploration of the single-cell genome, epigenome (chromatin accessibility and DNA methylation), and transcriptome data of 50 cancer types. Five major modules were provided to explore those data interactively, including 'Integrated multi-omics analysis', 'Single-cell transcriptome', 'Single-cell epigenome', 'Single-cell genome' and 'TCGA analysis'. By simple clicking, users can easily investigate gene expression features, chromatin accessibility patterns, transcription factor activities, DNA methylation states, copy number variations and TCGA survival analysis results. Taken together, scCancerExplorer is distinguished from previous databases with rich and interactive functions for exploring the single-cell multi-omics data of human pan-cancer. It bridges the gap between single-cell multi-omics data and the end-users, and will facilitate progress in the field of cancer research. scCancerExplorer is freely accessible via https://bianlab.cn/scCancerExplorer.",
+          "url": "https://doi.org/10.1093/nar/gkae1100"
+        },
+        {
           "id": "MED:40854985",
           "title": "Spatiotemporal analyses of the pan-cancer single-cell landscape reveal widespread profibrotic ecotypes associated with tumor immunity.",
           "method": "",
@@ -4505,36 +4535,6 @@
           ],
           "abstract": "Mucin1 or MUC1 (also known as CD227, EMA, MCD, MAM6, PEM, PUM, KL-6, CA 27.29/CA 15-3) is a highly glycosylated transmembrane mucin family member protein that is overexpressed in various solid or hematological cancers. Abnormal MUC1 expression/glycosylation in cancer leads to the activation of multiple pathways, resulting in tumor migration, invasion and accelerated growth. CA 27.29/CA 15-3 are blood tumor markers used in breast cancer patients. Novel therapeutic agents targeting MUC1, including cancer vaccines, cellular therapies, radiopharmaceuticals, monoclonal antibodies and antibody-drug conjugates, are being explored in clinical studies. The current review summarizes the molecular mechanisms of MUC1 in cancer and highlights existing data for MUC1-targeting agents in the therapeutic pipeline.",
           "url": "https://doi.org/10.1038/s41698-025-01016-2"
-        },
-        {
-          "id": "MED:39558175",
-          "title": "scCancerExplorer: a comprehensive database for interactively exploring single-cell multi-omics data of human pan-cancer.",
-          "method": "scCancerExplorer",
-          "authors": "Huang C, Liu Z, Guo Y, Wang W, Yuan Z, Guan Y, Pan D, Hu Z, Sun L, Fu Z, Bian S.",
-          "journal": "Nucleic acids research",
-          "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/nar/gkae1100",
-          "cited": 38,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11701644?pdf=render",
-          "keywords": [
-            "Neoplasms",
-            "DNA Methylation",
-            "Databases, Genetic",
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "prognosis"
-          ],
-          "datasets": [
-            "db:gdc"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Genomic, epigenomic and transcriptomic alterations are hallmarks of cancer cells, and are closely connected. Especially, epigenetic regulation plays a critical role in tumorigenesis and progression. The growing single-cell epigenome data in cancer research provide new opportunities for data mining from a more comprehensive perspective. However, there is still a lack of databases designed for interactively exploring the single-cell multi-omics data of human pan-cancer, especially for the single-cell epigenome data. To fill in the gap, we developed scCancerExplorer, a comprehensive and user-friendly database to facilitate the exploration of the single-cell genome, epigenome (chromatin accessibility and DNA methylation), and transcriptome data of 50 cancer types. Five major modules were provided to explore those data interactively, including 'Integrated multi-omics analysis', 'Single-cell transcriptome', 'Single-cell epigenome', 'Single-cell genome' and 'TCGA analysis'. By simple clicking, users can easily investigate gene expression features, chromatin accessibility patterns, transcription factor activities, DNA methylation states, copy number variations and TCGA survival analysis results. Taken together, scCancerExplorer is distinguished from previous databases with rich and interactive functions for exploring the single-cell multi-omics data of human pan-cancer. It bridges the gap between single-cell multi-omics data and the end-users, and will facilitate progress in the field of cancer research. scCancerExplorer is freely accessible via https://bianlab.cn/scCancerExplorer.",
-          "url": "https://doi.org/10.1093/nar/gkae1100"
         },
         {
           "id": "MED:40095483",
@@ -5246,7 +5246,7 @@
           "year": "2021",
           "date": "2021-05-31",
           "doi": "10.1016/j.cell.2021.04.048",
-          "cited": 15281,
+          "cited": 15769,
           "license": "cc by",
           "pdf": "http://www.cell.com/article/S0092867421005833/pdf",
           "keywords": [
@@ -5529,7 +5529,7 @@
           "year": "2019",
           "date": "2019-01-14",
           "doi": "10.1038/s41590-018-0276-y",
-          "cited": 4687,
+          "cited": 4843,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC6340744?pdf=render",
           "keywords": [
@@ -5571,6 +5571,33 @@
           "url": "https://doi.org/10.1038/s41586-019-0969-x"
         },
         {
+          "id": "MED:22287627",
+          "title": "Differential expression analysis of multifactor RNA-Seq experiments with respect to biological variation.",
+          "method": "",
+          "authors": "McCarthy DJ, Chen Y, Smyth GK.",
+          "journal": "Nucleic acids research",
+          "year": "2012",
+          "date": "2012-01-28",
+          "doi": "10.1093/nar/gks042",
+          "cited": 4486,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC3378882?pdf=render",
+          "keywords": [
+            "Gene Expression Profiling",
+            "Sequence Analysis, RNA",
+            "Genetic Variation"
+          ],
+          "tasks": [
+            "differential"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "A flexible statistical framework is developed for the analysis of read counts from RNA-Seq gene expression studies. It provides the ability to analyse complex experiments involving multiple treatment conditions and blocking variables while still taking full account of biological variation. Biological variation between RNA samples is estimated separately from the technical variation associated with sequencing technologies. Novel empirical Bayes methods allow each gene to have its own specific variability, even when there are relatively few biological replicates from which to estimate such variability. The pipeline is implemented in the edgeR package of the Bioconductor project. A case study analysis of carcinoma data demonstrates the ability of generalized linear model methods (GLMs) to detect differential expression in a paired design, and even to detect tumour-specific expression changes. The case study demonstrates the need to allow for gene-specific variability, rather than assuming a common dispersion across genes or a fixed relationship between abundance and variability. Genewise dispersions de-prioritize genes with inconsistent results and allow the main analysis to focus on changes that are consistent between biological replicates. Parallel computational approaches are developed to make non-linear model fitting faster and more reliable, making the application of GLMs to genomic data more convenient and practical. Simulations demonstrate the ability of adjusted profile likelihood estimators to return accurate estimators of biological variability in complex situations. When variation is gene-specific, empirical Bayes estimators provide an advantageous compromise between the extremes of assuming common dispersion or separate genewise dispersion. The methods developed here can also be applied to count data arising from DNA-Seq applications, including ChIP-Seq for epigenetic marks and DNA methylation analyses.",
+          "url": "https://doi.org/10.1093/nar/gks042"
+        },
+        {
           "id": "MED:28825705",
           "title": "Reversed graph embedding resolves complex single-cell trajectories.",
           "method": "",
@@ -5596,33 +5623,6 @@
           ],
           "abstract": "Single-cell trajectories can unveil how gene regulation governs cell fate decisions. However, learning the structure of complex trajectories with multiple branches remains a challenging computational problem. We present Monocle 2, an algorithm that uses reversed graph embedding to describe multiple fate decisions in a fully unsupervised manner. We applied Monocle 2 to two studies of blood development and found that mutations in the genes encoding key lineage transcription factors divert cells to alternative fates.",
           "url": "https://doi.org/10.1038/nmeth.4402"
-        },
-        {
-          "id": "MED:22287627",
-          "title": "Differential expression analysis of multifactor RNA-Seq experiments with respect to biological variation.",
-          "method": "",
-          "authors": "McCarthy DJ, Chen Y, Smyth GK.",
-          "journal": "Nucleic acids research",
-          "year": "2012",
-          "date": "2012-01-28",
-          "doi": "10.1093/nar/gks042",
-          "cited": 4434,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC3378882?pdf=render",
-          "keywords": [
-            "Gene Expression Profiling",
-            "Sequence Analysis, RNA",
-            "Genetic Variation"
-          ],
-          "tasks": [
-            "differential"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "A flexible statistical framework is developed for the analysis of read counts from RNA-Seq gene expression studies. It provides the ability to analyse complex experiments involving multiple treatment conditions and blocking variables while still taking full account of biological variation. Biological variation between RNA samples is estimated separately from the technical variation associated with sequencing technologies. Novel empirical Bayes methods allow each gene to have its own specific variability, even when there are relatively few biological replicates from which to estimate such variability. The pipeline is implemented in the edgeR package of the Bioconductor project. A case study analysis of carcinoma data demonstrates the ability of generalized linear model methods (GLMs) to detect differential expression in a paired design, and even to detect tumour-specific expression changes. The case study demonstrates the need to allow for gene-specific variability, rather than assuming a common dispersion across genes or a fixed relationship between abundance and variability. Genewise dispersions de-prioritize genes with inconsistent results and allow the main analysis to focus on changes that are consistent between biological replicates. Parallel computational approaches are developed to make non-linear model fitting faster and more reliable, making the application of GLMs to genomic data more convenient and practical. Simulations demonstrate the ability of adjusted profile likelihood estimators to return accurate estimators of biological variability in complex situations. When variation is gene-specific, empirical Bayes estimators provide an advantageous compromise between the extremes of assuming common dispersion or separate genewise dispersion. The methods developed here can also be applied to count data arising from DNA-Seq applications, including ChIP-Seq for epigenetic marks and DNA methylation analyses.",
-          "url": "https://doi.org/10.1093/nar/gks042"
         },
         {
           "id": "MED:31870423",
@@ -5891,6 +5891,27 @@
           "url": "https://doi.org/10.1093/bioinformatics/btw777"
         },
         {
+          "id": "MED:28114287",
+          "title": "Single-cell mRNA quantification and differential analysis with Census.",
+          "method": "Census",
+          "authors": "Qiu X, Hill A, Packer J, Lin D, Ma YA, Trapnell C.",
+          "journal": "Nature methods",
+          "year": "2017",
+          "date": "2017-01-23",
+          "doi": "10.1038/nmeth.4150",
+          "cited": 1710,
+          "license": "",
+          "pdf": "https://europepmc.org/articles/PMC5330805?pdf=render",
+          "keywords": [],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Single-cell gene expression studies promise to reveal rare cell types and cryptic states, but the high variability of single-cell RNA-seq measurements frustrates efforts to assay transcriptional differences between cells. We introduce the Census algorithm to convert relative RNA-seq expression levels into relative transcript counts without the need for experimental spike-in controls. Analyzing changes in relative transcript counts led to dramatic improvements in accuracy compared to normalized read counts and enabled new statistical tests for identifying developmentally regulated genes. Census counts can be analyzed with widely used regression techniques to reveal changes in cell-fate-dependent gene expression, splicing patterns and allelic imbalances. We reanalyzed single-cell data from several developmental and disease studies, and demonstrate that Census enabled robust analysis at multiple layers of gene regulation. Census is freely available through our updated single-cell analysis toolkit, Monocle 2.",
+          "url": "https://doi.org/10.1038/nmeth.4150"
+        },
+        {
           "id": "MED:31597160",
           "title": "Resolving the fibrotic niche of human liver cirrhosis at single-cell level.",
           "method": "",
@@ -5914,33 +5935,6 @@
           ],
           "abstract": "Liver cirrhosis is a major cause of death worldwide and is characterized by extensive fibrosis. There are currently no effective antifibrotic therapies available. To obtain a better understanding of the cellular and molecular mechanisms involved in disease pathogenesis and enable the discovery of therapeutic targets, here we profile the transcriptomes of more than 100,000 single human cells, yielding molecular definitions for non-parenchymal cell types that are found in healthy and cirrhotic human liver. We identify a scar-associated TREM2 + CD9 + subpopulation of macrophages, which expands in liver fibrosis, differentiates from circulating monocytes and is pro-fibrogenic. We also define ACKR1 + and PLVAP + endothelial cells that expand in cirrhosis, are topographically restricted to the fibrotic niche and enhance the transmigration of leucocytes. Multi-lineage modelling of ligand and receptor interactions between the scar-associated macrophages, endothelial cells and PDGFRα + collagen-producing mesenchymal cells reveals intra-scar activity of several pro-fibrogenic pathways including TNFRSF12A, PDGFR and NOTCH signalling. Our work dissects unanticipated aspects of the cellular and molecular basis of human organ fibrosis at a single-cell level, and provides a conceptual framework for the discovery of rational therapeutic targets in liver cirrhosis.",
           "url": "https://doi.org/10.1038/s41586-019-1631-3"
-        },
-        {
-          "id": "MED:34321199",
-          "title": "A single-cell type transcriptomics map of human tissues.",
-          "method": "",
-          "authors": "Karlsson M, Zhang C, Méar L, Zhong W, Digre A, Katona B, Sjöstedt E, Butler L, Odeberg J, Dusart P, Edfors F, Oksvold P, von Feilitzen K, Zwahlen M, Arif M, Altay O, Li X, Ozcan M, Mardinoglu A, Fagerberg L, Mulder J, Luo Y, Ponten F, Uhlén M, Lindskog C.",
-          "journal": "Science advances",
-          "year": "2021",
-          "date": "2021-07-28",
-          "doi": "10.1126/sciadv.abh2169",
-          "cited": 1700,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC8318366?pdf=render",
-          "keywords": [
-            "Proteome",
-            "Transcriptome"
-          ],
-          "tasks": [
-            "clustering",
-            "spatial"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Advances in molecular profiling have opened up the possibility to map the expression of genes in cells, tissues, and organs in the human body. Here, we combined single-cell transcriptomics analysis with spatial antibody-based protein profiling to create a high-resolution single-cell type map of human tissues. An open access atlas has been launched to allow researchers to explore the expression of human protein-coding genes in 192 individual cell type clusters. An expression specificity classification was performed to determine the number of genes elevated in each cell type, allowing comparisons with bulk transcriptomics data. The analysis highlights distinct expression clusters corresponding to cell types sharing similar functions, both within the same organs and between organs.",
-          "url": "https://doi.org/10.1126/sciadv.abh2169"
         },
         {
           "id": "MED:39607691",
@@ -8138,7 +8132,7 @@
           "year": "2025",
           "date": "2025-03-20",
           "doi": "10.1093/bioadv/vbaf060",
-          "cited": 23,
+          "cited": 24,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11961220?pdf=render",
           "keywords": [],
@@ -8597,7 +8591,7 @@
           "year": "2016",
           "date": "2016-05-03",
           "doi": "10.1093/nar/gkw377",
-          "cited": 10045,
+          "cited": 10160,
           "license": "cc by-nc",
           "pdf": "https://academic.oup.com/nar/article-pdf/44/W1/W90/18788036/gkw377.pdf",
           "keywords": [
@@ -8627,7 +8621,7 @@
           "year": "2015",
           "date": "2014-10-28",
           "doi": "10.1093/nar/gku1003",
-          "cited": 8003,
+          "cited": 8194,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4383874?pdf=render",
           "keywords": [
@@ -8675,6 +8669,33 @@
           ],
           "abstract": "Outcomes of high-throughput biological experiments are typically interpreted by statistical testing for enriched gene functional categories defined by the Gene Ontology (GO). The resulting lists of GO terms may be large and highly redundant, and thus difficult to interpret.REVIGO is a Web server that summarizes long, unintelligible lists of GO terms by finding a representative subset of the terms using a simple clustering algorithm that relies on semantic similarity measures. Furthermore, REVIGO visualizes this non-redundant GO term set in multiple ways to assist in interpretation: multidimensional scaling and graph-based visualizations accurately render the subdivisions and the semantic relationships in the data, while treemaps and tag clouds are also offered as alternative views. REVIGO is freely available at http://revigo.irb.hr/.",
           "url": "https://doi.org/10.1371/journal.pone.0021800"
+        },
+        {
+          "id": "MED:24336805",
+          "title": "Causal analysis approaches in Ingenuity Pathway Analysis.",
+          "method": "",
+          "authors": "Krämer A, Green J, Pollard J, Tugendreich S.",
+          "journal": "Bioinformatics (Oxford, England)",
+          "year": "2014",
+          "date": "2013-12-13",
+          "doi": "10.1093/bioinformatics/btt703",
+          "cited": 5316,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC3928520?pdf=render",
+          "keywords": [
+            "Computational Biology",
+            "Algorithms",
+            "Gene Regulatory Networks"
+          ],
+          "tasks": [
+            "network"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Motivation Prior biological knowledge greatly facilitates the meaningful interpretation of gene-expression data. Causal networks constructed from individual relationships curated from the literature are particularly suited for this task, since they create mechanistic hypotheses that explain the expression changes observed in datasets. Results We present and discuss a suite of algorithms and tools for inferring and scoring regulator networks upstream of gene-expression data based on a large-scale causal network derived from the Ingenuity Knowledge Base. We extend the method to predict downstream effects on biological functions and diseases and demonstrate the validity of our approach by applying it to example datasets. Availability The causal analytics tools 'Upstream Regulator Analysis', 'Mechanistic Networks', 'Causal Network Analysis' and 'Downstream Effects Analysis' are implemented and available within Ingenuity Pathway Analysis (IPA, http://www.ingenuity.com). Supplementary information Supplementary material is available at Bioinformatics online.",
+          "url": "https://doi.org/10.1093/bioinformatics/btt703"
         },
         {
           "id": "MED:20132535",
@@ -8730,33 +8751,6 @@
           ],
           "abstract": "We have developed ClueGO, an easy to use Cytoscape plug-in that strongly improves biological interpretation of large lists of genes. ClueGO integrates Gene Ontology (GO) terms as well as KEGG/BioCarta pathways and creates a functionally organized GO/pathway term network. It can analyze one or compare two lists of genes and comprehensively visualizes functionally grouped terms. A one-click update option allows ClueGO to automatically download the most recent GO/KEGG release at any time. ClueGO provides an intuitive representation of the analysis results and can be optionally used in conjunction with the GOlorize plug-in.",
           "url": "https://doi.org/10.1093/bioinformatics/btp101"
-        },
-        {
-          "id": "MED:24336805",
-          "title": "Causal analysis approaches in Ingenuity Pathway Analysis.",
-          "method": "",
-          "authors": "Krämer A, Green J, Pollard J, Tugendreich S.",
-          "journal": "Bioinformatics (Oxford, England)",
-          "year": "2014",
-          "date": "2013-12-13",
-          "doi": "10.1093/bioinformatics/btt703",
-          "cited": 5162,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC3928520?pdf=render",
-          "keywords": [
-            "Computational Biology",
-            "Algorithms",
-            "Gene Regulatory Networks"
-          ],
-          "tasks": [
-            "network"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Motivation Prior biological knowledge greatly facilitates the meaningful interpretation of gene-expression data. Causal networks constructed from individual relationships curated from the literature are particularly suited for this task, since they create mechanistic hypotheses that explain the expression changes observed in datasets. Results We present and discuss a suite of algorithms and tools for inferring and scoring regulator networks upstream of gene-expression data based on a large-scale causal network derived from the Ingenuity Knowledge Base. We extend the method to predict downstream effects on biological functions and diseases and demonstrate the validity of our approach by applying it to example datasets. Availability The causal analytics tools 'Upstream Regulator Analysis', 'Mechanistic Networks', 'Causal Network Analysis' and 'Downstream Effects Analysis' are implemented and available within Ingenuity Pathway Analysis (IPA, http://www.ingenuity.com). Supplementary information Supplementary material is available at Bioinformatics online.",
-          "url": "https://doi.org/10.1093/bioinformatics/btt703"
         },
         {
           "id": "MED:30395331",
@@ -10662,7 +10656,7 @@
           "year": "2012",
           "date": "2012-04-16",
           "doi": "10.3390/metabo2020303",
-          "cited": 926,
+          "cited": 955,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC3901206?pdf=render",
           "keywords": [],
@@ -11055,7 +11049,7 @@
           "year": "2020",
           "date": "2020-03-25",
           "doi": "10.1016/j.lfs.2020.117592",
-          "cited": 624,
+          "cited": 632,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC7102646?pdf=render",
           "keywords": [
@@ -11175,7 +11169,7 @@
           "year": "2025",
           "date": "2025-01-01",
           "doi": "10.1093/nar/gkae1128",
-          "cited": 250,
+          "cited": 289,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11701534?pdf=render",
           "keywords": [
@@ -12124,7 +12118,7 @@
           "year": "2018",
           "date": "2018-03-14",
           "doi": "10.1038/nature26000",
-          "cited": 2540,
+          "cited": 2564,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC6093218?pdf=render",
           "keywords": [
@@ -12518,7 +12512,7 @@
           "year": "2010",
           "date": "2010-05-09",
           "doi": "10.1038/nmeth.1459",
-          "cited": 1081,
+          "cited": 1087,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC2879396?pdf=render",
           "keywords": [
@@ -13750,32 +13744,32 @@
           "url": "https://doi.org/10.1038/s41586-025-09374-4"
         },
         {
-          "id": "MED:40481322",
-          "title": "crossNN is an explainable framework for cross-platform DNA methylation-based classification of tumors.",
+          "id": "MED:40603633",
+          "title": "Single-cell Micro-C profiles 3D genome structures at high resolution and characterizes multi-enhancer hubs.",
           "method": "",
-          "authors": "Yuan D, Jugas R, Pokorna P, Sterba J, Slaby O, Schmid S, Siewert C, Osberg B, Capper D, Halldorsson S, Vik-Mo EO, Zeiner PS, Weber KJ, Harter PN, Thomas C, Albers A, Rechsteiner M, Reimann R, Appelt A, Schüller U, Jabareen N, Mackowiak S, Ishaque N, Eils R, Lukassen S, Euskirchen P.",
-          "journal": "Nature cancer",
+          "authors": "Wu H, Zhang J, Tan L, Xie XS.",
+          "journal": "Nature genetics",
           "year": "2025",
-          "date": "2025-06-06",
-          "doi": "10.1038/s43018-025-00976-5",
+          "date": "2025-07-02",
+          "doi": "10.1038/s41588-025-02247-6",
           "cited": 30,
           "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12296554?pdf=render",
+          "pdf": "https://europepmc.org/articles/PMC12283367?pdf=render",
           "keywords": [
-            "Neoplasms",
-            "Brain Neoplasms",
-            "DNA Methylation",
-            "Neural Networks, Computer"
+            "Genome",
+            "Enhancer Elements, Genetic",
+            "Single-Cell Analysis"
           ],
           "tasks": [
-            "methylation"
+            "3d-genome",
+            "enhancers"
           ],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "DNA methylation-based classification of (brain) tumors has emerged as a powerful and indispensable diagnostic technique. Initial implementations used methylation microarrays for data generation, while most current classifiers rely on a fixed methylation feature space. This makes them incompatible with other platforms, especially different flavors of DNA sequencing. Here, we describe crossNN, a neural network-based machine learning framework that can accurately classify tumors using sparse methylomes obtained on different platforms and with different epigenome coverage and sequencing depth. It outperforms other deep and conventional machine learning models regarding accuracy and computational requirements while still being explainable. We use crossNN to train a pan-cancer classifier that can discriminate more than 170 tumor types across all organ sites. Validation in more than 5,000 tumors profiled on different platforms, including nanopore and targeted bisulfite sequencing, demonstrates its robustness and scalability with 99.1% and 97.8% precision for the brain tumor and pan-cancer models, respectively.",
-          "url": "https://doi.org/10.1038/s43018-025-00976-5"
+          "abstract": "In animal genomes, regulatory DNA elements called enhancers govern precise spatiotemporal gene expression patterns in specific cell types. However, the spatial organization of enhancers within the nucleus to regulate target genes remains poorly understood. Here we report single-cell Micro-C (scMicro-C), a micrococcal nuclease-based three-dimensional (3D) genome mapping technique with an improved spatial resolution of 5 kb, and identified a specialized 3D enhancer structure termed 'promoter-enhancer stripes (PESs)', connecting a gene's promoter to multiple enhancers. PES are formed by cohesin-mediated loop extrusion, which potentially brings multiple enhancers to the promoter. Further, we observed the prevalence of multi-enhancer hubs on genes with PES within single-cell 3D genome structures, wherein multiple enhancers form a spatial cluster in association with the gene promoter. Through its improved resolution, scMicro-C elucidates how enhancers are spatially coordinated to control genes.",
+          "url": "https://doi.org/10.1038/s41588-025-02247-6"
         }
       ]
     },
@@ -14195,6 +14189,31 @@
           "url": "https://doi.org/10.1093/nar/gkr254"
         },
         {
+          "id": "MED:30335862",
+          "title": "miRWalk: An online resource for prediction of microRNA binding sites.",
+          "method": "miRWalk",
+          "authors": "Sticht C, De La Torre C, Parveen A, Gretz N.",
+          "journal": "PloS one",
+          "year": "2018",
+          "date": "2018-10-18",
+          "doi": "10.1371/journal.pone.0206239",
+          "cited": 1525,
+          "license": "cc by",
+          "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0206239&type=printable",
+          "keywords": [
+            "Databases, Genetic"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "miRWalk is an open-source platform providing an intuitive interface that generates predicted and validated miRNA-binding sites of known genes of human, mouse, rat, dog and cow. The core of miRWalk is the miRNA target site prediction with the random-forest-based approach software TarPmiR searching the complete transcript sequence including the 5'-UTR, CDS and 3'-UTR. Moreover, it integrates results other databases with predicted and validated miRNA-target interactions. The focus is set on a modular design and extensibility as well as a fast update cycle. The database is available using Python, MySQL and HTML/Javascript Database URL: http://mirwalk.umm.uni-heidelberg.de.",
+          "url": "https://doi.org/10.1371/journal.pone.0206239"
+        },
+        {
           "id": "MED:22664915",
           "title": "The hallmarks of cancer: a long non-coding RNA point of view.",
           "method": "The hallmarks of cancer",
@@ -14267,31 +14286,6 @@
           ],
           "abstract": "The immune synapse is an exquisitely evolved means of communication between T cells and antigen-presenting cells (APCs) during antigen recognition. Recent evidence points to the transfer of RNA via exosomes as a novel mode of intercellular communication. Here we show that exosomes of T, B and dendritic immune cells contain microRNA (miRNA) repertoires that differ from those of their parent cells. We investigate whether miRNAs are exchanged during cognate immune interactions, and demonstrate the existence of antigen-driven unidirectional transfer of miRNAs from the T cell to the APC, mediated by the delivery of CD63+ exosomes on immune synapse formation. Inhibition of exosome production by targeting neutral sphingomyelinase-2 impairs transfer of miRNAs to APCs. Moreover, miRNAs transferred during immune synapsis are able to modulate gene expression in recipient cells. Thus, our results support a mechanism of cellular communication involving antigen-dependent, unidirectional intercellular transfer of miRNAs by exosomes during immune synapsis.",
           "url": "https://doi.org/10.1038/ncomms1285"
-        },
-        {
-          "id": "MED:30335862",
-          "title": "miRWalk: An online resource for prediction of microRNA binding sites.",
-          "method": "miRWalk",
-          "authors": "Sticht C, De La Torre C, Parveen A, Gretz N.",
-          "journal": "PloS one",
-          "year": "2018",
-          "date": "2018-10-18",
-          "doi": "10.1371/journal.pone.0206239",
-          "cited": 1479,
-          "license": "cc by",
-          "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0206239&type=printable",
-          "keywords": [
-            "Databases, Genetic"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "miRWalk is an open-source platform providing an intuitive interface that generates predicted and validated miRNA-binding sites of known genes of human, mouse, rat, dog and cow. The core of miRWalk is the miRNA target site prediction with the random-forest-based approach software TarPmiR searching the complete transcript sequence including the 5'-UTR, CDS and 3'-UTR. Moreover, it integrates results other databases with predicted and validated miRNA-target interactions. The focus is set on a modular design and extensibility as well as a fast update cycle. The database is available using Python, MySQL and HTML/Javascript Database URL: http://mirwalk.umm.uni-heidelberg.de.",
-          "url": "https://doi.org/10.1371/journal.pone.0206239"
         },
         {
           "id": "MED:19536157",
@@ -14409,7 +14403,7 @@
           "year": "2018",
           "date": "2018-01-01",
           "doi": "10.1093/nar/gkx1067",
-          "cited": 1343,
+          "cited": 1350,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC5753222?pdf=render",
           "keywords": [
@@ -14586,7 +14580,7 @@
           "year": "2025",
           "date": "2025-01-01",
           "doi": "10.1093/nar/gkae1072",
-          "cited": 202,
+          "cited": 238,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC11701613?pdf=render",
           "keywords": [
@@ -14645,6 +14639,36 @@
           "url": "https://doi.org/10.1186/s13046-025-03391-x"
         },
         {
+          "id": "MED:39673268",
+          "title": "MirGeneDB 3.0: improved taxonomic sampling, uniform nomenclature of novel conserved microRNA families and updated covariance models.",
+          "method": "MirGeneDB 3.0",
+          "authors": "Clarke AW, Høye E, Hembrom AA, Paynter VM, Vinther J, Wyrożemski Ł, Biryukova I, Formaggioni A, Ovchinnikov V, Herlyn H, Pierce A, Wu C, Aslanzadeh M, Cheneby J, Martinez P, Friedländer MR, Hovig E, Hackenberg M, Umu SU, Johansen M, Peterson KJ, Fromm B.",
+          "journal": "Nucleic acids research",
+          "year": "2025",
+          "date": "2025-01-01",
+          "doi": "10.1093/nar/gkae1094",
+          "cited": 83,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11701709?pdf=render",
+          "keywords": [
+            "MicroRNAs",
+            "Phylogeny",
+            "Databases, Nucleic Acid"
+          ],
+          "tasks": [
+            "rna-structure",
+            "mirna"
+          ],
+          "datasets": [
+            "db:rnacentral"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "We present a major update of MirGeneDB (3.0), the manually curated animal microRNA gene database. Beyond moving to a new server and the creation of a computational mirror, we have expanded the database with the addition of 33 invertebrate species, including representatives of 5 previously unsampled phyla, and 6 mammal species. MirGeneDB now contains entries for 21 822 microRNA genes (5160 of these from the new species) belonging to 1743 microRNA families. The inclusion of these new species allowed us to refine both the evolutionary node of appearance of a number of microRNA genes/families, as well as MirGeneDB's phylogenetically informed nomenclature system. Updated covariance models of all microRNA families, along with all smallRNA read data are now downloadable. These enhanced annotations will allow researchers to analyze microRNA properties such as secondary structure and features of their biogenesis within a robust phylogenetic context and without the database plagued with numerous false positives and false negatives. In light of these improvements, MirGeneDB 3.0 will assume the responsibility for naming conserved novel metazoan microRNAs. MirGeneDB is part of RNAcentral and Elixir Norway and is publicly and freely available at mirgenedb.org.",
+          "url": "https://doi.org/10.1093/nar/gkae1094"
+        },
+        {
           "id": "MED:39540421",
           "title": "miRNATissueAtlas 2025: an update to the uniformly processed and annotated human and mouse non-coding RNA tissue atlas.",
           "method": "miRNATissueAtlas 2025",
@@ -14669,36 +14693,6 @@
           ],
           "abstract": "MiRNAs represent a non-coding RNA class that regulate gene expression and pathways. While miRNAs are evolutionary conserved most data stems from Homo sapiens and Mus musculus. As miRNA expression is highly tissue specific, we developed miRNATissueAtlas to comprehensively explore this landscape in H. sapiens. We expanded the H. sapiens tissue repertoire and included M. musculus. In past years, the number of public miRNA expression datasets has grown substantially. Our previous releases of the miRNATissueAtlas represent a great framework for a uniformly pre-processed and label-harmonized resource containing information on these datasets. We incorporate the respective data in the newest release, miRNATissueAtlas 2025, which contains expressions from 9 classes of ncRNA from 799 billion reads across 61 593 samples for H. sapiens and M. musculus. The number of organs and tissues has increased from 28 and 54 to 74 and 373, respectively. This number includes physiological tissues, cell lines and extracellular vesicles. New tissue specificity index calculations build atop the knowledge of previous iterations. Calculations from cell lines enable comparison with physiological tissues, providing a valuable resource for translational research. Finally, between H. sapiens and M. musculus, 35 organs overlap, allowing cross-species comparisons. The updated miRNATissueAtlas 2025 is available at https://www.ccb.uni-saarland.de/tissueatlas2025.",
           "url": "https://doi.org/10.1093/nar/gkae1036"
-        },
-        {
-          "id": "MED:39673268",
-          "title": "MirGeneDB 3.0: improved taxonomic sampling, uniform nomenclature of novel conserved microRNA families and updated covariance models.",
-          "method": "MirGeneDB 3.0",
-          "authors": "Clarke AW, Høye E, Hembrom AA, Paynter VM, Vinther J, Wyrożemski Ł, Biryukova I, Formaggioni A, Ovchinnikov V, Herlyn H, Pierce A, Wu C, Aslanzadeh M, Cheneby J, Martinez P, Friedländer MR, Hovig E, Hackenberg M, Umu SU, Johansen M, Peterson KJ, Fromm B.",
-          "journal": "Nucleic acids research",
-          "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/nar/gkae1094",
-          "cited": 81,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11701709?pdf=render",
-          "keywords": [
-            "MicroRNAs",
-            "Phylogeny",
-            "Databases, Nucleic Acid"
-          ],
-          "tasks": [
-            "rna-structure",
-            "mirna"
-          ],
-          "datasets": [
-            "db:rnacentral"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "We present a major update of MirGeneDB (3.0), the manually curated animal microRNA gene database. Beyond moving to a new server and the creation of a computational mirror, we have expanded the database with the addition of 33 invertebrate species, including representatives of 5 previously unsampled phyla, and 6 mammal species. MirGeneDB now contains entries for 21 822 microRNA genes (5160 of these from the new species) belonging to 1743 microRNA families. The inclusion of these new species allowed us to refine both the evolutionary node of appearance of a number of microRNA genes/families, as well as MirGeneDB's phylogenetically informed nomenclature system. Updated covariance models of all microRNA families, along with all smallRNA read data are now downloadable. These enhanced annotations will allow researchers to analyze microRNA properties such as secondary structure and features of their biogenesis within a robust phylogenetic context and without the database plagued with numerous false positives and false negatives. In light of these improvements, MirGeneDB 3.0 will assume the responsibility for naming conserved novel metazoan microRNAs. MirGeneDB is part of RNAcentral and Elixir Norway and is publicly and freely available at mirgenedb.org.",
-          "url": "https://doi.org/10.1093/nar/gkae1094"
         },
         {
           "id": "MED:40155722",
@@ -14955,7 +14949,7 @@
           "year": "2025",
           "date": "2025-09-24",
           "doi": "10.1002/advs.202505921",
-          "cited": 28,
+          "cited": 29,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12622485?pdf=render",
           "keywords": [
@@ -15294,44 +15288,6 @@
           "url": "https://doi.org/10.1002/advs.202414018"
         },
         {
-          "id": "MED:39684593",
-          "title": "MicroRNA Nobel Prize: Timely Recognition and High Anticipation of Future Products-A Prospective Analysis.",
-          "method": "MicroRNA Nobel Prize",
-          "authors": "Niazi SK, Magoola M.",
-          "journal": "International journal of molecular sciences",
-          "year": "2024",
-          "date": "2024-11-29",
-          "doi": "10.3390/ijms252312883",
-          "cited": 22,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11641023?pdf=render",
-          "keywords": [
-            "RNA",
-            "Development",
-            "Testing",
-            "Intellectual Property",
-            "MicroRNA",
-            "Nobel Prize",
-            "Therapies",
-            "Off-target Effects",
-            "Regulatory Process",
-            "Mrna Inhibition",
-            "In Vivo Administration",
-            "Ex Vivo Manipulation",
-            "MicroRNAs",
-            "Nobel Prize"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "MicroRNAs (miRNAs) maintain cellular homeostasis by blocking mRNAs by binding with them to fine-tune the expression of genes across numerous biological pathways. The 2024 Nobel Prize in Medicine and Physiology for discovering miRNAs was long overdue. We anticipate a deluge of research work involving miRNAs to repeat the history of prizes awarded for research on other RNAs. Although miRNA therapies are included for several complex diseases, the realization that miRNAs regulate genes and their roles in addressing therapies for hundreds of diseases are expected; but with advancement in drug discovery tools, we anticipate even faster entry of new drugs. To promote this, we provide details of the current science, logic, intellectual property, formulations, and regulatory process with anticipation that many more researchers will introduce novel therapies based on the discussion and advice provided in this paper.",
-          "url": "https://doi.org/10.3390/ijms252312883"
-        },
-        {
           "id": "MED:39815331",
           "title": "SNORA37/CMTR1/ELAVL1 feedback loop drives gastric cancer progression via facilitating CD44 alternative splicing.",
           "method": "",
@@ -15517,6 +15473,41 @@
           ],
           "abstract": "Accurately basecalling sequence backbones in the presence of nucleotide modifications remains a substantial challenge in nanopore sequencing bioinformatics. It has been extensively demonstrated that state-of-the-art basecallers are less compatible with modification-induced sequencing signals. A precise basecalling, on the other hand, serves as the prerequisite for virtually all the downstream analyses. Here, we report that basecallers exposed to diverse training modifications gain the generalizability to analyze novel modifications. With synthesized oligos as the model system, we precisely basecall various out-of-sample RNA modifications. From the representation learning perspective, we attribute this generalizability to basecaller representation space expanded by diverse training modifications. Taken together, we conclude increasing the training data diversity as a paradigm for building modification-tolerant nanopore sequencing basecallers.",
           "url": "https://doi.org/10.1038/s41467-025-55974-z"
+        },
+        {
+          "id": "MED:40033337",
+          "title": "NONO regulates m5C modification and alternative splicing of PTEN mRNAs to drive gastric cancer progression.",
+          "method": "",
+          "authors": "Zhao G, Liu R, Ge L, Qi D, Wu Q, Lin Z, Song H, Zhong L, Cui H.",
+          "journal": "Journal of experimental & clinical cancer research : CR",
+          "year": "2025",
+          "date": "2025-03-04",
+          "doi": "10.1186/s13046-024-03260-z",
+          "cited": 19,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11877715?pdf=render",
+          "keywords": [
+            "Alternative splicing",
+            "PTEN",
+            "GC",
+            "Nsun2",
+            "M5c",
+            "Nono",
+            "Stomach Neoplasms",
+            "RNA, Messenger",
+            "Alternative Splicing",
+            "PTEN Phosphohydrolase"
+          ],
+          "tasks": [
+            "modification",
+            "splicing"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background The effect of m 5 C modification on oncogene mRNAs has been well studied, while little is known about its influence on mRNAs of tumor suppressor genes (TSGs). Early studies showed PTEN, a key TSG, undergoes alternative splicing (AS) in cancers, however, the underlying regulatory mechanism remains elusive. Methods We analyzed tissue microarrays and transcriptomic data derived from gastric cancer, with an emphasis on RNA splicing and m 5 C regulators. To unravel the role of NONO in GC, we employed RNA sequencing, RNA-Bis-Seq, RNA immunoprecipitation, RNA in situ hybridization, and Minigene reporter assay with NONO knockdown cells. The clinical relevance was validated using CDX models and human tissue microarrays. Results Analysis of publicly available datasets and immunohistochemistry assay of tissue microarrays containing 40 GC tissues showed NONO was upregulated in GC and contributed to poor prognosis. In vitro and in vivo experiments indicated a positive regulatory role of NONO in terms of cell proliferation, migration, and invasion of GC. Mechanically, NONO interacted directly with PTEN pre-mRNA and recruited the RNA m 5 C methyltransferase NSUN2 via RNA-recognition motif (RRM) domains, altering the mRNA methylation pattern across PTEN pre-mRNA. The oncogenic role of NONO/NSUN2/PTEN axis in GC progression was further confirmed with pre-clinical experiments and clinical data. Conclusion Here, we revealed NONO-regulated AS of PTEN mRNA in an m 5 C-dependent manner, resulting in the downregulation of PTEN expression in gastric cancer (GC).This study unveils a novel regulatory mechanism of tumor suppressor gene inactivation mediated by m 5 C modification and related alternative splicing in cancer.",
+          "url": "https://doi.org/10.1186/s13046-024-03260-z"
         }
       ]
     },
@@ -16605,6 +16596,35 @@
           "url": "https://doi.org/10.1002/imt2.70070"
         },
         {
+          "id": "MED:40005624",
+          "title": "Probiotics in Poultry: Unlocking Productivity Through Microbiome Modulation and Gut Health.",
+          "method": "Probiotics in Poultry",
+          "authors": "Naeem M, Bourassa D.",
+          "journal": "Microorganisms",
+          "year": "2025",
+          "date": "2025-01-24",
+          "doi": "10.3390/microorganisms13020257",
+          "cited": 82,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11857632?pdf=render",
+          "keywords": [
+            "Growth",
+            "Disease resistance",
+            "Probiotics",
+            "Microbiome",
+            "Gut Health"
+          ],
+          "tasks": [
+            "resistance"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "This review explores the role of probiotics in improving productivity and gut health in poultry through microbiome modulation, particularly during early life. Gut health is pivotal to poultry performance, influencing nutrient absorption, immune function, and disease resistance. Early-life interventions target the microbiome to shape long-term health and productivity. Probiotics, live microorganisms providing health benefits, improve gut health through the competitive exclusion of pathogens, immune modulation, antimicrobial compound production, and enhancing gut barrier integrity. Applying probiotics improves growth performance, feed conversion efficiency, body weight gain, and carcass quality by promoting lean muscle growth and reducing fat deposition. For laying hens, probiotics enhance egg production and quality. These benefits are linked to better nutrient utilization, a well-balanced microbiome, and reduced gastrointestinal disorders. However, the efficacy of probiotics depends on strain specificity, dosage, and administration methods. Factors like environmental conditions, storage stability, and interactions with other feed additives also influence their effectiveness. Despite these challenges, advancements in microbiome research and probiotic technologies, such as precision probiotics and synbiotics, provide promising solutions. Future research should focus on optimizing formulations, understanding host-microbiome interactions, and leveraging new technologies for targeted microbiome management.",
+          "url": "https://doi.org/10.3390/microorganisms13020257"
+        },
+        {
           "id": "MED:39794474",
           "title": "Ecological dynamics of Enterobacteriaceae in the human gut microbiome across global populations.",
           "method": "",
@@ -16682,35 +16702,6 @@
           ],
           "abstract": "Immune checkpoint inhibitors (ICIs) are widely used for cancer immunotherapy, yet only a fraction of patients respond. Remarkably, gut bacteria impact the efficacy of ICIs in fighting tumors outside of the gut. Certain strains of commensal gut bacteria promote antitumor responses to ICIs in a variety of preclinical mouse tumor models. Patients with cancer who respond to ICIs have a different microbiome compared with that of patients who don't respond. Fecal microbiota transplants (FMTs) from patients into mice phenocopy the patient tumor responses: FMTs from responders promote response to ICIs, whereas FMTs from nonresponders do not promote a response. In patients, FMTs from patients who have had a complete response to ICIs can overcome resistance in patients who progress on treatment. However, the responses to FMTs are variable. Though emerging studies indicate that gut bacteria can promote antitumor immunity in the absence of ICIs, this Review will focus on studies that demonstrate relationships between the gut microbiome and response to ICIs. We will explore studies investigating which bacteria promote response to ICIs in preclinical models, which bacteria are associated with response in patients with cancer receiving ICIs, the mechanisms by which gut bacteria promote antitumor immunity, and how microbiome-based therapies can be translated to the clinic.",
           "url": "https://doi.org/10.1172/jci184321"
-        },
-        {
-          "id": "MED:40005624",
-          "title": "Probiotics in Poultry: Unlocking Productivity Through Microbiome Modulation and Gut Health.",
-          "method": "Probiotics in Poultry",
-          "authors": "Naeem M, Bourassa D.",
-          "journal": "Microorganisms",
-          "year": "2025",
-          "date": "2025-01-24",
-          "doi": "10.3390/microorganisms13020257",
-          "cited": 72,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11857632?pdf=render",
-          "keywords": [
-            "Growth",
-            "Disease resistance",
-            "Probiotics",
-            "Microbiome",
-            "Gut Health"
-          ],
-          "tasks": [
-            "resistance"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "This review explores the role of probiotics in improving productivity and gut health in poultry through microbiome modulation, particularly during early life. Gut health is pivotal to poultry performance, influencing nutrient absorption, immune function, and disease resistance. Early-life interventions target the microbiome to shape long-term health and productivity. Probiotics, live microorganisms providing health benefits, improve gut health through the competitive exclusion of pathogens, immune modulation, antimicrobial compound production, and enhancing gut barrier integrity. Applying probiotics improves growth performance, feed conversion efficiency, body weight gain, and carcass quality by promoting lean muscle growth and reducing fat deposition. For laying hens, probiotics enhance egg production and quality. These benefits are linked to better nutrient utilization, a well-balanced microbiome, and reduced gastrointestinal disorders. However, the efficacy of probiotics depends on strain specificity, dosage, and administration methods. Factors like environmental conditions, storage stability, and interactions with other feed additives also influence their effectiveness. Despite these challenges, advancements in microbiome research and probiotic technologies, such as precision probiotics and synbiotics, provide promising solutions. Future research should focus on optimizing formulations, understanding host-microbiome interactions, and leveraging new technologies for targeted microbiome management.",
-          "url": "https://doi.org/10.3390/microorganisms13020257"
         },
         {
           "id": "MED:40223273",
@@ -17184,38 +17175,33 @@
           "url": "https://doi.org/10.1002/imt2.70001"
         },
         {
-          "id": "MED:40136712",
-          "title": "Impact of a High-Fat Diet on the Gut Microbiome: A Comprehensive Study of Microbial and Metabolite Shifts During Obesity.",
+          "id": "MED:41035896",
+          "title": "The human microbiome in clinical translation: from bench to bedside.",
           "method": "",
-          "authors": "Mamun MAA, Rakib A, Mandal M, Singh UP.",
-          "journal": "Cells",
+          "authors": "Bautista J, Echeverría CE, Maldonado-Noboa I, Ojeda-Mosquera S, Hidalgo-Tinoco C, López-Cortés A.",
+          "journal": "Frontiers in microbiology",
           "year": "2025",
-          "date": "2025-03-20",
-          "doi": "10.3390/cells14060463",
+          "date": "2025-09-16",
+          "doi": "10.3389/fmicb.2025.1632435",
           "cited": 48,
           "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11940932?pdf=render",
+          "pdf": "https://europepmc.org/articles/PMC12479421?pdf=render",
           "keywords": [
-            "Metabolites",
-            "Obesity",
-            "Gut Microbiota",
-            "Dysbiosis",
-            "Metabolic Profile",
-            "Obesity",
-            "Diet, High-Fat",
-            "Gastrointestinal Microbiome"
+            "Biomarkers",
+            "Human Microbiome",
+            "Precision Medicine",
+            "Clinical Translation",
+            "Microbiota Transplantation"
           ],
           "tasks": [
-            "profiling",
-            "functional",
-            "amplicon"
+            "functional"
           ],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "Over the last few decades, the prevalence of metabolic diseases such as obesity, diabetes, non-alcoholic fatty liver disease, hypertension, and hyperuricemia has surged, primarily due to high-fat diet (HFD). The pathologies of these metabolic diseases show disease-specific alterations in the composition and function of their gut microbiome. How HFD alters the microbiome and its metabolite to mediate adipose tissue (AT) inflammation and obesity is not well known. Thus, this study aimed to identify the changes in the gut microbiome and metabolomic signatures induced by an HFD to alter obesity. To explore the changes in the gut microbiota and metabolites, 16S rRNA gene amplicon sequencing and metabolomic analyses were performed after HFD and normal diet (ND) feeding. We noticed that, at taxonomic levels, the number of operational taxonomic units (OTUs), along with the Chao and Shannon indexes, significantly shifted in HFD-fed mice compared to those fed a ND. Similarly, at the phylum level, an increase in Firmicutes and a decrease in Bacteroidetes were noticed in HFD-fed mice. At the genus level, an increase in Lactobacillus and Ruminococcus was observed, while Allobaculum , Clostridium , and Akkermansia were markedly reduced in the HFD group. Many bacteria from the Ruminococcus genus impair bile acid metabolism and restrict weight loss. Firmicutes are efficient in breaking down complex carbohydrates into short-chain fatty acids (SCFAs) and other metabolites, whereas Bacteroidetes are involved in a more balanced or efficient energy extraction. Thus, an increase in Firmicutes over Bacteroidetes enhances the absorption of more calories from food, which may contribute to obesity. Taken together, the altered gut microbiota and metabolites trigger AT inflammation, which contributes to metabolic dysregulation and disease progression. Thus, this study highlights the potential of the gut microbiome in the development of therapeutic strategies for obesity and related metabolic disorders.",
-          "url": "https://doi.org/10.3390/cells14060463"
+          "abstract": "The human microbiome, once regarded as a passive passenger, is now recognized as a dynamic and essential determinant of human physiology, shaping immunity, metabolism, neurodevelopment, and therapeutic responsiveness across the lifespan. Advances in multi-omic technologies, experimental models, and computational approaches have revealed mechanistic insights into how microbial communities modulate host systems across diverse body sites, including the gut, skin, lungs, oral cavity, and reproductive tract. The clinical translation of this knowledge has begun to redefine early-life programming, cardiometabolic regulation, immune homeostasis, neuropsychiatric resilience, and cancer therapy response. Innovative strategies such as phage therapy, live biotherapeutics, precision nutrition, and microbiota transplantation illustrate the therapeutic potential of harnessing microbial functions to prevent or treat disease. In parallel, large-scale initiatives cataloging the microbiome of underexplored niches, such as the vagina and skin, are advancing health equity by broadening representation in microbial reference datasets. Yet significant challenges persist, including interindividual variability, incomplete functional annotation of microbial \"dark matter,\" and the absence of validated biomarkers. Addressing these gaps requires standardized methodologies, harmonized regulatory frameworks, and longitudinal studies across diverse populations. This review outlines the progress and remaining hurdles in translating microbiome science into clinical practice and concludes that the microbiome now stands at the forefront of a paradigm shift, transforming concepts of disease etiology, therapeutic design, and the future of individualized medicine.",
+          "url": "https://doi.org/10.3389/fmicb.2025.1632435"
         }
       ]
     },

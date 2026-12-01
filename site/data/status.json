@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-11-29T12:16:02Z",
+  "checked_at": "2026-12-01T21:36:24Z",
   "sources": {
     "1000genomes": {
       "state": "ok",
       "code": 200,
-      "ms": 573,
+      "ms": 539,
       "url": "https://www.internationalgenome.org/",
       "history": [
         {
@@ -38,13 +38,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "allen-brain": {
       "state": "ok",
       "code": 200,
-      "ms": 589,
+      "ms": 349,
       "url": "https://portal.brain-map.org/atlases-and-data/bkp/abc-atlas",
       "history": [
         {
@@ -78,13 +82,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "allofus": {
       "state": "ok",
       "code": 200,
-      "ms": 786,
+      "ms": 799,
       "url": "https://www.researchallofus.org/",
       "history": [
         {
@@ -118,13 +126,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "alphafold": {
       "state": "ok",
       "code": 200,
-      "ms": 202,
+      "ms": 471,
       "url": "https://alphafold.ebi.ac.uk/",
       "history": [
         {
@@ -158,13 +170,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "archs4": {
       "state": "ok",
       "code": 200,
-      "ms": 207,
+      "ms": 105,
       "url": "https://archs4.org/",
       "history": [
         {
@@ -198,13 +214,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "biogrid": {
       "state": "ok",
       "code": 200,
-      "ms": 259,
+      "ms": 226,
       "url": "https://thebiogrid.org/",
       "history": [
         {
@@ -238,13 +258,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "cadd": {
       "state": "ok",
       "code": 200,
-      "ms": 532,
+      "ms": 311,
       "url": "https://cadd.gs.washington.edu/",
       "history": [
         {
@@ -278,13 +302,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "cafa": {
       "state": "ok",
       "code": 200,
-      "ms": 2033,
+      "ms": 371,
       "url": "https://biofunctionprediction.org/cafa/",
       "history": [
         {
@@ -318,13 +346,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "casp": {
       "state": "ok",
       "code": 200,
-      "ms": 642,
+      "ms": 423,
       "url": "https://predictioncenter.org/",
       "history": [
         {
@@ -358,13 +390,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "cath": {
       "state": "ok",
       "code": 200,
-      "ms": 322,
+      "ms": 461,
       "url": "https://www.cathdb.info/",
       "history": [
         {
@@ -398,13 +434,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "cdd": {
       "state": "ok",
       "code": 200,
-      "ms": 125,
+      "ms": 103,
       "url": "https://www.ncbi.nlm.nih.gov/cdd/",
       "history": [
         {
@@ -438,13 +478,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "cellxgene-census": {
       "state": "ok",
       "code": 200,
-      "ms": 293,
+      "ms": 291,
       "url": "https://cellxgene.cziscience.com/",
       "history": [
         {
@@ -478,13 +522,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "chembl": {
       "state": "ok",
       "code": 200,
-      "ms": 108,
+      "ms": 119,
       "url": "https://www.ebi.ac.uk/chembl/",
       "history": [
         {
@@ -518,13 +566,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "clinvar": {
       "state": "ok",
       "code": 200,
-      "ms": 31,
+      "ms": 171,
       "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
       "history": [
         {
@@ -558,13 +610,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "corum": {
       "state": "ok",
       "code": 200,
-      "ms": 642,
+      "ms": 646,
       "url": "https://mips.helmholtz-muenchen.de/corum/",
       "history": [
         {
@@ -598,13 +654,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "cosmic": {
       "state": "ok",
       "code": 200,
-      "ms": 1013,
+      "ms": 857,
       "url": "https://cancer.sanger.ac.uk/cosmic",
       "history": [
         {
@@ -638,13 +698,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "dbnsfp": {
       "state": "ok",
       "code": 200,
-      "ms": 233,
+      "ms": 153,
       "url": "https://www.dbnsfp.org/",
       "history": [
         {
@@ -678,13 +742,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "dbsnp": {
       "state": "ok",
       "code": 200,
-      "ms": 409,
+      "ms": 260,
       "url": "https://www.ncbi.nlm.nih.gov/snp/",
       "history": [
         {
@@ -718,13 +786,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "depmap": {
       "state": "ok",
       "code": 200,
-      "ms": 371,
+      "ms": 213,
       "url": "https://depmap.org/portal/",
       "history": [
         {
@@ -758,13 +830,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "drugbank": {
       "state": "blocked",
       "code": 403,
-      "ms": 86,
+      "ms": 95,
       "url": "https://go.drugbank.com/",
       "history": [
         {
@@ -798,13 +874,17 @@
         {
           "d": "2026-11-29",
           "s": "blocked"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "blocked"
         }
       ]
     },
     "eggnog": {
       "state": "ok",
       "code": 200,
-      "ms": 758,
+      "ms": 576,
       "url": "http://eggnog5.embl.de/",
       "history": [
         {
@@ -838,13 +918,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "encode-ccre": {
       "state": "ok",
       "code": 200,
-      "ms": 250,
+      "ms": 130,
       "url": "https://screen.encodeproject.org/",
       "history": [
         {
@@ -878,13 +962,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "ensembl": {
       "state": "ok",
       "code": 200,
-      "ms": 940,
+      "ms": 436,
       "url": "https://www.ensembl.org/",
       "history": [
         {
@@ -918,13 +1006,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "ensembl-genomes": {
       "state": "ok",
       "code": 200,
-      "ms": 579,
+      "ms": 519,
       "url": "https://ensemblgenomes.org/",
       "history": [
         {
@@ -958,13 +1050,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "eqtl-catalogue": {
       "state": "ok",
       "code": 200,
-      "ms": 638,
+      "ms": 739,
       "url": "https://www.ebi.ac.uk/eqtl/",
       "history": [
         {
@@ -998,13 +1094,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "esm-atlas": {
       "state": "ok",
       "code": 200,
-      "ms": 184,
+      "ms": 129,
       "url": "https://esmatlas.com/",
       "history": [
         {
@@ -1038,13 +1138,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "expression-atlas": {
       "state": "ok",
       "code": 200,
-      "ms": 82,
+      "ms": 98,
       "url": "https://www.ebi.ac.uk/gxa/home",
       "history": [
         {
@@ -1078,13 +1182,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "finngen": {
       "state": "ok",
       "code": 200,
-      "ms": 365,
+      "ms": 424,
       "url": "https://www.finngen.fi/en/access_results",
       "history": [
         {
@@ -1118,13 +1226,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "gdc": {
       "state": "ok",
       "code": 200,
-      "ms": 142,
+      "ms": 51,
       "url": "https://portal.gdc.cancer.gov/",
       "history": [
         {
@@ -1158,13 +1270,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "genbank": {
       "state": "ok",
       "code": 200,
-      "ms": 127,
+      "ms": 237,
       "url": "https://www.ncbi.nlm.nih.gov/genbank/",
       "history": [
         {
@@ -1198,13 +1314,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "gencode": {
       "state": "ok",
       "code": 200,
-      "ms": 710,
+      "ms": 1089,
       "url": "https://www.gencodegenes.org/",
       "history": [
         {
@@ -1238,13 +1358,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "gnomad": {
       "state": "ok",
       "code": 200,
-      "ms": 230,
+      "ms": 175,
       "url": "https://gnomad.broadinstitute.org/",
       "history": [
         {
@@ -1278,13 +1402,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "go": {
       "state": "ok",
       "code": 200,
-      "ms": 202,
+      "ms": 105,
       "url": "https://geneontology.org/",
       "history": [
         {
@@ -1318,13 +1446,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "grch37": {
       "state": "ok",
       "code": 200,
-      "ms": 348,
+      "ms": 562,
       "url": "https://www.ncbi.nlm.nih.gov/grc/human",
       "history": [
         {
@@ -1357,6 +1489,10 @@
         },
         {
           "d": "2026-11-29",
+          "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
           "s": "ok"
         }
       ]
@@ -1364,7 +1500,7 @@
     "grch38": {
       "state": "ok",
       "code": 200,
-      "ms": 228,
+      "ms": 262,
       "url": "https://www.ncbi.nlm.nih.gov/grc/human",
       "history": [
         {
@@ -1398,13 +1534,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "greengenes": {
       "state": "down",
       "code": 0,
-      "ms": 555,
+      "ms": 444,
       "url": "https://greengenes2.ucsd.edu/",
       "history": [
         {
@@ -1438,13 +1578,17 @@
         {
           "d": "2026-11-29",
           "s": "down"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "down"
         }
       ]
     },
     "gtdb": {
       "state": "ok",
       "code": 200,
-      "ms": 298,
+      "ms": 176,
       "url": "https://gtdb.ecogenomic.org/",
       "history": [
         {
@@ -1478,13 +1622,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "gtex": {
       "state": "ok",
       "code": 200,
-      "ms": 345,
+      "ms": 464,
       "url": "https://gtexportal.org/",
       "history": [
         {
@@ -1518,13 +1666,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "hmdb": {
       "state": "blocked",
       "code": 403,
-      "ms": 76,
+      "ms": 152,
       "url": "https://hmdb.ca/",
       "history": [
         {
@@ -1558,13 +1710,17 @@
         {
           "d": "2026-11-29",
           "s": "blocked"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "blocked"
         }
       ]
     },
     "hocomoco": {
       "state": "ok",
       "code": 200,
-      "ms": 670,
+      "ms": 589,
       "url": "https://hocomoco14.autosome.org/",
       "history": [
         {
@@ -1598,13 +1754,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "hpa": {
       "state": "ok",
       "code": 200,
-      "ms": 783,
+      "ms": 553,
       "url": "https://www.proteinatlas.org/",
       "history": [
         {
@@ -1638,13 +1798,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "hpo": {
       "state": "ok",
       "code": 200,
-      "ms": 211,
+      "ms": 88,
       "url": "https://hpo.jax.org/",
       "history": [
         {
@@ -1678,13 +1842,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "icgc": {
       "state": "ok",
       "code": 200,
-      "ms": 1987,
+      "ms": 1486,
       "url": "https://platform.icgc-argo.org/",
       "history": [
         {
@@ -1718,13 +1886,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "interpro": {
       "state": "ok",
       "code": 200,
-      "ms": 85,
+      "ms": 94,
       "url": "https://www.ebi.ac.uk/interpro/",
       "history": [
         {
@@ -1758,13 +1930,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "jaspar": {
       "state": "ok",
       "code": 200,
-      "ms": 1431,
+      "ms": 1248,
       "url": "https://jaspar.elixir.no/",
       "history": [
         {
@@ -1798,13 +1974,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "kegg": {
       "state": "ok",
       "code": 200,
-      "ms": 1036,
+      "ms": 959,
       "url": "https://www.kegg.jp/",
       "history": [
         {
@@ -1838,13 +2018,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "kofam": {
       "state": "ok",
       "code": 200,
-      "ms": 6180,
+      "ms": 3738,
       "url": "https://www.genome.jp/tools/kofamkoala/",
       "history": [
         {
@@ -1878,13 +2062,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "kraken2": {
       "state": "ok",
       "code": 200,
-      "ms": 162,
+      "ms": 71,
       "url": "https://benlangmead.github.io/aws-indexes/k2",
       "history": [
         {
@@ -1918,13 +2106,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "mane": {
       "state": "ok",
       "code": 200,
-      "ms": 184,
+      "ms": 170,
       "url": "https://www.ncbi.nlm.nih.gov/refseq/MANE/",
       "history": [
         {
@@ -1958,13 +2150,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "metaphlan": {
       "state": "ok",
       "code": 200,
-      "ms": 382,
+      "ms": 416,
       "url": "https://github.com/biobakery/MetaPhlAn",
       "history": [
         {
@@ -1998,13 +2194,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "mgnify-proteins": {
       "state": "ok",
       "code": 200,
-      "ms": 90,
+      "ms": 833,
       "url": "https://www.ebi.ac.uk/metagenomics/",
       "history": [
         {
@@ -2038,13 +2238,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "mirbase": {
       "state": "ok",
       "code": 200,
-      "ms": 1494,
+      "ms": 637,
       "url": "https://www.mirbase.org/",
       "history": [
         {
@@ -2078,13 +2282,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "mirtarbase": {
       "state": "down",
       "code": 0,
-      "ms": 3665,
+      "ms": 2760,
       "url": "https://mirtarbase.cuhk.edu.cn/",
       "history": [
         {
@@ -2118,13 +2326,17 @@
         {
           "d": "2026-11-29",
           "s": "down"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "down"
         }
       ]
     },
     "model-organisms": {
       "state": "ok",
       "code": 200,
-      "ms": 272,
+      "ms": 108,
       "url": "https://www.alliancegenome.org/",
       "history": [
         {
@@ -2158,13 +2370,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "mondo": {
       "state": "ok",
       "code": 200,
-      "ms": 224,
+      "ms": 71,
       "url": "https://mondo.monarchinitiative.org/",
       "history": [
         {
@@ -2198,13 +2414,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "msigdb": {
       "state": "ok",
       "code": 200,
-      "ms": 514,
+      "ms": 272,
       "url": "https://www.gsea-msigdb.org/gsea/msigdb",
       "history": [
         {
@@ -2238,13 +2458,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "opentargets": {
       "state": "ok",
       "code": 200,
-      "ms": 318,
+      "ms": 200,
       "url": "https://platform.opentargets.org/",
       "history": [
         {
@@ -2278,13 +2502,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "opentargets-genetics": {
       "state": "ok",
       "code": 200,
-      "ms": 728,
+      "ms": 379,
       "url": "https://genetics.opentargets.org/",
       "history": [
         {
@@ -2318,13 +2546,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "orthodb": {
       "state": "ok",
       "code": 200,
-      "ms": 488,
+      "ms": 363,
       "url": "https://www.orthodb.org/",
       "history": [
         {
@@ -2358,13 +2590,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "papyrus": {
       "state": "ok",
       "code": 200,
-      "ms": 525,
+      "ms": 550,
       "url": "https://github.com/OlivierBeq/Papyrus-scripts",
       "history": [
         {
@@ -2398,13 +2634,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "pathway-commons": {
       "state": "ok",
       "code": 200,
-      "ms": 276,
+      "ms": 189,
       "url": "https://www.pathwaycommons.org/",
       "history": [
         {
@@ -2438,13 +2678,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "pdb": {
       "state": "ok",
       "code": 200,
-      "ms": 237,
+      "ms": 191,
       "url": "https://www.rcsb.org/",
       "history": [
         {
@@ -2478,13 +2722,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "pdbbind": {
       "state": "ok",
       "code": 200,
-      "ms": 3033,
+      "ms": 1095,
       "url": "https://www.pdbbind-plus.org.cn/",
       "history": [
         {
@@ -2518,13 +2766,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "pfam": {
       "state": "ok",
       "code": 200,
-      "ms": 83,
+      "ms": 95,
       "url": "https://www.ebi.ac.uk/interpro/entry/pfam/",
       "history": [
         {
@@ -2558,13 +2810,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "prosite": {
       "state": "ok",
       "code": 200,
-      "ms": 941,
+      "ms": 995,
       "url": "https://prosite.expasy.org/",
       "history": [
         {
@@ -2598,13 +2854,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "proteingym": {
       "state": "ok",
       "code": 200,
-      "ms": 399,
+      "ms": 284,
       "url": "https://proteingym.org/",
       "history": [
         {
@@ -2638,13 +2898,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "reactome": {
       "state": "ok",
       "code": 200,
-      "ms": 285,
+      "ms": 316,
       "url": "https://reactome.org/",
       "history": [
         {
@@ -2678,13 +2942,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "refseq": {
       "state": "ok",
       "code": 200,
-      "ms": 185,
+      "ms": 175,
       "url": "https://www.ncbi.nlm.nih.gov/refseq/",
       "history": [
         {
@@ -2718,13 +2986,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "remap": {
-      "state": "down",
-      "code": 0,
-      "ms": 60042,
+      "state": "ok",
+      "code": 200,
+      "ms": 1806,
       "url": "https://remap.univ-amu.fr/",
       "history": [
         {
@@ -2758,13 +3030,17 @@
         {
           "d": "2026-11-29",
           "s": "down"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "rfam": {
       "state": "ok",
       "code": 200,
-      "ms": 504,
+      "ms": 419,
       "url": "https://rfam.org/",
       "history": [
         {
@@ -2798,13 +3074,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "rnacentral": {
       "state": "ok",
       "code": 200,
-      "ms": 523,
+      "ms": 462,
       "url": "https://rnacentral.org/",
       "history": [
         {
@@ -2838,13 +3118,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "scope": {
       "state": "ok",
       "code": 200,
-      "ms": 469,
+      "ms": 5029,
       "url": "https://scop.berkeley.edu/",
       "history": [
         {
@@ -2878,13 +3162,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "silva": {
       "state": "ok",
       "code": 200,
-      "ms": 526,
+      "ms": 602,
       "url": "https://www.arb-silva.de/",
       "history": [
         {
@@ -2918,13 +3206,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "string": {
       "state": "ok",
       "code": 200,
-      "ms": 272,
+      "ms": 236,
       "url": "https://string-db.org/",
       "history": [
         {
@@ -2958,13 +3250,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "t2t-hprc": {
       "state": "ok",
       "code": 200,
-      "ms": 797,
+      "ms": 72,
       "url": "https://humanpangenome.org/",
       "history": [
         {
@@ -2998,13 +3294,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "tabula-sapiens": {
       "state": "ok",
       "code": 200,
-      "ms": 1005,
+      "ms": 476,
       "url": "https://tabula-sapiens.sf.czbiohub.org/",
       "history": [
         {
@@ -3038,13 +3338,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "targetscan": {
       "state": "ok",
       "code": 200,
-      "ms": 290,
+      "ms": 1767,
       "url": "https://www.targetscan.org/",
       "history": [
         {
@@ -3078,13 +3382,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "ucsc": {
       "state": "ok",
       "code": 200,
-      "ms": 738,
+      "ms": 910,
       "url": "https://genome.ucsc.edu/",
       "history": [
         {
@@ -3118,13 +3426,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "ukbiobank": {
       "state": "blocked",
       "code": 403,
-      "ms": 134,
+      "ms": 142,
       "url": "https://www.ukbiobank.ac.uk/",
       "history": [
         {
@@ -3158,13 +3470,17 @@
         {
           "d": "2026-11-29",
           "s": "blocked"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "blocked"
         }
       ]
     },
     "umls": {
       "state": "ok",
       "code": 200,
-      "ms": 331,
+      "ms": 427,
       "url": "https://www.nlm.nih.gov/research/umls/",
       "history": [
         {
@@ -3198,13 +3514,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "uniprot": {
       "state": "ok",
       "code": 200,
-      "ms": 503,
+      "ms": 432,
       "url": "https://www.uniprot.org/",
       "history": [
         {
@@ -3238,13 +3558,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "uniref30": {
       "state": "ok",
       "code": 200,
-      "ms": 606,
+      "ms": 601,
       "url": "https://uniclust.mmseqs.com/",
       "history": [
         {
@@ -3278,13 +3602,17 @@
         {
           "d": "2026-11-29",
           "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
+          "s": "ok"
         }
       ]
     },
     "unite": {
       "state": "ok",
       "code": 200,
-      "ms": 826,
+      "ms": 908,
       "url": "https://unite.ut.ee/",
       "history": [
         {
@@ -3317,6 +3645,10 @@
         },
         {
           "d": "2026-11-29",
+          "s": "ok"
+        },
+        {
+          "d": "2026-12-01",
           "s": "ok"
         }
       ]
@@ -3455,8 +3787,8 @@
     },
     "gtdb": {
       "url": "https://data.gtdb.aau.ecogenomic.org/releases/release232/232.0/",
-      "state": "ok",
-      "code": 200
+      "state": "down",
+      "code": 0
     },
     "gtex": {
       "url": "https://gtexportal.org/api/v2/metadata/dataset?datasetId=gtex_v11",
@@ -3580,8 +3912,8 @@
     },
     "remap": {
       "url": "https://remap.univ-amu.fr/storage/remap2022/hg38/MACS2/remap2022_all_macs2_hg38_v1_0.bed.gz",
-      "state": "down",
-      "code": 0
+      "state": "ok",
+      "code": 200
     },
     "rfam": {
       "url": "https://ftp.ebi.ac.uk/pub/databases/Rfam/15.1/",
