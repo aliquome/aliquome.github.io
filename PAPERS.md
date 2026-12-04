@@ -1,12 +1,16 @@
 # New bioinformatics and computational biology papers
 
-Every paper published from 2026-10-02 to 2026-12-01 in the leading bioinformatics and computational biology journals, sorted by field, newest first. Updated every two days by [Aliquome](https://aliquome.github.io/); browse them with abstracts, tasks and filters at [aliquome.github.io/papers](https://aliquome.github.io/papers/).
+Every paper published from 2026-10-05 to 2026-12-04 in the leading bioinformatics and computational biology journals, sorted by field, newest first. Updated every two days by [Aliquome](https://aliquome.github.io/); browse them with abstracts, tasks and filters at [aliquome.github.io/papers](https://aliquome.github.io/papers/).
 
 From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol, Brief Bioinform, PLoS Comput Biol, Genome Res, Nat Genet, Cell Syst, Cell Genom, Nat Comput Sci, Genome Med, Mol Syst Biol, Gigascience, NAR Genom Bioinform, Bioinform Adv, BMC Bioinformatics, Nature (computational papers only), Science (computational papers only), Cell (computational papers only), Nat Commun (computational papers only).
 
 <details>
-<summary><b>Genomes and annotation</b> (58 papers)</summary>
+<summary><b>Genomes and annotation</b> (62 papers)</summary>
 
+- [Comprehensive assessment of seven Hi-C-based scaffolding tools on complex eukaryotic genomes](https://doi.org/10.1093/bioinformatics/btag909). Li Y et al. *Bioinformatics (Oxford, England)*, 2026.
+- [REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning](https://doi.org/10.1093/bioinformatics/btag901). Gómez-Pérez D et al. *Bioinformatics (Oxford, England)*, 2026.
+- [Chromosome-scale genome assembly and annotation of Octodon degus](https://doi.org/10.1101/gr.281858.126). Chiu JH et al. *Genome research*, 2026.
+- [The Vizitig pangenome and pantranscriptome explorer](https://doi.org/10.1101/gr.281948.126). Degardins B et al. *Genome research*, 2026.
 - [OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions](https://doi.org/10.1093/bioinformatics/btag886). Ding Y et al. *Bioinformatics (Oxford, England)*, 2026.
 - [mETHYLotest: a unified toolkit for reproducible multi-platform DNA methylation analysis](https://doi.org/10.1093/bioinformatics/btag884). Doldi N et al. *Bioinformatics (Oxford, England)*, 2026.
 - [BiGG 2026: an interoperable repository of genome-scale metabolic models with reconciled identifiers, explicit metabolite charge states, taxonomic collections, and integrated quality control and visualization](https://doi.org/10.1093/nar/gkag1224). Ardalani O et al. *Nucleic acids research*, 2026.
@@ -17,12 +21,12 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Exploring and visualizing complex pangenome graphs with PanAbyss](https://doi.org/10.1101/gr.281800.125). Graziani F et al. *Genome research*, 2026.
 - [Fast genomic read alignment with minibwa](https://doi.org/10.1093/bioinformatics/btag856). Li H et al. *Bioinformatics (Oxford, England)*, 2026.
 - [A draft mouse pangenome graph reference](https://doi.org/10.1038/s41588-026-02842-1). Macias-Velasco JF et al. *Nature genetics*, 2026.
-- [Chromosome-scale genome assembly and annotation of Octodon degus](https://doi.org/10.1101/gr.281858.126). Chiu JH et al. *Genome research*, 2026.
+- [HostSweep: a modular dual-pass workflow for reducing human read content in Illumina metagenomic data](https://doi.org/10.1093/bioadv/vbag349). Mukhtar A et al. *Bioinformatics advances*, 2026.
 - [Evaluating long-read RNA sequencing for Mendelian disorder diagnosis](https://doi.org/10.1186/s13073-026-01830-8). Hou H et al. *Genome medicine*, 2026.
 - [High-quality pig pan-genome resources illuminate centromere evolution and enhance genotype-phenotype mapping](https://doi.org/10.1038/s41588-026-02829-y). Feng Y et al. *Nature genetics*, 2026.
+- [BGC-QUAST: a quality assessment tool for genome mining software](https://doi.org/10.1093/bioadv/vbag343). Kushnareva A et al. *Bioinformatics advances*, 2026.
 - [QPD: a comprehensive database integrating global quarantine regulations with biological, molecular, and spatial resources](https://doi.org/10.1093/nar/gkag1112). Zhao C et al. *Nucleic acids research*, 2026.
 - [Decomposition of the S. aureus pangenome reveals evolving genetic repertoire associated with adaptation and virulence](https://doi.org/10.1371/journal.pcbi.1014910). Chauhan SM et al. *PLoS computational biology*, 2026.
-- [The Vizitig pangenome and pantranscriptome explorer](https://doi.org/10.1101/gr.281948.126). Degardins B et al. *Genome research*, 2026.
 - [IsoAPA: a multi-species long-read RNA-seq atlas of isoform-resolved alternative polyadenylation](https://doi.org/10.1093/nar/gkag1137). Zhang J et al. *Nucleic acids research*, 2026.
 - [Leveraging human pangenome for improved somatic variant detection](https://doi.org/10.1016/j.xgen.2026.101419). Fu Q et al. *Cell genomics*, 2026.
 - [The UCSC Genome Browser database: 2027 update](https://doi.org/10.1093/nar/gkag1115). Speir ML et al. *Nucleic acids research*, 2026.
@@ -34,6 +38,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [SwinePan for pig graph-based pangenome and multiomics data mining](https://doi.org/10.1101/gr.281750.125). Lin M et al. *Genome research*, 2026.
 - [Nanopore sequencing identifies high-frequency somatic structural variations in laryngeal squamous cell carcinoma genomes](https://doi.org/10.1101/gr.281046.125). Liu X et al. *Genome research*, 2026.
 - [EGTool: an evolutionary genome topology tool for multiscale comparative genomics](https://doi.org/10.1093/bioadv/vbag330). Sarigol F et al. *Bioinformatics advances*, 2026.
+- [Isoform-resolved spatial transcriptomics on a lab-made high-density array via a single-chip NGS-TGS workflow](https://doi.org/10.1038/s41467-026-79323-w). Yue Z et al. *Nature communications*, 2026.
 - [Systematic benchmarking of Hi-C-based scaffolding methods in genome assembly](https://doi.org/10.1093/bib/bbag647). Jiang Z et al. *Briefings in bioinformatics*, 2026.
 - [ABAQS: a comprehensive scoring method for assessing genome annotation quality](https://doi.org/10.1093/bioinformatics/btag832). Liu R et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Rethinking long-read haplotype phasing evaluation with Phasing F1-score](https://doi.org/10.1093/bib/bbag634). Wu R et al. *Briefings in bioinformatics*, 2026.
@@ -64,13 +69,16 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Nanopore sequencing combined with adaptive sampling and NanoExpansion enables accurate characterization of repeat expansion disorders](https://doi.org/10.1093/nargab/lqag117). Morandi L et al. *NAR genomics and bioinformatics*, 2026.
 - [TransGram for heterogeneity-aware transcriptome reconstruction from long read RNA-Seq data](https://doi.org/10.1038/s41467-026-78013-x). Ren Z et al. *Nature communications*, 2026.
 - [PanGBank: a large-scale resource of precomputed microbial pangenomes built with PPanGGOLiN](https://doi.org/10.1093/nar/gkag948). Mainguy J et al. *Nucleic acids research*, 2026.
-- [A curated genome-scale nucleotide diversity panel of non-human primates](https://doi.org/10.1186/s13059-026-04286-6). Pankratov V et al. *Genome biology*, 2026.
 
 </details>
 
 <details>
-<summary><b>Variants and population genetics</b> (64 papers)</summary>
+<summary><b>Variants and population genetics</b> (65 papers)</summary>
 
+- [A general framework for modelling realistic protein evolution in time](https://doi.org/10.1038/s41586-026-11370-1). Koehl A et al. *Nature*, 2026.
+- [Open Targets Platform: a unified resource for target-disease associations and therapeutic hypothesis building](https://doi.org/10.1093/nar/gkag1232). Suveges D et al. *Nucleic acids research*, 2026.
+- [A new noninvasive prenatal paternity test based on double-nucleotide polymorphisms abates sequencing uncertainties and improves sensitivity](https://doi.org/10.1101/gr.281702.125). D'Atanasio E et al. *Genome research*, 2026.
+- [Refining indel-trait and structural variant-trait associations with LAVrefiner](https://doi.org/10.1101/gr.282617.126). Xia X et al. *Genome research*, 2026.
 - [Multi-ancestry genome-wide association study of adolescent-onset depression](https://doi.org/10.1038/s41588-026-02849-8). Grimes PZ et al. *Nature genetics*, 2026.
 - [CircaNet: a circadian biology atlas](https://doi.org/10.1093/nar/gkag1239). Pandey S et al. *Nucleic acids research*, 2026.
 - [Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways](https://doi.org/10.1038/s41588-026-02789-3). Colbert SMC et al. *Nature genetics*, 2026.
@@ -78,8 +86,6 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Single-cell variant-to-enhancer-to-gene map for coronary artery disease](https://doi.org/10.1038/s41586-026-11275-z). Amrute JM et al. *Nature*, 2026.
 - [MissenseDB: proteome-wide human missense variant effect prediction database with structural context](https://doi.org/10.1093/nar/gkag1154). Xu J et al. *Nucleic acids research*, 2026.
 - [CellColocDB: a disease-centred resource linking GWAS loci to genes, cell contexts, and fine-mapping evidence](https://doi.org/10.1093/nar/gkag1209). Wu M et al. *Nucleic acids research*, 2026.
-- [A new noninvasive prenatal paternity test based on double-nucleotide polymorphisms abates sequencing uncertainties and improves sensitivity](https://doi.org/10.1101/gr.281702.125). D'Atanasio E et al. *Genome research*, 2026.
-- [Refining indel-trait and structural variant-trait associations with LAVrefiner](https://doi.org/10.1101/gr.282617.126). Xia X et al. *Genome research*, 2026.
 - [Optimizing phenotype scale improves genetic analyses in large-scale biobanks](https://doi.org/10.1038/s41588-026-02826-1). Huang Z et al. *Nature genetics*, 2026.
 - [Regularized ensemble polygenic risk prediction with GWAS summary statistics](https://doi.org/10.1038/s41588-026-02844-z). Zhao Z et al. *Nature genetics*, 2026.
 - [A statistical framework to identify gene-gene interactions underlying multiple dichotomous phenotypes from genotype data](https://doi.org/10.1371/journal.pcbi.1014962). Wang S et al. *PLoS computational biology*, 2026.
@@ -134,13 +140,17 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [DistPCA: tera-scale genomic principal component analysis via out-of-core distributed parallelism](https://doi.org/10.1093/bioadv/vbag303). Mermigkis G et al. *Bioinformatics advances*, 2026.
 - [HiFIseek: Gene-specific enrichment of high-impact mutations in associated genomic regions](https://doi.org/10.1371/journal.pcbi.1014842). Riudavets Puig R et al. *PLoS computational biology*, 2026.
 - [A heritability-optimized method for functional prioritization of rare coding variants in complex traits](https://doi.org/10.1038/s41588-026-02766-w). Pang K et al. *Nature genetics*, 2026.
-- [Single-allele nanoscale mapping of regulatory variants](https://doi.org/10.1038/s41588-026-02776-8). Hamley JC et al. *Nature genetics*, 2026.
 
 </details>
 
 <details>
-<summary><b>Cancer genomics</b> (88 papers)</summary>
+<summary><b>Cancer genomics</b> (92 papers)</summary>
 
+- [Pan-cancer benchmarking reveals complementary copy number signatures with distinct multi-omic predictability](https://doi.org/10.1093/nargab/lqag149). Rota Negroni M et al. *NAR genomics and bioinformatics*, 2026.
+- [Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport](https://doi.org/10.1101/gr.282012.126). Jiang C et al. *Genome research*, 2026.
+- [Single-cell morpho-molecular foundation modeling from histopathology with PAST](https://doi.org/10.1016/j.cels.2026.101786). Yang C et al. *Cell systems*, 2026.
+- [Derivation of doxorubicin mutational signatures in cancer](https://doi.org/10.1101/gr.281868.126). Skinner KT et al. *Genome research*, 2026.
+- [Single-cell transcriptome analysis reveals onco-fetal reprogramming with implications for drug resistance and clinical outcome](https://doi.org/10.1101/gr.281292.125). Xu Y et al. *Genome research*, 2026.
 - [Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer](https://doi.org/10.1038/s41467-026-79239-5). Nakhli R et al. *Nature communications*, 2026.
 - [Functional data analysis of spatial clustering identifies prognostic T cell patterns in ovarian cancer](https://doi.org/10.1371/journal.pcbi.1014519). Sakitis CJ et al. *PLoS computational biology*, 2026.
 - [Disentangle to Unify: Fusing Internal Data and External Semantics via Pathway Disentanglement for Imbalanced Multi-Omics](https://doi.org/10.1093/bioinformatics/btag873). Zhang P et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -171,8 +181,6 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Evolutionary dynamics in the years preceding acute myeloid leukaemia](https://doi.org/10.1038/s41586-026-11269-x). Watson CJ et al. *Nature*, 2026.
 - [Sphinx: An R package for adaptive spatial neighborhood modeling and functional analysis in spatial omics](https://doi.org/10.1371/journal.pcbi.1014954). Yan M et al. *PLoS computational biology*, 2026.
 - [MethMarkerDB 2.0: an expanded and functionally annotated database for cancer DNA methylation biomarkers](https://doi.org/10.1093/nar/gkag1109). Sun Y et al. *Nucleic acids research*, 2026.
-- [Single-cell transcriptome analysis reveals onco-fetal reprogramming with implications for drug resistance and clinical outcome](https://doi.org/10.1101/gr.281292.125). Xu Y et al. *Genome research*, 2026.
-- [Derivation of doxorubicin mutational signatures in cancer](https://doi.org/10.1101/gr.281868.126). Skinner KT et al. *Genome research*, 2026.
 - [LncRNAfunc 2.0: an evidence-integrated knowledgebase for regulatory and functional interpretation of lncRNAs in cancer](https://doi.org/10.1093/nar/gkag1145). Yang M et al. *Nucleic acids research*, 2026.
 - [iGPSC-DB: a comprehensive database for an inferred single-cell genetic perturbation atlas](https://doi.org/10.1093/nar/gkag1079). Wang P et al. *Nucleic acids research*, 2026.
 - [A model context protocol-enabled framework for LLM-driven somatic mutation analysis](https://doi.org/10.1093/bioadv/vbag336). Lin CH et al. *Bioinformatics advances*, 2026.
@@ -186,6 +194,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Clonal hematopoiesis and cytopenias following CAR19 therapy](https://doi.org/10.1038/s41588-026-02795-5). Hamilton MP et al. *Nature genetics*, 2026.
 - [RNAactDrug 2.0: an updated resource for systematically exploring molecular features associated with drug sensitivity across multi-omics datasets](https://doi.org/10.1093/nar/gkag1117). Li F et al. *Nucleic acids research*, 2026.
 - [DeSHAPE-α: deconvolution of quantile structures of heterogeneity, asymmetry, and pattern to advance microbial α-diversity analysis](https://doi.org/10.1093/bioadv/vbag329). Zhu Z et al. *Bioinformatics advances*, 2026.
+- [K-MAD: a knowledge-guided multi-agent framework for functional module discovery in cancer protein-protein interaction networks](https://doi.org/10.1093/bib/bbag666). Chen J et al. *Briefings in bioinformatics*, 2026.
 - [Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx](https://doi.org/10.1093/bib/bbag659). Zhao W et al. *Briefings in bioinformatics*, 2026.
 - [PheScape: dissecting multiscale phenotypic landscapes of spatial niches via diffusion bridge and hierarchical alignment of unmatched samples](https://doi.org/10.1093/bib/bbag656). Hu Y et al. *Briefings in bioinformatics*, 2026.
 - [Machine learning for predicting tyrosine kinase inhibitor resistance in lung cancer](https://doi.org/10.1093/bib/bbag657). Lovše A et al. *Briefings in bioinformatics*, 2026.
@@ -220,6 +229,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Interpretable neural networks prioritize cancer driver genes from genome-wide dependency landscapes](https://doi.org/10.1371/journal.pcbi.1014869). Yin Q et al. *PLoS computational biology*, 2026.
 - [Micronuclear ecDNA constrains tumor cell fitness and is associated with favorable patient survival](https://doi.org/10.1038/s41588-026-02782-w). Brückner L et al. *Nature genetics*, 2026.
 - [Understanding cell fate decisions with temporal attention](https://doi.org/10.1371/journal.pcbi.1014813). Bürger F et al. *PLoS computational biology*, 2026.
+- [Senescent cancer-associated fibroblasts secrete Tenascin-C to promote tumor progression in high-grade serous ovarian cancer](https://doi.org/10.1186/s13073-026-01795-8). Li R et al. *Genome medicine*, 2026.
 - [GlycoStamp-seq: Single-cell nascent sialoglycometabolomics captures sialylation dynamics in immune cells of an oxaliplatin-treated bladder cancer mouse model](https://doi.org/10.1038/s41467-026-78101-y). Wu X et al. *Nature communications*, 2026.
 - [Hyper-mutational processes provide a head-start for weak cancer drivers: Explaining atypical KRAS variants](https://doi.org/10.1371/journal.pcbi.1014858). Nicholson MD et al. *PLoS computational biology*, 2026.
 - [tRNA dosage regulates lineage dependency and resistance in prostate cancer](https://doi.org/10.1038/s41586-026-11153-8). Kim YS et al. *Nature*, 2026.
@@ -228,13 +238,26 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [RhoA Y42C drives cell plasticity and PD-1-mediated immune evasion of diffuse gastric cancer](https://doi.org/10.1038/s41467-026-78304-3). Ko KP et al. *Nature communications*, 2026.
 - [A multi-center, single-arm, phase 2 trial of dasatinib in T follicular helper cell lymphomas](https://doi.org/10.1038/s41467-026-78100-z). Suma S et al. *Nature communications*, 2026.
 - [Resolving cell-cell interaction networks and their molecular logic in complex tissues](https://doi.org/10.1038/s41592-026-03237-0). Tang L et al. *Nature methods*, 2026.
-- [Characterization of chemoresistant cell populations improves risk stratification and therapy prediction in pediatric acute myeloid leukemia](https://doi.org/10.1038/s41467-026-78283-5). NajafPanah MJ et al. *Nature communications*, 2026.
 
 </details>
 
 <details>
-<summary><b>Expression and single-cell</b> (180 papers)</summary>
+<summary><b>Expression and single-cell</b> (195 papers)</summary>
 
+- [Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis](https://doi.org/10.1038/s41588-026-02836-z). Vilarrasa-Blasi R et al. *Nature genetics*, 2026.
+- [Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP](https://doi.org/10.1038/s41588-026-02846-x). Hu Z et al. *Nature genetics*, 2026.
+- [Chromatin and gene-regulatory dynamics of human pulmogenesis by single-cell multi-omic sequencing](https://doi.org/10.1016/j.xgen.2026.101428). Kim SH et al. *Cell genomics*, 2026.
+- [DeepCSCN: A deep learning framework for robust cell-type-specific gene co-expression inference](https://doi.org/10.1093/gigascience/giag106). Bai Y et al. *GigaScience*, 2026.
+- [TRACE: Topology-Aware Reconstruction through Hierarchical Composition and Expression-Scale Decoupling for Spatial Gene Expression Prediction](https://doi.org/10.1093/bioinformatics/btag907). Yang Z et al. *Bioinformatics (Oxford, England)*, 2026.
+- [DOST: Distance-preserving optimization for spatial transcriptomics](https://doi.org/10.1093/bioinformatics/btag906). Taşçı M et al. *Bioinformatics (Oxford, England)*, 2026.
+- [Tissue reconstruction with generative AI](https://doi.org/10.1038/s41592-026-03332-2). Yu T et al. *Nature methods*, 2026.
+- [Cells as single-molecule protein proximity networks](https://doi.org/10.1038/s41592-026-03318-0). Karlsson F et al. *Nature methods*, 2026.
+- [SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics](https://doi.org/10.1093/bioinformatics/btag903). Luo W et al. *Bioinformatics (Oxford, England)*, 2026.
+- [Exploring the ubiquitination modification regulatory network in osteoarthritis using AI models](https://doi.org/10.1371/journal.pcbi.1014967). Tian A et al. *PLoS computational biology*, 2026.
+- [Liver X receptors participate in the fasting response by assisting CEBPB binding to enhancers and promoting the fasting transcriptional program](https://doi.org/10.1101/gr.282119.126). Gorbonos T et al. *Genome research*, 2026.
+- [Conditional diffusion for single-cell Hi-C data imputation and enhancement with scHiC-Diff](https://doi.org/10.1101/gr.281897.126). Liu W et al. *Genome research*, 2026.
+- [Epigenomics of embryogenesis in turbot](https://doi.org/10.1101/gr.280355.124). Aramburu O et al. *Genome research*, 2026.
+- [Genomic regulatory landscape underlying the antiviral response of Atlantic salmon](https://doi.org/10.1101/gr.280579.125). Naseer S et al. *Genome research*, 2026.
 - [Screening spatial metabolic communication of cells from spatial multi-omics with MetaChat](https://doi.org/10.1038/s44320-026-00259-w). Luo S et al. *Molecular systems biology*, 2026.
 - [PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites](https://doi.org/10.1093/bioinformatics/btag846). Rankawat S et al. *Bioinformatics (Oxford, England)*, 2026.
 - [SENNA: hypothesis-driven spatial omics analysis via curve-based coordinate systems](https://doi.org/10.1038/s44320-026-00258-x). Lee M et al. *Molecular systems biology*, 2026.
@@ -254,10 +277,10 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Ultralow-volume shallow microwell-based collection and processing for scalable spatial proteome mapping of tissues](https://doi.org/10.1038/s41467-026-78797-y). Xu Z et al. *Nature communications*, 2026.
 - [BioBatchNet: A Dual-Encoder Framework for Robust Batch Effect Correction in Imaging Mass Cytometry](https://doi.org/10.1093/bioinformatics/btag853). Liu H et al. *Bioinformatics (Oxford, England)*, 2026.
 - [MIsoTEx: a mammalian transcript-isoform classification framework and database for exploring tissue distribution, expression stability, and abundance patterns](https://doi.org/10.1093/nar/gkag1261). Balagannavar G et al. *Nucleic acids research*, 2026.
-- [Conditional diffusion for single-cell Hi-C data imputation and enhancement with scHiC-Diff](https://doi.org/10.1101/gr.281897.126). Liu W et al. *Genome research*, 2026.
 - [Computational methods for cell-cell communication via single cells](https://doi.org/10.1038/s41592-026-03287-4). Li H et al. *Nature methods*, 2026.
 - [velotest: statistical assessment of RNA velocity embeddings reveals quality differences for reliable trajectory visualizations](https://doi.org/10.1038/s41467-026-78669-5). Bischoff S et al. *Nature communications*, 2026.
 - [LACA: a cross-species single-cell resource for exploring longevity and aging-associated cellular and molecular programs](https://doi.org/10.1093/nar/gkag1129). Chen T et al. *Nucleic acids research*, 2026.
+- [Adding layers of information to scRNA-seq data using pre-trained language models](https://doi.org/10.1186/s13059-026-04353-y). Krißmer SM et al. *Genome biology*, 2026.
 - [Space-map: 3D single-cell atlas reconstruction from serial sections](https://doi.org/10.1038/s41592-026-03310-8). Han R et al. *Nature methods*, 2026.
 - [scCVD: a comprehensive single-cell omics atlas of cerebrovascular disease](https://doi.org/10.1093/nar/gkag1198). Zhou LW et al. *Nucleic acids research*, 2026.
 - [TISCH3: an expanded resource for single-cell and spatial transcriptomics of the tumor microenvironment](https://doi.org/10.1093/nar/gkag1227). Lu Y et al. *Nucleic acids research*, 2026.
@@ -274,16 +297,13 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [CROST 2.0: an expanded repository of spatial transcriptomics](https://doi.org/10.1093/nar/gkag1190). Wang G et al. *Nucleic acids research*, 2026.
 - [G-quadruplex profiling using single-cell CUT&Tag offers insight into the epigenetic landscape of the developing mouse brain](https://doi.org/10.1186/s13059-026-04339-w). Lyu J et al. *Genome biology*, 2026.
 - [A unified framework for defining and analyzing spatial niches in spatial omics data analysis](https://doi.org/10.1038/s41588-026-02813-6). Liu P et al. *Nature genetics*, 2026.
-- [Epigenomics of embryogenesis in turbot](https://doi.org/10.1101/gr.280355.124). Aramburu O et al. *Genome research*, 2026.
 - [Wound atlas of Atlantic salmon skin](https://doi.org/10.1093/gigascience/giag103). Shih B et al. *GigaScience*, 2026.
 - [PANGEA: an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases](https://doi.org/10.1038/s41592-026-03295-4). Kim S et al. *Nature methods*, 2026.
 - [Amyloid and tau display distinct patterns across Alzheimer's in anterior caudate](https://doi.org/10.1016/j.xgen.2026.101427). Kana OZ et al. *Cell genomics*, 2026.
 - [Tissue-to-bytes: A digital twin for single-cell omics data integration across BRAIN Initiative Cell Atlas Network](https://doi.org/10.1016/j.xgen.2026.101423). Tao S et al. *Cell genomics*, 2026.
 - [A cellular atlas of the preinvasive breast cancer microenvironment](https://doi.org/10.1126/science.aef4622). He S et al. *Science (New York, N.Y.)*, 2026.
-- [Genomic regulatory landscape underlying the antiviral response of Atlantic salmon](https://doi.org/10.1101/gr.280579.125). Naseer S et al. *Genome research*, 2026.
 - [Benchmarking precision matrix estimation methods for differential co-expression network analysis](https://doi.org/10.1186/s12859-026-06731-6). Overmann M et al. *BMC bioinformatics*, 2026.
 - [PhysInfer: A physics-constrained neural network for adaptive inference of transcriptional bursting from single-cell RNA-seq](https://doi.org/10.1371/journal.pcbi.1014904). Zeng X et al. *PLoS computational biology*, 2026.
-- [Liver X receptors participate in the fasting response by assisting CEBPB binding to enhancers and promoting the fasting transcriptional program](https://doi.org/10.1101/gr.282119.126). Gorbonos T et al. *Genome research*, 2026.
 - [scMINA: an interpretable workflow for paired scRNA-scATAC multiome integration and regulatory prioritization](https://doi.org/10.1093/nargab/lqag140). Zhang S et al. *NAR genomics and bioinformatics*, 2026.
 - [SigBridgeR: An R Toolkit for Standardized Identification and Benchmarking of Phenotype-Associated Cell Subpopulations in Single-Cell Transcriptomics](https://doi.org/10.1093/gigascience/giag100). Yang Y et al. *GigaScience*, 2026.
 - [iCellOmics: connecting multi-omics profiles and phenotype evidence across industrially relevant cell lines](https://doi.org/10.1093/nar/gkag1148). Gao X et al. *Nucleic acids research*, 2026.
@@ -308,6 +328,10 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [HuBMAP Data Portal: a resource for multimodal spatial and single-cell data of healthy human tissues](https://doi.org/10.1038/s41467-026-77835-z). Turner ML et al. *Nature communications*, 2026.
 - [SpatioCAD: Context-aware graph diffusion model for pinpointing spatially variable genes in heterogeneous tissues](https://doi.org/10.1371/journal.pcbi.1014923). Wen H et al. *PLoS computational biology*, 2026.
 - [CircaVal: a gene-centric multi-omics platform for exploring circadian regulatory features](https://doi.org/10.1093/nar/gkag1090). Han G et al. *Nucleic acids research*, 2026.
+- [Multi-omic profiling following loss of SWI/SNF reveals global changes in cohesin binding and sensitivity to cohesin perturbation](https://doi.org/10.1093/nar/gkag1309). Lane KA et al. *Nucleic acids research*, 2026.
+- [ASO-based silencing of colibactin mRNAs mitigates genotoxic activity of Escherichia coli](https://doi.org/10.1093/nar/gkag1241). Nentwich S et al. *Nucleic acids research*, 2026.
+- [Excess type I interferon disrupts developmental crosstalk and promotes premature distalization in trisomy 21 lungs](https://doi.org/10.1038/s41467-026-79210-4). Belgacemi R et al. *Nature communications*, 2026.
+- [Toward immune virtual cells: an immune-aware benchmark of perturbation-prediction generalization](https://doi.org/10.1093/bib/bbag664). Lee C et al. *Briefings in bioinformatics*, 2026.
 - [A convergent trans-regulatory program underlies shared splicing changes in splicing factor mutant cancers](https://doi.org/10.1093/nar/gkag1270). Boddu PC et al. *Nucleic acids research*, 2026.
 - [Longitudinal transcriptomics and dynamic modeling of candidate regulatory networks associated with vitamin D responses in humans](https://doi.org/10.1093/nar/gkag1313). Ghosh Dastidar R et al. *Nucleic acids research*, 2026.
 - [The Updateable Human Virome Database and toolkit: a novel framework for human virome analysis](https://doi.org/10.1093/nar/gkag1283). Miller CJ et al. *Nucleic acids research*, 2026.
@@ -350,6 +374,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Starlng: STability Analysis of coRegulated 'Nests' of Genes](https://doi.org/10.1093/bioinformatics/btag801). Munteanu A. *Bioinformatics (Oxford, England)*, 2026.
 - [Distilling direct effects via conditional differential gene expression analysis](https://doi.org/10.1093/bioinformatics/btag784). Gu J et al. *Bioinformatics (Oxford, England)*, 2026.
 - [DirectClean: artifact-aware preprocessing and read rescue for Oxford Nanopore direct-cDNA transcriptome sequencing](https://doi.org/10.1093/nargab/lqag132). Guo Q et al. *NAR genomics and bioinformatics*, 2026.
+- [Aging alters the distribution, stability, and transcriptional signature of engram cells](https://doi.org/10.1038/s41467-026-79049-9). Fuentes-Ramos M et al. *Nature communications*, 2026.
 - [Cell Spreading-Enhanced Electron-Transfer Electrochemical Cytosensor Enabling Single-Cell Detection](https://doi.org/10.1038/s41467-026-79183-4). Qi Y et al. *Nature communications*, 2026.
 - [PathoEvo: an interactive single-cell database for exploring disease progression and pathological evolution](https://doi.org/10.1093/nar/gkag1075). Feng S et al. *Nucleic acids research*, 2026.
 - [AnnelidaDB: a comprehensive platform of taxonomic and multi-omic resources across annelids](https://doi.org/10.1093/nar/gkag1087). Li Y et al. *Nucleic acids research*, 2026.
@@ -414,13 +439,14 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Spatially resolved reaction-diffusion modeling reveals effects of intracellular spatial heterogeneity on yeast galactose network dynamics](https://doi.org/10.1371/journal.pcbi.1014811). Wu T et al. *PLoS computational biology*, 2026.
 - [A graph-attentive GAN for rare-cell-aware single-cell RNA-seq data generation](https://doi.org/10.1371/journal.pcbi.1014601). Ganguly R et al. *PLoS computational biology*, 2026.
 - [PerSeqPIPE: Nextflow workflow for per-sequence analysis of small RNA-sequencing data](https://doi.org/10.1093/bioadv/vbag294). Trachtová K et al. *Bioinformatics advances*, 2026.
-- [Systematic transcriptomic evaluation of blastoid models of early human development](https://doi.org/10.1016/j.cels.2026.101738). Long S et al. *Cell systems*, 2026.
 
 </details>
 
 <details>
-<summary><b>Proteins and structures</b> (92 papers)</summary>
+<summary><b>Proteins and structures</b> (96 papers)</summary>
 
+- [HIVPep-Mamba: Computational Discovery of Anti-HIV Peptides through Peptide Generation and Bidirectional Mamba-Based Activity Classification](https://doi.org/10.1093/bioinformatics/btag905). Zhu S et al. *Bioinformatics (Oxford, England)*, 2026.
+- [Key determinants of T cell epitope recognition revealed by TCR specificity profiles](https://doi.org/10.1038/s41592-026-03328-y). Liu Y et al. *Nature methods*, 2026.
 - [OpenProt 3.0: a comprehensive multi-omics resource for non-canonical ORF discovery](https://doi.org/10.1093/nar/gkag1212). Trifiro FA et al. *Nucleic acids research*, 2026.
 - [Sequence control of hydration structure and dynamics in peptide condensates](https://doi.org/10.1371/journal.pcbi.1014978). Ramachandran V et al. *PLoS computational biology*, 2026.
 - [AminSFlow: Composing Position-Aware Discrete Flow Matching for Smooth Inverse Folding](https://doi.org/10.1093/bioinformatics/btag880). Zhang R et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -468,6 +494,9 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Folding without glutamine: Proteome-scale removal of a canonical amino acid](https://doi.org/10.1371/journal.pcbi.1014931). Garciarrubio A et al. *PLoS computational biology*, 2026.
 - [Structural basis for N-glycopeptide preference in an infant-derived Bifidobacterium bifidum PNGaseA](https://doi.org/10.1038/s41467-026-78972-1). Bakshani CR et al. *Nature communications*, 2026.
 - [InterPro: the protein sequence classification resource in 2027](https://doi.org/10.1093/nar/gkag1114). Blum M et al. *Nucleic acids research*, 2026.
+- [Correction to: PreFold-dG: estimating binding affinity of protein-protein interaction from intermediate representations of protein folding model](https://doi.org/10.1093/bioinformatics/btag850). *Bioinformatics (Oxford, England)*, 2026.
+- [5' RNA aminoacylation via interstrand acyl-transfer](https://doi.org/10.1093/nar/gkag1256). Maiklem J et al. *Nucleic acids research*, 2026.
+- [Correction to: Signing protein-protein interaction networks](https://doi.org/10.1093/bioinformatics/btag386). *Bioinformatics (Oxford, England)*, 2026.
 - [Integrating physics-based modeling and artificial intelligence in protein structure and interaction analysis](https://doi.org/10.1093/bib/bbag662). Bove S et al. *Briefings in bioinformatics*, 2026.
 - [DNA conformational landscapes encode oxidative mutability through modulation of OGG1 repair](https://doi.org/10.1093/nar/gkag1315). Davies JG et al. *Nucleic acids research*, 2026.
 - [Defining the role of RNase E in the mycobacterial degradosome-like network](https://doi.org/10.1093/nar/gkag1201). Rapiejko AR et al. *Nucleic acids research*, 2026.
@@ -512,7 +541,6 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [DyME: An MD-based engine exploiting HTP mutagenesis for protein engineering and recognition mimicry](https://doi.org/10.1371/journal.pcbi.1014221). Guillem-Gloria PM et al. *PLoS computational biology*, 2026.
 - [PRIZM: combining low-N data and zero-shot models to design enhanced protein variants](https://doi.org/10.1093/bioadv/vbag299). Harding-Larsen D et al. *Bioinformatics advances*, 2026.
 - [AmyloDeep: protein language model-based ensemble model for predicting amyloid propensity from the amino acid sequence](https://doi.org/10.1093/bioadv/vbag296). Davtyan A et al. *Bioinformatics advances*, 2026.
-- [FLIGHTED: Inferring fitness landscapes from noisy high-throughput experimental data](https://doi.org/10.1016/j.cels.2026.101739). Sundar V et al. *Cell systems*, 2026.
 
 </details>
 
@@ -537,6 +565,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Single-cell atlas uncovers layer 4 heterogeneity and functional gradients in rhesus macaque visual cortex](https://doi.org/10.1038/s41467-026-78543-4). Günther DM et al. *Nature communications*, 2026.
 - [R-loopBase v2.0: species- and cell type-resolved quantitative R-loop maps and R-loop regulatory resources](https://doi.org/10.1093/nar/gkag1103). Gu R et al. *Nucleic acids research*, 2026.
 - [Ontologizer 3: a cross-platform desktop application for frequentist and Bayesian GO enrichment analysis](https://doi.org/10.1093/nargab/lqag131). Ramlow L et al. *NAR genomics and bioinformatics*, 2026.
+- [BayesCNet: Bayesian inference for cell type-specific regulatory networks from single-cell multiome data](https://doi.org/10.1093/nar/gkag1310). Zhao F et al. *Nucleic acids research*, 2026.
 - [GRaSP: multi-relation gene regulatory network inference from single-cell multi-omics without experimental edge supervision](https://doi.org/10.1093/bib/bbag661). Xu Z et al. *Briefings in bioinformatics*, 2026.
 - [Onto-LncFun: ontology-consistent lncRNA function prediction over the gene ontology hierarchy](https://doi.org/10.1093/bib/bbag670). Liu D et al. *Briefings in bioinformatics*, 2026.
 - [Survival-SPOT: survival-guided causal structure learning via maximum-entropy strategy](https://doi.org/10.1093/bib/bbag652). Li L et al. *Briefings in bioinformatics*, 2026.
@@ -551,13 +580,16 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [OmniVira: a knowledgebase of source-linked evidence on viral spillover and cross-species transmission](https://doi.org/10.1093/nar/gkag991). Zhao P et al. *Nucleic acids research*, 2026.
 - [Network-based integration of cross-dataset proteomic profiles using fold-change directionality](https://doi.org/10.1093/bioadv/vbag321). Nishizaki M et al. *Bioinformatics advances*, 2026.
 - [Integrating network medicine and foundation models reveals cell-type-specific regulatory alterations in Alzheimer's disease](https://doi.org/10.1093/nargab/lqag116). Álvarez-Pérez A et al. *NAR genomics and bioinformatics*, 2026.
-- [MoBC-Net: computing network inter-module distance and module-based betweenness centrality](https://doi.org/10.1093/bioadv/vbag279). Lee H et al. *Bioinformatics advances*, 2026.
 
 </details>
 
 <details>
-<summary><b>Chemistry and drug discovery</b> (61 papers)</summary>
+<summary><b>Chemistry and drug discovery</b> (64 papers)</summary>
 
+- [Chiral tertiary alcohols and epoxides from asymmetric C-H activation of α-oxy amides](https://doi.org/10.1126/science.aeh7574). Lu P et al. *Science (New York, N.Y.)*, 2026.
+- [An in silico method for RNA-targeted drug design against the hepatitis C virus](https://doi.org/10.1093/nargab/lqag146). Krishnan SR et al. *NAR genomics and bioinformatics*, 2026.
+- [DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling](https://doi.org/10.1093/bioinformatics/btag897). Schmuhalek M et al. *Bioinformatics (Oxford, England)*, 2026.
+- An in silico method for RNA-targeted drug design against the hepatitis C virus. *NAR genomics and bioinformatics*, 2026.
 - [Sparse networks of conformational fluctuations communicate digital signals within proteins](https://doi.org/10.1371/journal.pcbi.1014876). Trenfield K et al. *PLoS computational biology*, 2026.
 - [Contrastive Dynamics-Guided 3D Molecular Generation for Structure-Based AI Drug Discovery](https://doi.org/10.1093/bioinformatics/btag895). Zhao Z et al. *Bioinformatics (Oxford, England)*, 2026.
 - [IMEGN: Interpretable Multi-Expert Spatial Graph Networks for Ligand-Protein Affinity Prediction](https://doi.org/10.1093/bioinformatics/btag888). Deng Z et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -570,7 +602,6 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [SynCED: the Synthetic Chemical Exposome Database](https://doi.org/10.1093/nar/gkag1246). Kyes M et al. *Nucleic acids research*, 2026.
 - [canSAR 2026-an update to the public drug discovery knowledgebase](https://doi.org/10.1093/nar/gkag1144). Orouji S et al. *Nucleic acids research*, 2026.
 - [CovPDB 2.0: an expanded covalent protein-ligand interactome](https://doi.org/10.1093/nar/gkag1218). Feng Y et al. *Nucleic acids research*, 2026.
-- [hlafactor: a tool for multi-layer functional annotation of HLA variation](https://doi.org/10.1093/bioinformatics/btag845). Shen Q et al. *Bioinformatics (Oxford, England)*, 2026.
 - [GPCRVS in the detection of target-selective molecular scaffolds based on deep learning and gradient boosting](https://doi.org/10.1093/bioadv/vbag326). Dragan P et al. *Bioinformatics advances*, 2026.
 - [Multi-Granularity Cross-Attention Mixture-of-Experts for Protein-Ligand Dissociation Kinetics Prediction](https://doi.org/10.1093/bioinformatics/btag843). Cao Z et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Multi-omics-constrained kinetic models quantify pathway rewiring and predict metabolic vulnerabilities in BRCA1-deficient ovarian cancer](https://doi.org/10.1016/j.cels.2026.101781). Toumpe I et al. *Cell systems*, 2026.
@@ -583,6 +614,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [THEOBROMA: an aggregated open database of 1.13 million natural products with per-compound license auditing, three-tier classification, and stereochemistry-aware deduplication](https://doi.org/10.1093/nar/gkag1083). Klamt T et al. *Nucleic acids research*, 2026.
 - [A dual-channel learning framework for enhancing metabolic stability prediction](https://doi.org/10.1093/bib/bbag669). Wang M et al. *Briefings in bioinformatics*, 2026.
 - [Universal 3D motif dynamics in RNA: the A-minor switch](https://doi.org/10.1093/nar/gkag1298). Steinmetzger C et al. *Nucleic acids research*, 2026.
+- [hlafactor: a tool for multi-layer functional annotation of HLA variation](https://doi.org/10.1093/bioinformatics/btag845). Shen Q et al. *Bioinformatics (Oxford, England)*, 2026.
 - [ReMoD-Mol: reliability-aware multimodal learning with descriptor-guided knowledge distillation for molecular property prediction](https://doi.org/10.1093/bioinformatics/btag838). Yang Y et al. *Bioinformatics (Oxford, England)*, 2026.
 - [BioLM-Score: language-prior conditioned probabilistic geometric potentials for protein-ligand scoring](https://doi.org/10.1093/bioinformatics/btag839). Yang Z et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Structure of a dopamine-binding RNA aptamer reveals metal-mediated ligand recognition](https://doi.org/10.1093/nar/gkag1189). Siwik SH et al. *Nucleic acids research*, 2026.
@@ -618,13 +650,17 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Repurposing ritonavir to induce proteasomal degradation of IE1 for inhibition of human cytomegalovirus replication](https://doi.org/10.1371/journal.pcbi.1014867). Liu W et al. *PLoS computational biology*, 2026.
 - [Decoding channel pore dynamics mechanism in Anopheles gambiae Orco homotetramer](https://doi.org/10.1093/bioadv/vbag295). Chidambara Thanu V et al. *Bioinformatics advances*, 2026.
 - [Robust prediction of drug combination side effects in realistic settings](https://doi.org/10.1371/journal.pcbi.1013619). Jimenez R et al. *PLoS computational biology*, 2026.
-- [AI-accelerated scalable synthesis of nanocrystals for cost-effective photovoltaics](https://doi.org/10.1038/s41467-026-78268-4). Zhao X et al. *Nature communications*, 2026.
 
 </details>
 
 <details>
-<summary><b>Epigenomics and regulation</b> (55 papers)</summary>
+<summary><b>Epigenomics and regulation</b> (61 papers)</summary>
 
+- [Expanding the lexicon of composite elements in the gene regulatory code](https://doi.org/10.1038/s41586-026-11356-z). Fan J et al. *Nature*, 2026.
+- [imprintomeR: An R Package for Methylation Array-Based Imprinting Disturbance Analysis](https://doi.org/10.1093/bioinformatics/btag904). Jin H et al. *Bioinformatics (Oxford, England)*, 2026.
+- [Inhibition of AURKB enhances duplication prime editing](https://doi.org/10.1101/gr.281761.125). Jiao Y et al. *Genome research*, 2026.
+- [Base composition reflects RNA polymerase II displacement](https://doi.org/10.1101/gr.281857.126). Barone GEF et al. *Genome research*, 2026.
+- [Shared transcriptional consequences of epigenetic machinery disruption in murine neuronal progenitors](https://doi.org/10.1101/gr.281473.125). Ouyang J et al. *Genome research*, 2026.
 - [Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI](https://doi.org/10.1093/bioinformatics/btag867). Chen S et al. *Bioinformatics (Oxford, England)*, 2026.
 - [EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings](https://doi.org/10.1093/bioinformatics/btag892). Nguyen M et al. *Bioinformatics (Oxford, England)*, 2026.
 - [HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture](https://doi.org/10.1093/bioinformatics/btag890). Chowdhury HMAM et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -639,15 +675,17 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Dosage compensation is regulated by segregated chromatin modules during development in Drosophila](https://doi.org/10.1038/s44320-026-00254-1). Younas L et al. *Molecular systems biology*, 2026.
 - [Aging out of the blue: Region-specific epigenetic clock calibration for a blue zone with the DNAm SuperLearner](https://doi.org/10.1371/journal.pcbi.1014949). Gunter N et al. *PLoS computational biology*, 2026.
 - [Evolutionary lineage-specific and heterochromatin-independent repression of transposon-derived sequences](https://doi.org/10.1038/s41588-026-02823-4). Matsushima W et al. *Nature genetics*, 2026.
+- [Human astrocyte aging couples chromatin closure to focal G-quadruplex accumulation](https://doi.org/10.1186/s13059-026-04330-5). M J VK et al. *Genome biology*, 2026.
 - [Distinct extraembryonic transcription factors converge on a shared DNA methylation-Polycomb state](https://doi.org/10.1016/j.xgen.2026.101421). Haggerty C et al. *Cell genomics*, 2026.
 - [Epigenetic gatekeeping enables genome-scale horizontal gene transfer in eukaryotic cells](https://doi.org/10.1038/s41467-026-78753-w). Aoki R et al. *Nature communications*, 2026.
-- [Base composition reflects RNA polymerase II displacement](https://doi.org/10.1101/gr.281857.126). Barone GEF et al. *Genome research*, 2026.
-- [Shared transcriptional consequences of epigenetic machinery disruption in murine neuronal progenitors](https://doi.org/10.1101/gr.281473.125). Ouyang J et al. *Genome research*, 2026.
 - [Parental genome reprogramming drives allelic convergence while preserving parent-of-origin memory during human early embryonic development](https://doi.org/10.1101/gr.281969.126). Xu F et al. *Genome research*, 2026.
 - [The divergent 3D genome landscapes of aging and neurodegenerative mouse models](https://doi.org/10.1101/gr.281732.125). Kashuk E et al. *Genome research*, 2026.
 - [Temporal transcriptomics identifies trans-regulation by multiple lncRNAs in human iPSCs](https://doi.org/10.1101/gr.282389.126). Liu M et al. *Genome research*, 2026.
 - [Dissecting functional regulatory convergence over 160 million years of therian evolution](https://doi.org/10.1101/gr.281284.125). Shukla N et al. *Genome research*, 2026.
 - [Spatial genome organization in nematodes with programmed DNA elimination](https://doi.org/10.1101/gr.282223.126). Simmons JR et al. *Genome research*, 2026.
+- [Structural and functional characterization of the monomeric Zn2Cys6 transcription factor GliZ from gliotoxin biosynthesis](https://doi.org/10.1093/nar/gkag1282). Troycke P et al. *Nucleic acids research*, 2026.
+- [Box C/D snoRNPs load substrates in a site-specific manner](https://doi.org/10.1093/nar/gkag1336). Dong W et al. *Nucleic acids research*, 2026.
+- [An archaeal RNA methyltransferase generates N2,7-dimethylguanosine at the conserved ribosomal A site](https://doi.org/10.1093/nar/gkag1288). Tsai YL et al. *Nucleic acids research*, 2026.
 - [Discovery of translation regulatory features and cross-UTR interactions through precise mapping of mRNA ends and machine learning](https://doi.org/10.1093/nar/gkag1304). Ogran A et al. *Nucleic acids research*, 2026.
 - [DNA motif composition shapes NANOG-SOX2-OCT4 condensates through emergent transcription factor interactions](https://doi.org/10.1093/nar/gkag1266). Blazquez S et al. *Nucleic acids research*, 2026.
 - [Generative AI-based design of transcriptional activator proteins with hybrid DNA-binding specificity](https://doi.org/10.1093/nar/gkag1269). Okuda SL et al. *Nucleic acids research*, 2026.
@@ -679,12 +717,11 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Controlling for DNA dosage with whole-genome sequencing improves ATAC-seq peak calling](https://doi.org/10.1093/nargab/lqag119). Vroland C et al. *NAR genomics and bioinformatics*, 2026.
 - [PSHIC reveals allele-specific chromatin organization by phasing-free structural modeling](https://doi.org/10.1038/s41467-026-78098-4). Liu W et al. *Nature communications*, 2026.
 - [DeCTCF: Decoding CTCF binding sequences by leveraging predicted epigenomic features](https://doi.org/10.1371/journal.pcbi.1014848). Chai L et al. *PLoS computational biology*, 2026.
-- [Blood cell composition reveals distinct biological interpretation of DNA methylation age and age acceleration](https://doi.org/10.1186/s13073-026-01751-6). Jonkman TH et al. *Genome medicine*, 2026.
 
 </details>
 
 <details>
-<summary><b>RNA</b> (31 papers)</summary>
+<summary><b>RNA</b> (32 papers)</summary>
 
 - [The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation](https://doi.org/10.1093/nar/gkag1249). Doran S et al. *Nucleic acids research*, 2026.
 - [PaRNAssus: simple and efficient descriptors for the representation and search of variable tertiary structural motifs in RNA graphs](https://doi.org/10.1093/bioinformatics/btag887). De Amorim C et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -701,6 +738,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Ribocentre-FoldBridge: a comprehensive database bridging RNA chemical probing data and 3D structures](https://doi.org/10.1093/nar/gkag1096). Sun H et al. *Nucleic acids research*, 2026.
 - [Selective profiling of translationally active tRNAs and their dynamics under stress](https://doi.org/10.1038/s41592-026-03277-6). Monti M et al. *Nature methods*, 2026.
 - [tModBase v2.0: an expanded database of tRNA modifications with an AI-powered assistant](https://doi.org/10.1093/nar/gkag1092). Tan Y et al. *Nucleic acids research*, 2026.
+- [Spatial-neighbour encoding enables fast RNA 3D structure search](https://doi.org/10.1093/nar/gkag1299). Wang D et al. *Nucleic acids research*, 2026.
 - [Double combinatorial selection of trans-splicing group I intron ribozymes](https://doi.org/10.1093/nar/gkag1187). Sarkar D et al. *Nucleic acids research*, 2026.
 - [Reprogramming mRNA localization by targeted RNA-protein interference reveals roles in oncogenesis](https://doi.org/10.1093/nar/gkag1287). Mason DE et al. *Nucleic acids research*, 2026.
 - [FAM50A restrains METTL3-METTL14 catalytic activity to regulate m6A deposition and cell proliferation](https://doi.org/10.1093/nar/gkag1236). Dai L et al. *Nucleic acids research*, 2026.
@@ -721,8 +759,11 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 </details>
 
 <details>
-<summary><b>Microbiome and metagenomics</b> (58 papers)</summary>
+<summary><b>Microbiome and metagenomics</b> (63 papers)</summary>
 
+- [Detecting and typing Chlamydia trachomatis strains in metagenomes using the MetaChlam pipeline](https://doi.org/10.1093/nargab/lqag147). Sharma P et al. *NAR genomics and bioinformatics*, 2026.
+- [Root microbiota enhance rice salt tolerance via a specific bacterial metabolite](https://doi.org/10.1038/s41588-026-02847-w). Yan H et al. *Nature genetics*, 2026.
+- [MetaTracer: An alignment-based framework for high-resolution taxonomic and functional assignment of bacterial metatranscriptomic reads](https://doi.org/10.1093/bioinformatics/btag870). Furstenau TN et al. *Bioinformatics (Oxford, England)*, 2026.
 - [MEGARes 4.0 and AMR++ 4.0: expanded, flexible resources for comprehensive resistome characterization in high-throughput analysis of metagenomic data](https://doi.org/10.1093/nar/gkag1262). Doster E et al. *Nucleic acids research*, 2026.
 - [Gut microbial enzyme activity reveals MASH-protective metabolites](https://doi.org/10.1016/j.cell.2026.11.008). Zhang Z et al. *Cell*, 2026.
 - [PhagePickr: A bacteria-centric computational tool for designing resistance-aware phage cocktails](https://doi.org/10.1371/journal.pcbi.1014150). Oneto A et al. *PLoS computational biology*, 2026.
@@ -747,6 +788,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [DoriC 14.0: an updated database of prokaryotic replication origins with significantly expanded plasmid oriV annotations](https://doi.org/10.1093/nar/gkag1134). Li Y et al. *Nucleic acids research*, 2026.
 - [GutBiomeDB: an integrated human gut microbiome database of 168 464 samples](https://doi.org/10.1093/nar/gkag1125). Zhai J et al. *Nucleic acids research*, 2026.
 - [Industrialization drives convergent microbiome and host physiological shifts in the human metaorganism](https://doi.org/10.1016/j.cell.2026.10.016). Poyet M et al. *Cell*, 2026.
+- [A cell surface aspartyl protease regulates DNA damage stress response via its protein phosphatase substrate](https://doi.org/10.1093/nar/gkag1325). Patra S et al. *Nucleic acids research*, 2026.
 - [Association studies of phage metagenomes from aquatic environment identify known and potentially new key players in the 2, 6-diaminopurine biosynthesis pathway](https://doi.org/10.1093/nar/gkag1293). Yang W et al. *Nucleic acids research*, 2026.
 - [Csy4-dependent mRNA processing to produce gRNAs expressed from Pol II-recruiting promoters for inducible and tissue-specific gene modulation](https://doi.org/10.1093/nar/gkag1317). Hunt C et al. *Nucleic acids research*, 2026.
 - [Uncovering remote antibiotic resistance genes from metagenomics with geometric deep learning](https://doi.org/10.1093/nar/gkag1257). Lin X et al. *Nucleic acids research*, 2026.
@@ -760,6 +802,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Exaiptasia diaphana core microbiome members are lost under climate change conditions despite host thermal tolerance](https://doi.org/10.1038/s41467-026-79034-2). Muffett K et al. *Nature communications*, 2026.
 - [From 16S rDNA-seq count data to microbial interactions: A comprehensive benchmark of co-occurrence network inference methods](https://doi.org/10.1371/journal.pcbi.1014898). Mariotto P et al. *PLoS computational biology*, 2026.
 - [PlasmidNL: an interactive R/shiny application for comparative plasmid epidemiology and surveillance-based data exploration](https://doi.org/10.1093/bioadv/vbag328). Teunis G et al. *Bioinformatics advances*, 2026.
+- [Tracing the origins of multidrug resistant bacteria in Ukraine](https://doi.org/10.1186/s13073-026-01812-w). Lebreton F et al. *Genome medicine*, 2026.
 - [Single-cell landscape of human adipose tissue reveals THBS1 as a potential driver of fibro-inflammation in metabolic disease](https://doi.org/10.1038/s41467-026-77107-w). Jung J et al. *Nature communications*, 2026.
 - [KEGG for characterizing genomes and pathways in the biosphere](https://doi.org/10.1093/nar/gkag1042). Kanehisa M et al. *Nucleic acids research*, 2026.
 - [ArthroVerse: mapping protein family diversity across arthropod-associated microbiomes](https://doi.org/10.1093/nar/gkag1067). Chasapi IN et al. *Nucleic acids research*, 2026.
@@ -785,8 +828,10 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 </details>
 
 <details>
-<summary><b>Benchmarks and machine learning</b> (48 papers)</summary>
+<summary><b>Benchmarks and machine learning</b> (50 papers)</summary>
 
+- [A foundation model with applications in super-resolution STED microscopy](https://doi.org/10.1038/s41592-026-03357-7). *Nature methods*, 2026.
+- [A self-supervised foundation model for robust and generalizable representation learning in STED microscopy](https://doi.org/10.1038/s41592-026-03358-6). Anthony B et al. *Nature methods*, 2026.
 - [Unleashing Pathology Foundation Models via Hierarchical Graph Reasoning for Nuclei Analysis](https://doi.org/10.1093/bioinformatics/btag893). Sun L et al. *Bioinformatics (Oxford, England)*, 2026.
 - [PyTube: Python-Based Tube Tracing of 3D Neuronal Morphology](https://doi.org/10.1093/bioinformatics/btag900). Yun Z et al. *Bioinformatics (Oxford, England)*, 2026.
 - [nf-hlamajority: an automated Nextflow pipeline for consensus HLA genotyping in neoantigen prediction workflows](https://doi.org/10.1093/bioinformatics/btag891). Ryan K et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -805,7 +850,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Rp-Bp and the Ribotools box for translatome profiling](https://doi.org/10.1093/nargab/lqag130). Boileau E et al. *NAR genomics and bioinformatics*, 2026.
 - [Toward comprehensive maps of somatic mosaic mutations](https://doi.org/10.1016/j.xgen.2026.101401). Jia P et al. *Cell genomics*, 2026.
 - [PTGCDA: a positive-unlabeled-learning-driven transformer and GraphSAGE framework for circRNA-disease association prediction](https://doi.org/10.1093/bioadv/vbag332). Wang S et al. *Bioinformatics advances*, 2026.
-- [Toward immune virtual cells: an immune-aware benchmark of perturbation-prediction generalization](https://doi.org/10.1093/bib/bbag664). Lee C et al. *Briefings in bioinformatics*, 2026.
+- [Systematic benchmarking reveals a coverage-fidelity frontier for translon detection from ribosome profiling](https://doi.org/10.1093/nar/gkag1291). Tang Y et al. *Nucleic acids research*, 2026.
 - [BERTE: hierarchical classification of transposable elements via multi-scale BERT-based representations](https://doi.org/10.1093/bib/bbag646). Chen Y et al. *Briefings in bioinformatics*, 2026.
 - [MitoVeritas: a dual-omics-informed AI framework for eliminating NUMT-derived artifacts in low-frequency mtDNA mutation detection](https://doi.org/10.1093/bib/bbag648). Guo W et al. *Briefings in bioinformatics*, 2026.
 - [Evaluating agentic bioinformatics through functionality, evidence, and validation](https://doi.org/10.1093/bib/bbag650). Pham P et al. *Briefings in bioinformatics*, 2026.
@@ -839,8 +884,38 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 </details>
 
 <details>
-<summary><b>Other</b> (483 papers)</summary>
+<summary><b>Other</b> (518 papers)</summary>
 
+- [Electronic DNA functions in electrochemical transistors](https://doi.org/10.1126/science.aef6372). Gao L et al. *Science (New York, N.Y.)*, 2026.
+- [Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space](https://doi.org/10.1371/journal.pcbi.1013855). Wickramanayaka NR et al. *PLoS computational biology*, 2026.
+- [Author Correction: Exaggerated false positives by popular differential expression methods when analyzing human population samples](https://doi.org/10.1186/s13059-026-04348-9). Li Y et al. *Genome biology*, 2026.
+- [PARP inhibitors induce centromeric DNA rearrangements](https://doi.org/10.1038/s41586-026-11379-6). Bajrami I et al. *Nature*, 2026.
+- [Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis](https://doi.org/10.1038/s41586-026-11365-y). Nogales Moral A et al. *Nature*, 2026.
+- [Mitochondrial mutation, drift and selection during human development and aging](https://doi.org/10.1038/s41588-026-02858-7). Spencer Chapman M et al. *Nature genetics*, 2026.
+- [A spatiotemporal electromechanical ventricular myocyte model to study excitation-contraction coupling and mechano-chemo transduction](https://doi.org/10.1371/journal.pcbi.1014972). Xia YX et al. *PLoS computational biology*, 2026.
+- [Modeling echolocation as an active pursuit of information via infotaxis](https://doi.org/10.1371/journal.pcbi.1014983). Lee WJ et al. *PLoS computational biology*, 2026.
+- [Correction: FoMo: A unifying theory of visual foraging](https://doi.org/10.1371/journal.pcbi.1014996). Clarke ADF et al. *PLoS computational biology*, 2026.
+- Detecting and typing Chlamydia trachomatis strains in metagenomes using the MetaChlam pipeline. *NAR genomics and bioinformatics*, 2026.
+- Pan-cancer benchmarking reveals complementary copy number signatures with distinct multi-omic predictability. *NAR genomics and bioinformatics*, 2026.
+- Correction: FoMo: A unifying theory of visual foraging. *PLoS computational biology*, 2026.
+- A spatiotemporal electromechanical ventricular myocyte model to study excitation-contraction coupling and mechano-chemo transduction. Xia Y et al. *PLoS computational biology*, 2026.
+- [Daily briefing: All about Anthropic's code-breaking algorithm](https://doi.org/10.1038/d41586-026-03927-x). Graham F. *Nature*, 2026.
+- [Anthropic releases quantum code-breaking algorithm - but the Internet is safe for now](https://doi.org/10.1038/d41586-026-03913-3). Castelvecchi D. *Nature*, 2026.
+- [Top ten news stories in 2026](https://doi.org/10.1038/s41587-026-03404-w). Melton L. *Nature biotechnology*, 2026.
+- [Challenges posed by extrachromosomal DNA in cancer](https://doi.org/10.1038/s41588-026-02814-5). Eccles RL et al. *Nature genetics*, 2026.
+- [Physics-based, data-driven cell-scale membrane simulations with HMFF](https://doi.org/10.1038/s41592-026-03248-x). Maurer VJ et al. *Nature methods*, 2026.
+- [Extracting biological structure and heterogeneity from the nano to the macro scale](https://doi.org/10.1038/s41592-026-03246-z). Rosten E et al. *Nature methods*, 2026.
+- [SLAy-ing oversplitting errors in high-density electrophysiology spike sorting](https://doi.org/10.1038/s41592-026-03311-7). Koukuntla S et al. *Nature methods*, 2026.
+- [Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages](https://doi.org/10.1038/s41467-026-79234-w). Schreurs M et al. *Nature communications*, 2026.
+- [How much variance does your model explain? A clarifying note on the use of split-half reliability for computing noise ceilings](https://doi.org/10.1371/journal.pcbi.1014999). van Bree S et al. *PLoS computational biology*, 2026.
+- [Topological decoding of grid cell activity via path lifting to covering spaces](https://doi.org/10.1371/journal.pcbi.1014943). Yao YJ et al. *PLoS computational biology*, 2026.
+- [The impact of placental structure on haemodynamics and fetal oxygen uptake](https://doi.org/10.1371/journal.pcbi.1013965). Crowson Z et al. *PLoS computational biology*, 2026.
+- [Top-down feedback can explain the existence of working memory traces in early visual cortex](https://doi.org/10.1371/journal.pcbi.1014982). Krause NN et al. *PLoS computational biology*, 2026.
+- [Assembling ensembles: A typology for approaches across disciplines](https://doi.org/10.1371/journal.pcbi.1014964). Bleichrodt A et al. *PLoS computational biology*, 2026.
+- [Ten simple rules for inclusively supporting attendance and engagement in higher education](https://doi.org/10.1371/journal.pcbi.1014961). Nordmann E. *PLoS computational biology*, 2026.
+- [Correction: Fast and interpretable quantification of biological shape heterogeneity via stratified Wasserstein kernel](https://doi.org/10.1371/journal.pcbi.1014993). Zhao W et al. *PLoS computational biology*, 2026.
+- [Developmental transcriptomic analysis of cultured primary mouse cortical neurons reveals sex-specific expression of neuropeptides](https://doi.org/10.1101/gr.282180.126). Paranjapye A et al. *Genome research*, 2026.
+- [Interindividual gene expression variability implies stable regulation of brain-biased genes across organs in three ray-finned fishes](https://doi.org/10.1101/gr.280317.124). Bucao CF et al. *Genome research*, 2026.
 - [Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response](https://doi.org/10.1038/s41588-026-02861-y). Wu AJ et al. *Nature genetics*, 2026.
 - [Interpreting MS-based imaging analyses of lipids](https://doi.org/10.1038/s41592-026-03315-3). Skotland T et al. *Nature methods*, 2026.
 - [Expanding the enzymatic toolkit for recording RNA fate](https://doi.org/10.1038/s41592-026-03307-3). *Nature methods*, 2026.
@@ -885,8 +960,6 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Multi-model forecasting of respiratory disease activity in Germany during the 2024-2025 season](https://doi.org/10.1371/journal.pcbi.1014985). Bracher J et al. *PLoS computational biology*, 2026.
 - [VEuPathDB: 2026 update on data, tools, and infrastructure for eukaryotic pathogens, vectors, and hosts](https://doi.org/10.1093/nar/gkag1245). Aurrecoechea C et al. *Nucleic acids research*, 2026.
 - [Conserved Domain Database 2026 update](https://doi.org/10.1093/nar/gkag1251). Gonzales NR et al. *Nucleic acids research*, 2026.
-- [Developmental transcriptomic analysis of cultured primary mouse cortical neurons reveals sex-specific expression of neuropeptides](https://doi.org/10.1101/gr.282180.126). Paranjapye A et al. *Genome research*, 2026.
-- [Interindividual gene expression variability implies stable regulation of brain-biased genes across organs in three ray-finned fishes](https://doi.org/10.1101/gr.280317.124). Bucao CF et al. *Genome research*, 2026.
 - [Heparan sulfate sulfatases are essential for the patterning of human stem cell-derived midbrain dopaminergic neurons](https://doi.org/10.1038/s41467-026-79485-7). Tremolanti C et al. *Nature communications*, 2026.
 - [Biosynthesis of iboga alkaloids](https://doi.org/10.1038/s41467-026-79750-9). Kang M et al. *Nature communications*, 2026.
 - [Multiancestry genome-wide association and integrative multiomics analyses implicate key pathways in endometriosis](https://doi.org/10.1038/s41588-026-02810-9). Guare LA et al. *Nature genetics*, 2026.
@@ -921,9 +994,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Machine learning-driven regulation of the four-electron LiOH pathway in lithium-oxygen batteries with prolonged cycling](https://doi.org/10.1038/s41467-026-79335-6). Bai T et al. *Nature communications*, 2026.
 - [Storing long-lived memories via molecular error correction: A minimal mathematical model of Crick's memory switch](https://doi.org/10.1371/journal.pcbi.1014948). Vastola JJ et al. *PLoS computational biology*, 2026.
 - [Author Correction: The global patent landscape of bispecific antibodies: technological innovations and therapeutic applications](https://doi.org/10.1038/s41587-026-03405-9). Chen Y et al. *Nature biotechnology*, 2026.
-- [CiliaHub: an updated gold-standard catalogue of ciliary genes with integrated ciliopathy data](https://doi.org/10.1093/bioinformatics/btag836). Yenisert F et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Author Correction: A machine learning model reveals expansive downregulation of ligand-receptor interactions that enhance lymphocyte infiltration in melanoma with developed resistance to immune checkpoint blockade](https://doi.org/10.1038/s41467-026-79733-w). Sahni S et al. *Nature communications*, 2026.
-- [TAFFISH: shell-native command-level reproducibility for bioinformatics](https://doi.org/10.1093/bioinformatics/btag825). Han K et al. *Bioinformatics (Oxford, England)*, 2026.
 - [A beam-membrane biomechanical vocal fold model incorporating posturing and glottal conformation](https://doi.org/10.1371/journal.pcbi.1014936). Serry MA et al. *PLoS computational biology*, 2026.
 - [Hierarchical data-driven dynamical surrogate models of social decision-making](https://doi.org/10.1371/journal.pcbi.1014940). Brenner M et al. *PLoS computational biology*, 2026.
 - [Database resources of the National Genomics Data Center, China National Center for Bioinformation in 2027](https://doi.org/10.1093/nar/gkag1081). CNCB-NGDC Members and Partners. *Nucleic acids research*, 2026.
@@ -936,11 +1007,11 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Epidemic control under incomplete observations through mechanistic state reconstruction and multi-agent learning](https://doi.org/10.1371/journal.pcbi.1014955). Wang S et al. *PLoS computational biology*, 2026.
 - [Neuronal XOR computation requires temporally activated synaptic information](https://doi.org/10.1371/journal.pcbi.1014971). Li Y et al. *PLoS computational biology*, 2026.
 - [Ten simple rules for creating and maintaining FAIR competency frameworks](https://doi.org/10.1371/journal.pcbi.1014922). Bianco D et al. *PLoS computational biology*, 2026.
-- [Data-Driven Modeling of Promoter Affection to 5' Untranslated Region Design for Rational Predictive Translational Engineering](https://doi.org/10.1093/bioinformatics/btag837). Ahn H et al. *Bioinformatics (Oxford, England)*, 2026.
 - [AMP Challenge: towards a standardized, community-wide benchmark for AI-driven antimicrobial peptide design](https://doi.org/10.1186/s13059-026-04316-3). Szczurek E et al. *Genome biology*, 2026.
 - [Sequence resources of the National Center for Biotechnology Information in 2027](https://doi.org/10.1093/nar/gkag1159). Thibaud-Nissen F et al. *Nucleic acids research*, 2026.
 - [PVDive: the plant virus diversity database](https://doi.org/10.1093/nar/gkag1085). Osojnik A et al. *Nucleic acids research*, 2026.
 - [PubChem 2027 update](https://doi.org/10.1093/nar/gkag1164). Kim S et al. *Nucleic acids research*, 2026.
+- [Biological network organization, not generic graph topology, drives graph-based gene essentiality prediction](https://doi.org/10.1093/bioadv/vbag344). Rahimi S et al. *Bioinformatics advances*, 2026.
 - [Daily briefing: Huge basal ganglia atlas could transform brain health](https://doi.org/10.1038/d41586-026-03757-x). Graham F. *Nature*, 2026.
 - [Network-guided prioritization of plasma protein signatures across 23 diseases](https://doi.org/10.1038/s44320-026-00256-z). Kong X et al. *Molecular systems biology*, 2026.
 - [A unified and practical taxonomy for false discovery rate control in omics research](https://doi.org/10.1038/s41587-026-03379-8). Burger T et al. *Nature biotechnology*, 2026.
@@ -951,11 +1022,11 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Massive atlas of brain region linked to a host of diseases is the most detailed yet](https://doi.org/10.1038/d41586-026-03565-3). Naddaf M. *Nature*, 2026.
 - [UC Irvine's BRAIN Initiative Cell Atlas Network (BICAN) Brain Procurement Program for the Center for Multiomic Human Brain Cell Atlas Project](https://doi.org/10.1016/j.cels.2026.101778). Berry JV et al. *Cell systems*, 2026.
 - [ULK1 knockout increases recombinant transcript abundance and improves recombinant membrane protein expression](https://doi.org/10.1016/j.cels.2026.101779). Karlsson A et al. *Cell systems*, 2026.
+- [Sub-second dopamine reinforcement shapes juvenile social play](https://doi.org/10.1016/j.cell.2026.10.040). Chen X et al. *Cell*, 2026.
 - [The genetic landscape of canine tumors: Insights from the Canine Cancer Genome Atlas (CCGA)](https://doi.org/10.1126/science.aeg8777). Mazzone E et al. *Science (New York, N.Y.)*, 2026.
 - [Building a cell engineering toolbox](https://doi.org/10.1126/science.aen0898). Jiang K. *Science (New York, N.Y.)*, 2026.
 - [Climate aridity amplifies global riverine nitrate beyond human inputs](https://doi.org/10.1126/science.aeg2366). Sadayappan K et al. *Science (New York, N.Y.)*, 2026.
 - [The Chemical Probes Portal-2026: expanding and enhancing this expert review-based public resource to sustain chemical probe selection and application in bioscience](https://doi.org/10.1093/nar/gkag1180). Sarper M et al. *Nucleic acids research*, 2026.
-- [Sub-second dopamine reinforcement shapes juvenile social play](https://doi.org/10.1016/j.cell.2026.10.040). Chen X et al. *Cell*, 2026.
 - [Independent interferometric observable confirms black hole shadow in M87](https://doi.org/10.1038/s41586-026-11241-9). Lai S et al. *Nature*, 2026.
 - [Burst-to-burst information resetting in sequential rhythmic neural activity](https://doi.org/10.1371/journal.pcbi.1014953). Sanchez-Martin P et al. *PLoS computational biology*, 2026.
 - [FDTest: Fluctuation-dissipation theorem as a test for memory effects in brain dynamics](https://doi.org/10.1371/journal.pcbi.1014883). Geli SM et al. *PLoS computational biology*, 2026.
@@ -1026,6 +1097,13 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [The promiscuity and degeneracy of ten unique RNA base-pairing rules can determine the success of adaptive RNA evolution](https://doi.org/10.1371/journal.pcbi.1014914). Goldbach L et al. *PLoS computational biology*, 2026.
 - [PlantVirDisConDB: an integrated resource linking plant virus sequence records with hosts, phenotypes, targets, antiviral evidence, and AI-assisted prioritization](https://doi.org/10.1093/nar/gkag1094). Wang D et al. *Nucleic acids research*, 2026.
 - [The TCR Motif Atlas: a database of specificities for TCRs recognizing viral, cancer, and autoimmune epitopes](https://doi.org/10.1093/nar/gkag1095). Tadros DM et al. *Nucleic acids research*, 2026.
+- [PathoGenCVFM: integrating multi-source biological data via a cross-view-aware feature fusion model for pathogenic gene prediction](https://doi.org/10.1093/bib/bbag665). Sun XG et al. *Briefings in bioinformatics*, 2026.
+- [DHX30 is a replication stress-responsive R-loop helicase that safeguards genome stability](https://doi.org/10.1093/nar/gkag1328). Nedelcu ER et al. *Nucleic acids research*, 2026.
+- [High-resolution chemical shift imaging NMR to study the formation of DNA i-motif structures](https://doi.org/10.1093/nar/gkag1280). Hewitt J et al. *Nucleic acids research*, 2026.
+- [Targeted proteomics of DNA damage sites reveals context-dependent and novel DNA damage factors](https://doi.org/10.1093/nar/gkag1297). Cardoso da Silva R et al. *Nucleic acids research*, 2026.
+- [Volumetric scattering microscopy](https://doi.org/10.1038/s41467-026-79103-6). Gao Z et al. *Nature communications*, 2026.
+- [APE1 deficiency triggers nucleolar-specific KU-APE2-BRCA2/Rad51-mediated double-strand break repair to maintain cancer cell viability](https://doi.org/10.1093/nar/gkag1320). Li J et al. *Nucleic acids research*, 2026.
+- [Expression of Concern 'The nitrosated bile acid DNA lesion O6 -carboxymethylguanine is a substrate for the human DNA repair protein O6 -methylguanine-DNA methyltransferase'](https://doi.org/10.1093/nar/gkag1343). Sale JE et al. *Nucleic acids research*, 2026.
 - [Early prediction of preeclampsia using multi-modal transformer models integrating clinical, multi-omics data](https://doi.org/10.1093/bib/bbag658). Zhao Q et al. *Briefings in bioinformatics*, 2026.
 - [Structural landscape and dynamics of SARS-CoV-2 RNA genome circularization](https://doi.org/10.1093/nar/gkag1292). Becker MA et al. *Nucleic acids research*, 2026.
 - [A sequence motif for DNA double-strand break and telomere healing during programmed DNA elimination](https://doi.org/10.1093/nar/gkag1281). Srinivasan J et al. *Nucleic acids research*, 2026.
@@ -1060,10 +1138,13 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Beyond the double-helix: non-canonical nucleic acid structures as drug targets and therapeutics](https://doi.org/10.1093/nar/gkag1016). Miranda A et al. *Nucleic acids research*, 2026.
 - [Fully modified SpyCas9 guide RNAs enable robust genome editing in cells and in vivo](https://doi.org/10.1093/nar/gkag1105). Vu KA et al. *Nucleic acids research*, 2026.
 - [ANCHOR: AI-NGS consensus hierarchy for optimized refinement of high-affinity binders from affinity maturation](https://doi.org/10.1093/bib/bbag639). Zou Y et al. *Briefings in bioinformatics*, 2026.
+- [CiliaHub: an updated gold-standard catalogue of ciliary genes with integrated ciliopathy data](https://doi.org/10.1093/bioinformatics/btag836). Yenisert F et al. *Bioinformatics (Oxford, England)*, 2026.
 - [The rise of AI in mathematics - and science](https://doi.org/10.1038/s43588-026-01112-8). *Nature computational science*, 2026.
+- [TAFFISH: shell-native command-level reproducibility for bioinformatics](https://doi.org/10.1093/bioinformatics/btag825). Han K et al. *Bioinformatics (Oxford, England)*, 2026.
 - [A dual biocontainment system specifically constraining the transfer and escape of the engineered plasmid in microbial communities](https://doi.org/10.1093/nar/gkag1223). Fang TT et al. *Nucleic acids research*, 2026.
 - [A non-nucleotide activator reveals a second allosteric regulatory site in the type III CRISPR ribonuclease Csm6](https://doi.org/10.1093/nar/gkag1202). Chen J et al. *Nucleic acids research*, 2026.
 - [CN-RNN: a deep learning framework for copy number variants detection with exome sequencing data](https://doi.org/10.1093/bib/bbag644). Wang D et al. *Briefings in bioinformatics*, 2026.
+- [Data-driven modeling of promoter affection to 5' untranslated region design for rational predictive translational engineering](https://doi.org/10.1093/bioinformatics/btag837). Ahn H et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Correction of the cytosine deamination artifacts in FFPE-based sequencing experiments](https://doi.org/10.1093/bib/bbag641). Płonka W et al. *Briefings in bioinformatics*, 2026.
 - [An RNA-targeting ADP-ribosyltransferase toxin uncouples mRNA stability from productive translation](https://doi.org/10.1093/nar/gkag1177). Lv F et al. *Nucleic acids research*, 2026.
 - [Training reservoirs without looking back](https://doi.org/10.1038/s43588-026-01079-6). He H et al. *Nature computational science*, 2026.
@@ -1126,6 +1207,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Co-regulation confounds direction of genetic effects in transcriptome-wide association studies](https://doi.org/10.1038/s41588-026-02793-7). Amariuta T. *Nature genetics*, 2026.
 - [Dynamic networks can promote pro-sociality](https://doi.org/10.1038/s43588-026-01069-8). Fernández Domingos E. *Nature computational science*, 2026.
 - [Tracing causal cascades underlying biological state changes](https://doi.org/10.1038/s41592-026-03273-w). *Nature methods*, 2026.
+- [MSCquartets 3.3: fast inference of species networks and trees of blobs under the multispecies coalescent](https://doi.org/10.1093/bioinformatics/btag775). Rhodes JA et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Imputation of fluid intelligence to increase power for gene discovery](https://doi.org/10.1038/s41588-026-02792-8). Benjamin DJ. *Nature genetics*, 2026.
 - [RNA ends connect genetic risk to brain disease](https://doi.org/10.1038/s41588-026-02791-9). Ziller MJ. *Nature genetics*, 2026.
 - [ARCHER-LD: rapid long-range linkage disequilibrium calculations at biobank scale using GPU acceleration](https://doi.org/10.1093/bioinformatics/btag783). Kumar R et al. *Bioinformatics (Oxford, England)*, 2026.
@@ -1143,6 +1225,7 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Knowledge-driven multimodal mutual learning for cell line-targeted anticancer peptide prediction](https://doi.org/10.1093/bioinformatics/btag656). Liu X et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Author Correction: Improved RNA base editing with guide RNAs mimicking highly edited endogenous ADAR substrates](https://doi.org/10.1038/s41587-026-03246-6). Sun Y et al. *Nature biotechnology*, 2026.
 - [High-speed isotropic light-sheet microscopy](https://doi.org/10.1038/s41587-025-02927-y). *Nature biotechnology*, 2026.
+- [Neanderthal introgressed ancestry reveals human genomic regions enriched with recessive deleterious mutations](https://doi.org/10.1038/s41467-026-78708-1). Zhang X et al. *Nature communications*, 2026.
 - [MultiTargetDB: a comprehensive database of multitarget ligands for polypharmacology research and drug discovery](https://doi.org/10.1093/nar/gkag1097). Pan J et al. *Nucleic acids research*, 2026.
 - [A motion vector sensor-enabled 3D spinal morphology monitoring suit for intelligent scoliosis identification](https://doi.org/10.1038/s41467-026-79186-1). Xu L et al. *Nature communications*, 2026.
 - [Multivalent ADAR1 recruitment for precise RNA editing](https://doi.org/10.1038/s41592-026-03285-6). *Nature methods*, 2026.
@@ -1225,7 +1308,6 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - [Spatio-temporal machine learning for multi-horizon prediction of bluetongue outbreaks](https://doi.org/10.1371/journal.pcbi.1014870). Devlin LM et al. *PLoS computational biology*, 2026.
 - [Correction to: EZ-Pair graph: scalable unified-axis visualization method for summarizing large-scale paired data](https://doi.org/10.1093/bioadv/vbag286). *Bioinformatics advances*, 2026.
 - [Three-photon population imaging of subcortical brain regions](https://doi.org/10.1038/s41467-026-78585-8). Frostig H et al. *Nature communications*, 2026.
-- [MSCquartets 3.3: Fast Inference of Species Networks and Trees of Blobs under the Multispecies Coalescent](https://doi.org/10.1093/bioinformatics/btag775). Rhodes JA et al. *Bioinformatics (Oxford, England)*, 2026.
 - [Genetic code expansion enables plant-directed control of bacterial activity](https://doi.org/10.1038/s41587-026-03360-5). Zhong V et al. *Nature biotechnology*, 2026.
 - [Engineered human Argonaute 2 for targeted C-to-U RNA base editing](https://doi.org/10.1038/s41587-026-03359-y). Lusi RF et al. *Nature biotechnology*, 2026.
 - [A systems perspective on monoallelic inborn errors of immunity](https://doi.org/10.1038/s41588-026-02784-8). Werner M et al. *Nature genetics*, 2026.
@@ -1322,7 +1404,5 @@ From Bioinformatics, Nucleic Acids Res, Genome Biol, Nat Methods, Nat Biotechnol
 - Response to commentary on ‘CorrAdjust unveils biologically relevant transcriptomic correlations by efficiently eliminating hidden confounders’. *Nucleic acids research*, 2026.
 - [A nationwide prospective randomized trial for diagnosing developmental disorders demonstrates genome sequencing outperforms standard of care](https://doi.org/10.1186/s13073-026-01771-2). Geysens M et al. *Genome medicine*, 2026.
 - [BandQuant: a web application for western blot quantification](https://doi.org/10.1093/bioadv/vbag292). He M et al. *Bioinformatics advances*, 2026.
-- [Trade-off between flux efficiency and metabolic control shapes enzyme allocation](https://doi.org/10.1038/s44320-026-00250-5). Sun K et al. *Molecular systems biology*, 2026.
-- [A model of brain function to predict tau across Alzheimer's disease and related disorders](https://doi.org/10.1038/s41467-026-78300-7). Corriveau-Lecavalier N et al. *Nature communications*, 2026.
 
 </details>
