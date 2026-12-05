@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:34:15Z",
+  "generated_at": "2026-12-05T12:18:24Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -257,7 +257,7 @@
           "year": "2023",
           "date": "2023-07-18",
           "doi": "10.1186/s12859-023-05385-y",
-          "cited": 2521,
+          "cited": 2726,
           "license": "cc by",
           "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-023-05385-y",
           "keywords": [
@@ -267,9 +267,9 @@
             "Mitogenome",
             "Docker",
             "Long Reads",
+            "Mitohifi",
             "Hifi",
             "Dtol",
-            "Mitohifi",
             "Genome, Mitochondrial"
           ],
           "tasks": [
@@ -821,6 +821,36 @@
           "url": "https://doi.org/10.1186/2047-217x-2-10"
         },
         {
+          "id": "MED:41941593",
+          "title": "Snail plots are badges of genome assembly quality.",
+          "method": "",
+          "authors": "Challis R, Blaxter M.",
+          "journal": "G3 (Bethesda, Md.)",
+          "year": "2026",
+          "date": "2026-06-01",
+          "doi": "10.1093/g3journal/jkag074",
+          "cited": 88,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13232491?pdf=render",
+          "keywords": [
+            "Quality assessment",
+            "Data Visualization",
+            "Genome Assembly",
+            "Assembly Metrics",
+            "Genomics",
+            "Genome"
+          ],
+          "tasks": [
+            "assembly"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Assembly quality is frequently assessed using independent measures of assembly span, contiguity, sequence composition, and completeness. Among contiguity metrics, contig, and scaffold N50 have perhaps gained the most traction, despite well-known limitations. Several authors have suggested considering the complete Nx curve rather than just the N50 value, but while using N90 values or considering the area under the Nx curve with auN statistics provide more complete measures of contiguity, they share the limitation of being unsuited to direct comparison across a range of genome sizes. We introduced snail plots to provide a genome-size-independent way to summarize a range of commonly used assembly metrics. Here, we demonstrate that easily learnt visual differences between snail plots allow simultaneous consideration of metrics across several key areas of assembly quality to rapidly identify high- and low-quality assemblies. We show that prominent features in snail plots of high-quality assemblies effectively highlight N50, N90, and auN contiguity statistics. As the presentation is scaled to the longest scaffold, we also show that plots can be compared effectively across a wide range of taxa and assembly sizes. We use the core features of a snail plot to derive a proportional measure of assembly quality based on auN, adjusted for non-ATGC bases and scaled to the length of the longest scaffold. We show that this \"snail score\" value corresponds closely to a qualitative assessment of overall assembly quality from visual interpretation of a snail plot and supports corrections for expected genome size.",
+          "url": "https://doi.org/10.1093/g3journal/jkag074"
+        },
+        {
           "id": "MED:40240605",
           "title": "A pangenome reference of wild and cultivated rice.",
           "method": "",
@@ -1005,7 +1035,7 @@
           "year": "2025",
           "date": "2025-05-28",
           "doi": "10.1038/s41586-025-09065-0",
-          "cited": 56,
+          "cited": 58,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12286863?pdf=render",
           "keywords": [
@@ -1660,38 +1690,6 @@
           ],
           "abstract": "Background B chromosomes contribute to the genetic variation in numerous eukaryotes. Yet their genetic and epigenetic characteristics, as well as their effects on the host genome remain poorly understood. Results Here, we present a comprehensive genome assembly of diploid maize B73 with two copies of B chromosomes using long-read sequencing. We annotate a total of 1124 high-confidence protein-coding genes and 119,579,190 bp repeat elements representing 88.55% of the B chromosome assembly. Using CENH3 ChIP-seq data, we accurately determined the position of the B chromosome centromere, which features a unique monomer-composed satellite array distinct from that found on the chromosome arms. Our research provides detailed genetic and epigenetic maps of the B chromosome, shedding light on its molecular landscape, including DNA sequence composition, DNA methylation patterns, histone modifications, and R-loop distributions across various chromatin regions. Consistent with the cytological morphology of the B chromosome, the less condensed euchromatin regions displayed high levels of H3K4me3, H3K9ac, gene expression, and dense R-loop distributions. DNA methylation on the B chromosome was primarily observed at CG sites. The centromeric region is notably enriched with H3K4me3 and H3K9ac histone modifications and has lower CHG methylation compared to the pericentromeric regions. Moreover, our findings reveal that B chromosome accumulation affects R-loop formation on A chromosomes, and exerts tissue-specific influences on A chromosome gene expression. Conclusions The accurate assembly and detailed epigenetic maps of the maize B chromosome will help understand the drive mechanism, reveal its conflict with the host genome, and accelerate the construction of artificial chromosomes.",
           "url": "https://doi.org/10.1186/s13059-025-03517-6"
-        },
-        {
-          "id": "MED:39535885",
-          "title": "Pangenome Reveals Gene Content Variations and Structural Variants Contributing to Pig Characteristics.",
-          "method": "",
-          "authors": "Du H, Zhuo Y, Lu S, Li W, Zhou L, Sun F, Liu G, Liu JF.",
-          "journal": "Genomics, proteomics & bioinformatics",
-          "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/gpbjnl/qzae081",
-          "cited": 18,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12017589?pdf=render",
-          "keywords": [
-            "Selection",
-            "Pig",
-            "Genome-wide Association Study",
-            "Pangenome",
-            "Heritability Estimation",
-            "Genome",
-            "Genetic Variation",
-            "Genomic Structural Variation"
-          ],
-          "tasks": [
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Pigs are one of the most essential sources of high-quality proteins in human diets. Structural variants (SVs) are a major source of genetic variants associated with diverse traits and evolutionary events. However, the current linear reference genome of pigs restricts the accurate presentation of position information for SVs. In this study, we generated a pangenome of pigs and a genome variation map of 599 deeply sequenced genomes across Eurasia. Additionally, we established a section-wide gene repertoire, revealing that core genes are more evolutionarily conserved than variable genes. Furthermore, we identified 546,137 SVs, their enrichment regions, and relationships with genomic features and found significant divergence across Eurasian pigs. More importantly, the pangenome-detected SVs could complement heritability estimates and genome-wide association studies based only on single nucleotide polymorphisms. Among the SVs shaped by selection, we identified an insertion in the promoter region of the TBX19 gene, which may be related to the development, growth, and timidity traits of Asian pigs and may affect the gene expression. The constructed pig pangenome and the identified SVs in this study provide rich resources for future functional genomic research on pigs.",
-          "url": "https://doi.org/10.1093/gpbjnl/qzae081"
         }
       ]
     },
@@ -2083,7 +2081,7 @@
           "year": "2009",
           "date": "2009-11-15",
           "doi": "10.1038/ng.487",
-          "cited": 1629,
+          "cited": 1633,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC2787725?pdf=render",
           "keywords": [
@@ -2185,7 +2183,7 @@
           "year": "2016",
           "date": "2015-12-21",
           "doi": "10.1038/ng.3448",
-          "cited": 1386,
+          "cited": 1393,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC4745342?pdf=render",
           "keywords": [
@@ -3205,6 +3203,35 @@
           "url": "https://doi.org/10.1038/s41588-025-02413-w"
         },
         {
+          "id": "MED:40337525",
+          "title": "Artificial intelligence in variant calling: a review.",
+          "method": "",
+          "authors": "Abdelwahab O, Torkamaneh D.",
+          "journal": "Frontiers in bioinformatics",
+          "year": "2025",
+          "date": "2025-04-23",
+          "doi": "10.3389/fbinf.2025.1574359",
+          "cited": 23,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12055765?pdf=render",
+          "keywords": [
+            "Artificial intelligence",
+            "Genomics",
+            "Variant Calling",
+            "Deep Learning",
+            "Machine Learning (Ml)"
+          ],
+          "tasks": [
+            "variant-calling"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Artificial intelligence (AI) has revolutionized numerous fields, including genomics, where it has significantly impacted variant calling, a crucial process in genomic analysis. Variant calling involves the detection of genetic variants such as single nucleotide polymorphisms (SNPs), insertions/deletions (InDels), and structural variants from high-throughput sequencing data. Traditionally, statistical approaches have dominated this task, but the advent of AI led to the development of sophisticated tools that promise higher accuracy, efficiency, and scalability. This review explores the state-of-the-art AI-based variant calling tools, including DeepVariant, DNAscope, DeepTrio, Clair, Clairvoyante, Medaka, and HELLO. We discuss their underlying methodologies, strengths, limitations, and performance metrics across different sequencing technologies, alongside their computational requirements, focusing primarily on SNP and InDel detection. By comparing these AI-driven techniques with conventional methods, we highlight the transformative advancements AI has introduced and its potential to further enhance genomic research.",
+          "url": "https://doi.org/10.3389/fbinf.2025.1574359"
+        },
+        {
           "id": "MED:39738056",
           "title": "SEAD reference panel with 22,134 haplotypes boosts rare variant imputation and genome-wide association analysis in Asian populations.",
           "method": "",
@@ -3237,6 +3264,71 @@
           "url": "https://doi.org/10.1038/s41467-024-55147-4"
         },
         {
+          "id": "MED:39882942",
+          "title": "Comparative Population Genomics Unveils Congruent Secondary Suture Zone in Southwest Pacific Hydrothermal Vents.",
+          "method": "",
+          "authors": "Tran Lu Y A, Ruault S, Daguin-Thiebaut C, Le Port AS, Ballenghien M, Castel J, Gagnaire PA, Bierne N, Arnaud-Haond S, Poitrimol C, Thiebaut E, Lallier F, Broquet T, Jollivet D, Bonhomme F, Hourdez S.",
+          "journal": "Molecular biology and evolution",
+          "year": "2025",
+          "date": "2025-02-01",
+          "doi": "10.1093/molbev/msaf024",
+          "cited": 21,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11878553?pdf=render",
+          "keywords": [
+            "Gene flow",
+            "Phylogeography",
+            "Deep sea",
+            "Secondary Contact",
+            "Demographic History",
+            "Hydrothermal Vents"
+          ],
+          "tasks": [
+            "ancestry"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "How the interplay of biotic and abiotic factors shapes current genetic diversity at the community level remains an open question, particularly in the deep sea. Comparative phylogeography of multiple species can reveal the influence of past climatic events, geographic barriers, and species life history traits on spatial patterns of genetic structure across lineages. To shed light on the factors that shape community-level genetic variation and to improve our understanding of deep-sea biogeographic patterns, we conducted a comparative population genomics study on seven hydrothermal vent species co-distributed in the Back-Arc Basins of the Southwest Pacific region. Using ddRAD-seq, we compared the range-wide distribution of genomic diversity across species and discovered a shared phylogeographic break. Demogenetic inference revealed shared histories of lineage divergence and a secondary contact. Low levels of asymmetric gene flow probably occurred in most species between the Woodlark and North Fiji basins, but the exact location of contact zones varied from species to species. For two species, we found individuals from the two lineages co-occurring in sympatry in Woodlark Basin. Although species exhibit congruent patterns of spatial structure (Eastern vs. Western sites), they also show variation in the degree of divergence among lineages across the suture zone. Our results also show heterogeneous gene flow across the genome, indicating possible partial reproductive isolation between lineages and early speciation. Our comparative study highlights the pivotal role of historical and contemporary factors, underscoring the need for a comprehensive approach-especially in addressing knowledge gaps on the life history traits of deep-sea species.",
+          "url": "https://doi.org/10.1093/molbev/msaf024"
+        },
+        {
+          "id": "MED:39766904",
+          "title": "Genome-Wide Association Analysis of Growth Traits in Hu Sheep.",
+          "method": "",
+          "authors": "Li T, Xing F, Zhang N, Chen J, Zhang Y, Yang H, Peng S, Ma R, Liu Q, Gan S, Wang H.",
+          "journal": "Genes",
+          "year": "2024",
+          "date": "2024-12-20",
+          "doi": "10.3390/genes15121637",
+          "cited": 21,
+          "license": "cc by",
+          "pdf": "https://www.mdpi.com/2073-4425/15/12/1637/pdf?version=1734943322",
+          "keywords": [
+            "Growth",
+            "Hu sheep",
+            "Gwas",
+            "Candidate Genes",
+            "Ovine 40k Snp Chip",
+            "Birth Weight",
+            "Polymorphism, Single Nucleotide",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "variant-calling",
+            "gwas"
+          ],
+          "datasets": [
+            "db:kegg"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "(1) Background: The Hu sheep is a renowned breed characterized by high reproduction, year-round estrus, and resistance to high humidity and temperature conditions. However, the breed exhibits lower growth rates and meat yields, which necessitate improvements through selective breeding. The integration of molecular markers in sheep breeding programs has the potential to enhance growth performance, reduce breeding cycles, and increase meat production. Currently, the applications of SNP chips for genotyping in conjunction with genome-wide association studies (GWAS) have become a prevalent approach for identifying candidate genes associated with economically significant traits in livestock. (2) Methods: To pinpoint candidate genes influencing growth traits in Hu sheep, we recorded the birth weight, weaning weight, and weights at 3, 4, 5, 6, and 7 months for a total of 567 Hu sheep, and genotyping was performed using the Ovine 40K SNP chip. (3) Results: Through GWAS analysis and KEGG pathway enrichment, we identified three candidate genes associated with birth weight ( CAMK2B , CACNA2D1 , and CACNA1C ). Additionally, we found two candidate genes linked to weaning weight ( FGF9 and BMPR1B ), with CACNA2D1 also serving as a shared gene between birth weight and weaning weight traits. Furthermore, we identified eight candidate genes related to monthly weight ( FIGF , WT1 , KCNIP4 , JAK2 , WWP1 , PLCL1 , GPRIN3 , and CCSER1 ). (4) Conclusion: Our findings revealed a total of 13 candidate genetic markers that can be utilized for molecular marker-assisted selection, aiming to improve meat production in sheep breeding programs.",
+          "url": "https://doi.org/10.3390/genes15121637"
+        },
+        {
           "id": "MED:39690174",
           "title": "Brain change trajectories in healthy adults correlate with Alzheimer's related genetic variation and memory decline across life.",
           "method": "",
@@ -3262,95 +3354,6 @@
           ],
           "abstract": "Throughout adulthood and ageing our brains undergo structural loss in an average pattern resembling faster atrophy in Alzheimer's disease (AD). Using a longitudinal adult lifespan sample (aged 30-89; 2-7 timepoints) and four polygenic scores for AD, we show that change in AD-sensitive brain features correlates with genetic AD-risk and memory decline in healthy adults. We first show genetic risk links with more brain loss than expected for age in early Braak regions, and find this extends beyond APOE genotype. Next, we run machine learning on AD-control data from the Alzheimer's Disease Neuroimaging Initiative using brain change trajectories conditioned on age, to identify AD-sensitive features and model their change in healthy adults. Genetic AD-risk linked with multivariate change across many AD-sensitive features, and we show most individuals over age ~50 are on an accelerated trajectory of brain loss in AD-sensitive regions. Finally, high genetic risk adults with elevated brain change showed more memory decline through adulthood, compared to high genetic risk adults with less brain change. Our findings suggest quantitative AD risk factors are detectable in healthy individuals, via a shared pattern of ageing- and AD-related neurodegeneration that occurs along a continuum and tracks memory decline through adulthood.",
           "url": "https://doi.org/10.1038/s41467-024-53548-z"
-        },
-        {
-          "id": "MED:39882942",
-          "title": "Comparative Population Genomics Unveils Congruent Secondary Suture Zone in Southwest Pacific Hydrothermal Vents.",
-          "method": "",
-          "authors": "Tran Lu Y A, Ruault S, Daguin-Thiebaut C, Le Port AS, Ballenghien M, Castel J, Gagnaire PA, Bierne N, Arnaud-Haond S, Poitrimol C, Thiebaut E, Lallier F, Broquet T, Jollivet D, Bonhomme F, Hourdez S.",
-          "journal": "Molecular biology and evolution",
-          "year": "2025",
-          "date": "2025-02-01",
-          "doi": "10.1093/molbev/msaf024",
-          "cited": 20,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11878553?pdf=render",
-          "keywords": [
-            "Gene flow",
-            "Phylogeography",
-            "Deep sea",
-            "Secondary Contact",
-            "Demographic History",
-            "Hydrothermal Vents"
-          ],
-          "tasks": [
-            "ancestry"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "How the interplay of biotic and abiotic factors shapes current genetic diversity at the community level remains an open question, particularly in the deep sea. Comparative phylogeography of multiple species can reveal the influence of past climatic events, geographic barriers, and species life history traits on spatial patterns of genetic structure across lineages. To shed light on the factors that shape community-level genetic variation and to improve our understanding of deep-sea biogeographic patterns, we conducted a comparative population genomics study on seven hydrothermal vent species co-distributed in the Back-Arc Basins of the Southwest Pacific region. Using ddRAD-seq, we compared the range-wide distribution of genomic diversity across species and discovered a shared phylogeographic break. Demogenetic inference revealed shared histories of lineage divergence and a secondary contact. Low levels of asymmetric gene flow probably occurred in most species between the Woodlark and North Fiji basins, but the exact location of contact zones varied from species to species. For two species, we found individuals from the two lineages co-occurring in sympatry in Woodlark Basin. Although species exhibit congruent patterns of spatial structure (Eastern vs. Western sites), they also show variation in the degree of divergence among lineages across the suture zone. Our results also show heterogeneous gene flow across the genome, indicating possible partial reproductive isolation between lineages and early speciation. Our comparative study highlights the pivotal role of historical and contemporary factors, underscoring the need for a comprehensive approach-especially in addressing knowledge gaps on the life history traits of deep-sea species.",
-          "url": "https://doi.org/10.1093/molbev/msaf024"
-        },
-        {
-          "id": "MED:41606319",
-          "title": "Human and bacterial genetic variation shape oral microbiomes and health.",
-          "method": "",
-          "authors": "Kamitaki N, Handsaker RE, Hujoel MLA, Mukamel RE, Usher CL, McCarroll SA, Loh PR.",
-          "journal": "Nature",
-          "year": "2026",
-          "date": "2026-01-28",
-          "doi": "10.1038/s41586-025-10037-7",
-          "cited": 19,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12979206?pdf=render",
-          "keywords": [
-            "Mouth",
-            "Bacteria",
-            "Health",
-            "Genetic Variation",
-            "Microbiota"
-          ],
-          "tasks": [],
-          "datasets": [
-            "db:ukbiobank"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Human genetic variation influences all aspects of our biology, including the oral cavity 1-3 , through which nutrients and microbes enter the body. Yet it is largely unknown which human genetic variants shape a person's oral microbiome and potentially promote its dysbiosis 3-5 . We characterized the oral microbiomes of 12,519 people by re-analysing whole-genome sequencing reads from previously sequenced saliva-derived DNA. Human genetic variation at 11 loci (10 new) associated with variation in oral microbiome composition. Several of these related to carbohydrate availability; the strongest association (P = 3.0 × 10 -188 ) involved the common FUT2 W154X loss-of-function variant, which associated with the abundances of 58 bacterial species. Human host genetics also seemed to powerfully shape genetic variation in oral bacterial species: these 11 host genetic variants also associated with variation of gene dosages in 68 regions of bacterial genomes. Common, multi-allelic copy number variation of AMY1, which encodes salivary amylase, associated with oral microbiome composition (P = 1.5 × 10 -53 ) and with dentures use in UK Biobank (P = 5.9 × 10 -35 , n = 418,039) but not with body mass index (P = 0.85), suggesting that salivary amylase abundance impacts health by influencing the oral microbiome. Two other microbiome composition-associated loci, FUT2 and PITX1, also significantly associated with dentures risk, collectively nominating numerous host-microbial interactions that contribute to tooth decay.",
-          "url": "https://doi.org/10.1038/s41586-025-10037-7"
-        },
-        {
-          "id": "MED:40065166",
-          "title": "Family-based genome-wide association study designs for increased power and robustness.",
-          "method": "",
-          "authors": "Guan J, Tan T, Nehzati SM, Bennett M, Turley P, Benjamin DJ, Young AS.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-03-10",
-          "doi": "10.1038/s41588-025-02118-0",
-          "cited": 19,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11985344?pdf=render",
-          "keywords": [
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "variant-calling",
-            "gwas",
-            "ancestry",
-            "polygenic"
-          ],
-          "datasets": [
-            "db:ukbiobank"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Family-based genome-wide association studies (FGWASs) use random, within-family genetic variation to remove confounding from estimates of direct genetic effects (DGEs). Here we introduce a 'unified estimator' that includes individuals without genotyped relatives, unifying standard and FGWAS while increasing power for DGE estimation. We also introduce a 'robust estimator' that is not biased in structured and/or admixed populations. In an analysis of 19 phenotypes in the UK Biobank, the unified estimator in the White British subsample and the robust estimator (applied without ancestry restrictions) increased the effective sample size for DGEs by 46.9% to 106.5% and 10.3% to 21.0%, respectively, compared to using genetic differences between siblings. Polygenic predictors derived from the unified estimator demonstrated superior out-of-sample prediction ability compared to other family-based methods. We implemented the methods in the software package snipar in an efficient linear mixed model that accounts for sample relatedness and sibling shared environment.",
-          "url": "https://doi.org/10.1038/s41588-025-02118-0"
         }
       ]
     },
@@ -3779,7 +3782,7 @@
           "year": "2015",
           "date": "2015-10-29",
           "doi": "10.1016/j.ccell.2015.09.018",
-          "cited": 725,
+          "cited": 731,
           "license": "cc by",
           "pdf": "",
           "keywords": [],
@@ -3820,6 +3823,30 @@
           "url": "https://doi.org/10.1038/ng.3168"
         },
         {
+          "id": "MED:23093486",
+          "title": "Assessment of tumor heterogeneity: an emerging imaging tool for clinical practice?",
+          "method": "Assessment of tumor heterogeneity",
+          "authors": "Davnall F, Yip CS, Ljungqvist G, Selmi M, Ng F, Sanghera B, Ganeshan B, Miles KA, Cook GJ, Goh V.",
+          "journal": "Insights into imaging",
+          "year": "2012",
+          "date": "2012-10-24",
+          "doi": "10.1007/s13244-012-0196-6",
+          "cited": 715,
+          "license": "cc by",
+          "pdf": "https://insightsimaging.springeropen.com/counter/pdf/10.1007/s13244-012-0196-6",
+          "keywords": [],
+          "tasks": [
+            "heterogeneity",
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background Tumor spatial heterogeneity is an important prognostic factor, which may be reflected in medical images Methods Image texture analysis is an approach of quantifying heterogeneity that may not be appreciated by the naked eye. Different methods can be applied including statistical-, model-, and transform-based methods. Results Early evidence suggests that texture analysis has the potential to augment diagnosis and characterization as well as improve tumor staging and therapy response assessment in oncological practice. Conclusion This review provides an overview of the application of texture analysis with different imaging modalities, CT, MRI, and PET, to date and describes the technical challenges that have limited its widespread clinical implementation so far. With further efforts to refine its application, image texture analysis has the potential to develop into a valuable clinical tool for oncologic imaging. TEACHING POINTS : • Tumor spatial heterogeneity is an important prognostic factor. • Image texture analysis is an approach of quantifying heterogeneity. • Different methods can be applied, including statistical-, model-, and transform-based methods. • Texture analysis could improve the diagnosis, tumor staging, and therapy response assessment.",
+          "url": "https://doi.org/10.1007/s13244-012-0196-6"
+        },
+        {
           "id": "MED:32561858",
           "title": "A pan-cancer blueprint of the heterogeneous tumor microenvironment revealed by single-cell profiling.",
           "method": "",
@@ -3845,30 +3872,6 @@
           ],
           "abstract": "The stromal compartment of the tumor microenvironment consists of a heterogeneous set of tissue-resident and tumor-infiltrating cells, which are profoundly moulded by cancer cells. An outstanding question is to what extent this heterogeneity is similar between cancers affecting different organs. Here, we profile 233,591 single cells from patients with lung, colorectal, ovary and breast cancer (n = 36) and construct a pan-cancer blueprint of stromal cell heterogeneity using different single-cell RNA and protein-based technologies. We identify 68 stromal cell populations, of which 46 are shared between cancer types and 22 are unique. We also characterise each population phenotypically by highlighting its marker genes, transcription factors, metabolic activities and tissue-specific expression differences. Resident cell types are characterised by substantial tissue specificity, while tumor-infiltrating cell types are largely shared across cancer types. Finally, by applying the blueprint to melanoma tumors treated with checkpoint immunotherapy and identifying a naïve CD4 + T-cell phenotype predictive of response to checkpoint immunotherapy, we illustrate how it can serve as a guide to interpret scRNA-seq data. In conclusion, by providing a comprehensive blueprint through an interactive web server, we generate the first panoramic view on the shared complexity of stromal cells in different cancers.",
           "url": "https://doi.org/10.1038/s41422-020-0355-0"
-        },
-        {
-          "id": "MED:23093486",
-          "title": "Assessment of tumor heterogeneity: an emerging imaging tool for clinical practice?",
-          "method": "Assessment of tumor heterogeneity",
-          "authors": "Davnall F, Yip CS, Ljungqvist G, Selmi M, Ng F, Sanghera B, Ganeshan B, Miles KA, Cook GJ, Goh V.",
-          "journal": "Insights into imaging",
-          "year": "2012",
-          "date": "2012-10-24",
-          "doi": "10.1007/s13244-012-0196-6",
-          "cited": 705,
-          "license": "cc by",
-          "pdf": "https://insightsimaging.springeropen.com/counter/pdf/10.1007/s13244-012-0196-6",
-          "keywords": [],
-          "tasks": [
-            "heterogeneity",
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background Tumor spatial heterogeneity is an important prognostic factor, which may be reflected in medical images Methods Image texture analysis is an approach of quantifying heterogeneity that may not be appreciated by the naked eye. Different methods can be applied including statistical-, model-, and transform-based methods. Results Early evidence suggests that texture analysis has the potential to augment diagnosis and characterization as well as improve tumor staging and therapy response assessment in oncological practice. Conclusion This review provides an overview of the application of texture analysis with different imaging modalities, CT, MRI, and PET, to date and describes the technical challenges that have limited its widespread clinical implementation so far. With further efforts to refine its application, image texture analysis has the potential to develop into a valuable clinical tool for oncologic imaging. TEACHING POINTS : • Tumor spatial heterogeneity is an important prognostic factor. • Image texture analysis is an approach of quantifying heterogeneity. • Different methods can be applied, including statistical-, model-, and transform-based methods. • Texture analysis could improve the diagnosis, tumor staging, and therapy response assessment.",
-          "url": "https://doi.org/10.1007/s13244-012-0196-6"
         },
         {
           "id": "MED:29617669",
@@ -3943,7 +3946,7 @@
           "year": "2010",
           "date": "2010-06-01",
           "doi": "10.1093/bioinformatics/btq182",
-          "cited": 579,
+          "cited": 580,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC2881367?pdf=render",
           "keywords": [
@@ -5646,6 +5649,27 @@
           "url": "https://doi.org/10.12688/f1000research.7563.2"
         },
         {
+          "id": "MED:26653891",
+          "title": "MAST: a flexible statistical framework for assessing transcriptional changes and characterizing heterogeneity in single-cell RNA sequencing data.",
+          "method": "MAST",
+          "authors": "Finak G, McDavid A, Yajima M, Deng J, Gersuk V, Shalek AK, Slichter CK, Miller HW, McElrath MJ, Prlic M, Linsley PS, Gottardo R.",
+          "journal": "Genome biology",
+          "year": "2015",
+          "date": "2015-12-10",
+          "doi": "10.1186/s13059-015-0844-5",
+          "cited": 3195,
+          "license": "cc by",
+          "pdf": "https://genomebiology.biomedcentral.com/track/pdf/10.1186/s13059-015-0844-5",
+          "keywords": [],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Single-cell transcriptomics reveals gene expression heterogeneity but suffers from stochastic dropout and characteristic bimodal expression distributions in which expression is either strongly non-zero or non-detectable. We propose a two-part, generalized linear model for such bimodal data that parameterizes both of these features. We argue that the cellular detection rate, the fraction of genes expressed in a cell, should be adjusted for as a source of nuisance variation. Our model provides gene set enrichment analysis tailored to single-cell data. It provides insights into how networks of co-expressed genes evolve across an experimental treatment. MAST is available at https://github.com/RGLab/MAST .",
+          "url": "https://doi.org/10.1186/s13059-015-0844-5"
+        },
+        {
           "id": "MED:29914354",
           "title": "Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics.",
           "method": "Slingshot",
@@ -5673,27 +5697,6 @@
           ],
           "abstract": "Background Single-cell transcriptomics allows researchers to investigate complex communities of heterogeneous cells. It can be applied to stem cells and their descendants in order to chart the progression from multipotent progenitors to fully differentiated cells. While a variety of statistical and computational methods have been proposed for inferring cell lineages, the problem of accurately characterizing multiple branching lineages remains difficult to solve. Results We introduce Slingshot, a novel method for inferring cell lineages and pseudotimes from single-cell gene expression data. In previously published datasets, Slingshot correctly identifies the biological signal for one to three branching trajectories. Additionally, our simulation study shows that Slingshot infers more accurate pseudotimes than other leading methods. Conclusions Slingshot is a uniquely robust and flexible tool which combines the highly stable techniques necessary for noisy single-cell data with the ability to identify multiple trajectories. Accurate lineage inference is a critical step in the identification of dynamic temporal gene expression.",
           "url": "https://doi.org/10.1186/s12864-018-4772-0"
-        },
-        {
-          "id": "MED:26653891",
-          "title": "MAST: a flexible statistical framework for assessing transcriptional changes and characterizing heterogeneity in single-cell RNA sequencing data.",
-          "method": "MAST",
-          "authors": "Finak G, McDavid A, Yajima M, Deng J, Gersuk V, Shalek AK, Slichter CK, Miller HW, McElrath MJ, Prlic M, Linsley PS, Gottardo R.",
-          "journal": "Genome biology",
-          "year": "2015",
-          "date": "2015-12-10",
-          "doi": "10.1186/s13059-015-0844-5",
-          "cited": 3079,
-          "license": "cc by",
-          "pdf": "https://genomebiology.biomedcentral.com/track/pdf/10.1186/s13059-015-0844-5",
-          "keywords": [],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Single-cell transcriptomics reveals gene expression heterogeneity but suffers from stochastic dropout and characteristic bimodal expression distributions in which expression is either strongly non-zero or non-detectable. We propose a two-part, generalized linear model for such bimodal data that parameterizes both of these features. We argue that the cellular detection rate, the fraction of genes expressed in a cell, should be adjusted for as a source of nuisance variation. Our model provides gene set enrichment analysis tailored to single-cell data. It provides insights into how networks of co-expressed genes evolve across an experimental treatment. MAST is available at https://github.com/RGLab/MAST .",
-          "url": "https://doi.org/10.1186/s13059-015-0844-5"
         },
         {
           "id": "MED:30504886",
@@ -6490,7 +6493,7 @@
           "year": "2025",
           "date": "2025-01-20",
           "doi": "10.1186/s12864-025-11235-3",
-          "cited": 87,
+          "cited": 89,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11744898?pdf=render",
           "keywords": [
@@ -6499,10 +6502,10 @@
             "Geomx Dsp",
             "10X Visium",
             "Cosmx Smi",
-            "Merscope",
             "Xenium",
             "Stereoseq",
             "10X Visium Hd",
+            "Merscope",
             "Gene Expression Profiling",
             "Transcriptome"
           ],
@@ -6568,6 +6571,41 @@
           ],
           "abstract": "Senescent cells accumulate in most tissues with organismal aging, exposure to stressors, or disease progression. It is challenging to identify senescent cells because cellular senescence signatures and phenotypes vary widely across distinct cell types and tissues. Here we developed an analytical algorithm that defines cell-type-specific and universal signatures of cellular senescence across a wide range of cell types and tissues. We utilize 72 mouse and 64 human weighted single-cell transcriptomic signatures of cellular senescence to create the SenePy scoring platform. SenePy signatures better recapitulate in vivo cellular senescence than signatures derived from in vitro senescence studies. We use SenePy to map the kinetics of senescent cell accumulation in healthy aging as well as multiple disease contexts, including tumorigenesis, inflammation, and myocardial infarction. SenePy characterizes cell-type-specific in vivo cellular senescence and could lead to the identification of genes that serve as mediators of cellular senescence and disease progression.",
           "url": "https://doi.org/10.1038/s41467-025-57047-7"
+        },
+        {
+          "id": "MED:40312969",
+          "title": "Charting the single-cell and spatial landscape of IDH-wild-type glioblastoma with GBmap.",
+          "method": "GBmap",
+          "authors": "Ruiz-Moreno C, Salas SM, Samuelsson E, Minaeva M, Ibarra I, Grillo M, Brandner S, Roy A, Forsberg-Nilsson K, Kranendonk MEG, Theis FJ, Nilsson M, Stunnenberg HG.",
+          "journal": "Neuro-oncology",
+          "year": "2025",
+          "date": "2025-10-01",
+          "doi": "10.1093/neuonc/noaf113",
+          "cited": 84,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12526130?pdf=render",
+          "keywords": [
+            "Hypoxia",
+            "Glioblastoma",
+            "Spatial Transcriptomics",
+            "Single-cell Atlas",
+            "Tumor Organization",
+            "Brain",
+            "Glioblastoma",
+            "Brain Neoplasms",
+            "Biomarkers, Tumor"
+          ],
+          "tasks": [
+            "cell-annotation",
+            "integration",
+            "spatial"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background Glioblastoma (GB), particularly IDH-wild type, is the most aggressive brain malignancy with a dismal prognosis. Despite advances in molecular profiling, the complexity of its tumor microenvironment and spatial organization remains poorly understood. This study aimed to create a comprehensive single-cell and spatial atlas of GB to unravel its cellular heterogeneity, spatial architecture, and clinical relevance. Methods We integrated single-cell RNA sequencing data from 26 datasets, encompassing over 1.1 million cells from 240 patients, to construct GBmap, a harmonized single-cell atlas. High-resolution spatial transcriptomics was employed to map the spatial organization of GB tissues. We developed the Tumor Structure Score (TSS) to quantify tumor organization and correlated it with patient outcomes. Results We showcase the applications of GBmap for reference mapping, transfer learning, and biological discoveries. GBmap revealed extensive cellular heterogeneity, identifying rare populations such as tumor-associated neutrophils and homeostatic microglia. Spatial analysis uncovered 7 distinct tumor niches, with hypoxia-dependent niches strongly associated with poor prognosis. The TSS demonstrated that highly organized tumors, characterized by well-defined vasculature and hypoxic niches, correlated with worse survival outcomes. Conclusions This study provides a comprehensive resource for understanding glioblastoma heterogeneity and spatial organization. GBmap and the TSS provide an integrative view of tumor architecture in GB, highlighting hypoxia-driven niches that may represent avenues for further investigation. Our resource can facilitate exploratory analyses and hypothesis generation to better understand disease progression.",
+          "url": "https://doi.org/10.1093/neuonc/noaf113"
         },
         {
           "id": "MED:40752494",
@@ -6756,31 +6794,6 @@
           ],
           "abstract": "Over time, cells in the brain and in the body accumulate damage, which contributes to the ageing process 1 . In the human brain, the prefrontal cortex undergoes age-related changes that can affect cognitive functioning later in life 2 . Here, using single-nucleus RNA sequencing (snRNA-seq), single-cell whole-genome sequencing (scWGS) and spatial transcriptomics, we identify gene-expression and genomic changes in the human prefrontal cortex across lifespan, from infancy to centenarian. snRNA-seq identified infant-specific cell clusters enriched for the expression of neurodevelopmental genes, as well as an age-associated common downregulation of cell-essential homeostatic genes that function in ribosomes, transport and metabolism across cell types. Conversely, the expression of neuron-specific genes generally remains stable throughout life. These findings were validated with spatial transcriptomics. scWGS identified two age-associated mutational signatures that correlate with gene transcription and gene repression, respectively, and revealed gene length- and expression-level-dependent rates of somatic mutation in neurons that correlate with the transcriptomic landscape of the aged human brain. Our results provide insight into crucial aspects of human brain development and ageing, and shed light on transcriptomic and genomic dynamics.",
           "url": "https://doi.org/10.1038/s41586-025-09435-8"
-        },
-        {
-          "id": "MED:40044970",
-          "title": "Single-cell immune aging clocks reveal inter-individual heterogeneity during infection and vaccination.",
-          "method": "",
-          "authors": "Li W, Zhang Z, Kumar S, Botey-Bataller J, Zoodsma M, Ehsani A, Zhan Q, Alaswad A, Zhou L, Grondman I, Koeken V, Yang J, Wang G, Volland S, Crişan TO, Joosten LAB, Illig T, Xu CJ, Netea MG, Li Y.",
-          "journal": "Nature aging",
-          "year": "2025",
-          "date": "2025-03-05",
-          "doi": "10.1038/s43587-025-00819-z",
-          "cited": 66,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12003178?pdf=render",
-          "keywords": [
-            "Aging",
-            "Immunosenescence",
-            "COVID-19"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Aging affects human immune system functionality, increasing susceptibility to immune-mediated diseases. While gene expression programs accurately reflect immune function, their relationship with biological immune aging and health status remains unclear. Here we developed robust, cell-type-specific aging clocks (sc-ImmuAging) for the myeloid and lymphoid immune cell populations in circulation within peripheral blood mononuclear cells, using single-cell RNA-sequencing data from 1,081 healthy individuals aged from 18 to 97 years. Application of sc-ImmuAging to transcriptome data of patients with COVID-19 revealed notable age acceleration in monocytes, which decreased during recovery. Furthermore, inter-individual variations in immune aging induced by vaccination were identified, with individuals exhibiting elevated baseline interferon response genes showing age rejuvenation in CD8 + T cells after BCG vaccination. sc-ImmuAging provides a powerful tool for decoding immune aging dynamics, offering insights into age-related immune alterations and potential interventions to promote healthy aging.",
-          "url": "https://doi.org/10.1038/s43587-025-00819-z"
         }
       ]
     },
@@ -6855,7 +6868,7 @@
           "year": "2005",
           "date": "2005-04-22",
           "doi": "10.1093/nar/gki524",
-          "cited": 3209,
+          "cited": 3285,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC1084323?pdf=render",
           "keywords": [
@@ -7877,6 +7890,39 @@
           "url": "https://doi.org/10.3389/fbioe.2025.1506508"
         },
         {
+          "id": "MED:40828027",
+          "title": "Sparse autoencoders uncover biologically interpretable features in protein language model representations.",
+          "method": "",
+          "authors": "Gujral O, Bafna M, Alm E, Berger B.",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "year": "2025",
+          "date": "2025-08-19",
+          "doi": "10.1073/pnas.2506316122",
+          "cited": 42,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12403088?pdf=render",
+          "keywords": [
+            "Interpretability",
+            "Sparse Autoencoders",
+            "Protein Language Models",
+            "Transcoders",
+            "Proteins",
+            "Autoencoder"
+          ],
+          "tasks": [
+            "function",
+            "language-model"
+          ],
+          "datasets": [
+            "db:go"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Foundation models in biology-particularly protein language models (PLMs)-have enabled ground-breaking predictions in protein structure, function, and beyond. However, the \"black-box\" nature of these representations limits transparency and explainability, posing challenges for human-AI collaboration and leaving open questions about their human-interpretable features. Here, we leverage sparse autoencoders (SAEs) and a variant, transcoders, from natural language processing to extract, in a completely unsupervised fashion, interpretable sparse features present in both protein-level and amino acid (AA)-level representations from ESM2, a popular PLM. Unlike other approaches such as training probes for features, the extraction of features by the SAE is performed without any supervision. We find that many sparse features extracted from SAEs trained on protein-level representations are tightly associated with Gene Ontology (GO) terms across all levels of the GO hierarchy. We also use Anthropic's Claude to automate the interpretation of sparse features for both protein-level and AA-level representations and find that many of these features correspond to specific protein families and functions such as the NAD Kinase, IUNH, and the PTH family, as well as proteins involved in methyltransferase activity and in olfactory and gustatory sensory perception. We show that sparse features are more interpretable than ESM2 neurons across all our trained SAEs and transcoders. These findings demonstrate that SAEs offer a promising unsupervised approach for disentangling biologically relevant information present in PLM representations, thus aiding interpretability. This work opens the door to safety, trust, and explainability of PLMs and their applications, and paves the way to extracting meaningful biological insights across increasingly powerful models in the life sciences.",
+          "url": "https://doi.org/10.1073/pnas.2506316122"
+        },
+        {
           "id": "MED:40360496",
           "title": "A protein language model for exploring viral fitness landscapes.",
           "method": "",
@@ -7937,39 +7983,6 @@
           ],
           "abstract": "Proteins play an essential role in various biological and engineering processes. Large protein language models (PLMs) present excellent potential to reshape protein research by accelerating the determination of protein functions and the design of proteins with the desired functions. The prediction and design capacity of PLMs relies on the representation gained from the protein sequences. However, the lack of crucial 3D structure information in most PLMs restricts the prediction capacity of PLMs in various applications, especially those heavily dependent on 3D structures. To address this issue, S-PLM is introduced as a 3D structure-aware PLM that utilizes multi-view contrastive learning to align the sequence and 3D structure of a protein in a coordinated latent space. S-PLM applies Swin-Transformer on AlphaFold-predicted protein structures to embed the structural information and fuses it into sequence-based embedding from ESM2. Additionally, a library of lightweight tuning tools is provided to adapt S-PLM for diverse downstream protein prediction tasks. The results demonstrate S-PLM's superior performance over sequence-only PLMs on all protein clustering and classification tasks, achieving competitiveness comparable to state-of-the-art methods requiring both sequence and structure inputs. S-PLM and its lightweight tuning tools are available at https://github.com/duolinwang/S-PLM/.",
           "url": "https://doi.org/10.1002/advs.202404212"
-        },
-        {
-          "id": "MED:40828027",
-          "title": "Sparse autoencoders uncover biologically interpretable features in protein language model representations.",
-          "method": "",
-          "authors": "Gujral O, Bafna M, Alm E, Berger B.",
-          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-          "year": "2025",
-          "date": "2025-08-19",
-          "doi": "10.1073/pnas.2506316122",
-          "cited": 39,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12403088?pdf=render",
-          "keywords": [
-            "Interpretability",
-            "Sparse Autoencoders",
-            "Protein Language Models",
-            "Transcoders",
-            "Proteins",
-            "Autoencoder"
-          ],
-          "tasks": [
-            "function",
-            "language-model"
-          ],
-          "datasets": [
-            "db:go"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Foundation models in biology-particularly protein language models (PLMs)-have enabled ground-breaking predictions in protein structure, function, and beyond. However, the \"black-box\" nature of these representations limits transparency and explainability, posing challenges for human-AI collaboration and leaving open questions about their human-interpretable features. Here, we leverage sparse autoencoders (SAEs) and a variant, transcoders, from natural language processing to extract, in a completely unsupervised fashion, interpretable sparse features present in both protein-level and amino acid (AA)-level representations from ESM2, a popular PLM. Unlike other approaches such as training probes for features, the extraction of features by the SAE is performed without any supervision. We find that many sparse features extracted from SAEs trained on protein-level representations are tightly associated with Gene Ontology (GO) terms across all levels of the GO hierarchy. We also use Anthropic's Claude to automate the interpretation of sparse features for both protein-level and AA-level representations and find that many of these features correspond to specific protein families and functions such as the NAD Kinase, IUNH, and the PTH family, as well as proteins involved in methyltransferase activity and in olfactory and gustatory sensory perception. We show that sparse features are more interpretable than ESM2 neurons across all our trained SAEs and transcoders. These findings demonstrate that SAEs offer a promising unsupervised approach for disentangling biologically relevant information present in PLM representations, thus aiding interpretability. This work opens the door to safety, trust, and explainability of PLMs and their applications, and paves the way to extracting meaningful biological insights across increasingly powerful models in the life sciences.",
-          "url": "https://doi.org/10.1073/pnas.2506316122"
         },
         {
           "id": "MED:40248099",
@@ -9505,6 +9518,33 @@
           "url": "https://doi.org/10.1093/jamia/ocaf059"
         },
         {
+          "id": "MED:40700523",
+          "title": "PlantConnectome: A knowledge graph database encompassing >71,000 plant articles.",
+          "method": "PlantConnectome",
+          "authors": "Lim SC, Itharajula M, Møller MH, Sunil RS, Fo K, Chuah YS, Foo H, Davey EE, Fullwood M, Thibault G, Mutwil M.",
+          "journal": "The Plant cell",
+          "year": "2025",
+          "date": "2025-07-01",
+          "doi": "10.1093/plcell/koaf169",
+          "cited": 23,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12290883?pdf=render",
+          "keywords": [
+            "Plants",
+            "Databases, Factual"
+          ],
+          "tasks": [
+            "network",
+            "knowledge-graph"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "One of the main quests in plant biology is understanding how gene products and metabolites work together to form complex networks that drive plant development and responses to environmental stimuli. However, the ever-growing volume and diversity of scientific literature make it increasingly challenging to stay current with the latest advances in functional genetics studies. Here, we tackled this challenge by deploying the text-mining capacities of large language models to process over 71,000 plant biology abstracts. Our approach presents nearly 5 million functional relationships between 2.4 million biological entities-genes or gene products, metabolites, tissues, and others-with a high accuracy of over 85%. We encapsulated these findings in the user-friendly database PlantConnectome and demonstrated its diverse utility by providing insights into gene regulatory networks, protein-protein interactions, and stress responses. We believe this innovative use of artificial intelligence (AI) in the life sciences will allow plant scientists to keep up to date with the rapidly growing corpus of scientific literature. PlantConnectome is available at https://plant.connectome.tools/.",
+          "url": "https://doi.org/10.1093/plcell/koaf169"
+        },
+        {
           "id": "MED:40195117",
           "title": "Recent progress and future challenges in structure-based protein-protein interaction prediction.",
           "method": "",
@@ -9959,36 +9999,6 @@
           "url": "https://doi.org/10.1038/s41420-025-02422-y"
         },
         {
-          "id": "MED:39632911",
-          "title": "Dual gene set enrichment analysis (dualGSEA); an R function that enables more robust biological discovery and pre-clinical model alignment from transcriptomics data.",
-          "method": "",
-          "authors": "Bull C, Byrne RM, Fisher NC, Corry SM, Amirkhah R, Edwards J, Hillson LVS, Lawler M, Ryan AE, Lamrock F, Dunne PD, Malla SB.",
-          "journal": "Scientific reports",
-          "year": "2024",
-          "date": "2024-12-04",
-          "doi": "10.1038/s41598-024-80534-8",
-          "cited": 13,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11618328?pdf=render",
-          "keywords": [
-            "Molecular classification",
-            "computational biology",
-            "Gsea",
-            "Transcriptional Signatures",
-            "Gene Expression Profiling",
-            "Transcriptome"
-          ],
-          "tasks": [
-            "enrichment"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Gene set enrichment analysis (GSEA) tools can identify biological insights within gene expression-based studies. Although their statistical performance has been compared, the downstream biological implications that arise when choosing between the range of pairwise or single sample forms of GSEA methods remain understudied. We compare the statistical and biological results obtained from various pre-ranking methods/options for pairwise GSEA, followed by a stand-alone comparison of GSEA, single sample GSEA (ssGSEA) and gene set variation analysis (GSVA). Pairwise GSEA and fGSEA provide similar results when deployed using a range of gene pre-ranking methods. However, pairwise GSEA can overgeneralise biological enrichment, as when the most statistically significant signatures were assessed using single sample approaches, there was a complete absence of biological distinction between these groups. To avoid these issues, we developed a new dualGSEA tool, which provides users with multiple statistics and visuals to aid interpretation of results. This new tool removes the possibility of users inadvertently interpreting statistical findings as equating to biological distinction between samples within groups-of-interest. dualGSEA provides a more robust basis for discovery research, one which allows user to compare both statistical significance alongside biological distinctions in their data.",
-          "url": "https://doi.org/10.1038/s41598-024-80534-8"
-        },
-        {
           "id": "MED:40838516",
           "title": "Fragment-Based Drug Discovery of Novel High-affinity, Selective, and Anti-inflammatory Inhibitors of the Keap1-Nrf2 Protein-Protein Interaction.",
           "method": "",
@@ -10020,33 +10030,6 @@
           "url": "https://doi.org/10.1002/anie.202508121"
         },
         {
-          "id": "MED:40700523",
-          "title": "PlantConnectome: A knowledge graph database encompassing >71,000 plant articles.",
-          "method": "PlantConnectome",
-          "authors": "Lim SC, Itharajula M, Møller MH, Sunil RS, Fo K, Chuah YS, Foo H, Davey EE, Fullwood M, Thibault G, Mutwil M.",
-          "journal": "The Plant cell",
-          "year": "2025",
-          "date": "2025-07-01",
-          "doi": "10.1093/plcell/koaf169",
-          "cited": 11,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12290883?pdf=render",
-          "keywords": [
-            "Plants",
-            "Databases, Factual"
-          ],
-          "tasks": [
-            "network",
-            "knowledge-graph"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "One of the main quests in plant biology is understanding how gene products and metabolites work together to form complex networks that drive plant development and responses to environmental stimuli. However, the ever-growing volume and diversity of scientific literature make it increasingly challenging to stay current with the latest advances in functional genetics studies. Here, we tackled this challenge by deploying the text-mining capacities of large language models to process over 71,000 plant biology abstracts. Our approach presents nearly 5 million functional relationships between 2.4 million biological entities-genes or gene products, metabolites, tissues, and others-with a high accuracy of over 85%. We encapsulated these findings in the user-friendly database PlantConnectome and demonstrated its diverse utility by providing insights into gene regulatory networks, protein-protein interactions, and stress responses. We believe this innovative use of artificial intelligence (AI) in the life sciences will allow plant scientists to keep up to date with the rapidly growing corpus of scientific literature. PlantConnectome is available at https://plant.connectome.tools/.",
-          "url": "https://doi.org/10.1093/plcell/koaf169"
-        },
-        {
           "id": "MED:39827292",
           "title": "A novel approach for target deconvolution from phenotype-based screening using knowledge graph.",
           "method": "",
@@ -10076,36 +10059,6 @@
           ],
           "abstract": "Deconvoluting drug targets is crucial in modern drug development, yet both traditional and artificial intelligence (AI)-driven methods face challenges in terms of completeness, accuracy, and efficiency. Identifying drug targets, especially within complex systems such as the p53 pathway, remains a formidable task. The regulation of this pathway by myriad stress signals and regulatory elements adds layers of complexity to the discovery of effective p53 pathway activators. Recent insights into p53 activation have led to two main screening strategies for p53 activators. The target-based approach focuses on p53 and its regulators (MDM2, MDMX, USP7, Sirt proteins), but requires separate systems for each target and may miss multi-target compounds. Phenotype-based screening can reveal new targets but involves a lengthy process to elucidate mechanisms and targets, hindering drug development. Knowledge graphs have emerged as powerful tools that offer strengths in link prediction and knowledge inference to address these issues. In this study, we constructed a protein-protein interaction knowledge graph (PPIKG) and pioneered an integrated drug target deconvolution system that combines AI with molecular docking techniques. Analysis based on the PPIKG narrowed down candidate proteins from 1088 to 35, significantly saving time and cost. Subsequent molecular docking led us to pinpoint USP7 as a direct target for the p53 pathway activator UNBS5162. Leveraging knowledge graphs and a multidisciplinary approach allows us to streamline the laborious and expensive process of reverse targeting drug discovery through phenotype screening. Our findings have the potential to revolutionize drug screening and open new avenues in pharmacological research, increasing the speed and efficiency of pursuing novel therapeutics. The code is available at https://github.com/Xiong-Jing/PPIKG .",
           "url": "https://doi.org/10.1038/s41598-025-86166-w"
-        },
-        {
-          "id": "MED:39629979",
-          "title": "NMR-based metabolomics combined with metabolic pathway analysis reveals metabolic heterogeneity of colorectal cancer tissue at different anatomical locations and stages.",
-          "method": "",
-          "authors": "Cai R, Ke L, Zhao Y, Zhao J, Zhang H, Zheng P, Xin L, Ma C, Lin Y.",
-          "journal": "International journal of cancer",
-          "year": "2025",
-          "date": "2024-12-04",
-          "doi": "10.1002/ijc.35273",
-          "cited": 11,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11826128?pdf=render",
-          "keywords": [
-            "Metabolic pathways",
-            "Anatomical Locations",
-            "Tumor Stages",
-            "Nmr‐Based Metabolomics",
-            "Colorectal Cancer Tissue",
-            "Colorectal Neoplasms",
-            "Metabolic Networks and Pathways",
-            "Metabolomics"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Colorectal cancer (CRC) still remains the leading cause of cancer death worldwide. This study aimed to profile the metabolic differences of colorectal cancer tissues (CCT) at different stages and sites, as compared with their distant noncancerous tissues (DNT), to investigate the temporal and spatial heterogeneities of metabolic characterization. Our NMR-based metabolomics fingerprinting revealed that many of the metabolite levels were significantly altered in CCT compared to DNT and esophageal cancer tissues, indicating deregulations of glucose metabolism, one-carbon metabolism, glutamine metabolism, amino acid metabolism, fatty acid metabolism, TCA cycle, choline metabolism, and so forth. A total of five biomarker metabolites, including glucose, glutamate, alanine, valine and histidine, were identified to distinguish between early and advanced stages of CCT. Metabolites that distinguish the different anatomical sites of CCT include glucose, glycerol, glutamine, inositol, succinate, and citrate. Those significant metabolic differences in CRC tissues at different pathological stages and sites suggested temporal and spatial heterogeneities of metabolic characterization in CCT, providing a metabolic foundation for further study on biofluid metabolism in CRC early detection.",
-          "url": "https://doi.org/10.1002/ijc.35273"
         },
         {
           "id": "MED:40626556",
@@ -10292,6 +10245,64 @@
           ],
           "abstract": "Introduction Rheumatic immune diseases are a type of immune-inflammatory disease that affects muscles, bones, joints, and surrounding soft tissues. They have a long course and a high disability rate, seriously affecting the quality of life of patients. Traditional Chinese medicine plays an important role in the diagnosis and treatment of rheumatic immune diseases. The unique theoretical system and rich treatment methods of traditional Chinese medicine are preserved in ancient Chinese medical books. Methods This study takes the content related to rheumatism in ancient traditional Chinese medicine books as the research object, integrates ontology theory and technology into the knowledge graph, and realizes the reconstruction of traditional Chinese medicine information knowledge. It provides a basic data structure for data mining and knowledge discovery. Results This study is the first rheumatism-specific knowledge graph constructed based on ancient traditional Chinese medicine books. It has explored the construction method of a knowledge graph from ancient books by combining automatic labeling of mainstream large language models with manual review. Considering the knowledge characteristics of ancient traditional Chinese medicine books, where existing word segmentation technology struggles to accurately reproduce the original meaning, a new type of entity extraction method is proposed. Discussion This provides an important foundation for improving the clinical diagnosis and treatment level of traditional Chinese medicine in treating rheumatism, further exploring the knowledge representation and application of traditional Chinese medicine in rheumatism treatment, and it has potential for future expansion and improvement.",
           "url": "https://doi.org/10.3389/fphar.2025.1535596"
+        },
+        {
+          "id": "MED:39707457",
+          "title": "Interface-aware molecular generative framework for protein-protein interaction modulators.",
+          "method": "",
+          "authors": "Wang J, Mao J, Li C, Xiang H, Wang X, Wang S, Wang Z, Chen Y, Li Y, No KT, Song T, Zeng X.",
+          "journal": "Journal of cheminformatics",
+          "year": "2024",
+          "date": "2024-12-20",
+          "doi": "10.1186/s13321-024-00930-0",
+          "cited": 9,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11662471?pdf=render",
+          "keywords": [
+            "Gat",
+            "Protein–protein Interaction Modulators",
+            "Geometric Deep Learning",
+            "Molecular Generative Model",
+            "Conditional Wgan"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Protein-protein interactions (PPIs) play a crucial role in numerous biochemical and biological processes. Although several structure-based molecular generative models have been developed, PPI interfaces and compounds targeting PPIs exhibit distinct physicochemical properties compared to traditional binding pockets and small-molecule drugs. As a result, generating compounds that effectively target PPIs, particularly by considering PPI complexes or interface hotspot residues, remains a significant challenge. In this work, we constructed a comprehensive dataset of PPI interfaces with active and inactive compound pairs. Based on this, we propose a novel molecular generative framework tailored to PPI interfaces, named GENiPPI. Our evaluation demonstrates that GENiPPI captures the implicit relationships between the PPI interfaces and the active molecules, and can generate novel compounds that target these interfaces. Moreover, GENiPPI can generate structurally diverse novel compounds with limited PPI interface modulators. To the best of our knowledge, this is the first exploration of a structure-based molecular generative model focused on PPI interfaces, which could facilitate the design of PPI modulators. The PPI interface-based molecular generative model enriches the existing landscape of structure-based (pocket/interface) molecular generative model. SCIENTIFIC CONTRIBUTION: This study introduces GENiPPI, a protein-protein interaction (PPI) interface-aware molecular generative framework. The framework first employs Graph Attention Networks to capture atomic-level interaction features at the protein complex interface. Subsequently, Convolutional Neural Networks extract compound representations in voxel and electron density spaces. These features are integrated into a Conditional Wasserstein Generative Adversarial Network, which trains the model to generate compound representations targeting PPI interfaces. GENiPPI effectively captures the relationship between PPI interfaces and active/inactive compounds. Furthermore, in fewshot molecular generation, GENiPPI successfully generates compounds comparable to known disruptors. GENiPPI provides an efficient tool for structure-based design of PPI modulators.",
+          "url": "https://doi.org/10.1186/s13321-024-00930-0"
+        },
+        {
+          "id": "MED:40632605",
+          "title": "ProtGO: universal protein function prediction utilizing multi-modal gene ontology knowledge.",
+          "method": "ProtGO",
+          "authors": "Wang B, Geng Y, Cheng X, Chen B, Bei Z, Wang W, Tang J, Song L.",
+          "journal": "Bioinformatics (Oxford, England)",
+          "year": "2025",
+          "date": "2025-07-01",
+          "doi": "10.1093/bioinformatics/btaf390",
+          "cited": 8,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12296341?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Computational Biology",
+            "Software",
+            "Gene Ontology"
+          ],
+          "tasks": [
+            "knowledge-graph",
+            "ontology"
+          ],
+          "datasets": [
+            "db:go"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Motivation As one of the recalcitrant challenges in life sciences and biomedicine, protein function prediction suffers from a deluge of AI-designed proteins, particularly having to face multi-modal information in the era of big data. Importing the high-throughput neural-network-based prediction framework to replace the low-throughput biological experiments, a universal multi-modal method is straightforward in addressing the growing gap between known sequences and predicting functions. Results To bridge the gap, we propose ProtGO, a three-step framework for predicting protein function, which leverages the credible Gene Ontology (GO) knowledge base and integrates four common modalities. Specifically, we first introduce frontier pre-trained protein language models (PLMs) for representation learning of mainstay functional protein sequences. For the remaining multi-modal data, we design a text alignment module for explainable text descriptions, a taxonomy encoding module for species-specific taxonomy, and a GO graph embedding module for biological GO relations. Each module is independent and adaptive for the referenced modalities. By harnessing these four knowledge representations, ProtGO maximizes the potential of GO resources, enhancing the performance of vanilla PLMs and biological language models (LMs) in downstream GO prediction tasks. Extensive experiments demonstrate that ProtGO significantly advances the abilities of state-of-the-art PLMs to predict protein functions: approximately 8% to 27% increase in the maximum F1 measure (Fmax) compared to base models. These comprehensive studies confirm ProtGO's capability to deliver outstanding performance in protein function prediction by utilizing a rich blend of functional and evolutionary knowledge. Availability and implementation Our source code and all the data are available at https://github.com/sunyatawang/ProtGO.",
+          "url": "https://doi.org/10.1093/bioinformatics/btaf390"
         }
       ]
     },
@@ -10300,6 +10311,35 @@
       "label": "Chemistry and drug discovery",
       "query": "(TITLE:\"drug discovery\" OR TITLE:\"molecular docking\" OR TITLE:\"molecular generation\" OR TITLE:\"virtual screening\" OR TITLE:\"binding affinity\") AND OPEN_ACCESS:y",
       "papers": [
+        {
+          "id": "MED:24735618",
+          "title": "TCMSP: a database of systems pharmacology for drug discovery from herbal medicines.",
+          "method": "TCMSP",
+          "authors": "Ru J, Li P, Wang J, Zhou W, Li B, Huang C, Li P, Guo Z, Tao W, Yang Y, Xu X, Li Y, Wang Y, Yang L.",
+          "journal": "Journal of cheminformatics",
+          "year": "2014",
+          "date": "2014-04-16",
+          "doi": "10.1186/1758-2946-6-13",
+          "cited": 3813,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC4001360?pdf=render",
+          "keywords": [
+            "TCM",
+            "drug discovery",
+            "Adme",
+            "Systems Pharmacology"
+          ],
+          "tasks": [
+            "generation",
+            "affinity"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background Modern medicine often clashes with traditional medicine such as Chinese herbal medicine because of the little understanding of the underlying mechanisms of action of the herbs. In an effort to promote integration of both sides and to accelerate the drug discovery from herbal medicines, an efficient systems pharmacology platform that represents ideal information convergence of pharmacochemistry, ADME properties, drug-likeness, drug targets, associated diseases and interaction networks, are urgently needed. Description The traditional Chinese medicine systems pharmacology database and analysis platform (TCMSP) was built based on the framework of systems pharmacology for herbal medicines. It consists of all the 499 Chinese herbs registered in the Chinese pharmacopoeia with 29,384 ingredients, 3,311 targets and 837 associated diseases. Twelve important ADME-related properties like human oral bioavailability, half-life, drug-likeness, Caco-2 permeability, blood-brain barrier and Lipinski's rule of five are provided for drug screening and evaluation. TCMSP also provides drug targets and diseases of each active compound, which can automatically establish the compound-target and target-disease networks that let users view and analyze the drug action mechanisms. It is designed to fuel the development of herbal medicines and to promote integration of modern medicine and traditional medicine for drug discovery and development. Conclusions The particular strengths of TCMSP are the composition of the large number of herbal entries, and the ability to identify drug-target networks and drug-disease networks, which will help revealing the mechanisms of action of Chinese herbs, uncovering the nature of TCM theory and developing new herb-oriented drugs. TCMSP is freely available at http://sm.nwsuaf.edu.cn/lsp/tcmsp.php.",
+          "url": "https://doi.org/10.1186/1758-2946-6-13"
+        },
         {
           "id": "MED:33510482",
           "title": "Natural products in drug discovery: advances and opportunities.",
@@ -10320,35 +10360,6 @@
           ],
           "abstract": "Natural products and their structural analogues have historically made a major contribution to pharmacotherapy, especially for cancer and infectious diseases. Nevertheless, natural products also present challenges for drug discovery, such as technical barriers to screening, isolation, characterization and optimization, which contributed to a decline in their pursuit by the pharmaceutical industry from the 1990s onwards. In recent years, several technological and scientific developments - including improved analytical tools, genome mining and engineering strategies, and microbial culturing advances - are addressing such challenges and opening up new opportunities. Consequently, interest in natural products as drug leads is being revitalized, particularly for tackling antimicrobial resistance. Here, we summarize recent technological developments that are enabling natural product-based drug discovery, highlight selected applications and discuss key opportunities.",
           "url": "https://doi.org/10.1038/s41573-020-00114-z"
-        },
-        {
-          "id": "MED:24735618",
-          "title": "TCMSP: a database of systems pharmacology for drug discovery from herbal medicines.",
-          "method": "TCMSP",
-          "authors": "Ru J, Li P, Wang J, Zhou W, Li B, Huang C, Li P, Guo Z, Tao W, Yang Y, Xu X, Li Y, Wang Y, Yang L.",
-          "journal": "Journal of cheminformatics",
-          "year": "2014",
-          "date": "2014-04-16",
-          "doi": "10.1186/1758-2946-6-13",
-          "cited": 3520,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC4001360?pdf=render",
-          "keywords": [
-            "TCM",
-            "drug discovery",
-            "Adme",
-            "Systems Pharmacology"
-          ],
-          "tasks": [
-            "generation",
-            "affinity"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background Modern medicine often clashes with traditional medicine such as Chinese herbal medicine because of the little understanding of the underlying mechanisms of action of the herbs. In an effort to promote integration of both sides and to accelerate the drug discovery from herbal medicines, an efficient systems pharmacology platform that represents ideal information convergence of pharmacochemistry, ADME properties, drug-likeness, drug targets, associated diseases and interaction networks, are urgently needed. Description The traditional Chinese medicine systems pharmacology database and analysis platform (TCMSP) was built based on the framework of systems pharmacology for herbal medicines. It consists of all the 499 Chinese herbs registered in the Chinese pharmacopoeia with 29,384 ingredients, 3,311 targets and 837 associated diseases. Twelve important ADME-related properties like human oral bioavailability, half-life, drug-likeness, Caco-2 permeability, blood-brain barrier and Lipinski's rule of five are provided for drug screening and evaluation. TCMSP also provides drug targets and diseases of each active compound, which can automatically establish the compound-target and target-disease networks that let users view and analyze the drug action mechanisms. It is designed to fuel the development of herbal medicines and to promote integration of modern medicine and traditional medicine for drug discovery and development. Conclusions The particular strengths of TCMSP are the composition of the large number of herbal entries, and the ability to identify drug-target networks and drug-disease networks, which will help revealing the mechanisms of action of Chinese herbs, uncovering the nature of TCM theory and developing new herb-oriented drugs. TCMSP is freely available at http://sm.nwsuaf.edu.cn/lsp/tcmsp.php.",
-          "url": "https://doi.org/10.1186/1758-2946-6-13"
         },
         {
           "id": "MED:21948594",
@@ -11680,6 +11691,42 @@
           "url": "https://doi.org/10.3390/ijms26199384"
         },
         {
+          "id": "MED:40725243",
+          "title": "AI-Driven Polypharmacology in Small-Molecule Drug Discovery.",
+          "method": "",
+          "authors": "Abdelsayed M.",
+          "journal": "International journal of molecular sciences",
+          "year": "2025",
+          "date": "2025-07-21",
+          "doi": "10.3390/ijms26146996",
+          "cited": 33,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12295758?pdf=render",
+          "keywords": [
+            "Generative Models",
+            "Polypharmacology",
+            "Network Pharmacology",
+            "Multi-target Drug Design",
+            "Deep Learning",
+            "Computational Drug Discovery",
+            "Artificial Intelligence (Ai)",
+            "Artificial Intelligence",
+            "Small Molecule Libraries",
+            "Drug Discovery",
+            "Polypharmacology"
+          ],
+          "tasks": [
+            "generation",
+            "docking"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Polypharmacology, the rational design of small molecules that act on multiple therapeutic targets, offers a transformative approach to overcome biological redundancy, network compensation, and drug resistance. This review outlines the scientific rationale for polypharmacology, highlighting its success across oncology, neurodegeneration, metabolic disorders, and infectious diseases. Emphasis is placed on how polypharmacological agents can synergize therapeutic effects, reduce adverse events, and improve patient compliance compared to combination therapies. We also explore how computational methods-spanning ligand-based modeling, structure-based docking, network pharmacology, and systems biology-enable target selection and multi-target ligand prediction. Recent advances in artificial intelligence (AI), particularly deep learning, reinforcement learning, and generative models, have further accelerated the discovery and optimization of multi-target agents. These AI-driven platforms are capable of de novo design of dual and multi-target compounds, some of which have demonstrated biological efficacy in vitro. Finally, we discuss the integration of omics data, CRISPR functional screens, and pathway simulations in guiding multi-target design, as well as the challenges and limitations of current AI approaches. Looking ahead, AI-enabled polypharmacology is poised to become a cornerstone of next-generation drug discovery, with potential to deliver more effective therapies tailored to the complexity of human disease.",
+          "url": "https://doi.org/10.3390/ijms26146996"
+        },
+        {
           "id": "MED:40698059",
           "title": "Recent advances in AI-based toxicity prediction for drug discovery.",
           "method": "",
@@ -11943,42 +11990,6 @@
           ],
           "abstract": "In the high-stakes arena of drug discovery, the journey from bench to bedside is hindered by a daunting 92% failure rate, primarily due to unpredicted toxicities and inadequate therapeutic efficacy in clinical trials. The FDA Modernization Act 2.0 heralds a transformative approach, advocating for the integration of alternative methods to conventional animal testing, including cell-based assays that employ human induced pluripotent stem cell (iPSC)-derived organoids, and organ-on-a-chip technologies, in conjunction with sophisticated artificial intelligence (AI) methodologies. Our review explores the innovative capacity of iPSC-derived clinical trial in a dish models designed for cardiovascular disease research. We also highlight how integrating iPSC technology with AI can accelerate the identification of viable therapeutic candidates, streamline drug screening, and pave the way toward more personalized medicine. Through this, we provide a comprehensive overview of the current landscape and future implications of iPSC and AI applications being navigated by the research community and pharmaceutical industry.",
           "url": "https://doi.org/10.1146/annurev-pharmtox-022724-095035"
-        },
-        {
-          "id": "MED:40725243",
-          "title": "AI-Driven Polypharmacology in Small-Molecule Drug Discovery.",
-          "method": "",
-          "authors": "Abdelsayed M.",
-          "journal": "International journal of molecular sciences",
-          "year": "2025",
-          "date": "2025-07-21",
-          "doi": "10.3390/ijms26146996",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12295758?pdf=render",
-          "keywords": [
-            "Generative Models",
-            "Polypharmacology",
-            "Network Pharmacology",
-            "Multi-target Drug Design",
-            "Deep Learning",
-            "Computational Drug Discovery",
-            "Artificial Intelligence (Ai)",
-            "Artificial Intelligence",
-            "Small Molecule Libraries",
-            "Drug Discovery",
-            "Polypharmacology"
-          ],
-          "tasks": [
-            "generation",
-            "docking"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Polypharmacology, the rational design of small molecules that act on multiple therapeutic targets, offers a transformative approach to overcome biological redundancy, network compensation, and drug resistance. This review outlines the scientific rationale for polypharmacology, highlighting its success across oncology, neurodegeneration, metabolic disorders, and infectious diseases. Emphasis is placed on how polypharmacological agents can synergize therapeutic effects, reduce adverse events, and improve patient compliance compared to combination therapies. We also explore how computational methods-spanning ligand-based modeling, structure-based docking, network pharmacology, and systems biology-enable target selection and multi-target ligand prediction. Recent advances in artificial intelligence (AI), particularly deep learning, reinforcement learning, and generative models, have further accelerated the discovery and optimization of multi-target agents. These AI-driven platforms are capable of de novo design of dual and multi-target compounds, some of which have demonstrated biological efficacy in vitro. Finally, we discuss the integration of omics data, CRISPR functional screens, and pathway simulations in guiding multi-target design, as well as the challenges and limitations of current AI approaches. Looking ahead, AI-enabled polypharmacology is poised to become a cornerstone of next-generation drug discovery, with potential to deliver more effective therapies tailored to the complexity of human disease.",
-          "url": "https://doi.org/10.3390/ijms26146996"
         },
         {
           "id": "MED:40562874",
@@ -12847,32 +12858,6 @@
           "url": "https://doi.org/10.1371/journal.pone.0041361"
         },
         {
-          "id": "MED:39627201",
-          "title": "Chromatin accessibility: biological functions, molecular mechanisms and therapeutic application.",
-          "method": "Chromatin accessibility",
-          "authors": "Chen Y, Liang R, Li Y, Jiang L, Ma D, Luo Q, Song G.",
-          "journal": "Signal transduction and targeted therapy",
-          "year": "2024",
-          "date": "2024-12-04",
-          "doi": "10.1038/s41392-024-02030-9",
-          "cited": 163,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11615378?pdf=render",
-          "keywords": [
-            "Chromatin"
-          ],
-          "tasks": [
-            "accessibility",
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The dynamic regulation of chromatin accessibility is one of the prominent characteristics of eukaryotic genome. The inaccessible regions are mainly located in heterochromatin, which is multilevel compressed and access restricted. The remaining accessible loci are generally located in the euchromatin, which have less nucleosome occupancy and higher regulatory activity. The opening of chromatin is the most important prerequisite for DNA transcription, replication, and damage repair, which is regulated by genetic, epigenetic, environmental, and other factors, playing a vital role in multiple biological progresses. Currently, based on the susceptibility difference of occupied or free DNA to enzymatic cleavage, solubility, methylation, and transposition, there are many methods to detect chromatin accessibility both in bulk and single-cell level. Through combining with high-throughput sequencing, the genome-wide chromatin accessibility landscape of many tissues and cells types also have been constructed. The chromatin accessibility feature is distinct in different tissues and biological states. Research on the regulation network of chromatin accessibility is crucial for uncovering the secret of various biological processes. In this review, we comprehensively introduced the major functions and mechanisms of chromatin accessibility variation in different physiological and pathological processes, meanwhile, the targeted therapies based on chromatin dynamics regulation are also summarized.",
-          "url": "https://doi.org/10.1038/s41392-024-02030-9"
-        },
-        {
           "id": "MED:39900648",
           "title": "Individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks of biological aging in older adults from the DO-HEALTH trial.",
           "method": "",
@@ -13732,6 +13717,34 @@
           ],
           "abstract": "Cancer development and response to treatment are evolutionary processes 1,2 , but characterizing evolutionary dynamics at a clinically meaningful scale has remained challenging 3 . Here we develop a new methodology called EVOFLUx, based on natural DNA methylation barcodes fluctuating over time 4 , that quantitatively infers evolutionary dynamics using only a bulk tumour methylation profile as input. We apply EVOFLUx to 1,976 well-characterized lymphoid cancer samples spanning a broad spectrum of diseases and show that initial tumour growth rate, malignancy age and epimutation rates vary by orders of magnitude across disease types. We measure that subclonal selection occurs only infrequently within bulk samples and detect occasional examples of multiple independent primary tumours. Clinically, we observe faster initial tumour growth in more aggressive disease subtypes, and that evolutionary histories are strong independent prognostic factors in two series of chronic lymphocytic leukaemia. Using EVOFLUx for phylogenetic analyses of aggressive Richter-transformed chronic lymphocytic leukaemia samples detected that the seed of the transformed clone existed decades before presentation. Orthogonal verification of EVOFLUx inferences is provided using additional genetic data, including long-read nanopore sequencing, and clinical variables. Collectively, we show how widely available, low-cost bulk DNA methylation data precisely measure cancer evolutionary dynamics, and provides new insights into cancer biology and clinical behaviour.",
           "url": "https://doi.org/10.1038/s41586-025-09374-4"
+        },
+        {
+          "id": "MED:40603633",
+          "title": "Single-cell Micro-C profiles 3D genome structures at high resolution and characterizes multi-enhancer hubs.",
+          "method": "",
+          "authors": "Wu H, Zhang J, Tan L, Xie XS.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-07-02",
+          "doi": "10.1038/s41588-025-02247-6",
+          "cited": 30,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12283367?pdf=render",
+          "keywords": [
+            "Genome",
+            "Enhancer Elements, Genetic",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "3d-genome",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "In animal genomes, regulatory DNA elements called enhancers govern precise spatiotemporal gene expression patterns in specific cell types. However, the spatial organization of enhancers within the nucleus to regulate target genes remains poorly understood. Here we report single-cell Micro-C (scMicro-C), a micrococcal nuclease-based three-dimensional (3D) genome mapping technique with an improved spatial resolution of 5 kb, and identified a specialized 3D enhancer structure termed 'promoter-enhancer stripes (PESs)', connecting a gene's promoter to multiple enhancers. PES are formed by cohesin-mediated loop extrusion, which potentially brings multiple enhancers to the promoter. Further, we observed the prevalence of multi-enhancer hubs on genes with PES within single-cell 3D genome structures, wherein multiple enhancers form a spatial cluster in association with the gene promoter. Through its improved resolution, scMicro-C elucidates how enhancers are spatially coordinated to control genes.",
+          "url": "https://doi.org/10.1038/s41588-025-02247-6"
         }
       ]
     },
@@ -15250,41 +15263,6 @@
           "url": "https://doi.org/10.1002/advs.202414018"
         },
         {
-          "id": "MED:39630861",
-          "title": "Alternative splicing of Clock transcript mediates the response of circadian clocks to temperature changes.",
-          "method": "",
-          "authors": "Cai YD, Liu X, Chow GK, Hidalgo S, Jackson KC, Vasquez CD, Gao ZY, Lam VH, Tabuloc CA, Zheng H, Zhao C, Chiu JC.",
-          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-          "year": "2024",
-          "date": "2024-12-04",
-          "doi": "10.1073/pnas.2410680121",
-          "cited": 22,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11648895?pdf=render",
-          "keywords": [
-            "Temperature",
-            "Phosphorylation",
-            "Circadian rhythm",
-            "Alternative splicing",
-            "Post-translational modification",
-            "Drosophila Proteins",
-            "Alternative Splicing",
-            "CLOCK Proteins",
-            "Circadian Clocks"
-          ],
-          "tasks": [
-            "rna-structure",
-            "modification",
-            "splicing"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Circadian clocks respond to temperature changes over the calendar year, allowing organisms to adjust their daily biological rhythms to optimize health and fitness. In Drosophila , seasonal adaptations are regulated by temperature-sensitive alternative splicing (AS) of period ( per ) and timeless ( tim ) genes that encode key transcriptional repressors of clock gene expression. Although Clock ( Clk ) gene encodes the critical activator of circadian gene expression, AS of its transcripts and its potential role in temperature regulation of clock function have not been explored. Here, we observed that Clk transcripts undergo temperature-sensitive AS. Specifically, cold temperature leads to the production of an alternative Clk transcript, hereinafter termed Clk -cold, which encodes a CLK isoform with an in-frame deletion of four amino acids proximal to the DNA binding domain. Notably, serine 13 (S13), which we found to be a CK1α-dependent phosphorylation site, is deleted in CLK-cold protein. We demonstrated that upon phosphorylation at CLK(S13), CLK-DNA interaction is reduced, thus decreasing transcriptional activity of CLK. This is in agreement with our findings that CLK occupancy at clock genes and transcriptional output are elevated at cold temperature likely due to higher amounts of CLK-cold isoforms that lack S13 residue. Finally, we showed that PER promotes CK1α-dependent phosphorylation of CLK(S13), supporting kinase-scaffolding role of repressor proteins as a conserved feature in the regulation of eukaryotic circadian clocks. This study provides insights into the complex collaboration between AS and phospho-regulation in shaping temperature responses of the circadian clock.",
-          "url": "https://doi.org/10.1073/pnas.2410680121"
-        },
-        {
           "id": "MED:39815331",
           "title": "SNORA37/CMTR1/ELAVL1 feedback loop drives gastric cancer progression via facilitating CD44 alternative splicing.",
           "method": "",
@@ -15470,6 +15448,41 @@
           ],
           "abstract": "Accurately basecalling sequence backbones in the presence of nucleotide modifications remains a substantial challenge in nanopore sequencing bioinformatics. It has been extensively demonstrated that state-of-the-art basecallers are less compatible with modification-induced sequencing signals. A precise basecalling, on the other hand, serves as the prerequisite for virtually all the downstream analyses. Here, we report that basecallers exposed to diverse training modifications gain the generalizability to analyze novel modifications. With synthesized oligos as the model system, we precisely basecall various out-of-sample RNA modifications. From the representation learning perspective, we attribute this generalizability to basecaller representation space expanded by diverse training modifications. Taken together, we conclude increasing the training data diversity as a paradigm for building modification-tolerant nanopore sequencing basecallers.",
           "url": "https://doi.org/10.1038/s41467-025-55974-z"
+        },
+        {
+          "id": "MED:40033337",
+          "title": "NONO regulates m5C modification and alternative splicing of PTEN mRNAs to drive gastric cancer progression.",
+          "method": "",
+          "authors": "Zhao G, Liu R, Ge L, Qi D, Wu Q, Lin Z, Song H, Zhong L, Cui H.",
+          "journal": "Journal of experimental & clinical cancer research : CR",
+          "year": "2025",
+          "date": "2025-03-04",
+          "doi": "10.1186/s13046-024-03260-z",
+          "cited": 19,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11877715?pdf=render",
+          "keywords": [
+            "Alternative splicing",
+            "PTEN",
+            "GC",
+            "Nsun2",
+            "M5c",
+            "Nono",
+            "Stomach Neoplasms",
+            "RNA, Messenger",
+            "Alternative Splicing",
+            "PTEN Phosphohydrolase"
+          ],
+          "tasks": [
+            "modification",
+            "splicing"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background The effect of m 5 C modification on oncogene mRNAs has been well studied, while little is known about its influence on mRNAs of tumor suppressor genes (TSGs). Early studies showed PTEN, a key TSG, undergoes alternative splicing (AS) in cancers, however, the underlying regulatory mechanism remains elusive. Methods We analyzed tissue microarrays and transcriptomic data derived from gastric cancer, with an emphasis on RNA splicing and m 5 C regulators. To unravel the role of NONO in GC, we employed RNA sequencing, RNA-Bis-Seq, RNA immunoprecipitation, RNA in situ hybridization, and Minigene reporter assay with NONO knockdown cells. The clinical relevance was validated using CDX models and human tissue microarrays. Results Analysis of publicly available datasets and immunohistochemistry assay of tissue microarrays containing 40 GC tissues showed NONO was upregulated in GC and contributed to poor prognosis. In vitro and in vivo experiments indicated a positive regulatory role of NONO in terms of cell proliferation, migration, and invasion of GC. Mechanically, NONO interacted directly with PTEN pre-mRNA and recruited the RNA m 5 C methyltransferase NSUN2 via RNA-recognition motif (RRM) domains, altering the mRNA methylation pattern across PTEN pre-mRNA. The oncogenic role of NONO/NSUN2/PTEN axis in GC progression was further confirmed with pre-clinical experiments and clinical data. Conclusion Here, we revealed NONO-regulated AS of PTEN mRNA in an m 5 C-dependent manner, resulting in the downregulation of PTEN expression in gastric cancer (GC).This study unveils a novel regulatory mechanism of tumor suppressor gene inactivation mediated by m 5 C modification and related alternative splicing in cancer.",
+          "url": "https://doi.org/10.1186/s13046-024-03260-z"
         }
       ]
     },
@@ -16157,6 +16170,32 @@
           "url": "https://doi.org/10.1038/s41586-018-0617-x"
         },
         {
+          "id": "MED:27071849",
+          "title": "Fast and sensitive taxonomic classification for metagenomics with Kaiju.",
+          "method": "Kaiju",
+          "authors": "Menzel P, Ng KL, Krogh A.",
+          "journal": "Nature communications",
+          "year": "2016",
+          "date": "2016-04-13",
+          "doi": "10.1038/ncomms11257",
+          "cited": 1651,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC4833860?pdf=render",
+          "keywords": [
+            "Algorithms",
+            "Classification"
+          ],
+          "tasks": [
+            "profiling"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Metagenomics emerged as an important field of research not only in microbial ecology but also for human health and disease, and metagenomic studies are performed on increasingly larger scales. While recent taxonomic classification programs achieve high speed by comparing genomic k-mers, they often lack sensitivity for overcoming evolutionary divergence, so that large fractions of the metagenomic reads remain unclassified. Here we present the novel metagenome classifier Kaiju, which finds maximum (in-)exact matches on the protein-level using the Burrows-Wheeler transform. We show in a genome exclusion benchmark that Kaiju classifies reads with higher sensitivity and similar precision compared with current k-mer-based classifiers, especially in genera that are underrepresented in reference databases. We also demonstrate that Kaiju classifies up to 10 times more reads in real metagenomes. Kaiju can process millions of reads per minute and can run on a standard PC. Source code and web server are available at http://kaiju.binf.ku.dk.",
+          "url": "https://doi.org/10.1038/ncomms11257"
+        },
+        {
           "id": "MED:25337874",
           "title": "Precision microbiome reconstitution restores bile acid mediated resistance to Clostridium difficile.",
           "method": "",
@@ -16178,32 +16217,6 @@
           ],
           "abstract": "The gastrointestinal tracts of mammals are colonized by hundreds of microbial species that contribute to health, including colonization resistance against intestinal pathogens. Many antibiotics destroy intestinal microbial communities and increase susceptibility to intestinal pathogens. Among these, Clostridium difficile, a major cause of antibiotic-induced diarrhoea, greatly increases morbidity and mortality in hospitalized patients. Which intestinal bacteria provide resistance to C. difficile infection and their in vivo inhibitory mechanisms remain unclear. Here we correlate loss of specific bacterial taxa with development of infection, by treating mice with different antibiotics that result in distinct microbiota changes and lead to varied susceptibility to C. difficile. Mathematical modelling augmented by analyses of the microbiota of hospitalized patients identifies resistance-associated bacteria common to mice and humans. Using these platforms, we determine that Clostridium scindens, a bile acid 7α-dehydroxylating intestinal bacterium, is associated with resistance to C. difficile infection and, upon administration, enhances resistance to infection in a secondary bile acid dependent fashion. Using a workflow involving mouse models, clinical studies, metagenomic analyses, and mathematical modelling, we identify a probiotic candidate that corrects a clinically relevant microbiome deficiency. These findings have implications for the rational design of targeted antimicrobials as well as microbiome-based diagnostics and therapeutics for individuals at risk of C. difficile infection.",
           "url": "https://doi.org/10.1038/nature13828"
-        },
-        {
-          "id": "MED:27071849",
-          "title": "Fast and sensitive taxonomic classification for metagenomics with Kaiju.",
-          "method": "Kaiju",
-          "authors": "Menzel P, Ng KL, Krogh A.",
-          "journal": "Nature communications",
-          "year": "2016",
-          "date": "2016-04-13",
-          "doi": "10.1038/ncomms11257",
-          "cited": 1538,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC4833860?pdf=render",
-          "keywords": [
-            "Algorithms",
-            "Classification"
-          ],
-          "tasks": [
-            "profiling"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Metagenomics emerged as an important field of research not only in microbial ecology but also for human health and disease, and metagenomic studies are performed on increasingly larger scales. While recent taxonomic classification programs achieve high speed by comparing genomic k-mers, they often lack sensitivity for overcoming evolutionary divergence, so that large fractions of the metagenomic reads remain unclassified. Here we present the novel metagenome classifier Kaiju, which finds maximum (in-)exact matches on the protein-level using the Burrows-Wheeler transform. We show in a genome exclusion benchmark that Kaiju classifies reads with higher sensitivity and similar precision compared with current k-mer-based classifiers, especially in genera that are underrepresented in reference databases. We also demonstrate that Kaiju classifies up to 10 times more reads in real metagenomes. Kaiju can process millions of reads per minute and can run on a standard PC. Source code and web server are available at http://kaiju.binf.ku.dk.",
-          "url": "https://doi.org/10.1038/ncomms11257"
         },
         {
           "id": "MED:33349699",
@@ -16943,6 +16956,38 @@
           "url": "https://doi.org/10.3390/biomedicines13040791"
         },
         {
+          "id": "MED:40177842",
+          "title": "The estrobolome: Estrogen-metabolizing pathways of the gut microbiome and their relation to breast cancer.",
+          "method": "The estrobolome",
+          "authors": "Larnder AH, Manges AR, Murphy RA.",
+          "journal": "International journal of cancer",
+          "year": "2025",
+          "date": "2025-04-03",
+          "doi": "10.1002/ijc.35427",
+          "cited": 56,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12178105?pdf=render",
+          "keywords": [
+            "Estrogen",
+            "Breast cancer",
+            "Metagenomics",
+            "Gut Microbiome",
+            "Estrobolome",
+            "Breast Neoplasms",
+            "Estrogens",
+            "Gastrointestinal Microbiome"
+          ],
+          "tasks": [
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Increasing evidence links the gut microbiome to carcinogenesis. Disruptions in estrogen regulation by the estrobolome-gut microbiota with estrogen-related functions-may promote breast cancer. However, precise information on estrobolome targets and their underlying mechanisms is limited. This review identifies relevant targets for measuring the estrobolome, focusing on enzymes and microbial taxa involved in processing estrogens, precursors, metabolites, and phytoestrogens, to facilitate the exploration of potential links to breast cancer. Evidence from breast cancer case-control studies is synthesized to assess alignment with these targets, highlight gaps in the evidence, and suggest new paths forward. Findings from case-control studies were heterogeneous and showed limited alignment with estrobolome targets, with only Escherichia coli and Roseburia inulinivorans identified as differentially abundant and functionally relevant between cases and controls. The lack of compelling evidence for estrobolome-specific mechanisms may reflect measurement challenges or may suggest that broader ecological changes in the microbiome, which influence a network of interacting mechanisms, are more influential for carcinogenesis. To clarify the estrobolome's role in breast cancer, future research should use advanced sequencing techniques and methods such as metabolomics and transcriptomics, while considering clinical and behavioral factors that may modify estrobolome mechanisms.",
+          "url": "https://doi.org/10.1002/ijc.35427"
+        },
+        {
           "id": "MED:41571673",
           "title": "Gut microbiome-driven colorectal cancer via immune, metabolic, neural, and endocrine axes reprogramming.",
           "method": "",
@@ -17108,38 +17153,6 @@
           ],
           "abstract": "The emergence of a broad spectrum of microbiome-based therapies has triggered changes in European regulatory frameworks. The first part of the review describes these innovative therapies. The second part provides an overview of the current framework and key changes introduced by the Regulation on substances of human origin (SoHO) for the development of microbiome-based therapies, highlighting the need of microbiome regulatory science to unlock the full potential of microbiome-based therapies.",
           "url": "https://doi.org/10.1038/s41522-025-00683-0"
-        },
-        {
-          "id": "MED:40177842",
-          "title": "The estrobolome: Estrogen-metabolizing pathways of the gut microbiome and their relation to breast cancer.",
-          "method": "The estrobolome",
-          "authors": "Larnder AH, Manges AR, Murphy RA.",
-          "journal": "International journal of cancer",
-          "year": "2025",
-          "date": "2025-04-03",
-          "doi": "10.1002/ijc.35427",
-          "cited": 51,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12178105?pdf=render",
-          "keywords": [
-            "Estrogen",
-            "Breast cancer",
-            "Metagenomics",
-            "Gut Microbiome",
-            "Estrobolome",
-            "Breast Neoplasms",
-            "Estrogens",
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Increasing evidence links the gut microbiome to carcinogenesis. Disruptions in estrogen regulation by the estrobolome-gut microbiota with estrogen-related functions-may promote breast cancer. However, precise information on estrobolome targets and their underlying mechanisms is limited. This review identifies relevant targets for measuring the estrobolome, focusing on enzymes and microbial taxa involved in processing estrogens, precursors, metabolites, and phytoestrogens, to facilitate the exploration of potential links to breast cancer. Evidence from breast cancer case-control studies is synthesized to assess alignment with these targets, highlight gaps in the evidence, and suggest new paths forward. Findings from case-control studies were heterogeneous and showed limited alignment with estrobolome targets, with only Escherichia coli and Roseburia inulinivorans identified as differentially abundant and functionally relevant between cases and controls. The lack of compelling evidence for estrobolome-specific mechanisms may reflect measurement challenges or may suggest that broader ecological changes in the microbiome, which influence a network of interacting mechanisms, are more influential for carcinogenesis. To clarify the estrobolome's role in breast cancer, future research should use advanced sequencing techniques and methods such as metabolomics and transcriptomics, while considering clinical and behavioral factors that may modify estrobolome mechanisms.",
-          "url": "https://doi.org/10.1002/ijc.35427"
         },
         {
           "id": "MED:40027489",
@@ -17339,6 +17352,35 @@
           "url": "https://doi.org/10.1021/ci500319f"
         },
         {
+          "id": "MED:33134287",
+          "title": "Prediction of Protein Mutational Free Energy: Benchmark and Sampling Improvements Increase Classification Accuracy.",
+          "method": "",
+          "authors": "Frenz B, Lewis SM, King I, DiMaio F, Park H, Song Y.",
+          "journal": "Frontiers in bioengineering and biotechnology",
+          "year": "2020",
+          "date": "2020-10-08",
+          "doi": "10.3389/fbioe.2020.558247",
+          "cited": 119,
+          "license": "cc by",
+          "pdf": "https://www.frontiersin.org/articles/10.3389/fbioe.2020.558247/pdf",
+          "keywords": [
+            "Mutation",
+            "Protein",
+            "thermodynamics",
+            "Protein Design And Engineering",
+            "Mutation Free Energy"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Software to predict the change in protein stability upon point mutation is a valuable tool for a number of biotechnological and scientific problems. To facilitate the development of such software and provide easy access to the available experimental data, the ProTherm database was created. Biases in the methods and types of information collected has led to disparity in the types of mutations for which experimental data is available. For example, mutations to alanine are hugely overrepresented whereas those involving charged residues, especially from one charged residue to another, are underrepresented. ProTherm subsets created as benchmark sets that do not account for this often underrepresent tense certain mutational types. This issue introduces systematic biases into previously published protocols' ability to accurately predict the change in folding energy on these classes of mutations. To resolve this issue, we have generated a new benchmark set with these problems corrected. We have then used the benchmark set to test a number of improvements to the point mutation energetics tools in the Rosetta software suite.",
+          "url": "https://doi.org/10.3389/fbioe.2020.558247"
+        },
+        {
           "id": "MED:14552658",
           "title": "OXBench: a benchmark for evaluation of protein multiple sequence alignment accuracy.",
           "method": "OXBench",
@@ -17362,35 +17404,6 @@
           ],
           "abstract": "Background The alignment of two or more protein sequences provides a powerful guide in the prediction of the protein structure and in identifying key functional residues, however, the utility of any prediction is completely dependent on the accuracy of the alignment. In this paper we describe a suite of reference alignments derived from the comparison of protein three-dimensional structures together with evaluation measures and software that allow automatically generated alignments to be benchmarked. We test the OXBench benchmark suite on alignments generated by the AMPS multiple alignment method, then apply the suite to compare eight different multiple alignment algorithms. The benchmark shows the current state-of-the art for alignment accuracy and provides a baseline against which new alignment algorithms may be judged. Results The simple hierarchical multiple alignment algorithm, AMPS, performed as well as or better than more modern methods such as CLUSTALW once the PAM250 pair-score matrix was replaced by a BLOSUM series matrix. AMPS gave an accuracy in Structurally Conserved Regions (SCRs) of 89.9% over a set of 672 alignments. The T-COFFEE method on a data set of families with Conclusions The OXBench suite of reference alignments, evaluation software and results database provide a convenient method to assess progress in sequence alignment techniques. Evaluation measures that were dependent on comparison to a reference alignment were found to give good discrimination between methods. The STAMP Sc Score which is independent of a reference alignment also gave good discrimination. Application of OXBench in this paper shows that with the exception of T-COFFEE, the majority of the improvement in alignment accuracy seen since 1985 stems from improved pair-score matrices rather than algorithmic refinements. The maximum theoretical alignment accuracy obtained by pooling results over all methods was 94.5% with 52.5% accuracy for alignments in the 0-10 percentage identity range. This suggests that further improvements in accuracy will be possible in the future.",
           "url": "https://doi.org/10.1186/1471-2105-4-47"
-        },
-        {
-          "id": "MED:33134287",
-          "title": "Prediction of Protein Mutational Free Energy: Benchmark and Sampling Improvements Increase Classification Accuracy.",
-          "method": "",
-          "authors": "Frenz B, Lewis SM, King I, DiMaio F, Park H, Song Y.",
-          "journal": "Frontiers in bioengineering and biotechnology",
-          "year": "2020",
-          "date": "2020-10-08",
-          "doi": "10.3389/fbioe.2020.558247",
-          "cited": 105,
-          "license": "cc by",
-          "pdf": "https://www.frontiersin.org/articles/10.3389/fbioe.2020.558247/pdf",
-          "keywords": [
-            "Mutation",
-            "Protein",
-            "thermodynamics",
-            "Protein Design And Engineering",
-            "Mutation Free Energy"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Software to predict the change in protein stability upon point mutation is a valuable tool for a number of biotechnological and scientific problems. To facilitate the development of such software and provide easy access to the available experimental data, the ProTherm database was created. Biases in the methods and types of information collected has led to disparity in the types of mutations for which experimental data is available. For example, mutations to alanine are hugely overrepresented whereas those involving charged residues, especially from one charged residue to another, are underrepresented. ProTherm subsets created as benchmark sets that do not account for this often underrepresent tense certain mutational types. This issue introduces systematic biases into previously published protocols' ability to accurately predict the change in folding energy on these classes of mutations. To resolve this issue, we have generated a new benchmark set with these problems corrected. We have then used the benchmark set to test a number of improvements to the point mutation energetics tools in the Rosetta software suite.",
-          "url": "https://doi.org/10.3389/fbioe.2020.558247"
         },
         {
           "id": "MED:20617200",
