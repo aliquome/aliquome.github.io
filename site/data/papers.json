@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:18:24Z",
+  "generated_at": "2026-12-07T13:58:12Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -9358,7 +9358,7 @@
           "year": "2014",
           "date": "2014-02-17",
           "doi": "10.1155/2014/147648",
-          "cited": 491,
+          "cited": 502,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC3947875?pdf=render",
           "keywords": [],
@@ -9427,29 +9427,6 @@
           ],
           "abstract": "The Gene Ontology (GO) knowledgebase (https://geneontology.org) is a comprehensive resource describing the functions of genes. The GO knowledgebase is regularly updated and improved. We describe here the major updates that have been made in the past 3 years. The ontology and annotations have been expanded and revised, particularly in several areas of biology: cellular metabolism, multi-organism interactions (e.g. host-pathogen), extracellular matrix proteins, chromatin remodeling (e.g. the \"histone code\"), and noncoding RNA functions. We have released version 2 of a comprehensive set of integrated, reviewed annotations for human genes, which we call the \"functionome.\" We have also dramatically increased the number of GO-CAM models, with over 1500 models of metabolic and signaling pathways, primarily in human, mouse, budding and fission yeast, and fruit fly. Finally, we discuss our current recommendations and future prospects of AI in the use and development of GO.",
           "url": "https://doi.org/10.1093/nar/gkaf1292"
-        },
-        {
-          "id": "MED:39638817",
-          "title": "New insights into protein-protein interaction modulators in drug discovery and therapeutic advance.",
-          "method": "",
-          "authors": "Nada H, Choi Y, Kim S, Jeong KS, Meanwell NA, Lee K.",
-          "journal": "Signal transduction and targeted therapy",
-          "year": "2024",
-          "date": "2024-12-06",
-          "doi": "10.1038/s41392-024-02036-3",
-          "cited": 171,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11621763?pdf=render",
-          "keywords": [
-            "Drug Discovery"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Protein-protein interactions (PPIs) are fundamental to cellular signaling and transduction which marks them as attractive therapeutic drug development targets. What were once considered to be undruggable targets have become increasingly feasible due to the progress that has been made over the last two decades and the rapid technological advances. This work explores the influence of technological innovations on PPI research and development. Additionally, the diverse strategies for discovering, modulating, and characterizing PPIs and their corresponding modulators are examined with the aim of presenting a streamlined pipeline for advancing PPI-targeted therapeutics. By showcasing carefully selected case studies in PPI modulator discovery and development, we aim to illustrate the efficacy of various strategies for identifying, optimizing, and overcoming challenges associated with PPI modulator design. The valuable lessons and insights gained from the identification, optimization, and approval of PPI modulators are discussed with the aim of demonstrating that PPI modulators have transitioned beyond early-stage drug discovery and now represent a prime opportunity with significant potential. The selected examples of PPI modulators encompass those developed for cancer, inflammation and immunomodulation, as well as antiviral applications. This perspective aims to establish a foundation for the effective targeting and modulation of PPIs using PPI modulators and pave the way for future drug development.",
-          "url": "https://doi.org/10.1038/s41392-024-02036-3"
         },
         {
           "id": "MED:39775838",
@@ -10303,6 +10280,40 @@
           ],
           "abstract": "Motivation As one of the recalcitrant challenges in life sciences and biomedicine, protein function prediction suffers from a deluge of AI-designed proteins, particularly having to face multi-modal information in the era of big data. Importing the high-throughput neural-network-based prediction framework to replace the low-throughput biological experiments, a universal multi-modal method is straightforward in addressing the growing gap between known sequences and predicting functions. Results To bridge the gap, we propose ProtGO, a three-step framework for predicting protein function, which leverages the credible Gene Ontology (GO) knowledge base and integrates four common modalities. Specifically, we first introduce frontier pre-trained protein language models (PLMs) for representation learning of mainstay functional protein sequences. For the remaining multi-modal data, we design a text alignment module for explainable text descriptions, a taxonomy encoding module for species-specific taxonomy, and a GO graph embedding module for biological GO relations. Each module is independent and adaptive for the referenced modalities. By harnessing these four knowledge representations, ProtGO maximizes the potential of GO resources, enhancing the performance of vanilla PLMs and biological language models (LMs) in downstream GO prediction tasks. Extensive experiments demonstrate that ProtGO significantly advances the abilities of state-of-the-art PLMs to predict protein functions: approximately 8% to 27% increase in the maximum F1 measure (Fmax) compared to base models. These comprehensive studies confirm ProtGO's capability to deliver outstanding performance in protein function prediction by utilizing a rich blend of functional and evolutionary knowledge. Availability and implementation Our source code and all the data are available at https://github.com/sunyatawang/ProtGO.",
           "url": "https://doi.org/10.1093/bioinformatics/btaf390"
+        },
+        {
+          "id": "MED:40400398",
+          "title": "Genetics of catatonia: a systematic review of case reports and a gene pathway analysis.",
+          "method": "Genetics of catatonia",
+          "authors": "Moyal M, Iftimovici A, Ghoul W, Plaze M, Chaumette B.",
+          "journal": "European psychiatry : the journal of the Association of European Psychiatrists",
+          "year": "2025",
+          "date": "2025-05-22",
+          "doi": "10.1192/j.eurpsy.2025.2458",
+          "cited": 8,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12188362?pdf=render",
+          "keywords": [
+            "Variants",
+            "Genetic",
+            "Neurodevelopmental",
+            "Gabaergic Interneurons",
+            "Catatonic Syndrome",
+            "Excitation/inhibition Imbalance",
+            "Catatonia"
+          ],
+          "tasks": [
+            "enrichment",
+            "ontology"
+          ],
+          "datasets": [
+            "db:go"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background Neurodevelopmental conditions are crucial risk factors for catatonia in pediatric and adult populations. Recent case reports and studies have identified an increasing number of genetic abnormalities likely contributing to catatonia. Catatonia associated with genetic abnormalities is challenging in terms of identification, chronicity, and resistance to treatment. In addition, understanding these genetic abnormalities through identifying rare single nucleotide and copy number variants may offer valuable insights into the underlying pathophysiology. Methods We conducted a systematic review of all genetic abnormalities reported with catatonia and performed a gene-set enrichment analysis. Our systematic literature search for relevant articles published through July 15, 2024, using combinations of \"catatonia,\" \"catatonic syndrome,\" \"genetic,\" and \"genes\" in PubMed, yielded 317 articles. Of these, 94 were included, covering 374 cases of catatonia and 78 distinct genetic abnormalities. Results This review discusses the clinical presentation of catatonia for each genetic disorder, the treatment strategies, and the putative underlying mechanisms. Conclusions The review highlights that catatonia underpinned by genetic abnormalities presents specific clinical and treatment-response features. Therefore, we propose genetic testing guidelines for catatonia and advocate for systematically investigating catatonia in several genetic diseases. Regarding the pathophysiology of catatonia, the gene ontology of biological processes reveals significant enrichment of variants in synaptic and post-synaptic regulatory genes, particularly within GABAergic neurons, reinforcing the implication of the excitatory/inhibitory imbalance. Finally, genetic variants are enriched in microglial cells, highlighting the role of brain inflammation in triggering catatonia. This comprehensive insight could pave the way for more effective management strategies for this condition.",
+          "url": "https://doi.org/10.1192/j.eurpsy.2025.2458"
         }
       ]
     },
@@ -11160,31 +11171,6 @@
           "url": "https://doi.org/10.1093/nar/gkae1128"
         },
         {
-          "id": "MED:39638817",
-          "title": "New insights into protein-protein interaction modulators in drug discovery and therapeutic advance.",
-          "method": "",
-          "authors": "Nada H, Choi Y, Kim S, Jeong KS, Meanwell NA, Lee K.",
-          "journal": "Signal transduction and targeted therapy",
-          "year": "2024",
-          "date": "2024-12-06",
-          "doi": "10.1038/s41392-024-02036-3",
-          "cited": 171,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11621763?pdf=render",
-          "keywords": [
-            "Drug Discovery"
-          ],
-          "tasks": [
-            "generation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Protein-protein interactions (PPIs) are fundamental to cellular signaling and transduction which marks them as attractive therapeutic drug development targets. What were once considered to be undruggable targets have become increasingly feasible due to the progress that has been made over the last two decades and the rapid technological advances. This work explores the influence of technological innovations on PPI research and development. Additionally, the diverse strategies for discovering, modulating, and characterizing PPIs and their corresponding modulators are examined with the aim of presenting a streamlined pipeline for advancing PPI-targeted therapeutics. By showcasing carefully selected case studies in PPI modulator discovery and development, we aim to illustrate the efficacy of various strategies for identifying, optimizing, and overcoming challenges associated with PPI modulator design. The valuable lessons and insights gained from the identification, optimization, and approval of PPI modulators are discussed with the aim of demonstrating that PPI modulators have transitioned beyond early-stage drug discovery and now represent a prime opportunity with significant potential. The selected examples of PPI modulators encompass those developed for cancer, inflammation and immunomodulation, as well as antiviral applications. This perspective aims to establish a foundation for the effective targeting and modulation of PPIs using PPI modulators and pave the way for future drug development.",
-          "url": "https://doi.org/10.1038/s41392-024-02036-3"
-        },
-        {
           "id": "MED:40547666",
           "title": "AI-Driven Drug Discovery: A Comprehensive Review.",
           "method": "AI-Driven Drug Discovery",
@@ -12022,6 +12008,32 @@
           ],
           "abstract": "Maturation of human pluripotent stem (hPS) cell-derived cardiomyocytes is critical for their use as a model system. Here we mimic human heart maturation pathways in the setting of hPS cell-derived cardiac organoids (hCOs). Specifically, transient activation of 5' AMP-activated protein kinase and estrogen-related receptor enhanced cardiomyocyte maturation, inducing expression of mature sarcomeric and oxidative phosphorylation proteins, and increasing metabolic capacity. hCOs generated using the directed maturation protocol (DM-hCOs) recapitulate cardiac drug responses and, when derived from calsequestrin 2 (CASQ2) and ryanodine receptor 2 (RYR2) mutant hPS cells exhibit a pro-arrhythmia phenotype. These DM-hCOs also comprise multiple cell types, which we characterize and benchmark to the human heart. Modeling of cardiomyopathy caused by a desmoplakin (DSP) mutation resulted in fibrosis and cardiac dysfunction and led to identifying the bromodomain and extra-terminal inhibitor INCB054329 as a drug mitigating the desmoplakin-related functional defect. These findings establish DM-hCOs as a versatile platform for applications in cardiac biology, disease and drug screening.",
           "url": "https://doi.org/10.1038/s44161-025-00669-3"
+        },
+        {
+          "id": "MED:40542107",
+          "title": "A deep generative model for deciphering cellular dynamics and in silico drug discovery in complex diseases.",
+          "method": "",
+          "authors": "Zheng Y, Schupp JC, Adams T, Clair G, Justet A, Ahangari F, Yan X, Hansen P, Carlon M, Cortesi E, Vermant M, Vos R, De Sadeleer LJ, Rosas IO, Pineda R, Sembrat J, Königshoff M, McDonough JE, Vanaudenaerde BM, Wuyts WA, Kaminski N, Ding J.",
+          "journal": "Nature biomedical engineering",
+          "year": "2025",
+          "date": "2025-06-20",
+          "doi": "10.1038/s41551-025-01423-7",
+          "cited": 30,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12705450?pdf=render",
+          "keywords": [
+            "Idiopathic Pulmonary Fibrosis",
+            "Drug Discovery"
+          ],
+          "tasks": [
+            "generation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Human diseases are characterized by intricate cellular dynamics. Single-cell transcriptomics provides critical insights, yet a persistent gap remains in computational tools for detailed disease progression analysis and targeted in silico drug interventions. Here we introduce UNAGI, a deep generative neural network tailored to analyse time-series single-cell transcriptomic data. This tool captures the complex cellular dynamics underlying disease progression, enhancing drug perturbation modelling and screening. When applied to a dataset from patients with idiopathic pulmonary fibrosis, UNAGI learns disease-informed cell embeddings that sharpen our understanding of disease progression, leading to the identification of potential therapeutic drug candidates. Validation using proteomics reveals the accuracy of UNAGI's cellular dynamics analysis, and the use of the fibrotic cocktail-treated human precision-cut lung slices confirms UNAGI's predictions that nifedipine, an antihypertensive drug, may have anti-fibrotic effects on human tissues. UNAGI's versatility extends to other diseases, including COVID, demonstrating adaptability and confirming its broader applicability in decoding complex cellular dynamics beyond idiopathic pulmonary fibrosis, amplifying its use in the quest for therapeutic solutions across diverse pathological landscapes.",
+          "url": "https://doi.org/10.1038/s41551-025-01423-7"
         }
       ]
     },
