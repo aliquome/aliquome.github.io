@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:58:12Z",
+  "generated_at": "2026-12-09T17:05:41Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -6190,6 +6190,33 @@
           "url": "https://doi.org/10.1038/s41467-025-64292-3"
         },
         {
+          "id": "MED:41266321",
+          "title": "Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues.",
+          "method": "",
+          "authors": "Wang H, Huang R, Nelson J, Gao C, Tran M, Yeaton A, Krishna S, Felt K, Pfaff KL, Bowman T, Rodig SJ, Wei K, Goods BA, Farhi SL.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-11-20",
+          "doi": "10.1038/s41467-025-64990-y",
+          "cited": 115,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12635344?pdf=render",
+          "keywords": [
+            "Tissue Array Analysis",
+            "Spatial Transcriptomics"
+          ],
+          "tasks": [
+            "clustering",
+            "spatial"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Emerging imaging spatial transcriptomics (iST) platforms and coupled analytical methods can recover cell-to-cell interactions, groups of spatially covarying genes, and gene signatures associated with pathological features, and are thus particularly well-suited for applications in formalin fixed paraffin embedded (FFPE) tissues. Here, we benchmark the performance of three commercial iST platforms-10X Xenium, Vizgen MERSCOPE, and Nanostring CosMx-on serial sections from tissue microarrays (TMAs) containing 17 tumor and 16 normal tissue types for both relative technical and biological performance. On matched genes, we find that Xenium consistently generates higher transcript counts per gene without sacrificing specificity. Xenium and CosMx measure RNA transcripts in concordance with orthogonal single-cell transcriptomics. All three platforms can perform spatially resolved cell typing with varying degrees of sub-clustering capabilities, with Xenium and CosMx finding slightly more clusters than MERSCOPE, albeit with different false discovery rates and cell segmentation error frequencies. Taken together, our analyses provide a comprehensive benchmark to guide the choice of iST method as researchers design studies with precious samples in this rapidly evolving field.",
+          "url": "https://doi.org/10.1038/s41467-025-64990-y"
+        },
+        {
           "id": "MED:40251685",
           "title": "Zero-shot evaluation reveals limitations of single-cell foundation models.",
           "method": "",
@@ -6244,33 +6271,6 @@
           ],
           "abstract": "A comprehensive understanding of the evolution of the immune landscape in humans across the entire lifespan at single-cell transcriptional and protein levels, during development, maturation and senescence is currently lacking. We recruited a total of 220 healthy volunteers from the Shanghai Pudong Cohort (NCT05206643), spanning 13 age groups from 0 to over 90 years, and profiled their peripheral immune cells through single-cell RNA-sequencing coupled with single T cell and B cell receptor sequencing, high-throughput mass cytometry, bulk RNA-sequencing and flow cytometry validation experiments. We revealed that T cells were the most strongly affected by age and experienced the most intensive rewiring in cell-cell interactions during specific age. Different T cell subsets displayed different aging patterns in both transcriptomes and immune repertoires; examples included GNLY + CD8 + effector memory T cells, which exhibited the highest clonal expansion among all T cell subsets and displayed distinct functional signatures in children and the elderly; and CD8 + MAIT cells, which reached their peaks of relative abundance, clonal diversity and antibacterial capability in adolescents and then gradually tapered off. Interestingly, we identified and experimentally verified a previously unrecognized 'cytotoxic' B cell subset that was enriched in children. Finally, an immune age prediction model was developed based on lifecycle-wide single-cell data that can evaluate the immune status of healthy individuals and identify those with disturbed immune functions. Our work provides both valuable insights and resources for further understanding the aging of the immune system across the whole human lifespan.",
           "url": "https://doi.org/10.1038/s41590-024-02059-6"
-        },
-        {
-          "id": "MED:41266321",
-          "title": "Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues.",
-          "method": "",
-          "authors": "Wang H, Huang R, Nelson J, Gao C, Tran M, Yeaton A, Krishna S, Felt K, Pfaff KL, Bowman T, Rodig SJ, Wei K, Goods BA, Farhi SL.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-11-20",
-          "doi": "10.1038/s41467-025-64990-y",
-          "cited": 109,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12635344?pdf=render",
-          "keywords": [
-            "Tissue Array Analysis",
-            "Spatial Transcriptomics"
-          ],
-          "tasks": [
-            "clustering",
-            "spatial"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Emerging imaging spatial transcriptomics (iST) platforms and coupled analytical methods can recover cell-to-cell interactions, groups of spatially covarying genes, and gene signatures associated with pathological features, and are thus particularly well-suited for applications in formalin fixed paraffin embedded (FFPE) tissues. Here, we benchmark the performance of three commercial iST platforms-10X Xenium, Vizgen MERSCOPE, and Nanostring CosMx-on serial sections from tissue microarrays (TMAs) containing 17 tumor and 16 normal tissue types for both relative technical and biological performance. On matched genes, we find that Xenium consistently generates higher transcript counts per gene without sacrificing specificity. Xenium and CosMx measure RNA transcripts in concordance with orthogonal single-cell transcriptomics. All three platforms can perform spatially resolved cell typing with varying degrees of sub-clustering capabilities, with Xenium and CosMx finding slightly more clusters than MERSCOPE, albeit with different false discovery rates and cell segmentation error frequencies. Taken together, our analyses provide a comprehensive benchmark to guide the choice of iST method as researchers design studies with precious samples in this rapidly evolving field.",
-          "url": "https://doi.org/10.1038/s41467-025-64990-y"
         },
         {
           "id": "MED:40442373",
@@ -12992,6 +12992,35 @@
           "url": "https://doi.org/10.1093/nar/gkae940"
         },
         {
+          "id": "MED:42457959",
+          "title": "An encyclopedia of human enhancer-gene regulatory interactions.",
+          "method": "",
+          "authors": "Gschwind AR, Mualim KS, Karbalayghareh A, Sheth MU, Dey KK, Jagoda E, Nurtdinov RN, Xi W, Tan AS, Galante J, Jones H, Ma XR, Yao D, Amgalan D, Ray J, Munger CJ, Nasser J, Avsec Ž, James BT, Shamim MS, Durand NC, Rao SSP, Mahajan R, Doughty BR, Andreeva K, Ulirsch JC, Fan K, Perez EM, Nguyen TC, Kelley DR, Finucane HK, Moore JE, Weng Z, Kellis M, Bassik MC, Ustun B, Price AL, Beer MA, Guigó R, Stamatoyannopoulos JA, Lieberman Aiden E, Greenleaf WJ, Leslie CS, Steinmetz LM, Kundaje A, Engreitz JM.",
+          "journal": "Nature",
+          "year": "2026",
+          "date": "2026-07-15",
+          "doi": "10.1038/s41586-026-10781-4",
+          "cited": 73,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13471189?pdf=render",
+          "keywords": [
+            "Gene Expression Regulation",
+            "Epistasis, Genetic",
+            "Genome, Human",
+            "Gene Regulatory Networks",
+            "Enhancer Elements, Genetic"
+          ],
+          "tasks": [
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Identifying transcriptional enhancers and their target genes is essential for understanding gene regulation and the effect of human genetic variation on disease 1-6 . Here we create and evaluate a resource of more than 92 million enhancer-gene regulatory interactions across 1,458 biosamples covering 369 cell types and tissues, by integrating predictive models, chromatin states, three-dimensional contacts and large-scale genetic perturbations generated by the ENCODE Consortium 7 . We first create a systematic benchmarking pipeline to compare predictive models, assembling a dataset of 10,356 element-gene pairs measured in CRISPR perturbation experiments, more than 30,000 fine-mapped expression quantitative trait loci and 569 fine-mapped genome-wide association study (GWAS) variants linked to a probable causal gene. Using this framework, we develop ENCODE-rE2G, a predictive model achieving state-of-the-art performance across several prediction tasks, demonstrating that iterative perturbations and supervised machine learning can build increasingly accurate predictive models of enhancer regulation. Using ENCODE-rE2G, we build an encyclopedia of enhancer-gene regulatory interactions in the human genome, revealing global properties of enhancer networks, identifying differences in regulatory complexity across genes and improving analyses linking noncoding variants to target genes and cell types for common complex diseases. By interpreting the model, we find that beyond enhancer activity and three-dimensional enhancer-promoter contacts, additional features that guide enhancer-promoter communication include promoter class and enhancer-enhancer synergy. These genome-wide maps of enhancer-gene regulatory interactions, benchmarking software, predictive models and insights about enhancer function provide a valuable resource for future studies of gene regulation and human genetics.",
+          "url": "https://doi.org/10.1038/s41586-026-10781-4"
+        },
+        {
           "id": "MED:40102876",
           "title": "Lactate accumulation induces H4K12la to activate super-enhancer-driven RAD23A expression and promote niraparib resistance in ovarian cancer.",
           "method": "",
@@ -13085,35 +13114,6 @@
           ],
           "abstract": "This study investigates the relationship between physical activity (PA) levels and DNA methylation (DNAm)-predicted epigenetic clocks in a U.S. population sample (n = 948, mean age 62, 49% female). Eight epigenetic clocks were analyzed, revealing that higher PA levels were significantly associated with younger biological ages across all indicators, with the strongest effects observed for SkinBloodAge and LinAge. Multivariable linear regression models, adjusted for sociodemographic and lifestyle factors, highlighted the potential of PA to reduce biological ageing. Subgroup analyses indicated that these associations were more pronounced among non-Hispanic whites, individuals with a BMI of 25-30, and former smokers, suggesting that the impact of PA varies across different groups. These findings emphasize the role of PA in slowing biological ageing and reducing age-related health risks. Promoting regular PA, especially among older adults and those with higher BMI, could improve well-being and lifespan, highlighting PA as a modifiable factor in healthy ageing and age-related disease prevention.",
           "url": "https://doi.org/10.1038/s41514-025-00217-0"
-        },
-        {
-          "id": "MED:42457959",
-          "title": "An encyclopedia of human enhancer-gene regulatory interactions.",
-          "method": "",
-          "authors": "Gschwind AR, Mualim KS, Karbalayghareh A, Sheth MU, Dey KK, Jagoda E, Nurtdinov RN, Xi W, Tan AS, Galante J, Jones H, Ma XR, Yao D, Amgalan D, Ray J, Munger CJ, Nasser J, Avsec Ž, James BT, Shamim MS, Durand NC, Rao SSP, Mahajan R, Doughty BR, Andreeva K, Ulirsch JC, Fan K, Perez EM, Nguyen TC, Kelley DR, Finucane HK, Moore JE, Weng Z, Kellis M, Bassik MC, Ustun B, Price AL, Beer MA, Guigó R, Stamatoyannopoulos JA, Lieberman Aiden E, Greenleaf WJ, Leslie CS, Steinmetz LM, Kundaje A, Engreitz JM.",
-          "journal": "Nature",
-          "year": "2026",
-          "date": "2026-07-15",
-          "doi": "10.1038/s41586-026-10781-4",
-          "cited": 55,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13471189?pdf=render",
-          "keywords": [
-            "Gene Expression Regulation",
-            "Epistasis, Genetic",
-            "Genome, Human",
-            "Gene Regulatory Networks",
-            "Enhancer Elements, Genetic"
-          ],
-          "tasks": [
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Identifying transcriptional enhancers and their target genes is essential for understanding gene regulation and the effect of human genetic variation on disease 1-6 . Here we create and evaluate a resource of more than 92 million enhancer-gene regulatory interactions across 1,458 biosamples covering 369 cell types and tissues, by integrating predictive models, chromatin states, three-dimensional contacts and large-scale genetic perturbations generated by the ENCODE Consortium 7 . We first create a systematic benchmarking pipeline to compare predictive models, assembling a dataset of 10,356 element-gene pairs measured in CRISPR perturbation experiments, more than 30,000 fine-mapped expression quantitative trait loci and 569 fine-mapped genome-wide association study (GWAS) variants linked to a probable causal gene. Using this framework, we develop ENCODE-rE2G, a predictive model achieving state-of-the-art performance across several prediction tasks, demonstrating that iterative perturbations and supervised machine learning can build increasingly accurate predictive models of enhancer regulation. Using ENCODE-rE2G, we build an encyclopedia of enhancer-gene regulatory interactions in the human genome, revealing global properties of enhancer networks, identifying differences in regulatory complexity across genes and improving analyses linking noncoding variants to target genes and cell types for common complex diseases. By interpreting the model, we find that beyond enhancer activity and three-dimensional enhancer-promoter contacts, additional features that guide enhancer-promoter communication include promoter class and enhancer-enhancer synergy. These genome-wide maps of enhancer-gene regulatory interactions, benchmarking software, predictive models and insights about enhancer function provide a valuable resource for future studies of gene regulation and human genetics.",
-          "url": "https://doi.org/10.1038/s41586-026-10781-4"
         },
         {
           "id": "MED:39789010",
