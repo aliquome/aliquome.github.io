@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:05:41Z",
+  "generated_at": "2026-12-11T19:51:48Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -120,7 +120,7 @@
           "year": "2014",
           "date": "2014-11-19",
           "doi": "10.1371/journal.pone.0112963",
-          "cited": 7948,
+          "cited": 8313,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4237348?pdf=render",
           "keywords": [
@@ -546,6 +546,32 @@
           "url": "https://doi.org/10.1186/gb-2009-10-4-r42"
         },
         {
+          "id": "MED:38866550",
+          "title": "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA.",
+          "method": "BRAKER3",
+          "authors": "Gabriel L, Brůna T, Hoff KJ, Ebel M, Lomsadze A, Borodovsky M, Stanke M.",
+          "journal": "Genome research",
+          "year": "2024",
+          "date": "2024-06-25",
+          "doi": "10.1101/gr.278090.123",
+          "cited": 843,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11216308?pdf=render",
+          "keywords": [
+            "Software",
+            "Molecular Sequence Annotation"
+          ],
+          "tasks": [
+            "annotation"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Gene prediction has remained an active area of bioinformatics research for a long time. Still, gene prediction in large eukaryotic genomes presents a challenge that must be addressed by new algorithms. The amount and significance of the evidence available from transcriptomes and proteomes vary across genomes, between genes, and even along a single gene. User-friendly and accurate annotation pipelines that can cope with such data heterogeneity are needed. The previously developed annotation pipelines BRAKER1 and BRAKER2 use RNA-seq or protein data, respectively, but not both. A further significant performance improvement integrating all three data types was made by the recently released GeneMark-ETP. We here present the BRAKER3 pipeline that builds on GeneMark-ETP and AUGUSTUS, and further improves accuracy using the TSEBRA combiner. BRAKER3 annotates protein-coding genes in eukaryotic genomes using both short-read RNA-seq and a large protein database, along with statistical models learned iteratively and specifically for the target genome. We benchmarked the new pipeline on genomes of 11 species under an assumed level of relatedness of the target species proteome to available proteomes. BRAKER3 outperforms BRAKER1 and BRAKER2. The average transcript-level F1-score is increased by about 20 percentage points on average, whereas the difference is most pronounced for species with large and complex genomes. BRAKER3 also outperforms other existing tools, MAKER2, Funannotate, and FINDER. The code of BRAKER3 is available on GitHub and as a ready-to-run Docker container for execution with Docker or Singularity. Overall, BRAKER3 is an accurate, easy-to-use tool for eukaryotic genome annotation.",
+          "url": "https://doi.org/10.1101/gr.278090.123"
+        },
+        {
           "id": "MED:30864657",
           "title": "MitoZ: a toolkit for animal mitochondrial genome assembly, annotation and visualization.",
           "method": "MitoZ",
@@ -626,32 +652,6 @@
           ],
           "abstract": "The Reference Sequence (RefSeq) project at the National Center for Biotechnology Information (NCBI) provides annotation for over 95 000 prokaryotic genomes that meet standards for sequence quality, completeness, and freedom from contamination. Genomes are annotated by a single Prokaryotic Genome Annotation Pipeline (PGAP) to provide users with a resource that is as consistent and accurate as possible. Notable recent changes include the development of a hierarchical evidence scheme, a new focus on curating annotation evidence sources, the addition and curation of protein profile hidden Markov models (HMMs), release of an updated pipeline (PGAP-4), and comprehensive re-annotation of RefSeq prokaryotic genomes. Antimicrobial resistance proteins have been reannotated comprehensively, improved structural annotation of insertion sequence transposases and selenoproteins is provided, curated complex domain architectures have given upgraded names to millions of multidomain proteins, and we introduce a new kind of annotation rule-BlastRules. Continual curation of supporting evidence, and propagation of improved names onto RefSeq proteins ensures that the functional annotation of genomes is kept current. An increasing share of our annotation now derives from HMMs and other sets of annotation rules that are portable by nature, and available for download and for reuse by other investigators. RefSeq is found at https://www.ncbi.nlm.nih.gov/refseq/.",
           "url": "https://doi.org/10.1093/nar/gkx1068"
-        },
-        {
-          "id": "MED:38866550",
-          "title": "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA.",
-          "method": "BRAKER3",
-          "authors": "Gabriel L, Brůna T, Hoff KJ, Ebel M, Lomsadze A, Borodovsky M, Stanke M.",
-          "journal": "Genome research",
-          "year": "2024",
-          "date": "2024-06-25",
-          "doi": "10.1101/gr.278090.123",
-          "cited": 792,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11216308?pdf=render",
-          "keywords": [
-            "Software",
-            "Molecular Sequence Annotation"
-          ],
-          "tasks": [
-            "annotation"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Gene prediction has remained an active area of bioinformatics research for a long time. Still, gene prediction in large eukaryotic genomes presents a challenge that must be addressed by new algorithms. The amount and significance of the evidence available from transcriptomes and proteomes vary across genomes, between genes, and even along a single gene. User-friendly and accurate annotation pipelines that can cope with such data heterogeneity are needed. The previously developed annotation pipelines BRAKER1 and BRAKER2 use RNA-seq or protein data, respectively, but not both. A further significant performance improvement integrating all three data types was made by the recently released GeneMark-ETP. We here present the BRAKER3 pipeline that builds on GeneMark-ETP and AUGUSTUS, and further improves accuracy using the TSEBRA combiner. BRAKER3 annotates protein-coding genes in eukaryotic genomes using both short-read RNA-seq and a large protein database, along with statistical models learned iteratively and specifically for the target genome. We benchmarked the new pipeline on genomes of 11 species under an assumed level of relatedness of the target species proteome to available proteomes. BRAKER3 outperforms BRAKER1 and BRAKER2. The average transcript-level F1-score is increased by about 20 percentage points on average, whereas the difference is most pronounced for species with large and complex genomes. BRAKER3 also outperforms other existing tools, MAKER2, Funannotate, and FINDER. The code of BRAKER3 is available on GitHub and as a ready-to-run Docker container for execution with Docker or Singularity. Overall, BRAKER3 is an accurate, easy-to-use tool for eukaryotic genome annotation.",
-          "url": "https://doi.org/10.1101/gr.278090.123"
         },
         {
           "id": "MED:30107434",
@@ -1484,6 +1484,35 @@
           "url": "https://doi.org/10.1101/gr.280274.124"
         },
         {
+          "id": "MED:40442108",
+          "title": "Pangenome analysis reveals yield- and fiber-related diversity and interspecific gene flow in Gossypium barbadense L.",
+          "method": "",
+          "authors": "Meng Q, Xie P, Xu Z, Tang J, Hui L, Gu J, Gu X, Jiang S, Rong Y, Zhang J, Udall JA, Grover CE, Zheng K, Chen Q, Kong J, Wang M, Nie X, Lin Z, Jin S, Wendel JF, Zhang X, Yuan D.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-05-29",
+          "doi": "10.1038/s41467-025-60254-x",
+          "cited": 22,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12122945?pdf=render",
+          "keywords": [
+            "Gossypium",
+            "Genome, Plant",
+            "Cotton Fiber",
+            "Gene Flow"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Gossypium barbadense is renowned for its superior fiber quality, particularly its extra-long fibers, although its fiber yield is lower compared to G. hirsutum. Here, to further reveal fiber-related genomic variants of G. barbadense, we de novo assemble 12 genomes of G. barbadense that span the wild-to-domesticated continuum, and construct a graph-based pangenome by integrating these assemblies and 17 publicly available tetraploid cotton genome assemblies. We uncover the divergent evolutionary trajectories and subsequent exchanges between G. barbadense and G. hirsutum through investigation of structural variants (SVs). We perform the SV-based GWAS analysis in G. barbadense and identify four, three, and seven candidate SVs for fiber length, fiber strength, and lint percentage, respectively. Furthermore, we detect the underlying candidate genes and uncover the origin and distribution of favorable alleles, and reveal the tradeoff between lint percentage and fiber quality. These pangenome and trait-associated SVs provide insights into and resources for improving cotton fiber.",
+          "url": "https://doi.org/10.1038/s41467-025-60254-x"
+        },
+        {
           "id": "MED:39742300",
           "title": "Pangenome and genome variation analyses of pigs unveil genomic facets for their adaptation and agronomic characteristics.",
           "method": "",
@@ -1540,35 +1569,6 @@
           ],
           "abstract": "The Mycobacterium tuberculosis complex (MTBC) is a group of bacteria causing tuberculosis (TB) in humans and animals. Understanding MTBC genetic diversity is crucial for insights into its adaptation and traits related to survival, virulence, and antibiotic resistance. While it is known that within-MTBC diversity is characterised by large deletions found only in certain lineages (regions of difference [RDs]), a comprehensive pangenomic analysis incorporating both coding and non-coding regions remains unexplored. We utilised a curated dataset representing various MTBC genomes, including under-represented lineages, to quantify the full diversity of the MTBC pangenome. The MTBC was found to have a small, closed pangenome with distinct genomic features and RDs both between lineages (as previously known) and between sub-lineages. The accessory genome was identified to be a product of genome reduction, showing both divergent and convergent deletions. This variation has implications for traits like virulence, drug resistance, and metabolism. The study provides a comprehensive understanding of the MTBC pangenome, highlighting the importance of genome reduction in its evolution, and underlines the significance of genomic variations in determining the pathogenic traits of different MTBC lineages.",
           "url": "https://doi.org/10.7554/elife.97870"
-        },
-        {
-          "id": "MED:40442108",
-          "title": "Pangenome analysis reveals yield- and fiber-related diversity and interspecific gene flow in Gossypium barbadense L.",
-          "method": "",
-          "authors": "Meng Q, Xie P, Xu Z, Tang J, Hui L, Gu J, Gu X, Jiang S, Rong Y, Zhang J, Udall JA, Grover CE, Zheng K, Chen Q, Kong J, Wang M, Nie X, Lin Z, Jin S, Wendel JF, Zhang X, Yuan D.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-05-29",
-          "doi": "10.1038/s41467-025-60254-x",
-          "cited": 21,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12122945?pdf=render",
-          "keywords": [
-            "Gossypium",
-            "Genome, Plant",
-            "Cotton Fiber",
-            "Gene Flow"
-          ],
-          "tasks": [
-            "assembly",
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Gossypium barbadense is renowned for its superior fiber quality, particularly its extra-long fibers, although its fiber yield is lower compared to G. hirsutum. Here, to further reveal fiber-related genomic variants of G. barbadense, we de novo assemble 12 genomes of G. barbadense that span the wild-to-domesticated continuum, and construct a graph-based pangenome by integrating these assemblies and 17 publicly available tetraploid cotton genome assemblies. We uncover the divergent evolutionary trajectories and subsequent exchanges between G. barbadense and G. hirsutum through investigation of structural variants (SVs). We perform the SV-based GWAS analysis in G. barbadense and identify four, three, and seven candidate SVs for fiber length, fiber strength, and lint percentage, respectively. Furthermore, we detect the underlying candidate genes and uncover the origin and distribution of favorable alleles, and reveal the tradeoff between lint percentage and fiber quality. These pangenome and trait-associated SVs provide insights into and resources for improving cotton fiber.",
-          "url": "https://doi.org/10.1038/s41467-025-60254-x"
         },
         {
           "id": "MED:40634612",
@@ -3407,7 +3407,7 @@
           "year": "2015",
           "date": "2015-01-01",
           "doi": "10.5114/wo.2014.47136",
-          "cited": 3109,
+          "cited": 3122,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC4322527?pdf=render",
           "keywords": [
@@ -4507,7 +4507,7 @@
           "year": "2025",
           "date": "2025-05-30",
           "doi": "10.1038/s41467-025-60028-5",
-          "cited": 35,
+          "cited": 42,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC12122724?pdf=render",
           "keywords": [
@@ -4846,6 +4846,35 @@
           "url": "https://doi.org/10.1093/gigascience/giae082"
         },
         {
+          "id": "MED:40443402",
+          "title": "Deciphering the role of ELAVL1: Insights from pan-cancer multiomics analyses with emphasis on nasopharyngeal carcinoma.",
+          "method": "",
+          "authors": "Xie J, Xie Y, Tan W, Ye Y, Ou X, Zou X, He Z, Wu J, Deng X, Tang H, He L, Li K, Luo P, Bai K, Huang G, Li J.",
+          "journal": "Journal of translational internal medicine",
+          "year": "2025",
+          "date": "2025-04-01",
+          "doi": "10.1515/jtim-2025-0009",
+          "cited": 25,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12116272?pdf=render",
+          "keywords": [
+            "Nasopharyngeal carcinoma",
+            "Biomarker",
+            "Multi-omics",
+            "Pan-cancer",
+            "Elavl1"
+          ],
+          "tasks": [
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background and objectives Cancer continues to be a predominant cause of mortality worldwide, underscoring the critical need to identify and develop novel biomarkers to improve prognostic accuracy and therapeutic approaches. The dysregulation of ELAVL1 is linked to various diseases, including cancer. Nevertheless, its role across different cancer types remains insufficiently investigated. Methods We conducted a systematic investigation into the expression patterns, prognostic significance, genomic alterations, modifications, and functional implications of ELAVL1 in pan-cancer types. Besides, we performed in vitro and in vivo experiments to confirm the role of ELAVL1 in nasopharyngeal carcinoma (NPC). Results By utilizing multi-omics datasets, we found obvious overexpression of ELAVL1 in various cancer types at both the mRNA and protein levels, with predominant expression in malignant cells. Survival analysis revealed that increased ELAVL1 expression was linked to unfavorable outcomes in certain cancers; however, its effect difers among various cancer types. Additionally, we found that the genomic alterations and modifications of ELAVL1 were related to tumor progression. We discovered that ELAVL1 was elevated in NPC tissues. In addition, survival analysis indicated that NPC patients with higher ELAVL1 expression had worse prognoses. Functional assays demonstrated that ELAVL1 suppression led to decreased proliferation and migration in NPC cell lines. Moreover, ELAVL1 knockdown effectively inhibited NPC progression in the lymph node and lung metastasis models. Conclusions In summary, ELAVL1 exhibits diverse and complex involvement in tumor progression. Targeting it might inhibit tumor progression, making it a promising biomarker and therapeutic target for enhancing cancer treatment outcomes.",
+          "url": "https://doi.org/10.1515/jtim-2025-0009"
+        },
+        {
           "id": "MED:40149360",
           "title": "Tumor Heterogeneity and the Immune Response in Non-Small Cell Lung Cancer: Emerging Insights and Implications for Immunotherapy.",
           "method": "",
@@ -4914,35 +4943,6 @@
           ],
           "abstract": "DNA methylation is a fundamental epigenetic modification that regulates gene expression and maintains genomic stability. Consequently, DNA methylation remains a key biomarker in cancer research, playing a vital role in diagnosis, prognosis, and tailored treatment strategies. Aberrant methylation patterns enable early cancer detection and therapeutic stratification; however, their complex patterns necessitates advanced analytical tools. Recent advances in artificial intelligence (AI) and machine learning (ML), including deep learning networks and graph-based models, have revolutionized cancer epigenomics by enabling rapid, high-resolution analysis of DNA methylation profiles. Moreover, these technologies are accelerating the development of Multi-Cancer Early Detection (MCED) tests, such as GRAIL's Galleri and CancerSEEK, which improve diagnostic accuracy across diverse cancer types. In this review, we explore the synergy between AI and DNA methylation profiling to advance precision oncology. We first examine the role of DNA methylation as a biomarker in cancer, followed by an overview of DNA profiling technologies. We then assess how AI-driven approaches transform clinical practice by enabling early detection and accurate classification. Despite their promise, challenges remain, including limited sensitivity for early-stage cancers, the black-box nature of many AI algorithms, and the need for validation across diverse populations to ensure equitable implementation. Future directions include integrating multi-omics data, developing explainable AI frameworks, and addressing ethical concerns, such as data privacy and algorithmic bias. By overcoming these gaps, AI-powered epigenetic diagnostics can enable earlier detection, more effective treatments, and improved patient outcomes, globally. In summary, this review synthesizes current advancements in the field and envisions a future where AI and epigenomics converge to redefine cancer diagnostics and therapy.",
           "url": "https://doi.org/10.1186/s13072-025-00595-5"
-        },
-        {
-          "id": "MED:40443402",
-          "title": "Deciphering the role of ELAVL1: Insights from pan-cancer multiomics analyses with emphasis on nasopharyngeal carcinoma.",
-          "method": "",
-          "authors": "Xie J, Xie Y, Tan W, Ye Y, Ou X, Zou X, He Z, Wu J, Deng X, Tang H, He L, Li K, Luo P, Bai K, Huang G, Li J.",
-          "journal": "Journal of translational internal medicine",
-          "year": "2025",
-          "date": "2025-04-01",
-          "doi": "10.1515/jtim-2025-0009",
-          "cited": 24,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12116272?pdf=render",
-          "keywords": [
-            "Nasopharyngeal carcinoma",
-            "Biomarker",
-            "Multi-omics",
-            "Pan-cancer",
-            "Elavl1"
-          ],
-          "tasks": [
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background and objectives Cancer continues to be a predominant cause of mortality worldwide, underscoring the critical need to identify and develop novel biomarkers to improve prognostic accuracy and therapeutic approaches. The dysregulation of ELAVL1 is linked to various diseases, including cancer. Nevertheless, its role across different cancer types remains insufficiently investigated. Methods We conducted a systematic investigation into the expression patterns, prognostic significance, genomic alterations, modifications, and functional implications of ELAVL1 in pan-cancer types. Besides, we performed in vitro and in vivo experiments to confirm the role of ELAVL1 in nasopharyngeal carcinoma (NPC). Results By utilizing multi-omics datasets, we found obvious overexpression of ELAVL1 in various cancer types at both the mRNA and protein levels, with predominant expression in malignant cells. Survival analysis revealed that increased ELAVL1 expression was linked to unfavorable outcomes in certain cancers; however, its effect difers among various cancer types. Additionally, we found that the genomic alterations and modifications of ELAVL1 were related to tumor progression. We discovered that ELAVL1 was elevated in NPC tissues. In addition, survival analysis indicated that NPC patients with higher ELAVL1 expression had worse prognoses. Functional assays demonstrated that ELAVL1 suppression led to decreased proliferation and migration in NPC cell lines. Moreover, ELAVL1 knockdown effectively inhibited NPC progression in the lymph node and lung metastasis models. Conclusions In summary, ELAVL1 exhibits diverse and complex involvement in tumor progression. Targeting it might inhibit tumor progression, making it a promising biomarker and therapeutic target for enhancing cancer treatment outcomes.",
-          "url": "https://doi.org/10.1515/jtim-2025-0009"
         },
         {
           "id": "MED:40021663",
@@ -7826,6 +7826,39 @@
           "url": "https://doi.org/10.1038/s41592-025-02656-9"
         },
         {
+          "id": "MED:39665266",
+          "title": "S-PLM: Structure-Aware Protein Language Model via Contrastive Learning Between Sequence and Structure.",
+          "method": "S-PLM",
+          "authors": "Wang D, Pourmirzaei M, Abbas UL, Zeng S, Manshour N, Esmaili F, Poudel B, Jiang Y, Shao Q, Chen J, Xu D.",
+          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+          "year": "2025",
+          "date": "2024-12-12",
+          "doi": "10.1002/advs.202404212",
+          "cited": 50,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11791933?pdf=render",
+          "keywords": [
+            "protein structure",
+            "Protein Function Prediction",
+            "Deep Learning",
+            "Contrastive Learning",
+            "Protein Language Model",
+            "Proteins",
+            "Computational Biology",
+            "Machine Learning"
+          ],
+          "tasks": [
+            "function",
+            "language-model"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Proteins play an essential role in various biological and engineering processes. Large protein language models (PLMs) present excellent potential to reshape protein research by accelerating the determination of protein functions and the design of proteins with the desired functions. The prediction and design capacity of PLMs relies on the representation gained from the protein sequences. However, the lack of crucial 3D structure information in most PLMs restricts the prediction capacity of PLMs in various applications, especially those heavily dependent on 3D structures. To address this issue, S-PLM is introduced as a 3D structure-aware PLM that utilizes multi-view contrastive learning to align the sequence and 3D structure of a protein in a coordinated latent space. S-PLM applies Swin-Transformer on AlphaFold-predicted protein structures to embed the structural information and fuses it into sequence-based embedding from ESM2. Additionally, a library of lightweight tuning tools is provided to adapt S-PLM for diverse downstream protein prediction tasks. The results demonstrate S-PLM's superior performance over sequence-only PLMs on all protein clustering and classification tasks, achieving competitiveness comparable to state-of-the-art methods requiring both sequence and structure inputs. S-PLM and its lightweight tuning tools are available at https://github.com/duolinwang/S-PLM/.",
+          "url": "https://doi.org/10.1002/advs.202404212"
+        },
+        {
           "id": "MED:40326518",
           "title": "ProteinsPlus: a publicly available resource for protein structure mining.",
           "method": "ProteinsPlus",
@@ -7950,39 +7983,6 @@
           ],
           "abstract": "Successively emerging SARS-CoV-2 variants lead to repeated epidemic surges through escalated fitness (i.e., relative effective reproduction number between variants). Modeling the genotype-fitness relationship enables us to pinpoint the mutations boosting viral fitness and flag high-risk variants immediately after their detection. Here, we present CoVFit, a protein language model adapted from ESM-2, designed to predict variant fitness based solely on spike protein sequences. CoVFit was trained on genotype-fitness data derived from viral genome surveillance and functional mutation assays related to immune evasion. CoVFit successively ranked the fitness of unknown future variants harboring nearly 15 mutations with informative accuracy. CoVFit identified 959 fitness elevation events throughout SARS-CoV-2 evolution until late 2023. Furthermore, we show that CoVFit is applicable for predicting viral evolution through single amino acid mutations. Our study gives insight into the SARS-CoV-2 fitness landscape and provides a tool for efficiently identifying SARS-CoV-2 variants with higher epidemic risk.",
           "url": "https://doi.org/10.1038/s41467-025-59422-w"
-        },
-        {
-          "id": "MED:39665266",
-          "title": "S-PLM: Structure-Aware Protein Language Model via Contrastive Learning Between Sequence and Structure.",
-          "method": "S-PLM",
-          "authors": "Wang D, Pourmirzaei M, Abbas UL, Zeng S, Manshour N, Esmaili F, Poudel B, Jiang Y, Shao Q, Chen J, Xu D.",
-          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-          "year": "2025",
-          "date": "2024-12-12",
-          "doi": "10.1002/advs.202404212",
-          "cited": 40,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11791933?pdf=render",
-          "keywords": [
-            "protein structure",
-            "Protein Function Prediction",
-            "Deep Learning",
-            "Contrastive Learning",
-            "Protein Language Model",
-            "Proteins",
-            "Computational Biology",
-            "Machine Learning"
-          ],
-          "tasks": [
-            "function",
-            "language-model"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Proteins play an essential role in various biological and engineering processes. Large protein language models (PLMs) present excellent potential to reshape protein research by accelerating the determination of protein functions and the design of proteins with the desired functions. The prediction and design capacity of PLMs relies on the representation gained from the protein sequences. However, the lack of crucial 3D structure information in most PLMs restricts the prediction capacity of PLMs in various applications, especially those heavily dependent on 3D structures. To address this issue, S-PLM is introduced as a 3D structure-aware PLM that utilizes multi-view contrastive learning to align the sequence and 3D structure of a protein in a coordinated latent space. S-PLM applies Swin-Transformer on AlphaFold-predicted protein structures to embed the structural information and fuses it into sequence-based embedding from ESM2. Additionally, a library of lightweight tuning tools is provided to adapt S-PLM for diverse downstream protein prediction tasks. The results demonstrate S-PLM's superior performance over sequence-only PLMs on all protein clustering and classification tasks, achieving competitiveness comparable to state-of-the-art methods requiring both sequence and structure inputs. S-PLM and its lightweight tuning tools are available at https://github.com/duolinwang/S-PLM/.",
-          "url": "https://doi.org/10.1002/advs.202404212"
         },
         {
           "id": "MED:40248099",
@@ -9358,7 +9358,7 @@
           "year": "2014",
           "date": "2014-02-17",
           "doi": "10.1155/2014/147648",
-          "cited": 502,
+          "cited": 506,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC3947875?pdf=render",
           "keywords": [],
@@ -9429,6 +9429,43 @@
           "url": "https://doi.org/10.1093/nar/gkaf1292"
         },
         {
+          "id": "MED:40220286",
+          "title": "Detecting emergencies in patient portal messages using large language models and knowledge graph-based retrieval-augmented generation.",
+          "method": "",
+          "authors": "Liu S, Wright AP, McCoy AB, Huang SS, Steitz B, Wright A.",
+          "journal": "Journal of the American Medical Informatics Association : JAMIA",
+          "year": "2025",
+          "date": "2025-06-01",
+          "doi": "10.1093/jamia/ocaf059",
+          "cited": 31,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12089757?pdf=render",
+          "keywords": [
+            "Primary Health Care",
+            "Clinical Decision Support",
+            "Patient Portal",
+            "Patient-doctor Communication",
+            "Knowledge Graph",
+            "Message Content",
+            "Large Language Model",
+            "Retrieval Augmented Generation",
+            "Emergencies",
+            "Information Storage and Retrieval",
+            "Triage",
+            "Knowledge Bases",
+            "Patient Portals"
+          ],
+          "tasks": [
+            "knowledge-graph"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Objectives This study aims to develop and evaluate an approach using large language models (LLMs) and a knowledge graph to triage patient messages that need emergency care. The goal is to notify patients when their messages indicate an emergency, guiding them to seek immediate help rather than using the patient portal, to improve patient safety. Materials and methods We selected 1020 messages sent to Vanderbilt University Medical Center providers between January 1, 2022 and March 7, 2023. We developed four models to triage these messages for emergencies: (1) Prompt-Only: the patient message was input with a prompt directly into the LLM; (2) Naïve Retrieval Augmented Generation (RAG): provided retrieved information as context to the LLM; (3) RAG from Knowledge Graph with Local Search: a knowledge graph was used to retrieve locally relevant information based on semantic similarities; (4) RAG from Knowledge Graph with Global Search: a knowledge graph was used to retrieve globally relevant information through hierarchical community detection. The knowledge base was a triage book covering 225 protocols. Results The RAG from Knowledge Graph model with global search outperformed other models, achieving an accuracy of 0.99, a sensitivity of 0.98, and a specificity of 0.99. It demonstrated significant improvements in triaging emergency messages compared to LLM without RAG and naïve RAG. Discussion The traditional LLM without any retrieval mechanism underperformed compared to models with RAG, which aligns with the expected benefits of augmenting LLMs with domain-specific knowledge sources. Our results suggest that providing external knowledge, especially in a structured manner and in community summaries, can improve LLM performance in triaging patient portal messages. Conclusion LLMs can effectively assist in triaging emergency patient messages after integrating with a knowledge graph about a nurse triage book. Future research should focus on expanding the knowledge graph and deploying the system to evaluate its impact on patient outcomes.",
+          "url": "https://doi.org/10.1093/jamia/ocaf059"
+        },
+        {
           "id": "MED:39775838",
           "title": "Knowledge graph-based thought: a knowledge graph-enhanced LLM framework for pan-cancer question answering.",
           "method": "Knowledge graph-based thought",
@@ -9456,43 +9493,6 @@
           ],
           "abstract": "Background In recent years, large language models (LLMs) have shown promise in various domains, notably in biomedical sciences. However, their real-world application is often limited by issues like erroneous outputs and hallucinatory responses. Results We developed the knowledge graph-based thought (KGT) framework, an innovative solution that integrates LLMs with knowledge graphs (KGs) to improve their initial responses by utilizing verifiable information from KGs, thus significantly reducing factual errors in reasoning. The KGT framework demonstrates strong adaptability and performs well across various open-source LLMs. Notably, KGT can facilitate the discovery of new uses for existing drugs through potential drug-cancer associations and can assist in predicting resistance by analyzing relevant biomarkers and genetic mechanisms. To evaluate the knowledge graph question answering task within biomedicine, we utilize a pan-cancer knowledge graph to develop a pan-cancer question answering benchmark, named pan-cancer question answering. Conclusions The KGT framework substantially improves the accuracy and utility of LLMs in the biomedical field. This study serves as a proof of concept, demonstrating its exceptional performance in biomedical question answering.",
           "url": "https://doi.org/10.1093/gigascience/giae082"
-        },
-        {
-          "id": "MED:40220286",
-          "title": "Detecting emergencies in patient portal messages using large language models and knowledge graph-based retrieval-augmented generation.",
-          "method": "",
-          "authors": "Liu S, Wright AP, McCoy AB, Huang SS, Steitz B, Wright A.",
-          "journal": "Journal of the American Medical Informatics Association : JAMIA",
-          "year": "2025",
-          "date": "2025-06-01",
-          "doi": "10.1093/jamia/ocaf059",
-          "cited": 24,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12089757?pdf=render",
-          "keywords": [
-            "Primary Health Care",
-            "Clinical Decision Support",
-            "Patient Portal",
-            "Patient-doctor Communication",
-            "Knowledge Graph",
-            "Message Content",
-            "Large Language Model",
-            "Retrieval Augmented Generation",
-            "Emergencies",
-            "Information Storage and Retrieval",
-            "Triage",
-            "Knowledge Bases",
-            "Patient Portals"
-          ],
-          "tasks": [
-            "knowledge-graph"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Objectives This study aims to develop and evaluate an approach using large language models (LLMs) and a knowledge graph to triage patient messages that need emergency care. The goal is to notify patients when their messages indicate an emergency, guiding them to seek immediate help rather than using the patient portal, to improve patient safety. Materials and methods We selected 1020 messages sent to Vanderbilt University Medical Center providers between January 1, 2022 and March 7, 2023. We developed four models to triage these messages for emergencies: (1) Prompt-Only: the patient message was input with a prompt directly into the LLM; (2) Naïve Retrieval Augmented Generation (RAG): provided retrieved information as context to the LLM; (3) RAG from Knowledge Graph with Local Search: a knowledge graph was used to retrieve locally relevant information based on semantic similarities; (4) RAG from Knowledge Graph with Global Search: a knowledge graph was used to retrieve globally relevant information through hierarchical community detection. The knowledge base was a triage book covering 225 protocols. Results The RAG from Knowledge Graph model with global search outperformed other models, achieving an accuracy of 0.99, a sensitivity of 0.98, and a specificity of 0.99. It demonstrated significant improvements in triaging emergency messages compared to LLM without RAG and naïve RAG. Discussion The traditional LLM without any retrieval mechanism underperformed compared to models with RAG, which aligns with the expected benefits of augmenting LLMs with domain-specific knowledge sources. Our results suggest that providing external knowledge, especially in a structured manner and in community summaries, can improve LLM performance in triaging patient portal messages. Conclusion LLMs can effectively assist in triaging emergency patient messages after integrating with a knowledge graph about a nurse triage book. Future research should focus on expanding the knowledge graph and deploying the system to evaluate its impact on patient outcomes.",
-          "url": "https://doi.org/10.1093/jamia/ocaf059"
         },
         {
           "id": "MED:40700523",
@@ -12051,7 +12051,7 @@
           "year": "2013",
           "date": "2013-01-01",
           "doi": "10.1186/gb-2013-14-10-r115",
-          "cited": 5694,
+          "cited": 6121,
           "license": "cc by",
           "pdf": "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/gb-2013-14-10-r115",
           "keywords": [
@@ -12790,6 +12790,32 @@
           "url": "https://doi.org/10.1038/s41598-018-23276-8"
         },
         {
+          "id": "MED:24495553",
+          "title": "Accounting for cellular heterogeneity is critical in epigenome-wide association studies.",
+          "method": "",
+          "authors": "Jaffe AE, Irizarry RA.",
+          "journal": "Genome biology",
+          "year": "2014",
+          "date": "2014-02-04",
+          "doi": "10.1186/gb-2014-15-2-r31",
+          "cited": 914,
+          "license": "cc by",
+          "pdf": "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/gb-2014-15-2-r31",
+          "keywords": [
+            "Epigenesis, Genetic",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background Epigenome-wide association studies of human disease and other quantitative traits are becoming increasingly common. A series of papers reporting age-related changes in DNA methylation profiles in peripheral blood have already been published. However, blood is a heterogeneous collection of different cell types, each with a very different DNA methylation profile. Results Using a statistical method that permits estimating the relative proportion of cell types from DNA methylation profiles, we examine data from five previously published studies, and find strong evidence of cell composition change across age in blood. We also demonstrate that, in these studies, cellular composition explains much of the observed variability in DNA methylation. Furthermore, we find high levels of confounding between age-related variability and cellular composition at the CpG level. Conclusions Our findings underscore the importance of considering cell composition variability in epigenetic studies based on whole blood and other heterogeneous tissue sources. We also provide software for estimating and exploring this composition confounding for the Illumina 450k microarray.",
+          "url": "https://doi.org/10.1186/gb-2014-15-2-r31"
+        },
+        {
           "id": "MED:31767039",
           "title": "DNA methylation aging clocks: challenges and recommendations.",
           "method": "DNA methylation aging clocks",
@@ -12842,32 +12868,6 @@
           ],
           "abstract": "Epigenome editing with the CRISPR (clustered, regularly interspaced, short palindromic repeats)-Cas9 platform is a promising technology for modulating gene expression to direct cell phenotype and to dissect the causal epigenetic mechanisms of gene regulation. Fusions of nuclease-inactive dCas9 to the Krüppel-associated box (KRAB) repressor (dCas9-KRAB) can silence target gene expression, but the genome-wide specificity and the extent of heterochromatin formation catalyzed by dCas9-KRAB are not known. We targeted dCas9-KRAB to the HS2 enhancer, a distal regulatory element that orchestrates the expression of multiple globin genes, and observed highly specific induction of H3K9 trimethylation (H3K9me3) at the enhancer and decreased chromatin accessibility of both the enhancer and its promoter targets. Targeted epigenetic modification of HS2 silenced the expression of multiple globin genes, with minimal off-target changes in global gene expression. These results demonstrate that repression mediated by dCas9-KRAB is sufficiently specific to disrupt the activity of individual enhancers via local modification of the epigenome.",
           "url": "https://doi.org/10.1038/nmeth.3630"
-        },
-        {
-          "id": "MED:22848472",
-          "title": "Differential DNA methylation in purified human blood cells: implications for cell lineage and studies on disease susceptibility.",
-          "method": "",
-          "authors": "Reinius LE, Acevedo N, Joerink M, Pershagen G, Dahlén SE, Greco D, Söderhäll C, Scheynius A, Kere J.",
-          "journal": "PloS one",
-          "year": "2012",
-          "date": "2012-07-25",
-          "doi": "10.1371/journal.pone.0041361",
-          "cited": 887,
-          "license": "cc by",
-          "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0041361&type=printable",
-          "keywords": [
-            "DNA Methylation",
-            "CpG Islands"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Methylation of cytosines at CpG sites is a common epigenetic DNA modification that can be measured by a large number of methods, now even in a genome-wide manner for hundreds of thousands of sites. The application of DNA methylation analysis is becoming widely popular in complex disorders, for example, to understand part of the \"missing heritability\". The DNA samples most readily available for methylation studies are derived from whole blood. However, blood consists of many functionally and developmentally distinct cell populations in varying proportions. We studied whether such variation might affect the interpretation of methylation studies based on whole blood DNA. We found in healthy male blood donors there is important variation in the methylation profiles of whole blood, mononuclear cells, granulocytes, and cells from seven selected purified lineages. CpG methylation between mononuclear cells and granulocytes differed for 22% of the 8252 probes covering the selected 343 genes implicated in immune-related disorders by genome-wide association studies, and at least one probe was differentially methylated for 85% of the genes, indicating that whole blood methylation results might be unintelligible. For individual genes, even if the overall methylation patterns might appear similar, a few CpG sites in the regulatory regions may have opposite methylation patterns (i.e., hypo/hyper) in the main blood cell types. We conclude that interpretation of whole blood methylation profiles should be performed with great caution and for any differences implicated in a disorder, the differences resulting from varying proportions of white blood cell types should be considered.",
-          "url": "https://doi.org/10.1371/journal.pone.0041361"
         },
         {
           "id": "MED:39900648",
@@ -14870,6 +14870,35 @@
           "url": "https://doi.org/10.1016/j.omtm.2024.101402"
         },
         {
+          "id": "MED:40427384",
+          "title": "Targeting Redox Signaling Through Exosomal MicroRNA: Insights into Tumor Microenvironment and Precision Oncology.",
+          "method": "",
+          "authors": "Park MN, Kim M, Lee S, Kang S, Ahn CH, Tallei TE, Kim W, Kim B.",
+          "journal": "Antioxidants (Basel, Switzerland)",
+          "year": "2025",
+          "date": "2025-04-22",
+          "doi": "10.3390/antiox14050501",
+          "cited": 36,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12108341?pdf=render",
+          "keywords": [
+            "Phytochemicals",
+            "Extracellular Vesicles",
+            "Redox Signaling",
+            "Ros–mirna–exosome Axis",
+            "Mirna Cargo Sorting"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Reactive oxygen species (ROS) play a dual role in cancer progression, acting as both signaling molecules and drivers of oxidative damage. Emerging evidence highlights the intricate interplay between ROS, microRNAs (miRNAs), and exosomes within the tumor microenvironment (TME), forming a regulatory axis that modulates immune responses, angiogenesis, and therapeutic resistance. In particular, oxidative stress not only stimulates exosome biogenesis but also influences the selective packaging of redox-sensitive miRNAs (miR-21, miR-155, and miR-210) via RNA-binding proteins such as hnRNPA2B1 and SYNCRIP. These miRNAs, delivered through exosomes, alter gene expression in recipient cells and promote tumor-supportive phenotypes such as M2 macrophage polarization, CD8 + T-cell suppression, and endothelial remodeling. This review systematically explores how this ROS-miRNA-exosome axis orchestrates communication across immune and stromal cell populations under hypoxic and inflammatory conditions. Particular emphasis is placed on the role of NADPH oxidases, hypoxia-inducible factors, and autophagy-related mechanisms in regulating exosomal output. In addition, we analyze the therapeutic relevance of natural products and herbal compounds-such as curcumin, resveratrol, and ginsenosides-which have demonstrated promising capabilities to modulate ROS levels, miRNA expression, and exosome dynamics. We further discuss the clinical potential of leveraging this axis for cancer therapy, including strategies involving mesenchymal stem cell-derived exosomes, ferroptosis regulation, and miRNA-based immune modulation. Incorporating insights from spatial transcriptomics and single-cell analysis, this review provides a mechanistic foundation for the development of exosome-centered, redox-modulating therapeutics. Ultimately, this work aims to guide future research and drug discovery efforts toward integrating herbal medicine and redox biology in the fight against cancer.",
+          "url": "https://doi.org/10.3390/antiox14050501"
+        },
+        {
           "id": "MED:40057850",
           "title": "Electrochemical Biosensors for the Detection of Exosomal microRNA Biomarkers for Early Diagnosis of Neurodegenerative Diseases.",
           "method": "",
@@ -14897,35 +14926,6 @@
           ],
           "abstract": "Early and precise diagnosis of neurodegenerative disorders like Alzheimer's (AD) and Parkinson's (PD) is crucial for slowing their progression and enhancing patient outcomes. Exosomal microRNAs (miRNAs) are emerging as promising biomarkers due to their ability to reflect the diseases' pathology, yet their low abundance poses significant detection hurdles. This review article delves into the burgeoning field of electrochemical biosensors, designed for the precise detection of exosomal miRNA biomarkers. Electrochemical biosensors offer a compelling solution, combining the sensitivity required to detect low-abundance biomarkers with the specificity needed to discern miRNA profiles distinctive to neural pathological states. We explore the operational principles of these biosensors, including the electrochemical transduction mechanisms that facilitate miRNA detection. The review also summarizes advancements in nanotechnology, signal enhancement, bioreceptor anchoring, and microfluidic integration that improve sensor accuracy. The evidence of their use in neurodegenerative disease diagnosis is analyzed, focusing on the clinical impact, diagnostic precision, and obstacles faced in practical applications. Their potential integration into point-of-care testing and regulatory considerations for their market entry are discussed. Looking toward the future, the article highlights forthcoming innovations that might revolutionize early diagnostic processes. Electrochemical biosensors, with their impressive sensitivity, specificity, and point-of-care compatibility, are on track to become instrumental in the early diagnosis of neurodegenerative diseases, possibly transforming patient care and prognosis.",
           "url": "https://doi.org/10.1021/acs.analchem.4c02619"
-        },
-        {
-          "id": "MED:40427384",
-          "title": "Targeting Redox Signaling Through Exosomal MicroRNA: Insights into Tumor Microenvironment and Precision Oncology.",
-          "method": "",
-          "authors": "Park MN, Kim M, Lee S, Kang S, Ahn CH, Tallei TE, Kim W, Kim B.",
-          "journal": "Antioxidants (Basel, Switzerland)",
-          "year": "2025",
-          "date": "2025-04-22",
-          "doi": "10.3390/antiox14050501",
-          "cited": 34,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12108341?pdf=render",
-          "keywords": [
-            "Phytochemicals",
-            "Extracellular Vesicles",
-            "Redox Signaling",
-            "Ros–mirna–exosome Axis",
-            "Mirna Cargo Sorting"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Reactive oxygen species (ROS) play a dual role in cancer progression, acting as both signaling molecules and drivers of oxidative damage. Emerging evidence highlights the intricate interplay between ROS, microRNAs (miRNAs), and exosomes within the tumor microenvironment (TME), forming a regulatory axis that modulates immune responses, angiogenesis, and therapeutic resistance. In particular, oxidative stress not only stimulates exosome biogenesis but also influences the selective packaging of redox-sensitive miRNAs (miR-21, miR-155, and miR-210) via RNA-binding proteins such as hnRNPA2B1 and SYNCRIP. These miRNAs, delivered through exosomes, alter gene expression in recipient cells and promote tumor-supportive phenotypes such as M2 macrophage polarization, CD8 + T-cell suppression, and endothelial remodeling. This review systematically explores how this ROS-miRNA-exosome axis orchestrates communication across immune and stromal cell populations under hypoxic and inflammatory conditions. Particular emphasis is placed on the role of NADPH oxidases, hypoxia-inducible factors, and autophagy-related mechanisms in regulating exosomal output. In addition, we analyze the therapeutic relevance of natural products and herbal compounds-such as curcumin, resveratrol, and ginsenosides-which have demonstrated promising capabilities to modulate ROS levels, miRNA expression, and exosome dynamics. We further discuss the clinical potential of leveraging this axis for cancer therapy, including strategies involving mesenchymal stem cell-derived exosomes, ferroptosis regulation, and miRNA-based immune modulation. Incorporating insights from spatial transcriptomics and single-cell analysis, this review provides a mechanistic foundation for the development of exosome-centered, redox-modulating therapeutics. Ultimately, this work aims to guide future research and drug discovery efforts toward integrating herbal medicine and redox biology in the fight against cancer.",
-          "url": "https://doi.org/10.3390/antiox14050501"
         },
         {
           "id": "MED:40994128",
@@ -15239,6 +15239,40 @@
           "url": "https://doi.org/10.3390/biom15060789"
         },
         {
+          "id": "MED:40416980",
+          "title": "Interferon and immunity: the role of microRNA in viral evasion strategies.",
+          "method": "Interferon and immunity",
+          "authors": "Bayat M, Nahid-Samiei R, Sadri Nahand J, Naghili B.",
+          "journal": "Frontiers in immunology",
+          "year": "2025",
+          "date": "2025-05-09",
+          "doi": "10.3389/fimmu.2025.1567459",
+          "cited": 22,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12101089?pdf=render",
+          "keywords": [
+            "Virus",
+            "Interferon",
+            "MicroRNA",
+            "innate immune response",
+            "Viral-Encoded Mirna",
+            "Viruses",
+            "Virus Diseases",
+            "Interferons",
+            "MicroRNAs",
+            "Immune Evasion"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Interferons (IFNs) are indispensable innate antiviral cytokines that orchestrate the vertebrate immune response against viral incursions. Nearly every cell possesses the remarkable ability to release IFNs upon detecting viral threats, triggering a robust signaling cascade that alerts neighboring cells and halts viral propagation via paracrine communication. The intricate influence of IFNs is mediated by an extensive network of proteins activated through the Jak-STAT pathways, facilitating the swift transcription of over 300 interferon-stimulated genes (ISGs) that fortify cellular defenses against replication. However, the cunning nature of viruses has led to the evolution of sophisticated evasion strategies, notably through the manipulation of host microRNAs (miRNAs) that disrupt vital components of the IFN signaling machinery. This review delves into the intricate interplay between viral infections and both host- and viral-derived miRNAs, exploring their potent roles in modulating RIG-I-like receptors, Toll-like receptors, IFN receptors, and the JAK/STAT pathway, ultimately shaping the landscape of antiviral immunity.",
+          "url": "https://doi.org/10.3389/fimmu.2025.1567459"
+        },
+        {
           "id": "MED:39836502",
           "title": "HPV E6/E7-Induced Acetylation of a Peptide Encoded by a Long Non-Coding RNA Inhibits Ferroptosis to Promote the Malignancy of Cervical Cancer.",
           "method": "",
@@ -15273,6 +15307,41 @@
           ],
           "abstract": "Although a fraction of functional peptides concealed within long non-coding RNAs (lncRNAs) is identified, it remains unclear whether lncRNA-encoded peptides are involved in the malignancy of cervical cancer (CC). Here, a 92-amino acid peptide is discovered, which is named TUBORF, encoded by lncRNA TUBA3FP and highly expressed in CC tissues. TUBORF inhibits ferroptosis to promote the malignant proliferation of CC cells. Mechanistically, human papillomavirus (HPV) oncogenes E6 and E7 upregulate TUBORF through CREB-binding protein (CBP)/E1A-binding protein p300 (p300)-mediated histone H3 lysine 27 acetylation (H3K27ac) of lncTUBA3FP enhancer. Furthermore, E6 and E7 elevate and recruit acetyltransferase establishment of sister chromatid cohesion N-acetyltransferase 1 (ESCO1) to bind to and acetylate TUBORF, which facilitates the degradation of immunity-related GTPase Q (IRGQ) via a ubiquitin-proteasome pathway, resulting in the inhibition of ferroptosis and promotion of the malignant proliferation of CC cells. Importantly, silencing ESCO1 or TURORF amplifies anticancer effects by paclitaxel both in CC cells and in vivo. These novel findings reveal oncopeptide TUBORF and its acetyltransferase ESCO1 as important regulators of ferroptosis and tumorigenesis during cervical cancer pathogenesis and establish the scientific basis for targeting these molecules for treating CC.",
           "url": "https://doi.org/10.1002/advs.202414018"
+        },
+        {
+          "id": "MED:40427016",
+          "title": "MicroRNA Signatures in Endometrial Receptivity-Unlocking Their Role in Embryo Implantation and IVF Success: A Systematic Review.",
+          "method": "",
+          "authors": "Voros C, Varthaliti A, Athanasiou D, Mavrogianni D, Bananis K, Athanasiou A, Athanasiou A, Papahliou AM, Zografos CG, Kondili P, Daskalaki MA, Mazis Kourakos D, Vaitsis D, Theodora M, Antsaklis P, Loutradis D, Daskalakis G.",
+          "journal": "Biomedicines",
+          "year": "2025",
+          "date": "2025-05-13",
+          "doi": "10.3390/biomedicines13051189",
+          "cited": 21,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12109305?pdf=render",
+          "keywords": [
+            "Decidualization",
+            "embryo implantation",
+            "microRNAs",
+            "Lncrnas",
+            "Assisted Reproductive Technology (Art)",
+            "Endometrial Receptivity",
+            "Molecular Biomarkers",
+            "Implantation Failure",
+            "Circular Rnas (Circrnas)",
+            "Hoxa10"
+          ],
+          "tasks": [
+            "mirna",
+            "lncrna"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background: Endometrial receptivity is crucial for successful embryo implantation in assisted reproductive technologies (ARTs). MicroRNAs (miRNAs), long non-coding RNAs (lncRNAs), and circular RNAs (circRNAs) have emerged as important post-transcriptional regulators of endometrial function, although their diagnostic and molecular functions are poorly understood. Methods: A systematic review was conducted following PRISMA 2020 principles and registered in PROSPERO (CRD420251001811). We looked at 28 peer-reviewed publications published between 2010 and 2025 that used endometrial tissue, blood, uterine fluid, saliva, and embryo culture medium to study miRNAs and other non-coding RNAs in endometrial receptivity, recurrent implantation failure (RIF), and infertility. Results: MiRNAs like miR-145, miR-30d, miR-223-3p, and miR-125b influence implantation-related pathways such as HOXA10, LIF-STAT3, PI3K-Akt, and Wnt/β-catenin. Dysregulated expression profiles were linked to inadequate decidualization, immunological imbalance, and poor angiogenesis. CeRNA networks that include lncRNAs (e.g., H19 and NEAT1) and circRNAs (e.g., circ_0038383) further regulate miRNA activity. Non-invasive biomarkers derived from plasma, uterine fluid, and embryo media showed high prediction accuracy for implantation outcomes. Conclusions: MiRNA signatures offer a functional and diagnostic blueprint for endometrial receptivity. This systematic review provides a timely and thorough synthesis of the existing literature, with the goal of bridging the gap between molecular discoveries and therapeutic applications. By emphasizing both the mechanistic importance and diagnostic value of certain miRNA signatures, it paves the way for future precision-based techniques in embryo transfer and endometrial assessment in ART.",
+          "url": "https://doi.org/10.3390/biomedicines13051189"
         },
         {
           "id": "MED:39815331",
@@ -15432,69 +15501,6 @@
           ],
           "abstract": "N6-methyladenosine (m6A) and its reader proteins are involved in pre-mRNA processing and play a variety of roles in numerous biological processes. However, much remains to be understood about the regulation of m6A and the function of its specific readers during meiotic processes. Here, this study shows that the potential m6A reader protein hnRNPC is essential for both male and female meiosis in mice. Germ cell-specific knockout of Hnrnpc causes meiotic arrest at pachynema in male mice. Specifically, hnRNPC-deficient males show abnormal meiosis initiation and defective meiotic progression, ultimately leading to meiotic arrest at the pachytene stage. Interestingly, hnRNPC-null females show similar meiotic defects to males. Mechanistically, this study discovers that in male germ cells, hnRNPC works with HuR to directly bind and modulate alternative splicing of meiotic-related genes (e.g., Sycp1, Brca1, and Smc5) in an m6A-dependent manner during spermatogenesis. Collectively, these findings reveal hnRNPC as a critical factor for meiosis and contribute to a mechanistic understanding of the hnRNPC-HuR interaction in alternative splicing of mRNAs during germ cell development.",
           "url": "https://doi.org/10.1002/advs.202412196"
-        },
-        {
-          "id": "MED:39814719",
-          "title": "Training data diversity enhances the basecalling of novel RNA modification-induced nanopore sequencing readouts.",
-          "method": "",
-          "authors": "Wang Z, Liu Z, Fang Y, Zhang HH, Sun X, Hao N, Que J, Ding H.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-01-15",
-          "doi": "10.1038/s41467-025-55974-z",
-          "cited": 20,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11735843?pdf=render",
-          "keywords": [
-            "RNA",
-            "Sequence Analysis, RNA",
-            "Computational Biology",
-            "Nanopore Sequencing"
-          ],
-          "tasks": [
-            "modification"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Accurately basecalling sequence backbones in the presence of nucleotide modifications remains a substantial challenge in nanopore sequencing bioinformatics. It has been extensively demonstrated that state-of-the-art basecallers are less compatible with modification-induced sequencing signals. A precise basecalling, on the other hand, serves as the prerequisite for virtually all the downstream analyses. Here, we report that basecallers exposed to diverse training modifications gain the generalizability to analyze novel modifications. With synthesized oligos as the model system, we precisely basecall various out-of-sample RNA modifications. From the representation learning perspective, we attribute this generalizability to basecaller representation space expanded by diverse training modifications. Taken together, we conclude increasing the training data diversity as a paradigm for building modification-tolerant nanopore sequencing basecallers.",
-          "url": "https://doi.org/10.1038/s41467-025-55974-z"
-        },
-        {
-          "id": "MED:40033337",
-          "title": "NONO regulates m5C modification and alternative splicing of PTEN mRNAs to drive gastric cancer progression.",
-          "method": "",
-          "authors": "Zhao G, Liu R, Ge L, Qi D, Wu Q, Lin Z, Song H, Zhong L, Cui H.",
-          "journal": "Journal of experimental & clinical cancer research : CR",
-          "year": "2025",
-          "date": "2025-03-04",
-          "doi": "10.1186/s13046-024-03260-z",
-          "cited": 19,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11877715?pdf=render",
-          "keywords": [
-            "Alternative splicing",
-            "PTEN",
-            "GC",
-            "Nsun2",
-            "M5c",
-            "Nono",
-            "Stomach Neoplasms",
-            "RNA, Messenger",
-            "Alternative Splicing",
-            "PTEN Phosphohydrolase"
-          ],
-          "tasks": [
-            "modification",
-            "splicing"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background The effect of m 5 C modification on oncogene mRNAs has been well studied, while little is known about its influence on mRNAs of tumor suppressor genes (TSGs). Early studies showed PTEN, a key TSG, undergoes alternative splicing (AS) in cancers, however, the underlying regulatory mechanism remains elusive. Methods We analyzed tissue microarrays and transcriptomic data derived from gastric cancer, with an emphasis on RNA splicing and m 5 C regulators. To unravel the role of NONO in GC, we employed RNA sequencing, RNA-Bis-Seq, RNA immunoprecipitation, RNA in situ hybridization, and Minigene reporter assay with NONO knockdown cells. The clinical relevance was validated using CDX models and human tissue microarrays. Results Analysis of publicly available datasets and immunohistochemistry assay of tissue microarrays containing 40 GC tissues showed NONO was upregulated in GC and contributed to poor prognosis. In vitro and in vivo experiments indicated a positive regulatory role of NONO in terms of cell proliferation, migration, and invasion of GC. Mechanically, NONO interacted directly with PTEN pre-mRNA and recruited the RNA m 5 C methyltransferase NSUN2 via RNA-recognition motif (RRM) domains, altering the mRNA methylation pattern across PTEN pre-mRNA. The oncogenic role of NONO/NSUN2/PTEN axis in GC progression was further confirmed with pre-clinical experiments and clinical data. Conclusion Here, we revealed NONO-regulated AS of PTEN mRNA in an m 5 C-dependent manner, resulting in the downregulation of PTEN expression in gastric cancer (GC).This study unveils a novel regulatory mechanism of tumor suppressor gene inactivation mediated by m 5 C modification and related alternative splicing in cancer.",
-          "url": "https://doi.org/10.1186/s13046-024-03260-z"
         }
       ]
     },
@@ -15724,7 +15730,7 @@
           "year": "2014",
           "date": "2014-11-12",
           "doi": "10.1186/s12915-014-0087-z",
-          "cited": 2784,
+          "cited": 2833,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4228153?pdf=render",
           "keywords": [
@@ -16340,37 +16346,6 @@
           ],
           "abstract": "Summary Genome-centric analysis of metagenomic samples is a powerful method for understanding the function of microbial communities. Calculating read coverage is a central part of analysis, enabling differential coverage binning for recovery of genomes and estimation of microbial community composition. Coverage is determined by processing read alignments to reference sequences of either contigs or genomes. Per-reference coverage is typically calculated in an ad-hoc manner, with each software package providing its own implementation and specific definition of coverage. Here we present a unified software package CoverM which calculates several coverage statistics for contigs and genomes in an ergonomic and flexible manner. It uses \"Mosdepth arrays\" for computational efficiency and avoids unnecessary I/O overhead by calculating coverage statistics from streamed read alignment results. Availability and implementation CoverM is free software available at https://github.com/wwood/coverm. CoverM is implemented in Rust, with Python (https://github.com/apcamargo/pycoverm) and Julia (https://github.com/JuliaBinaryWrappers/CoverM_jll.jl) interfaces.",
           "url": "https://doi.org/10.1093/bioinformatics/btaf147"
-        },
-        {
-          "id": "MED:38950910",
-          "title": "Interplay between gut microbiome, host genetic and epigenetic modifications in MASLD and MASLD-related hepatocellular carcinoma.",
-          "method": "",
-          "authors": "Ha S, Wong VW, Zhang X, Yu J.",
-          "journal": "Gut",
-          "year": "2024",
-          "date": "2024-12-10",
-          "doi": "10.1136/gutjnl-2024-332398",
-          "cited": 165,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11671994?pdf=render",
-          "keywords": [
-            "Fatty liver",
-            "Gene Expression",
-            "Intestinal Microbiology",
-            "Carcinoma, Hepatocellular",
-            "Liver Neoplasms",
-            "Epigenesis, Genetic",
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) encompasses a wide spectrum of liver injuries, ranging from hepatic steatosis, metabolic dysfunction-associated steatohepatitis (MASH), fibrosis, cirrhosis to MASLD-associated hepatocellular carcinoma (MASLD-HCC). Recent studies have highlighted the bidirectional impacts between host genetics/epigenetics and the gut microbial community. Host genetics influence the composition of gut microbiome, while the gut microbiota and their derived metabolites can induce host epigenetic modifications to affect the development of MASLD. The exploration of the intricate relationship between the gut microbiome and the genetic/epigenetic makeup of the host is anticipated to yield promising avenues for therapeutic interventions targeting MASLD and its associated conditions. In this review, we summarise the effects of gut microbiome, host genetics and epigenetic alterations in MASLD and MASLD-HCC. We further discuss research findings demonstrating the bidirectional impacts between gut microbiome and host genetics/epigenetics, emphasising the significance of this interconnection in MASLD prevention and treatment.",
-          "url": "https://doi.org/10.1136/gutjnl-2024-332398"
         },
         {
           "id": "MED:39762435",
@@ -17167,23 +17142,28 @@
           "url": "https://doi.org/10.1038/s41522-025-00683-0"
         },
         {
-          "id": "MED:40027489",
-          "title": "EasyMetagenome: A user-friendly and flexible pipeline for shotgun metagenomic analysis in microbiome research.",
-          "method": "EasyMetagenome",
-          "authors": "Bai D, Chen T, Xun J, Ma C, Luo H, Yang H, Cao C, Cao X, Cui J, Deng YP, Deng Z, Dong W, Dong W, Du J, Fang Q, Fang W, Fang Y, Fu F, Fu M, Fu YT, Gao H, Ge J, Gong Q, Gu L, Guo P, Guo Y, Hai T, Liu H, He J, He ZY, Hou H, Huang C, Ji S, Jiang C, Jiang GL, Jiang L, Jin LN, Kan Y, Kang D, Kou J, Lam KL, Li C, Li C, Li F, Li L, Li M, Li X, Li Y, Li ZT, Liang J, Lin Y, Liu C, Liu D, Liu F, Liu J, Liu T, Liu T, Liu X, Liu Y, Liu B, Liu M, Lou W, Luan Y, Luo Y, Lv H, Ma T, Mai Z, Mo J, Niu D, Pan Z, Qi H, Shi Z, Song C, Sun F, Sun Y, Tian S, Wan X, Wang G, Wang H, Wang H, Wang H, Wang J, Wang J, Wang K, Wang L, Wang SK, Wang X, Wang Y, Xiao Z, Xing H, Xu Y, Yan SY, Yang L, Yang S, Yang Y, Yao X, Yousuf S, Yu H, Lei Y, Yuan Z, Zeng M, Zhang C, Zhang C, Zhang H, Zhang J, Zhang N, Zhang T, Zhang YB, Zhang Y, Zhang Z, Zhou M, Zhou Y, Zhu C, Zhu L, Zhu Y, Zhu Z, Zou H, Zuo A, Dong W, Wen T, Chen S, Li G, Gao Y, Liu YX.",
-          "journal": "iMeta",
+          "id": "MED:40431158",
+          "title": "Metagenome-Assembled Genomes (MAGs): Advances, Challenges, and Ecological Insights.",
+          "method": "Metagenome-Assembled Genomes (MAGs)",
+          "authors": "Mirete S, Sánchez-Costa M, Díaz-Rullo J, González de Figueras C, Martínez-Rodríguez P, González-Pastor JE.",
+          "journal": "Microorganisms",
           "year": "2025",
-          "date": "2025-02-14",
-          "doi": "10.1002/imt2.70001",
-          "cited": 49,
+          "date": "2025-04-25",
+          "doi": "10.3390/microorganisms13050985",
+          "cited": 51,
           "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11865343?pdf=render",
+          "pdf": "https://europepmc.org/articles/PMC12114606?pdf=render",
           "keywords": [
-            "Microbiota",
-            "Visualization",
-            "metagenome",
-            "Microbiome",
-            "pipeline"
+            "Microbial ecology",
+            "taxonomic classification",
+            "Biogeochemical Cycles",
+            "Environmental Sustainability",
+            "Genome-resolved Metagenomics",
+            "Assembly And Binning Algorithms",
+            "Hybrid Sequencing Technologies",
+            "Quality Assessment Of Mags",
+            "Metagenome-assembled Genomes (Mags)",
+            "Microbial Metabolic Pathways"
           ],
           "tasks": [
             "profiling",
@@ -17194,8 +17174,38 @@
           "lists": [
             "recent"
           ],
-          "abstract": "Shotgun metagenomics has become a pivotal technology in microbiome research, enabling in-depth analysis of microbial communities at both the high-resolution taxonomic and functional levels. This approach provides valuable insights of microbial diversity, interactions, and their roles in health and disease. However, the complexity of data processing and the need for reproducibility pose significant challenges to researchers. To address these challenges, we developed EasyMetagenome, a user-friendly pipeline that supports multiple analysis methods, including quality control and host removal, read-based, assembly-based, and binning, along with advanced genome analysis. The pipeline also features customizable settings, comprehensive data visualizations, and detailed parameter explanations, ensuring its adaptability across a wide range of data scenarios. Looking forward, we aim to refine the pipeline by addressing host contamination issues, optimizing workflows for third-generation sequencing data, and integrating emerging technologies like deep learning and network analysis, to further enhance microbiome insights and data accuracy. EasyMetageonome is freely available at https://github.com/YongxinLiu/EasyMetagenome.",
-          "url": "https://doi.org/10.1002/imt2.70001"
+          "abstract": "Metagenome-assembled genomes (MAGs) have revolutionized microbial ecology by enabling the genome-resolved study of uncultured microorganisms directly from environmental samples. By leveraging high-throughput sequencing, advanced assembly algorithms, and genome binning techniques, researchers can reconstruct microbial genomes without the need for cultivation. These methodological advances have expanded the known microbial diversity, revealing novel taxa and metabolic pathways involved in key biogeochemical cycles, including carbon, nitrogen, and sulfur transformations. MAG-based studies have identified microbial lineages form Archaea and Bacteria responsible for methane oxidation, carbon sequestration in marine sediments, ammonia oxidation, and sulfur metabolism, highlighting their critical roles in ecosystem stability. From a sustainability perspective, MAGs provide essential insights for climate change mitigation, sustainable agriculture, and bioremediation. The ability to characterize microbial communities in diverse environments, including soil, aquatic ecosystems, and extreme habitats, enhances biodiversity conservation and supports the development of microbial-based environmental management strategies. Despite these advancements, challenges such as assembly biases, incomplete metabolic reconstructions, and taxonomic uncertainties persist. Continued improvements in sequencing technologies, hybrid assembly approaches, and multi-omics integration will further refine MAG-based analyses. As methodologies advance, MAGs will remain a cornerstone for understanding microbial contributions to global biogeochemical processes and developing sustainable interventions for environmental resilience.",
+          "url": "https://doi.org/10.3390/microorganisms13050985"
+        },
+        {
+          "id": "MED:40447574",
+          "title": "Soil microbial responses to multiple global change factors as assessed by metagenomics.",
+          "method": "",
+          "authors": "Rodríguez Del Río Á, Scheu S, Rillig MC.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-05-31",
+          "doi": "10.1038/s41467-025-60390-4",
+          "cited": 49,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12125317?pdf=render",
+          "keywords": [
+            "Bacteria",
+            "Soil Microbiology",
+            "Metagenomics",
+            "Climate Change"
+          ],
+          "tasks": [
+            "binning",
+            "functional",
+            "resistance"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Anthropogenic activities impose multiple concurrent pressures on soils globally, but responses of soil microbes to multiple global change factors are poorly understood. Here, we apply 10 treatments (warming, drought, nitrogen deposition, salinity, heavy metal, microplastics, antibiotics, fungicides, herbicides and insecticides) individually and in combinations of 8 factors to soil samples, and monitor their bacterial and viral composition by metagenomic analysis. We recover 742 mostly unknown bacterial and 1865 viral Metagenome-Assembled Genomes (MAGs), and leverage them to describe microbial populations under different treatment conditions. The application of multiple factors selects for prokaryotic and viral communities different from any individual factor, favouring the proliferation of potentially pathogenic mycobacteria and novel phages, which apparently play a role in shaping prokaryote communities. We also build a 25 M gene catalog to show that multiple factors select for metabolically diverse, sessile and non-biofilm-forming bacteria with a high load of antibiotic resistance genes. Finally, we show that novel genes are relevant for understanding microbial response to global change. Our study indicates that multiple factors impose selective pressures on soil prokaryotes and viruses not observed at the individual factor level, and emphasizes the need of studying the effect of concurrent global change treatments.",
+          "url": "https://doi.org/10.1038/s41467-025-60390-4"
         }
       ]
     },
@@ -17724,6 +17734,32 @@
           "url": "https://doi.org/10.1039/d3ra00281k"
         },
         {
+          "id": "MED:25880925",
+          "title": "BioPreDyn-bench: a suite of benchmark problems for dynamic modelling in systems biology.",
+          "method": "BioPreDyn-bench",
+          "authors": "Villaverde AF, Henriques D, Smallbone K, Bongard S, Schmid J, Cicin-Sain D, Crombach A, Saez-Rodriguez J, Mauch K, Balsa-Canto E, Mendes P, Jaeger J, Banga JR.",
+          "journal": "BMC systems biology",
+          "year": "2015",
+          "date": "2015-02-20",
+          "doi": "10.1186/s12918-015-0144-4",
+          "cited": 37,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC4342829?pdf=render",
+          "keywords": [
+            "Algorithms",
+            "Models, Biological"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background Dynamic modelling is one of the cornerstones of systems biology. Many research efforts are currently being invested in the development and exploitation of large-scale kinetic models. The associated problems of parameter estimation (model calibration) and optimal experimental design are particularly challenging. The community has already developed many methods and software packages which aim to facilitate these tasks. However, there is a lack of suitable benchmark problems which allow a fair and systematic evaluation and comparison of these contributions. Results Here we present BioPreDyn-bench, a set of challenging parameter estimation problems which aspire to serve as reference test cases in this area. This set comprises six problems including medium and large-scale kinetic models of the bacterium E. coli, baker's yeast S. cerevisiae, the vinegar fly D. melanogaster, Chinese Hamster Ovary cells, and a generic signal transduction network. The level of description includes metabolism, transcription, signal transduction, and development. For each problem we provide (i) a basic description and formulation, (ii) implementations ready-to-run in several formats, (iii) computational results obtained with specific solvers, (iv) a basic analysis and interpretation. Conclusions This suite of benchmark problems can be readily used to evaluate and compare parameter estimation methods. Further, it can also be used to build test problems for sensitivity and identifiability analysis, model reduction and optimal experimental design methods. The suite, including codes and documentation, can be freely downloaded from the BioPreDyn-bench website, https://sites.google.com/site/biopredynbenchmarks/ .",
+          "url": "https://doi.org/10.1186/s12918-015-0144-4"
+        },
+        {
           "id": "MED:40069299",
           "title": "A large-scale benchmark for network inference from single-cell perturbation data.",
           "method": "",
@@ -17752,32 +17788,6 @@
           ],
           "abstract": "Mapping biological mechanisms in cellular systems is a fundamental step in early-stage drug discovery that serves to generate hypotheses on what disease-relevant molecular targets may effectively be modulated by pharmacological interventions. With the advent of high-throughput methods for measuring single-cell gene expression under genetic perturbations, we now have effective means for generating evidence for causal gene-gene interactions at scale. However, evaluating the performance of network inference methods in real-world environments is challenging due to the lack of ground-truth knowledge. Moreover, traditional evaluations conducted on synthetic datasets do not reflect the performance in real-world systems. We thus introduce CausalBench, a benchmark suite revolutionizing network inference evaluation with real-world, large-scale single-cell perturbation data. CausalBench, distinct from existing benchmarks, offers biologically-motivated metrics and distribution-based interventional measures, providing a more realistic evaluation of network inference methods. An initial systematic evaluation of state-of-the-art causal inference methods using our CausalBench suite highlights how poor scalability of existing methods limits performance. Moreover, methods that use interventional information do not outperform those that only use observational data, contrary to what is observed on synthetic benchmarks. CausalBench subsequently enables the development of numerous promising methods through a community challenge, thus demonstrating its potential as a transformative tool in the field of computational biology, bridging the gap between theoretical innovation and practical application in drug discovery and disease understanding. Thus, CausalBench opens new avenues for method developers in causal network inference research, and provides to practitioners a principled and reliable way to track progress in network methods for real-world interventional data.",
           "url": "https://doi.org/10.1038/s42003-025-07764-y"
-        },
-        {
-          "id": "MED:25880925",
-          "title": "BioPreDyn-bench: a suite of benchmark problems for dynamic modelling in systems biology.",
-          "method": "BioPreDyn-bench",
-          "authors": "Villaverde AF, Henriques D, Smallbone K, Bongard S, Schmid J, Cicin-Sain D, Crombach A, Saez-Rodriguez J, Mauch K, Balsa-Canto E, Mendes P, Jaeger J, Banga JR.",
-          "journal": "BMC systems biology",
-          "year": "2015",
-          "date": "2015-02-20",
-          "doi": "10.1186/s12918-015-0144-4",
-          "cited": 35,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC4342829?pdf=render",
-          "keywords": [
-            "Algorithms",
-            "Models, Biological"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background Dynamic modelling is one of the cornerstones of systems biology. Many research efforts are currently being invested in the development and exploitation of large-scale kinetic models. The associated problems of parameter estimation (model calibration) and optimal experimental design are particularly challenging. The community has already developed many methods and software packages which aim to facilitate these tasks. However, there is a lack of suitable benchmark problems which allow a fair and systematic evaluation and comparison of these contributions. Results Here we present BioPreDyn-bench, a set of challenging parameter estimation problems which aspire to serve as reference test cases in this area. This set comprises six problems including medium and large-scale kinetic models of the bacterium E. coli, baker's yeast S. cerevisiae, the vinegar fly D. melanogaster, Chinese Hamster Ovary cells, and a generic signal transduction network. The level of description includes metabolism, transcription, signal transduction, and development. For each problem we provide (i) a basic description and formulation, (ii) implementations ready-to-run in several formats, (iii) computational results obtained with specific solvers, (iv) a basic analysis and interpretation. Conclusions This suite of benchmark problems can be readily used to evaluate and compare parameter estimation methods. Further, it can also be used to build test problems for sensitivity and identifiability analysis, model reduction and optimal experimental design methods. The suite, including codes and documentation, can be freely downloaded from the BioPreDyn-bench website, https://sites.google.com/site/biopredynbenchmarks/ .",
-          "url": "https://doi.org/10.1186/s12918-015-0144-4"
         },
         {
           "id": "MED:39693053",
@@ -17947,6 +17957,31 @@
           "url": "https://doi.org/10.1093/bib/bbad307"
         },
         {
+          "id": "MED:36420898",
+          "title": "A large-scale benchmark study of tools for the classification of protein-coding and non-coding RNAs.",
+          "method": "",
+          "authors": "Singh D, Roy J.",
+          "journal": "Nucleic acids research",
+          "year": "2022",
+          "date": "2022-11-01",
+          "doi": "10.1093/nar/gkac1092",
+          "cited": 20,
+          "license": "cc by",
+          "pdf": "https://academic.oup.com/nar/article-pdf/50/21/12094/47999368/gkac1092.pdf",
+          "keywords": [
+            "Computational Biology"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Identification of protein-coding and non-coding transcripts is paramount for understanding their biological roles. Computational approaches have been addressing this task for over a decade; however, generalized and high-performance models are still unreliable. This benchmark study assessed the performance of 24 tools producing >55 models on the datasets covering a wide range of species. We have collected 135 small and large transcriptomic datasets from existing studies for comparison and identified the potential bottlenecks hampering the performance of current tools. The key insights of this study include lack of standardized training sets, reliance on homogeneous training data, gradual changes in annotated data, lack of augmentation with homology searches, the presence of false positives and negatives in datasets and the lower performance of end-to-end deep learning models. We also derived a new dataset, RNAChallenge, from the benchmark considering hard instances that may include potential false alarms. The best and least well performing models under- and overfit the dataset, respectively, thereby serving a dual purpose. For computational approaches, it will be valuable to develop accurate and unbiased models. The identification of false alarms will be of interest for genome annotators, and experimental study of hard RNAs will help to untangle the complexity of the RNA world.",
+          "url": "https://doi.org/10.1093/nar/gkac1092"
+        },
+        {
           "id": "MED:36163232",
           "title": "ProteinGLUE multi-task benchmark suite for self-supervised protein modeling.",
           "method": "",
@@ -17998,31 +18033,6 @@
           ],
           "abstract": "Background Linear motifs (LMs) are abundant short regulatory sites used for modulating the functions of many eukaryotic proteins. They play important roles in post-translational modification, cell compartment targeting, docking sites for regulatory complex assembly and protein processing and cleavage. Methods for LM detection are now being developed that are strongly dependent on scores for motif conservation in homologous proteins. However, most LMs are found in natively disordered polypeptide segments that evolve rapidly, unhindered by structural constraints on the sequence. These regions of modular proteins are difficult to align using classical multiple sequence alignment programs that are specifically optimised to align the globular domains. As a consequence, poor motif alignment quality is hindering efforts to detect new LMs. Results We have developed a new benchmark, as part of the BAliBASE suite, designed to assess the ability of standard multiple alignment methods to detect and align LMs. The reference alignments are organised into different test sets representing real alignment problems and contain examples of experimentally verified functional motifs, extracted from the Eukaryotic Linear Motif (ELM) database. The benchmark has been used to evaluate and compare a number of multiple alignment programs. With distantly related proteins, the worst alignment program correctly aligns 48% of LMs compared to 73% for the best program. However, the performance of all the programs is adversely affected by the introduction of other sequences containing false positive motifs. The ranking of the alignment programs based on LM alignment quality is similar to that observed when considering full-length protein alignments, however little correlation was observed between LM and overall alignment quality for individual alignment test cases. Conclusion We have shown that none of the programs currently available is capable of reliably aligning LMs in distantly related sequences and we have highlighted a number of specific problems. The results of the tests suggest possible ways to improve program accuracy for difficult, divergent sequences.",
           "url": "https://doi.org/10.1186/1471-2105-9-213"
-        },
-        {
-          "id": "MED:36420898",
-          "title": "A large-scale benchmark study of tools for the classification of protein-coding and non-coding RNAs.",
-          "method": "",
-          "authors": "Singh D, Roy J.",
-          "journal": "Nucleic acids research",
-          "year": "2022",
-          "date": "2022-11-01",
-          "doi": "10.1093/nar/gkac1092",
-          "cited": 16,
-          "license": "cc by",
-          "pdf": "https://academic.oup.com/nar/article-pdf/50/21/12094/47999368/gkac1092.pdf",
-          "keywords": [
-            "Computational Biology"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Identification of protein-coding and non-coding transcripts is paramount for understanding their biological roles. Computational approaches have been addressing this task for over a decade; however, generalized and high-performance models are still unreliable. This benchmark study assessed the performance of 24 tools producing >55 models on the datasets covering a wide range of species. We have collected 135 small and large transcriptomic datasets from existing studies for comparison and identified the potential bottlenecks hampering the performance of current tools. The key insights of this study include lack of standardized training sets, reliance on homogeneous training data, gradual changes in annotated data, lack of augmentation with homology searches, the presence of false positives and negatives in datasets and the lower performance of end-to-end deep learning models. We also derived a new dataset, RNAChallenge, from the benchmark considering hard instances that may include potential false alarms. The best and least well performing models under- and overfit the dataset, respectively, thereby serving a dual purpose. For computational approaches, it will be valuable to develop accurate and unbiased models. The identification of false alarms will be of interest for genome annotators, and experimental study of hard RNAs will help to untangle the complexity of the RNA world.",
-          "url": "https://doi.org/10.1093/nar/gkac1092"
         },
         {
           "id": "MED:40546234",
@@ -18147,6 +18157,37 @@
           "url": "https://doi.org/10.1093/oxfimm/iqag003"
         },
         {
+          "id": "MED:40433546",
+          "title": "Benchmark of chromatin-protein interaction methods in haploid round spermatids.",
+          "method": "",
+          "authors": "Wang R, Wu Y, Zhou Z, Ma Y, Zhang W, Wang Z, Luo W, Hua P.",
+          "journal": "Frontiers in cell and developmental biology",
+          "year": "2025",
+          "date": "2025-05-13",
+          "doi": "10.3389/fcell.2025.1572405",
+          "cited": 5,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12106302?pdf=render",
+          "keywords": [
+            "Transcription factors",
+            "Peaks",
+            "histone modification",
+            "Chip-seq",
+            "Signal-to-noise",
+            "Cut&run",
+            "Cut&Tag"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Introduction Chromatin-protein interactions are fundamental for regulation of gene transcription. While chromatin immunoprecipitation followed by deep sequencing (ChIP-seq) has long been the gold standard for mapping these interactions, emerging techniques such as CUT&RUN and CUT&Tag, which offer advantages such as low-input requirements and high signal-to-noise ratios, have aroused great attention. However, research addressing the potential biases introduced by enzyme-based tagmentation approaches and comparative assessment with ChIP-seq remain absent. Methods This study aims to systematically evaluate and compare the performance of ChIP-seq, CUT&Tag, and CUT&RUN for profiling genome-wide transcription factors and histone modification binding. Results Our analysis revealed that all three methods reliably detect histone modifications and transcription factor enrichment, with CUT&Tag standing out for its comparatively higher signal-to-noise ratio. Detailed peak comparison revealed unique and overlapping enrichment among the three techniques. Additionally, CUT&Tag can identify novel CTCF peaks compared with the other two methods. A strong correlation was observed between CUT&Tag signal intensity and chromatin accessibility, highlighting its ability to generate high-resolution signals in accessible regions. Discussion The systematic comparison summarizes the differences between CUT&Tag and CUT&RUN in terms of the signal-to-noise ratio and bias toward accessible chromatin. Considering the experimental procedures, signal specificity, and inherent biases, we recommend tailoring the choice of method to the type of chromatin-protein interaction under study. CUT&Tag offers a promising alternative for applications requiring high sensitivity and reduced background noise.",
+          "url": "https://doi.org/10.3389/fcell.2025.1572405"
+        },
+        {
           "id": "MED:41087414",
           "title": "A comprehensive benchmark of single-cell Hi-C embedding tools.",
           "method": "",
@@ -18197,37 +18238,6 @@
           ],
           "abstract": "Oxidative damage plays a critical role in various diseases including cardiovascular and neurological disorders. Thiol redox reactions, acting as oxidative stress sensors, influence protein structure and function. Redox proteomics, based on the differential alkylation of cysteine sites followed by mass spectrometry, enables the comprehensive analysis of thiol redox status in cells and tissues. However, these approaches require extensive sample manipulation and are not compatible with data-independent acquisition techniques. Here, we introduce PACREDOX, an innovative strategy based on protein aggregation capture (PAC), and demonstrate its compatibility with library-free DIA. Compared with traditional methods such as FASILOX, PACREDOX reduces preparation time and costs while maintaining thiol and proteome coverage. To enable library-free DIA, we corrected in silico spectral libraries in DIA-NN using experimental retention time data from methylthiolated-Cys peptides. PACREDOX with DIA was benchmarked against FASILOX in a myocardial infarction model, yielding the same biological insights, while enhancing peptide and protein coverage. Our results underscore the potential and efficiency of this methodology for studying oxidative damage. Overall, PACREDOX offers an automatable, high-throughput, and cost-effective strategy for redox proteomics.",
           "url": "https://doi.org/10.1021/acs.analchem.5c03294"
-        },
-        {
-          "id": "MED:40433546",
-          "title": "Benchmark of chromatin-protein interaction methods in haploid round spermatids.",
-          "method": "",
-          "authors": "Wang R, Wu Y, Zhou Z, Ma Y, Zhang W, Wang Z, Luo W, Hua P.",
-          "journal": "Frontiers in cell and developmental biology",
-          "year": "2025",
-          "date": "2025-05-13",
-          "doi": "10.3389/fcell.2025.1572405",
-          "cited": 3,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12106302?pdf=render",
-          "keywords": [
-            "Transcription factors",
-            "Peaks",
-            "histone modification",
-            "Chip-seq",
-            "Signal-to-noise",
-            "Cut&run",
-            "Cut&Tag"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Introduction Chromatin-protein interactions are fundamental for regulation of gene transcription. While chromatin immunoprecipitation followed by deep sequencing (ChIP-seq) has long been the gold standard for mapping these interactions, emerging techniques such as CUT&RUN and CUT&Tag, which offer advantages such as low-input requirements and high signal-to-noise ratios, have aroused great attention. However, research addressing the potential biases introduced by enzyme-based tagmentation approaches and comparative assessment with ChIP-seq remain absent. Methods This study aims to systematically evaluate and compare the performance of ChIP-seq, CUT&Tag, and CUT&RUN for profiling genome-wide transcription factors and histone modification binding. Results Our analysis revealed that all three methods reliably detect histone modifications and transcription factor enrichment, with CUT&Tag standing out for its comparatively higher signal-to-noise ratio. Detailed peak comparison revealed unique and overlapping enrichment among the three techniques. Additionally, CUT&Tag can identify novel CTCF peaks compared with the other two methods. A strong correlation was observed between CUT&Tag signal intensity and chromatin accessibility, highlighting its ability to generate high-resolution signals in accessible regions. Discussion The systematic comparison summarizes the differences between CUT&Tag and CUT&RUN in terms of the signal-to-noise ratio and bias toward accessible chromatin. Considering the experimental procedures, signal specificity, and inherent biases, we recommend tailoring the choice of method to the type of chromatin-protein interaction under study. CUT&Tag offers a promising alternative for applications requiring high sensitivity and reduced background noise.",
-          "url": "https://doi.org/10.3389/fcell.2025.1572405"
         },
         {
           "id": "MED:39586714",
@@ -18348,6 +18358,45 @@
           "url": "https://doi.org/10.1515/jib-2026-0002"
         },
         {
+          "id": "MED:41942855",
+          "title": "From SNPs to pathways: a genome-wide benchmark of annotation discrepancies and their impact on protein- and pathway-level inference.",
+          "method": "From SNPs to pathways",
+          "authors": "Queme B, Muruganujan A, Ebert D, Mushayahama T, Gauderman WJ, Mi H.",
+          "journal": "BMC genomics",
+          "year": "2026",
+          "date": "2026-04-06",
+          "doi": "10.1186/s12864-026-12824-6",
+          "cited": 1,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC13188793?pdf=render",
+          "keywords": [
+            "Genome-wide Analysis",
+            "Pathway Enrichment",
+            "Variant Annotation",
+            "Refseq",
+            "Ensembl",
+            "Annovar",
+            "Snp Annotation",
+            "Snpeff",
+            "Variant Effect Predictor (Vep)",
+            "Polymorphism, Single Nucleotide",
+            "Molecular Sequence Annotation"
+          ],
+          "tasks": [
+            "benchmark",
+            "reproducibility"
+          ],
+          "datasets": [
+            "db:ensembl",
+            "db:refseq"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "BACKGROUND: Accurate single-nucleotide polymorphism (SNP) annotation is central to genomic research yet widely used tools and gene models often yield divergent results. Prior studies have shown such discrepancies in small datasets, but the extent of genome-wide variation and its impact on downstream pathway analysis remain unclear. RESULTS: We conducted a comprehensive comparison of three commonly used SNP annotation tools, ANNOVAR, SnpEff, and VEP, using both Ensembl and RefSeq gene models to evaluate more than 40 million SNPs from the Haplotype Reference Consortium. At the protein level, annotation output differed significantly across tools and gene models (p-adj < 0.001), with discrepancies present in both genic and intergenic regions. RefSeq produced broader annotation coverage, particularly for intergenic SNPs, while Ensembl showed greater internal consistency. SnpEff provided the most complete coverage overall, whereas no single tool or model configuration achieved full annotation recovery of the union reference. Integration across tools and models maximized coverage and reduced annotation loss. In a case study of 204 colorectal cancer–associated SNPs from the FIGI GWAS, pathway enrichment results varied depending on annotation strategy. The fully integrated approach identified all four significant pathways, whereas several single-tool or single-model strategies missed one or more. CONCLUSION: SNP annotation outcomes are influenced by both the tool and gene model used, and relying on a single approach may result in incomplete coverage. A multi-tool, multi-model strategy provides the most comprehensive annotation and preserves enriched pathways, supporting more robust and reproducible genomic interpretation.",
+          "url": "https://doi.org/10.1186/s12864-026-12824-6"
+        },
+        {
           "id": "MED:41160492",
           "title": "DARKIN: a zero-shot benchmark for phosphosite-dark kinase association using protein language models.",
           "method": "DARKIN",
@@ -18375,6 +18424,37 @@
           ],
           "abstract": "Motivation Protein language models (pLMs) have emerged as powerful tools for capturing the intricate information encoded in protein sequences, facilitating various downstream protein prediction tasks. With numerous pLMs available, there is a critical need for diverse benchmarks to systematically evaluate their performance across biologically relevant tasks. Here, we introduce DARKIN, a zero-shot classification benchmark designed to assign phosphosites to understudied kinases, termed dark kinases. Kinases, which catalyze phosphorylation, are central to cellular signaling pathways. While phosphoproteomics enables the large-scale identification of phosphosites, determining the cognate kinase responsible for the phosphorylation event remains an experimental challenge. Results In DARKIN, we prepared training, validation, and test folds that respect the zero-shot nature of this classification problem, incorporating stratification based on kinase groups and sequence similarity. We evaluated multiple pLMs using two zero-shot classifiers: a novel, training-free k-NN-based method, and a bilinear classifier. Our findings indicate that ESM, ProtT5-XL, and SaProt exhibit superior performance on this task. DARKIN provides a challenging benchmark for assessing pLM efficacy and fosters deeper exploration of under-characterized (dark) kinases by offering a biologically relevant test bed. Availability and implementation The DARKIN benchmark data and the scripts for generating additional splits are publicly available at: https://github.com/tastanlab/darkin.",
           "url": "https://doi.org/10.1093/bioinformatics/btaf480"
+        },
+        {
+          "id": "MED:43145140",
+          "title": "ProteinLMDataset-Reason: A Large-Scale Dataset and Benchmark for Protein Reasoning in Large Language Models.",
+          "method": "ProteinLMDataset-Reason",
+          "authors": "Wang C, Geng S, Li M, Qu K, Wang YG, Shen Y.",
+          "journal": "Scientific data",
+          "year": "2026",
+          "date": "2026-08-25",
+          "doi": "10.1038/s41597-026-08175-2",
+          "cited": 0,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC13841923?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Databases, Protein",
+            "Large Language Models"
+          ],
+          "tasks": [
+            "benchmark",
+            "foundation-eval",
+            "llm"
+          ],
+          "datasets": [
+            "db:uniprot"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Large language models (LLMs) show promise for protein analysis, yet existing resources rarely provide structured, fact-grounded explanations that support scientific interpretation of model outputs. Protein-specific datasets containing such explanations remain scarce. We present an automated pipeline for constructing protein-specific question-answer (QA) data with model-generated explanatory rationales conditioned on curated UniProtKB/Swiss-Prot annotations. From 572,619 source protein entries, the pipeline generated 1,932,728 candidate QA pairs and retained 14,044 after automated filtering; 700 retained pairs form ProteinLMBench-Reason. In matched-input evaluations, QwQ-32B fine-tuned on the template-based data achieved higher final-answer reference-overlap scores than the evaluated baselines, whereas differences in source-conditioned consistency measured by AlignScore and SummaC-Conv were smaller and baseline-dependent. ProteinLMDataset-Reason therefore provides a resource for supervised training and benchmarking of protein-specific explanatory QA.",
+          "url": "https://doi.org/10.1038/s41597-026-08175-2"
         },
         {
           "id": "MED:43107914",
@@ -18710,45 +18790,6 @@
           ],
           "abstract": "Motivation Accurate prediction of HIV drug resistance from viral sequences is critical for optimizing antiretroviral therapy. Traditional machine-learning approaches using binary mutation encoding achieve strong accuracy but may fail to capture epistatic interactions and structural features relevant to resistance mechanisms. Protein language models (PLMs) offer learned representations encoding evolutionary and structural information, but have not been systematically benchmarked for HIV resistance prediction across the modern antiretroviral drug set. Results We evaluated ESM-2 (650 M parameters) with attention-weighted pooling for predicting resistance to 18 drugs across three classes (protease inhibitors, NRTIs, NNRTIs) on the Stanford HIVDB dataset (n = 6308 sequences). Attention-weighted ESM-2 embeddings significantly outperformed XGBoost baselines with binary mutation encoding (mean AUC 0.968 versus 0.955, P = .0017), with gains across 15 of 18 drugs and the largest improvements for drugs with complex resistance patterns. Attention weights showed 2.48-fold enrichment at known drug-resistance-mutation positions (P Availability and implementation Source code is available at https://github.com/hayden-farquhar/HIV-ESM-2 under an MIT license and archived at https://doi.org/10.5281/zenodo.19466629. Stanford HIVDB genotype-phenotype data are publicly available at https://hivdb.stanford.edu/.",
           "url": "https://doi.org/10.1093/bioinformatics/btag260"
-        },
-        {
-          "id": "MED:41942855",
-          "title": "From SNPs to pathways: a genome-wide benchmark of annotation discrepancies and their impact on protein- and pathway-level inference.",
-          "method": "From SNPs to pathways",
-          "authors": "Queme B, Muruganujan A, Ebert D, Mushayahama T, Gauderman WJ, Mi H.",
-          "journal": "BMC genomics",
-          "year": "2026",
-          "date": "2026-04-06",
-          "doi": "10.1186/s12864-026-12824-6",
-          "cited": 0,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC13188793?pdf=render",
-          "keywords": [
-            "Genome-wide Analysis",
-            "Pathway Enrichment",
-            "Variant Annotation",
-            "Refseq",
-            "Ensembl",
-            "Annovar",
-            "Snp Annotation",
-            "Snpeff",
-            "Variant Effect Predictor (Vep)",
-            "Polymorphism, Single Nucleotide",
-            "Molecular Sequence Annotation"
-          ],
-          "tasks": [
-            "benchmark",
-            "reproducibility"
-          ],
-          "datasets": [
-            "db:ensembl",
-            "db:refseq"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "BACKGROUND: Accurate single-nucleotide polymorphism (SNP) annotation is central to genomic research yet widely used tools and gene models often yield divergent results. Prior studies have shown such discrepancies in small datasets, but the extent of genome-wide variation and its impact on downstream pathway analysis remain unclear. RESULTS: We conducted a comprehensive comparison of three commonly used SNP annotation tools, ANNOVAR, SnpEff, and VEP, using both Ensembl and RefSeq gene models to evaluate more than 40 million SNPs from the Haplotype Reference Consortium. At the protein level, annotation output differed significantly across tools and gene models (p-adj < 0.001), with discrepancies present in both genic and intergenic regions. RefSeq produced broader annotation coverage, particularly for intergenic SNPs, while Ensembl showed greater internal consistency. SnpEff provided the most complete coverage overall, whereas no single tool or model configuration achieved full annotation recovery of the union reference. Integration across tools and models maximized coverage and reduced annotation loss. In a case study of 204 colorectal cancer–associated SNPs from the FIGI GWAS, pathway enrichment results varied depending on annotation strategy. The fully integrated approach identified all four significant pathways, whereas several single-tool or single-model strategies missed one or more. CONCLUSION: SNP annotation outcomes are influenced by both the tool and gene model used, and relying on a single approach may result in incomplete coverage. A multi-tool, multi-model strategy provides the most comprehensive annotation and preserves enriched pathways, supporting more robust and reproducible genomic interpretation.",
-          "url": "https://doi.org/10.1186/s12864-026-12824-6"
         },
         {
           "id": "MED:39767019",

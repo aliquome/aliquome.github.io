@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T17:12:51Z",
+  "generated_at": "2026-12-11T19:55:53Z",
   "engine": "aliquome-engine 0.1.0",
-  "commit": "11781bac273d5d6dc2ad7da57fb3206a2a2c6b27",
+  "commit": "bdc5af614589f48f0b5235e9ef1f0d49314215cc",
   "mode": "online",
   "inputs": {
     "data/database_versions.csv": "69a91fc7558f0bdfe9b62c9558dc321f4b450c3a92f1636f88ed05a628fe9bee",
@@ -16,9 +16,9 @@
   "counts": {
     "benchmark_files": 8,
     "datasets": 505,
-    "latest_papers": 1365,
+    "latest_papers": 1444,
     "leaderboard_rows": 145,
-    "papers": 654,
+    "papers": 655,
     "sources": 83,
     "versions": 794
   }
