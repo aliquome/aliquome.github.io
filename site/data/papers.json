@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:51:48Z",
+  "generated_at": "2026-12-13T18:03:01Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -908,6 +908,36 @@
           "url": "https://doi.org/10.1093/nar/gkaf1448"
         },
         {
+          "id": "MED:40389285",
+          "title": "Verkko2 integrates proximity-ligation data with long-read De Bruijn graphs for efficient telomere-to-telomere genome assembly, phasing, and scaffolding.",
+          "method": "",
+          "authors": "Antipov D, Rautiainen M, Nurk S, Walenz BP, Solar SJ, Phillippy AM, Koren S.",
+          "journal": "Genome research",
+          "year": "2025",
+          "date": "2025-07-01",
+          "doi": "10.1101/gr.280383.124",
+          "cited": 67,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12212074?pdf=render",
+          "keywords": [
+            "Telomere",
+            "Genomics",
+            "Genome, Human",
+            "Software"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The Telomere-to-Telomere Consortium recently finished the first truly complete sequence of a human genome. To resolve the most complex repeats, this project relied on the semimanual combination of long, accurate Pacific Biosciences (PacBio) HiFi and ultralong Oxford Nanopore Technologies sequencing reads. The Verkko assembler later automated this process, achieving complete assemblies for approximately half of the chromosomes in a diploid human genome. However, the first version of Verkko was computationally expensive and could not resolve all regions of a typical human genome. Here we present Verkko2, which implements a more efficient read correction algorithm, improves repeat resolution and gap closing, introduces proximity-ligation-based haplotype phasing and scaffolding, and adds support for multiple long-read data types. These enhancements allow Verkko2 to assemble all regions of a diploid human genome, including the short arms of the acrocentric chromosomes and both sex chromosomes. Together, these changes increase the number of telomere-to-telomere scaffolds by twofold, reduce runtime by fourfold, and improve assembly correctness. On a panel of 19 human genomes, Verkko2 assembles an average of 39 of 46 complete chromosomes as scaffolds, with 21 of these assembled as gapless contigs. Together, these improvements enable telomere-to-telomere comparative genomics and pangenomics, at scale.",
+          "url": "https://doi.org/10.1101/gr.280383.124"
+        },
+        {
           "id": "MED:40195562",
           "title": "A telomere-to-telomere genome assembly coupled with multi-omic data provides insights into the evolution of hexaploid bread wheat.",
           "method": "",
@@ -966,36 +996,6 @@
           ],
           "abstract": "Rice (Oryza sativa L.) is a major cereal crop that provides calories across the world. With a small genome, rice has been used extensively as a model for genetic and genomic studies in the Poaceae. Since the release of the first rice genome sequence in 2002, an improved reference genome assembly, multiple whole genome assemblies, extensive gene expression profiles, and resequencing data from over 3000 rice accessions have been generated. To facilitate access to the rice genome for plant biologists, we updated the Rice Genome Annotation Project database (RGAP; https://rice.uga.edu) with new datasets including 16 whole genome rice assemblies and sequence variants generated from multiple rice pan-genome projects including the 3000 Rice Genomes Project. We updated gene expression abundance data with 80 RNA-sequencing datasets and to facilitate gene function discovery, performed gene coexpression resulting in 39 coexpression modules that capture highly connected sets of co-regulated genes. To facilitate comparative genome analyses, 32 335 syntelogs were identified between the Nipponbare reference genome and other rice genomes and 19 371 syntelogs were identified between Nipponbare and four other Poaceae genomes. Infrastructure improvements to the RGAP database include an upgraded genome browser and data access portals, enhanced website security and increased performance of the website.",
           "url": "https://doi.org/10.1093/nar/gkae1061"
-        },
-        {
-          "id": "MED:40389285",
-          "title": "Verkko2 integrates proximity-ligation data with long-read De Bruijn graphs for efficient telomere-to-telomere genome assembly, phasing, and scaffolding.",
-          "method": "",
-          "authors": "Antipov D, Rautiainen M, Nurk S, Walenz BP, Solar SJ, Phillippy AM, Koren S.",
-          "journal": "Genome research",
-          "year": "2025",
-          "date": "2025-07-01",
-          "doi": "10.1101/gr.280383.124",
-          "cited": 62,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12212074?pdf=render",
-          "keywords": [
-            "Telomere",
-            "Genomics",
-            "Genome, Human",
-            "Software"
-          ],
-          "tasks": [
-            "assembly",
-            "pangenome",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The Telomere-to-Telomere Consortium recently finished the first truly complete sequence of a human genome. To resolve the most complex repeats, this project relied on the semimanual combination of long, accurate Pacific Biosciences (PacBio) HiFi and ultralong Oxford Nanopore Technologies sequencing reads. The Verkko assembler later automated this process, achieving complete assemblies for approximately half of the chromosomes in a diploid human genome. However, the first version of Verkko was computationally expensive and could not resolve all regions of a typical human genome. Here we present Verkko2, which implements a more efficient read correction algorithm, improves repeat resolution and gap closing, introduces proximity-ligation-based haplotype phasing and scaffolding, and adds support for multiple long-read data types. These enhancements allow Verkko2 to assemble all regions of a diploid human genome, including the short arms of the acrocentric chromosomes and both sex chromosomes. Together, these changes increase the number of telomere-to-telomere scaffolds by twofold, reduce runtime by fourfold, and improve assembly correctness. On a panel of 19 human genomes, Verkko2 assembles an average of 39 of 46 complete chromosomes as scaffolds, with 21 of these assembled as gapless contigs. Together, these improvements enable telomere-to-telomere comparative genomics and pangenomics, at scale.",
-          "url": "https://doi.org/10.1101/gr.280383.124"
         },
         {
           "id": "MED:39843749",
@@ -1150,7 +1150,7 @@
           "year": "2025",
           "date": "2025-04-28",
           "doi": "10.1038/s41588-025-02170-w",
-          "cited": 38,
+          "cited": 39,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC12081311?pdf=render",
           "keywords": [
@@ -1734,7 +1734,7 @@
           "year": "2016",
           "date": "2016-08-01",
           "doi": "10.1038/nature19057",
-          "cited": 8680,
+          "cited": 8728,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC5018207?pdf=render",
           "keywords": [],
@@ -1944,7 +1944,7 @@
           "year": "2018",
           "date": "2018-04-26",
           "doi": "10.1038/s41588-018-0090-3",
-          "cited": 2578,
+          "cited": 2593,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC5934326?pdf=render",
           "keywords": [
@@ -2235,7 +2235,7 @@
           "year": "2019",
           "date": "2019-05-01",
           "doi": "10.1038/s41588-019-0397-8",
-          "cited": 1347,
+          "cited": 1356,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC6956732?pdf=render",
           "keywords": [
@@ -2414,7 +2414,7 @@
           "year": "2019",
           "date": "2019-01-01",
           "doi": "10.1093/hmg/ddy327",
-          "cited": 1150,
+          "cited": 1165,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC6298238?pdf=render",
           "keywords": [],
@@ -2462,7 +2462,7 @@
           "year": "2018",
           "date": "2018-01-01",
           "doi": "10.1038/s41588-017-0009-4",
-          "cited": 1044,
+          "cited": 1062,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC5805593?pdf=render",
           "keywords": [
@@ -2538,6 +2538,32 @@
           "url": "https://doi.org/10.1038/s41586-025-09140-6"
         },
         {
+          "id": "MED:40038546",
+          "title": "Genome-wide association study meta-analysis provides insights into the etiology of heart failure and its subtypes.",
+          "method": "",
+          "authors": "Henry A, Mo X, Finan C, Chaffin MD, Speed D, Issa H, Denaxas S, Ware JS, Zheng SL, Malarstig A, Gratton J, Bond I, Roselli C, Miller D, Chopade S, Schmidt AF, Abner E, Adams L, Andersson C, Aragam KG, Ärnlöv J, Asselin G, Raja AA, Backman JD, Bartz TM, Biddinger KJ, Biggs ML, Bloom HL, Boersma E, Brandimarto J, Brown MR, Brunak S, Bruun MT, Buckbinder L, Bundgaard H, Carey DJ, Chasman DI, Chen X, Cook JP, Czuba T, de Denus S, Dehghan A, Delgado GE, Doney AS, Dörr M, Dowsett J, Dudley SC, Engström G, Erikstrup C, Esko T, Farber-Eger EH, Felix SB, Finer S, Ford I, Ghanbari M, Ghasemi S, Ghouse J, Giedraitis V, Giulianini F, Gottdiener JS, Gross S, Guðbjartsson DF, Gui H, Gutmann R, Hägg S, Haggerty CM, Hedman ÅK, Helgadottir A, Hemingway H, Hillege H, Hyde CL, Aagaard Jensen B, Jukema JW, Kardys I, Karra R, Kavousi M, Kizer JR, Kleber ME, Køber L, Koekemoer A, Kuchenbaecker K, Lai YP, Lanfear D, Langenberg C, Lin H, Lind L, Lindgren CM, Liu PP, London B, Lowery BD, Luan J, Lubitz SA, Magnusson P, Margulies KB, Marston NA, Martin H, März W, Melander O, Mordi IR, Morley MP, Morris AP, Morrison AC, Morton L, Nagle MW, Nelson CP, Niessner A, Niiranen T, Noordam R, Nowak C, O'Donoghue ML, Ostrowski SR, Owens AT, Palmer CNA, Paré G, Pedersen OB, Perola M, Pigeyre M, Psaty BM, Rice KM, Ridker PM, Romaine SPR, Rotter JI, Ruff CT, Sabatine MS, Sallah N, Salomaa V, Sattar N, Shalaby AA, Shekhar A, Smelser DT, Smith NL, Sørensen E, Srinivasan S, Stefansson K, Sveinbjörnsson G, Svensson P, Tammesoo ML, Tardif JC, Teder-Laving M, Teumer A, Thorgeirsson G, Thorsteinsdottir U, Torp-Pedersen C, Tragante V, Trompet S, Uitterlinden AG, Ullum H, van der Harst P, van Heel D, van Setten J, van Vugt M, Veluchamy A, Verschuuren M, Verweij N, Vissing CR, Völker U, Voors AA, Wallentin L, Wang Y, Weeke PE, Wiggins KL, Williams LK, Yang Y, Yu B, Zannad F, Zheng C, Genes & Health Research Team, Estonian Biobank Research Team, DBDS Genomic Consortium, Asselbergs FW, Cappola TP, Dubé MP, Dunn ME, Lang CC, Samani NJ, Shah S, Vasan RS, Smith JG, Holm H, Shah S, Ellinor PT, Hingorani AD, Wells Q, Lumbers RT, HERMES Consortium.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-03-04",
+          "doi": "10.1038/s41588-024-02064-3",
+          "cited": 81,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11985341?pdf=render",
+          "keywords": [
+            "Heart Failure",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "gwas"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Heart failure (HF) is a major contributor to global morbidity and mortality. While distinct clinical subtypes, defined by etiology and left ventricular ejection fraction, are well recognized, their genetic determinants remain inadequately understood. In this study, we report a genome-wide association study of HF and its subtypes in a sample of 1.9 million individuals. A total of 153,174 individuals had HF, of whom 44,012 had a nonischemic etiology (ni-HF). A subset of patients with ni-HF were stratified based on left ventricular systolic function, where data were available, identifying 5,406 individuals with reduced ejection fraction and 3,841 with preserved ejection fraction. We identify 66 genetic loci associated with HF and its subtypes, 37 of which have not previously been reported. Using functionally informed gene prioritization methods, we predict effector genes for each identified locus, and map these to etiologic disease clusters through phenome-wide association analysis, network analysis and colocalization. Through heritability enrichment analysis, we highlight the role of extracardiac tissues in disease etiology. We then examine the differential associations of upstream risk factors with HF subtypes using Mendelian randomization. These findings extend our understanding of the mechanisms underlying HF etiology and may inform future approaches to prevention and treatment.",
+          "url": "https://doi.org/10.1038/s41588-024-02064-3"
+        },
+        {
           "id": "MED:39966646",
           "title": "Large-scale genome-wide association analyses identify novel genetic loci and mechanisms in hypertrophic cardiomyopathy.",
           "method": "",
@@ -2546,7 +2572,7 @@
           "year": "2025",
           "date": "2025-02-18",
           "doi": "10.1038/s41588-025-02087-4",
-          "cited": 73,
+          "cited": 78,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11906354?pdf=render",
           "keywords": [
@@ -2570,32 +2596,6 @@
           "url": "https://doi.org/10.1038/s41588-025-02087-4"
         },
         {
-          "id": "MED:40038546",
-          "title": "Genome-wide association study meta-analysis provides insights into the etiology of heart failure and its subtypes.",
-          "method": "",
-          "authors": "Henry A, Mo X, Finan C, Chaffin MD, Speed D, Issa H, Denaxas S, Ware JS, Zheng SL, Malarstig A, Gratton J, Bond I, Roselli C, Miller D, Chopade S, Schmidt AF, Abner E, Adams L, Andersson C, Aragam KG, Ärnlöv J, Asselin G, Raja AA, Backman JD, Bartz TM, Biddinger KJ, Biggs ML, Bloom HL, Boersma E, Brandimarto J, Brown MR, Brunak S, Bruun MT, Buckbinder L, Bundgaard H, Carey DJ, Chasman DI, Chen X, Cook JP, Czuba T, de Denus S, Dehghan A, Delgado GE, Doney AS, Dörr M, Dowsett J, Dudley SC, Engström G, Erikstrup C, Esko T, Farber-Eger EH, Felix SB, Finer S, Ford I, Ghanbari M, Ghasemi S, Ghouse J, Giedraitis V, Giulianini F, Gottdiener JS, Gross S, Guðbjartsson DF, Gui H, Gutmann R, Hägg S, Haggerty CM, Hedman ÅK, Helgadottir A, Hemingway H, Hillege H, Hyde CL, Aagaard Jensen B, Jukema JW, Kardys I, Karra R, Kavousi M, Kizer JR, Kleber ME, Køber L, Koekemoer A, Kuchenbaecker K, Lai YP, Lanfear D, Langenberg C, Lin H, Lind L, Lindgren CM, Liu PP, London B, Lowery BD, Luan J, Lubitz SA, Magnusson P, Margulies KB, Marston NA, Martin H, März W, Melander O, Mordi IR, Morley MP, Morris AP, Morrison AC, Morton L, Nagle MW, Nelson CP, Niessner A, Niiranen T, Noordam R, Nowak C, O'Donoghue ML, Ostrowski SR, Owens AT, Palmer CNA, Paré G, Pedersen OB, Perola M, Pigeyre M, Psaty BM, Rice KM, Ridker PM, Romaine SPR, Rotter JI, Ruff CT, Sabatine MS, Sallah N, Salomaa V, Sattar N, Shalaby AA, Shekhar A, Smelser DT, Smith NL, Sørensen E, Srinivasan S, Stefansson K, Sveinbjörnsson G, Svensson P, Tammesoo ML, Tardif JC, Teder-Laving M, Teumer A, Thorgeirsson G, Thorsteinsdottir U, Torp-Pedersen C, Tragante V, Trompet S, Uitterlinden AG, Ullum H, van der Harst P, van Heel D, van Setten J, van Vugt M, Veluchamy A, Verschuuren M, Verweij N, Vissing CR, Völker U, Voors AA, Wallentin L, Wang Y, Weeke PE, Wiggins KL, Williams LK, Yang Y, Yu B, Zannad F, Zheng C, Genes & Health Research Team, Estonian Biobank Research Team, DBDS Genomic Consortium, Asselbergs FW, Cappola TP, Dubé MP, Dunn ME, Lang CC, Samani NJ, Shah S, Vasan RS, Smith JG, Holm H, Shah S, Ellinor PT, Hingorani AD, Wells Q, Lumbers RT, HERMES Consortium.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-03-04",
-          "doi": "10.1038/s41588-024-02064-3",
-          "cited": 64,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11985341?pdf=render",
-          "keywords": [
-            "Heart Failure",
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "gwas"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Heart failure (HF) is a major contributor to global morbidity and mortality. While distinct clinical subtypes, defined by etiology and left ventricular ejection fraction, are well recognized, their genetic determinants remain inadequately understood. In this study, we report a genome-wide association study of HF and its subtypes in a sample of 1.9 million individuals. A total of 153,174 individuals had HF, of whom 44,012 had a nonischemic etiology (ni-HF). A subset of patients with ni-HF were stratified based on left ventricular systolic function, where data were available, identifying 5,406 individuals with reduced ejection fraction and 3,841 with preserved ejection fraction. We identify 66 genetic loci associated with HF and its subtypes, 37 of which have not previously been reported. Using functionally informed gene prioritization methods, we predict effector genes for each identified locus, and map these to etiologic disease clusters through phenome-wide association analysis, network analysis and colocalization. Through heritability enrichment analysis, we highlight the role of extracardiac tissues in disease etiology. We then examine the differential associations of upstream risk factors with HF subtypes using Mendelian randomization. These findings extend our understanding of the mechanisms underlying HF etiology and may inform future approaches to prevention and treatment.",
-          "url": "https://doi.org/10.1038/s41588-024-02064-3"
-        },
-        {
           "id": "MED:41634414",
           "title": "Genome-wide association study of major anxiety disorders in 122,341 European-ancestry cases identifies 58 loci and highlights GABAergic signaling.",
           "method": "",
@@ -2604,7 +2604,7 @@
           "year": "2026",
           "date": "2026-02-03",
           "doi": "10.1038/s41588-025-02485-8",
-          "cited": 61,
+          "cited": 66,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12900644?pdf=render",
           "keywords": [
@@ -2724,7 +2724,7 @@
           "year": "2025",
           "date": "2025-05-21",
           "doi": "10.1038/s41588-025-02100-w",
-          "cited": 38,
+          "cited": 41,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12165857?pdf=render",
           "keywords": [
@@ -2741,6 +2741,35 @@
           ],
           "abstract": "Infections can lead to persistent symptoms and diseases such as shingles after varicella zoster or rheumatic fever after streptococcal infections. Similarly, severe acute respiratory syndrome coronavirus 2 (SARS‑CoV‑2) infection can result in long coronavirus disease (COVID), typically manifesting as fatigue, pulmonary symptoms and cognitive dysfunction. The biological mechanisms behind long COVID remain unclear. We performed a genome-wide association study for long COVID including up to 6,450 long COVID cases and 1,093,995 population controls from 24 studies across 16 countries. We discovered an association of FOXP4 with long COVID, independent of its previously identified association with severe COVID-19. The signal was replicated in 9,500 long COVID cases and 798,835 population controls. Given the transcription factor FOXP4's role in lung physiology and pathology, our findings highlight the importance of lung function in the pathophysiology of long COVID.",
           "url": "https://doi.org/10.1038/s41588-025-02100-w"
+        },
+        {
+          "id": "MED:42237039",
+          "title": "Consensus meta-analysis of genome-wide association studies for Alzheimer's disease and related dementias.",
+          "method": "",
+          "authors": "EADB, EADI, Bonn, ADGC, CHARGE, FinnGen, GERAD, GR@ACE/DEGESCO, PGC-ALZ.",
+          "journal": "Nature genetics",
+          "year": "2026",
+          "date": "2026-06-03",
+          "doi": "10.1038/s41588-026-02583-1",
+          "cited": 40,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13263136?pdf=render",
+          "keywords": [
+            "Dementia",
+            "Alzheimer Disease",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "gwas",
+            "ancestry",
+            "polygenic"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "To better characterize the genetic architecture underlying Alzheimer's disease (AD) and related dementias (ADRD), we performed a meta-analysis of European-ancestry genome-wide association studies in 128,681 cases or proxy cases of ADRD and 849,833 (proxy) controls. We identified 91 genetic loci associated with ADRD risk, of which 16 are new and 56 are specifically detected in clinically diagnosed AD cases. We also provide a list of 18 loci (15 new) requiring further external validation. A polygenic score combining the effects of ADRD loci other than APOE was primarily associated with AD rather than non-AD pathology. Individuals in the tenth decile of the score exhibited a twofold increased risk of presenting with Braak neurofibrillary tangles stage of >4 and moderate-to-severe neuritic amyloid plaque pathology at death compared to individuals in the median score group. In conclusion, our study validated a large number of loci associated with the risk of clinically diagnosed AD, while further investigations are required to confirm the impact of the other loci on AD clinical diagnosis and of each locus on AD pathology.",
+          "url": "https://doi.org/10.1038/s41588-026-02583-1"
         },
         {
           "id": "MED:39796227",
@@ -2837,6 +2866,37 @@
           "url": "https://doi.org/10.1038/s41588-025-02291-2"
         },
         {
+          "id": "MED:40436827",
+          "title": "Genome-wide association studies in a large Korean cohort identify quantitative trait loci for 36 traits and illuminate their genetic architectures.",
+          "method": "",
+          "authors": "Jee YH, Wang Y, Jung KJ, Lee JY, Kimm H, Duan R, Price AL, Martin AR, Kraft P.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-05-28",
+          "doi": "10.1038/s41467-025-59950-5",
+          "cited": 36,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12120081?pdf=render",
+          "keywords": [
+            "Quantitative Trait Loci",
+            "Genome-Wide Association Study",
+            "East Asian People"
+          ],
+          "tasks": [
+            "variant-effect",
+            "gwas",
+            "ancestry"
+          ],
+          "datasets": [
+            "db:ukbiobank"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Genome-wide association studies (GWAS) have predominantly focused on European ancestry populations, limiting biological discoveries across diverse populations. Here we report GWAS findings from 153,950 individuals across 36 quantitative traits in the Korean Cancer Prevention Study-II (KCPS2) Biobank. We discovered 301 previously unreported genetic loci in KCPS2, including an association between thyroid-stimulating hormone and CD36. Meta-analysis with the Korean Genome and Epidemiology Study, Biobank Japan, Taiwan Biobank, and UK Biobank identified 4588 loci that were not significant in any contributing GWAS. We describe differences in genetic architectures across these East Asian and European samples. We also highlight East Asian specific associations, including a known pleiotropic missense variant in ALDH2, which fine-mapping identified as a likely causal variant for multiple traits. Our findings provide insights into the genetic architecture of complex traits in East Asian populations and highlight how broadening the population diversity of GWAS samples can aid discovery.",
+          "url": "https://doi.org/10.1038/s41467-025-59950-5"
+        },
+        {
           "id": "MED:39987793",
           "title": "Leveraging protein structural information to improve variant effect prediction.",
           "method": "",
@@ -2889,35 +2949,6 @@
           ],
           "abstract": "With age, clonal expansions occur pervasively across normal tissues yet only in rare instances lead to cancer, despite being driven by well-established cancer drivers. Characterization of the factors that influence clonal progression is needed to inform interventional approaches. Germline genetic variation influences cancer risk and shapes tumor mutational profile, but its influence on the mutational landscape of normal tissues is not well known. Here we studied the impact of germline genetic variation on clonal hematopoiesis (CH) in 731,835 individuals. We identified 22 new CH-predisposition genes, most of which predispose to CH driven by specific mutational events. CH-predisposition genes contribute to unique somatic landscapes, reflecting the influence of germline genetic backdrop on gene-specific CH fitness. Correspondingly, somatic-germline interactions influence the risk of CH progression to hematologic malignancies. These results demonstrate that germline genetic variation influences somatic evolution in the blood, findings that likely extend to other tissues.",
           "url": "https://doi.org/10.1038/s41588-025-02250-x"
-        },
-        {
-          "id": "MED:42237039",
-          "title": "Consensus meta-analysis of genome-wide association studies for Alzheimer's disease and related dementias.",
-          "method": "",
-          "authors": "EADB, EADI, Bonn, ADGC, CHARGE, FinnGen, GERAD, GR@ACE/DEGESCO, PGC-ALZ.",
-          "journal": "Nature genetics",
-          "year": "2026",
-          "date": "2026-06-03",
-          "doi": "10.1038/s41588-026-02583-1",
-          "cited": 31,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13263136?pdf=render",
-          "keywords": [
-            "Dementia",
-            "Alzheimer Disease",
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "gwas",
-            "ancestry",
-            "polygenic"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "To better characterize the genetic architecture underlying Alzheimer's disease (AD) and related dementias (ADRD), we performed a meta-analysis of European-ancestry genome-wide association studies in 128,681 cases or proxy cases of ADRD and 849,833 (proxy) controls. We identified 91 genetic loci associated with ADRD risk, of which 16 are new and 56 are specifically detected in clinically diagnosed AD cases. We also provide a list of 18 loci (15 new) requiring further external validation. A polygenic score combining the effects of ADRD loci other than APOE was primarily associated with AD rather than non-AD pathology. Individuals in the tenth decile of the score exhibited a twofold increased risk of presenting with Braak neurofibrillary tangles stage of >4 and moderate-to-severe neuritic amyloid plaque pathology at death compared to individuals in the median score group. In conclusion, our study validated a large number of loci associated with the risk of clinically diagnosed AD, while further investigations are required to confirm the impact of the other loci on AD clinical diagnosis and of each locus on AD pathology.",
-          "url": "https://doi.org/10.1038/s41588-026-02583-1"
         },
         {
           "id": "MED:41173866",
@@ -2976,6 +3007,33 @@
           "url": "https://doi.org/10.1038/s41467-024-55706-9"
         },
         {
+          "id": "MED:40234898",
+          "title": "Guidelines for releasing a variant effect predictor.",
+          "method": "",
+          "authors": "Livesey BJ, Badonyi M, Dias M, Frazer J, Kumar S, Lindorff-Larsen K, McCandlish DM, Orenbuch R, Shearer CA, Muffley L, Foreman J, Glazer AM, Lehner B, Marks DS, Roth FP, Rubin AF, Starita LM, Marsh JA.",
+          "journal": "Genome biology",
+          "year": "2025",
+          "date": "2025-04-15",
+          "doi": "10.1186/s13059-025-03572-z",
+          "cited": 27,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11998465?pdf=render",
+          "keywords": [
+            "Computational Biology",
+            "Mutation",
+            "Genetic Variation"
+          ],
+          "tasks": [
+            "variant-effect"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Computational methods for assessing the likely impacts of mutations, known as variant effect predictors (VEPs), are widely used in the assessment and interpretation of human genetic variation, as well as in other applications like protein engineering. Many different VEPs have been released, and there is tremendous variability in their underlying algorithms, outputs, and the ways in which the methodologies and predictions are shared. This leads to considerable difficulties for users trying to navigate the selection and application of VEPs. Here, to address these issues, we provide guidelines and recommendations for the release of novel VEPs.",
+          "url": "https://doi.org/10.1186/s13059-025-03572-z"
+        },
+        {
           "id": "MED:40000848",
           "title": "Genome-wide association study reveals multiple loci for nociception and opioid consumption behaviors associated with heroin vulnerability in outbred rats.",
           "method": "",
@@ -3025,37 +3083,6 @@
           ],
           "abstract": "Intrinsically disordered regions (IDRs) are central to diverse cellular processes but present unique challenges for interpreting genetic variants implicated in human disease. Unlike structured protein domains, IDRs lack stable three-dimensional conformations and are often involved in regulation through transient interactions and post-translational modifications. These features can affect both the distribution of pathogenic variants and the performance of computational tools used to predict their effects. Here, we systematically assessed the distribution of pathogenic vs benign missense variants across disordered, intermediate, and structured protein regions in the human proteome. Pathogenic variants were notably depleted in IDRs yet were associated with distinct molecular mechanisms, particularly dominant gain- and loss-of-function effects. We evaluated 33 variant effect predictors (VEPs), revealing widespread reductions in sensitivity for pathogenic variants in IDRs, despite high AUROC scores driven by accurate benign variant predictions. We also observed substantial discordance among VEP classifications in disordered regions, underscoring the need for region-aware thresholds and disorder-informed prediction strategies. Incorporating features reflective of IDR biology, such as transient interaction motifs and modification sites, may enhance the accuracy and interpretability of future tools.",
           "url": "https://doi.org/10.1371/journal.pcbi.1013400"
-        },
-        {
-          "id": "MED:40436827",
-          "title": "Genome-wide association studies in a large Korean cohort identify quantitative trait loci for 36 traits and illuminate their genetic architectures.",
-          "method": "",
-          "authors": "Jee YH, Wang Y, Jung KJ, Lee JY, Kimm H, Duan R, Price AL, Martin AR, Kraft P.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-05-28",
-          "doi": "10.1038/s41467-025-59950-5",
-          "cited": 26,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12120081?pdf=render",
-          "keywords": [
-            "Quantitative Trait Loci",
-            "Genome-Wide Association Study",
-            "East Asian People"
-          ],
-          "tasks": [
-            "variant-effect",
-            "gwas",
-            "ancestry"
-          ],
-          "datasets": [
-            "db:ukbiobank"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Genome-wide association studies (GWAS) have predominantly focused on European ancestry populations, limiting biological discoveries across diverse populations. Here we report GWAS findings from 153,950 individuals across 36 quantitative traits in the Korean Cancer Prevention Study-II (KCPS2) Biobank. We discovered 301 previously unreported genetic loci in KCPS2, including an association between thyroid-stimulating hormone and CD36. Meta-analysis with the Korean Genome and Epidemiology Study, Biobank Japan, Taiwan Biobank, and UK Biobank identified 4588 loci that were not significant in any contributing GWAS. We describe differences in genetic architectures across these East Asian and European samples. We also highlight East Asian specific associations, including a known pleiotropic missense variant in ALDH2, which fine-mapping identified as a likely causal variant for multiple traits. Our findings provide insights into the genetic architecture of complex traits in East Asian populations and highlight how broadening the population diversity of GWAS samples can aid discovery.",
-          "url": "https://doi.org/10.1038/s41467-025-59950-5"
         },
         {
           "id": "MED:39747859",
@@ -3116,33 +3143,6 @@
           ],
           "abstract": "There are striking sex differences in the prevalence and symptomology of Major Depressive Disorder. Here, we conduct the largest sex-stratified genome wide association and genotype-by-sex interaction meta-analyses of Major Depressive Disorder to date (Females: 130,471 cases, 159,521 controls. Males: 64,805 cases, 132,185 controls). We identify 16 and eight independent genome-wide significant variants in females and males, respectively, including one novel variant on the X chromosome. Major Depressive Disorder in females and males shows substantial genetic overlap with a large proportion of variants displaying similar effect sizes across sexes. However, we also provide evidence for a higher burden of genetic risk in females which could be due to female-specific variants. Additionally, sex-specific pleiotropic effects may contribute to the higher prevalence of metabolic symptoms in females with Major Depressive Disorder. These findings underscore the importance of considering sex-specific genetic architectures in the study of health conditions, including Major Depressive Disorder, paving the way for more targeted treatment strategies.",
           "url": "https://doi.org/10.1038/s41467-025-63236-1"
-        },
-        {
-          "id": "MED:40234898",
-          "title": "Guidelines for releasing a variant effect predictor.",
-          "method": "",
-          "authors": "Livesey BJ, Badonyi M, Dias M, Frazer J, Kumar S, Lindorff-Larsen K, McCandlish DM, Orenbuch R, Shearer CA, Muffley L, Foreman J, Glazer AM, Lehner B, Marks DS, Roth FP, Rubin AF, Starita LM, Marsh JA.",
-          "journal": "Genome biology",
-          "year": "2025",
-          "date": "2025-04-15",
-          "doi": "10.1186/s13059-025-03572-z",
-          "cited": 25,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11998465?pdf=render",
-          "keywords": [
-            "Computational Biology",
-            "Mutation",
-            "Genetic Variation"
-          ],
-          "tasks": [
-            "variant-effect"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Computational methods for assessing the likely impacts of mutations, known as variant effect predictors (VEPs), are widely used in the assessment and interpretation of human genetic variation, as well as in other applications like protein engineering. Many different VEPs have been released, and there is tremendous variability in their underlying algorithms, outputs, and the ways in which the methodologies and predictions are shared. This leads to considerable difficulties for users trying to navigate the selection and application of VEPs. Here, to address these issues, we provide guidelines and recommendations for the release of novel VEPs.",
-          "url": "https://doi.org/10.1186/s13059-025-03572-z"
         },
         {
           "id": "MED:39994472",
@@ -3264,6 +3264,35 @@
           "url": "https://doi.org/10.1038/s41467-024-55147-4"
         },
         {
+          "id": "MED:41606319",
+          "title": "Human and bacterial genetic variation shape oral microbiomes and health.",
+          "method": "",
+          "authors": "Kamitaki N, Handsaker RE, Hujoel MLA, Mukamel RE, Usher CL, McCarroll SA, Loh PR.",
+          "journal": "Nature",
+          "year": "2026",
+          "date": "2026-01-28",
+          "doi": "10.1038/s41586-025-10037-7",
+          "cited": 22,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12979206?pdf=render",
+          "keywords": [
+            "Mouth",
+            "Bacteria",
+            "Health",
+            "Genetic Variation",
+            "Microbiota"
+          ],
+          "tasks": [],
+          "datasets": [
+            "db:ukbiobank"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Human genetic variation influences all aspects of our biology, including the oral cavity 1-3 , through which nutrients and microbes enter the body. Yet it is largely unknown which human genetic variants shape a person's oral microbiome and potentially promote its dysbiosis 3-5 . We characterized the oral microbiomes of 12,519 people by re-analysing whole-genome sequencing reads from previously sequenced saliva-derived DNA. Human genetic variation at 11 loci (10 new) associated with variation in oral microbiome composition. Several of these related to carbohydrate availability; the strongest association (P = 3.0 × 10 -188 ) involved the common FUT2 W154X loss-of-function variant, which associated with the abundances of 58 bacterial species. Human host genetics also seemed to powerfully shape genetic variation in oral bacterial species: these 11 host genetic variants also associated with variation of gene dosages in 68 regions of bacterial genomes. Common, multi-allelic copy number variation of AMY1, which encodes salivary amylase, associated with oral microbiome composition (P = 1.5 × 10 -53 ) and with dentures use in UK Biobank (P = 5.9 × 10 -35 , n = 418,039) but not with body mass index (P = 0.85), suggesting that salivary amylase abundance impacts health by influencing the oral microbiome. Two other microbiome composition-associated loci, FUT2 and PITX1, also significantly associated with dentures risk, collectively nominating numerous host-microbial interactions that contribute to tooth decay.",
+          "url": "https://doi.org/10.1038/s41586-025-10037-7"
+        },
+        {
           "id": "MED:39882942",
           "title": "Comparative Population Genomics Unveils Congruent Secondary Suture Zone in Southwest Pacific Hydrothermal Vents.",
           "method": "",
@@ -3327,33 +3356,6 @@
           ],
           "abstract": "(1) Background: The Hu sheep is a renowned breed characterized by high reproduction, year-round estrus, and resistance to high humidity and temperature conditions. However, the breed exhibits lower growth rates and meat yields, which necessitate improvements through selective breeding. The integration of molecular markers in sheep breeding programs has the potential to enhance growth performance, reduce breeding cycles, and increase meat production. Currently, the applications of SNP chips for genotyping in conjunction with genome-wide association studies (GWAS) have become a prevalent approach for identifying candidate genes associated with economically significant traits in livestock. (2) Methods: To pinpoint candidate genes influencing growth traits in Hu sheep, we recorded the birth weight, weaning weight, and weights at 3, 4, 5, 6, and 7 months for a total of 567 Hu sheep, and genotyping was performed using the Ovine 40K SNP chip. (3) Results: Through GWAS analysis and KEGG pathway enrichment, we identified three candidate genes associated with birth weight ( CAMK2B , CACNA2D1 , and CACNA1C ). Additionally, we found two candidate genes linked to weaning weight ( FGF9 and BMPR1B ), with CACNA2D1 also serving as a shared gene between birth weight and weaning weight traits. Furthermore, we identified eight candidate genes related to monthly weight ( FIGF , WT1 , KCNIP4 , JAK2 , WWP1 , PLCL1 , GPRIN3 , and CCSER1 ). (4) Conclusion: Our findings revealed a total of 13 candidate genetic markers that can be utilized for molecular marker-assisted selection, aiming to improve meat production in sheep breeding programs.",
           "url": "https://doi.org/10.3390/genes15121637"
-        },
-        {
-          "id": "MED:39690174",
-          "title": "Brain change trajectories in healthy adults correlate with Alzheimer's related genetic variation and memory decline across life.",
-          "method": "",
-          "authors": "Roe JM, Vidal-Piñeiro D, Sørensen Ø, Grydeland H, Leonardsen EH, Iakunchykova O, Pan M, Mowinckel A, Strømstad M, Nawijn L, Milaneschi Y, Andersson M, Pudas S, Bråthen ACS, Kransberg J, Falch ES, Øverbye K, Kievit RA, Ebmeier KP, Lindenberger U, Ghisletta P, Demnitz N, Boraxbekk CJ, Drevon CA, Alzheimer’s Disease Neuroimaging Initiative, Australian Imaging Biomarkers and Lifestyle Flagship Study of Ageing, Penninx B, Bertram L, Nyberg L, Walhovd KB, Fjell AM, Wang Y.",
-          "journal": "Nature communications",
-          "year": "2024",
-          "date": "2024-12-17",
-          "doi": "10.1038/s41467-024-53548-z",
-          "cited": 21,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11652687?pdf=render",
-          "keywords": [
-            "Brain",
-            "Alzheimer Disease"
-          ],
-          "tasks": [
-            "variant-calling",
-            "polygenic"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Throughout adulthood and ageing our brains undergo structural loss in an average pattern resembling faster atrophy in Alzheimer's disease (AD). Using a longitudinal adult lifespan sample (aged 30-89; 2-7 timepoints) and four polygenic scores for AD, we show that change in AD-sensitive brain features correlates with genetic AD-risk and memory decline in healthy adults. We first show genetic risk links with more brain loss than expected for age in early Braak regions, and find this extends beyond APOE genotype. Next, we run machine learning on AD-control data from the Alzheimer's Disease Neuroimaging Initiative using brain change trajectories conditioned on age, to identify AD-sensitive features and model their change in healthy adults. Genetic AD-risk linked with multivariate change across many AD-sensitive features, and we show most individuals over age ~50 are on an accelerated trajectory of brain loss in AD-sensitive regions. Finally, high genetic risk adults with elevated brain change showed more memory decline through adulthood, compared to high genetic risk adults with less brain change. Our findings suggest quantitative AD risk factors are detectable in healthy individuals, via a shared pattern of ageing- and AD-related neurodegeneration that occurs along a continuum and tracks memory decline through adulthood.",
-          "url": "https://doi.org/10.1038/s41467-024-53548-z"
         }
       ]
     },
@@ -4078,6 +4080,41 @@
           "url": "https://doi.org/10.1038/s41467-022-34395-2"
         },
         {
+          "id": "MED:36179670",
+          "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions.",
+          "method": "",
+          "authors": "Narunsky-Haziza L, Sepich-Poore GD, Livyatan I, Asraf O, Martino C, Nejman D, Gavert N, Stajich JE, Amit G, González A, Wandro S, Perry G, Ariel R, Meltser A, Shaffer JP, Zhu Q, Balint-Lahat N, Barshack I, Dadiani M, Gal-Yam EN, Patel SP, Bashan A, Swafford AD, Pilpel Y, Knight R, Straussman R.",
+          "journal": "Cell",
+          "year": "2022",
+          "date": "2022-09-01",
+          "doi": "10.1016/j.cell.2022.09.005",
+          "cited": 488,
+          "license": "cc by",
+          "pdf": "",
+          "keywords": [
+            "Fungi",
+            "Cancer",
+            "Biomarkers",
+            "Metagenomics",
+            "Metatranscriptomics",
+            "Microbial Interactions",
+            "Liquid Biopsy",
+            "Tumor Microbiome",
+            "Tumor Mycobiome",
+            "Neoplasms",
+            "Mycobiome"
+          ],
+          "tasks": [
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Cancer-microbe associations have been explored for centuries, but cancer-associated fungi have rarely been examined. Here, we comprehensively characterize the cancer mycobiome within 17,401 patient tissue, blood, and plasma samples across 35 cancer types in four independent cohorts. We report fungal DNA and cells at low abundances across many major human cancers, with differences in community compositions that differ among cancer types, even when accounting for technical background. Fungal histological staining of tissue microarrays supported intratumoral presence and frequent spatial association with cancer cells and macrophages. Comparing intratumoral fungal communities with matched bacteriomes and immunomes revealed co-occurring bi-domain ecologies, often with permissive, rather than competitive, microenvironments and distinct immune responses. Clinically focused assessments suggested prognostic and diagnostic capacities of the tissue and plasma mycobiomes, even in stage I cancers, and synergistic predictive performance with bacteriomes.",
+          "url": "https://doi.org/10.1016/j.cell.2022.09.005"
+        },
+        {
           "id": "MED:31815659",
           "title": "Emerging insights of tumor heterogeneity and drug resistance mechanisms in lung cancer targeted therapy.",
           "method": "",
@@ -4131,41 +4168,6 @@
           ],
           "abstract": "Metabolic alterations are a key hallmark of cancer cells, and the augmented synthesis and use of nucleotide triphosphates is a critical and universal metabolic dependency of cancer cells across different cancer types and genetic backgrounds. Many of the aggressive behaviours of cancer cells, including uncontrolled proliferation, chemotherapy resistance, immune evasion and metastasis, rely heavily on augmented nucleotide metabolism. Furthermore, most of the known oncogenic drivers upregulate nucleotide biosynthetic capacity, suggesting that this phenotype is a prerequisite for cancer initiation and progression. Despite the wealth of data demonstrating the efficacy of nucleotide synthesis inhibitors in preclinical cancer models and the well-established clinical use of these drugs in certain cancer settings, the full potential of these agents remains unrealized. In this Review, we discuss recent studies that have generated mechanistic insights into the diverse biological roles of hyperactive cancer cell nucleotide metabolism. We explore opportunities for combination therapies that are highlighted by these recent advances and detail key questions that remain to be answered, with the goal of informing urgently warranted future studies.",
           "url": "https://doi.org/10.1038/s41568-023-00557-7"
-        },
-        {
-          "id": "MED:36179670",
-          "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions.",
-          "method": "",
-          "authors": "Narunsky-Haziza L, Sepich-Poore GD, Livyatan I, Asraf O, Martino C, Nejman D, Gavert N, Stajich JE, Amit G, González A, Wandro S, Perry G, Ariel R, Meltser A, Shaffer JP, Zhu Q, Balint-Lahat N, Barshack I, Dadiani M, Gal-Yam EN, Patel SP, Bashan A, Swafford AD, Pilpel Y, Knight R, Straussman R.",
-          "journal": "Cell",
-          "year": "2022",
-          "date": "2022-09-01",
-          "doi": "10.1016/j.cell.2022.09.005",
-          "cited": 476,
-          "license": "cc by",
-          "pdf": "",
-          "keywords": [
-            "Fungi",
-            "Cancer",
-            "Biomarkers",
-            "Metagenomics",
-            "Metatranscriptomics",
-            "Microbial Interactions",
-            "Liquid Biopsy",
-            "Tumor Microbiome",
-            "Tumor Mycobiome",
-            "Neoplasms",
-            "Mycobiome"
-          ],
-          "tasks": [
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Cancer-microbe associations have been explored for centuries, but cancer-associated fungi have rarely been examined. Here, we comprehensively characterize the cancer mycobiome within 17,401 patient tissue, blood, and plasma samples across 35 cancer types in four independent cohorts. We report fungal DNA and cells at low abundances across many major human cancers, with differences in community compositions that differ among cancer types, even when accounting for technical background. Fungal histological staining of tissue microarrays supported intratumoral presence and frequent spatial association with cancer cells and macrophages. Comparing intratumoral fungal communities with matched bacteriomes and immunomes revealed co-occurring bi-domain ecologies, often with permissive, rather than competitive, microenvironments and distinct immune responses. Clinically focused assessments suggested prognostic and diagnostic capacities of the tissue and plasma mycobiomes, even in stage I cancers, and synergistic predictive performance with bacteriomes.",
-          "url": "https://doi.org/10.1016/j.cell.2022.09.005"
         },
         {
           "id": "MED:21930502",
@@ -4685,6 +4687,35 @@
           "url": "https://doi.org/10.5230/jgc.2025.25.e3"
         },
         {
+          "id": "MED:39775838",
+          "title": "Knowledge graph-based thought: a knowledge graph-enhanced LLM framework for pan-cancer question answering.",
+          "method": "Knowledge graph-based thought",
+          "authors": "Feng Y, Zhou L, Ma C, Zheng Y, He R, Li Y.",
+          "journal": "GigaScience",
+          "year": "2025",
+          "date": "2025-01-01",
+          "doi": "10.1093/gigascience/giae082",
+          "cited": 27,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11702363?pdf=render",
+          "keywords": [
+            "Prompt Engineering",
+            "Large Language Model",
+            "Knowledge Graph Question Answering",
+            "Pan-Cancer Knowledge Graph",
+            "Neoplasms"
+          ],
+          "tasks": [
+            "drug-response"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background In recent years, large language models (LLMs) have shown promise in various domains, notably in biomedical sciences. However, their real-world application is often limited by issues like erroneous outputs and hallucinatory responses. Results We developed the knowledge graph-based thought (KGT) framework, an innovative solution that integrates LLMs with knowledge graphs (KGs) to improve their initial responses by utilizing verifiable information from KGs, thus significantly reducing factual errors in reasoning. The KGT framework demonstrates strong adaptability and performs well across various open-source LLMs. Notably, KGT can facilitate the discovery of new uses for existing drugs through potential drug-cancer associations and can assist in predicting resistance by analyzing relevant biomarkers and genetic mechanisms. To evaluate the knowledge graph question answering task within biomedicine, we utilize a pan-cancer knowledge graph to develop a pan-cancer question answering benchmark, named pan-cancer question answering. Conclusions The KGT framework substantially improves the accuracy and utility of LLMs in the biomedical field. This study serves as a proof of concept, demonstrating its exceptional performance in biomedical question answering.",
+          "url": "https://doi.org/10.1093/gigascience/giae082"
+        },
+        {
           "id": "MED:39748426",
           "title": "Pan-cancer drivers of metastasis.",
           "method": "",
@@ -4718,29 +4749,6 @@
           ],
           "abstract": "Metastasis remains a leading cause of cancer-related mortality, irrespective of the primary tumour origin. However, the core gene regulatory program governing distinct stages of metastasis across cancers remains poorly understood. We investigate this through single-cell transcriptome analysis encompassing over two hundred patients with metastatic and non-metastatic tumours across six cancer types. Our analysis revealed a prognostic core gene signature that provides insights into the intricate cellular dynamics and gene regulatory networks driving metastasis progression at the pan-cancer and single-cell level. Notably, the dissection of transcription factor networks active across different stages of metastasis, combined with functional perturbation, identified SP1 and KLF5 as key regulators, acting as drivers and suppressors of metastasis, respectively, at critical steps of this transition across multiple cancer types. Through in vivo and in vitro loss of function of SP1 in cancer cells, we revealed its role in driving cancer cell survival, invasive growth, and metastatic colonisation. Furthermore, tumour cells and the microenvironment increasingly engage in communication through WNT signalling as metastasis progresses, driven by SP1. Further validating these observations, a drug repurposing analysis identified distinct FDA-approved drugs with anti-metastasis properties, including inhibitors of WNT signalling across various cancers.",
           "url": "https://doi.org/10.1186/s12943-024-02182-w"
-        },
-        {
-          "id": "MED:39735934",
-          "title": "Electrochemical Biosensors for Cancer Diagnosis: Multitarget Analysis to Present Molecular Characteristics of Tumor Heterogeneity.",
-          "method": "",
-          "authors": "Cao Y, Xia J, Li L, Zeng Y, Zhao J, Li G.",
-          "journal": "JACS Au",
-          "year": "2024",
-          "date": "2024-12-11",
-          "doi": "10.1021/jacsau.4c00989",
-          "cited": 27,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11672140?pdf=render",
-          "keywords": [],
-          "tasks": [
-            "heterogeneity"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Electrochemical biosensors are gaining attention as powerful tools in cancer diagnosis, particularly in liquid biopsy, due to their high efficiency, rapid response, exceptional sensitivity, and specificity. However, the complexity of intra- and intertumor heterogeneity, with variations in genetic and protein expression profiles and epigenetic modifications, makes electrochemical biosensors susceptible to false-positive or false-negative diagnostic outcomes. To address this challenge, there is growing interest in simultaneously analyzing multiple biomarkers to reveal molecular characteristics of tumor heterogeneity for precise cancer diagnosis. In this Perspective, we highlight recent advancements in utilizing electrochemical biosensors for cancer diagnosis, with a specific emphasis on the multitarget analysis of cancer biomarkers including tumor-associated nucleic acids, tumor protein markers, extracellular vesicles, and tumor cells. These biosensors hold significant promise for improving precision in early cancer diagnosis and monitoring, as well as potentially offering new insights into personalized cancer management.",
-          "url": "https://doi.org/10.1021/jacsau.4c00989"
         },
         {
           "id": "MED:40120098",
@@ -4815,35 +4823,6 @@
           ],
           "abstract": "Netrin-1 (NTN1) is a laminin-related secreted protein involved in axon guidance and cell migration. Previous research has established a significant connection between NTN1 and nervous system development. In recent years, mounting evidence indicates that NTN1 also plays a crucial role in tumorigenesis and tumor progression. For instance, inhibiting Netrin-1 has been shown to suppress tumor growth and epithelial-mesenchymal transition (EMT) characteristics in endometrial cancer. To further elucidate the influence of genes on tumors, we utilized a variety of machine learning techniques and found that NTN1 is strongly linked to multiple cancer types, suggesting it as a potential therapeutic target. This study aimed to elucidate the role of NTN1 in pan-cancer using multi-omics data and explore its potential as a prognostic biomarker in SKCM. Analysis of the TCGA, GTEx, and UALCAN databases revealed significant differences in NTN1 expression at both the mRNA and protein levels. Prognostic value was evaluated through univariate Cox regression and Kaplan-Meier methods. Mutation and methylation analyses were conducted using the cBioPortal and SMART databases. We identified genes interacting with and correlated to NTN1 through STRING and GEPIA2, respectively. Subsequently, we performed GO and KEGG enrichment analyses. The results suggested that NTN1 might be involved in crucial biological processes and pathways related to cancer development and progression, including cell adhesion, axon guidance, immune response, and various signaling pathways. We then explored the correlation between NTN1 and immune infiltration as well as immunotherapy using the ESTIMATE package, TIMER2.0, TISIDB, TIDE, TIMSO, and TCIA. The relationship between NTN1 and tumor heterogeneity, stemness, DNA methyltransferases, and MMR genes was also examined. Lastly, we constructed a nomogram based on NTN1 in SKCM and investigated its association with drug sensitivity. NTN1 expression was significantly associated with tumor immune infiltration, molecular subtypes, and clinicopathological features in various cancers. Genetic analysis revealed that Deep deletions were the most common type of NTN1 alteration. Additionally, a positive correlation was observed between NTN1 CNAs and its expression levels. In most cancers, NTN1 showed positive correlations with immune and stromal scores, as well as with specific immune cell populations. Its predictive value for immunotherapy response was comparable to that of tumor mutational burden. Furthermore, NTN1 exhibited positive correlations with tumor heterogeneity, stemness, DNA methyltransferase genes, and MMR genes. In SKCM, NTN1 was identified as an independent risk factor and demonstrated potential associations with multiple drugs. NTN1 exhibits substantial clinical utility as a prognostic marker and indicator of immune response across various tumor types. This comprehensive analysis provides insights into its potential implications in pan-cancer research.",
           "url": "https://doi.org/10.1038/s41598-025-85444-x"
-        },
-        {
-          "id": "MED:39775838",
-          "title": "Knowledge graph-based thought: a knowledge graph-enhanced LLM framework for pan-cancer question answering.",
-          "method": "Knowledge graph-based thought",
-          "authors": "Feng Y, Zhou L, Ma C, Zheng Y, He R, Li Y.",
-          "journal": "GigaScience",
-          "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/gigascience/giae082",
-          "cited": 26,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11702363?pdf=render",
-          "keywords": [
-            "Prompt Engineering",
-            "Large Language Model",
-            "Knowledge Graph Question Answering",
-            "Pan-Cancer Knowledge Graph",
-            "Neoplasms"
-          ],
-          "tasks": [
-            "drug-response"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background In recent years, large language models (LLMs) have shown promise in various domains, notably in biomedical sciences. However, their real-world application is often limited by issues like erroneous outputs and hallucinatory responses. Results We developed the knowledge graph-based thought (KGT) framework, an innovative solution that integrates LLMs with knowledge graphs (KGs) to improve their initial responses by utilizing verifiable information from KGs, thus significantly reducing factual errors in reasoning. The KGT framework demonstrates strong adaptability and performs well across various open-source LLMs. Notably, KGT can facilitate the discovery of new uses for existing drugs through potential drug-cancer associations and can assist in predicting resistance by analyzing relevant biomarkers and genetic mechanisms. To evaluate the knowledge graph question answering task within biomedicine, we utilize a pan-cancer knowledge graph to develop a pan-cancer question answering benchmark, named pan-cancer question answering. Conclusions The KGT framework substantially improves the accuracy and utility of LLMs in the biomedical field. This study serves as a proof of concept, demonstrating its exceptional performance in biomedical question answering.",
-          "url": "https://doi.org/10.1093/gigascience/giae082"
         },
         {
           "id": "MED:40443402",
@@ -5125,6 +5104,37 @@
           ],
           "abstract": "A comprehensive understanding of tumor heterogeneity, tumor microenvironment and the mechanisms of drug resistance is fundamental to advancing breast cancer research. While single-cell RNA sequencing has resolved the issue of \"temporal dynamic expression\" of genes at the single-cell level, the lack of spatial information still prevents us from gaining a comprehensive understanding of breast cancer. The introduction and application of spatial transcriptomics addresses this limitation. As the annual technical method of 2020, spatial transcriptomics preserves the spatial location of tissues and resolves RNA-seq data to help localize and differentiate the active expression of functional genes within a specific tissue region, enabling the study of spatial location attributes of gene locations and cellular tissue environments. In the context of breast cancer, spatial transcriptomics can assist in the identification of novel breast cancer subtypes and spatially discriminative features that show promise for individualized precise treatment. This article summarized the key technical approaches, recent advances in spatial transcriptomics and its applications in breast cancer, and discusses the limitations of current spatial transcriptomics methods and the prospects for future development, with a view to advancing the application of this technology in clinical practice.",
           "url": "https://doi.org/10.3389/fimmu.2024.1499301"
+        },
+        {
+          "id": "MED:40904351",
+          "title": "Bystin is a Prognosis and Immune Biomarker: From Pan-Cancer Analysis to Validation in Breast Cancer.",
+          "method": "",
+          "authors": "Aimaiti X, Wang Y, Ismtula D, Li Y, Ma H, Wang J, Elihamu D, Guo C.",
+          "journal": "Breast cancer (Dove Medical Press)",
+          "year": "2025",
+          "date": "2025-08-29",
+          "doi": "10.2147/bctt.s537429",
+          "cited": 20,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC12404263?pdf=render",
+          "keywords": [
+            "Methylation",
+            "Prognosis",
+            "tumor immunity",
+            "Pan-cancer",
+            "Bysl"
+          ],
+          "tasks": [
+            "prognosis"
+          ],
+          "datasets": [
+            "db:gdc"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Introduction The Bystin gene (BYSL) contributes to cancer development and is a probable therapeutic target in cancer therapy. However, no systematic studies have been conducted on BYSL value in pan-cancer diagnosis, prognosis, and immunology. Methods We performed a pan-cancer analysis of BYSL using TCGA, GEO, and other databases to assess its expression, clinical significance, genetic variants, methylation, and immune correlation. Enrichment analysis was applied to predict BYSL-related pathways. We analyzed BYSL protein levels in corresponding breast cancer (BRCA) tissue samples to validate our findings using Western blot assays. A tissue microarray was deployed to verify BYSL expression in BRCA tissues by immunohistochemical staining. Moreover, we comprehensively analyzed the function of BYSL in BRCA initiation and development through CCK-8, transwell invasion, migration assays, and cell scratch assays for migration ability assessment. Results Through the study, BYSL was significantly overexpressed in the majority of cancers relative to normal tissues, with different expression patterns at different clinicopathological stages. In most cancer types, BYSL exhibits moderate to high diagnostic value, and overexpressed BYSL represents an independent prognosis factor in patients having BRCA, HNSC, KICH, LIHC, OV, and SARC cancers. Mutations in BYSL are distributed in most cancers and are related to prognosis. Most tumors have elevated levels of m6A methylation compared to normal tissues, while their promoter regions exhibit low levels of methylation. Additionally, BYSL expression displayed a positive correlation with MDSC immune infiltration. Further enrichment analysis showed the involvement of BYSL in important biological processes (BP), In addition, BYSL was overexpressed in BRCA tissues and promoted their proliferation, invasion, and migration compared to matched normal breast tissues. Discussion Our study showed that BYSL is an important biological indicator for predicting pan-cancer survival outcomes and immune characteristics and elucidated BYSL expression and role in BRCA, which highlights its therapeutic potential in BRCA.",
+          "url": "https://doi.org/10.2147/bctt.s537429"
         }
       ]
     },
@@ -5213,7 +5223,7 @@
           "year": "2021",
           "date": "2021-05-31",
           "doi": "10.1016/j.cell.2021.04.048",
-          "cited": 15769,
+          "cited": 16053,
           "license": "cc by",
           "pdf": "http://www.cell.com/article/S0092867421005833/pdf",
           "keywords": [
@@ -5221,9 +5231,9 @@
             "T cell",
             "Single Cell Genomics",
             "Multimodal Analysis",
-            "Reference Mapping",
+            "Covid-19",
             "Cite-seq",
-            "Covid-19"
+            "Reference Mapping"
           ],
           "tasks": [
             "cell-annotation",
@@ -6943,6 +6953,34 @@
           "url": "https://doi.org/10.1038/s41586-021-03828-1"
         },
         {
+          "id": "MED:37433327",
+          "title": "De novo design of protein structure and function with RFdiffusion.",
+          "method": "RFdiffusion",
+          "authors": "Watson JL, Juergens D, Bennett NR, Trippe BL, Yim J, Eisenach HE, Ahern W, Borst AJ, Ragotte RJ, Milles LF, Wicky BIM, Hanikel N, Pellock SJ, Courbet A, Sheffler W, Wang J, Venkatesh P, Sappington I, Torres SV, Lauko A, De Bortoli V, Mathieu E, Ovchinnikov S, Barzilay R, Jaakkola TS, DiMaio F, Baek M, Baker D.",
+          "journal": "Nature",
+          "year": "2023",
+          "date": "2023-07-11",
+          "doi": "10.1038/s41586-023-06415-8",
+          "cited": 2147,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC10468394?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Deep Learning"
+          ],
+          "tasks": [
+            "structure",
+            "design",
+            "complexes"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "There has been considerable recent progress in designing new proteins using deep-learning methods 1-9 . Despite this progress, a general deep-learning framework for protein design that enables solution of a wide range of design challenges, including de novo binder design and design of higher-order symmetric architectures, has yet to be described. Diffusion models 10,11 have had considerable success in image and language generative modelling but limited success when applied to protein modelling, probably due to the complexity of protein backbone geometry and sequence-structure relationships. Here we show that by fine-tuning the RoseTTAFold structure prediction network on protein structure denoising tasks, we obtain a generative model of protein backbones that achieves outstanding performance on unconditional and topology-constrained protein monomer design, protein binder design, symmetric oligomer design, enzyme active site scaffolding and symmetric motif scaffolding for therapeutic and metal-binding protein design. We demonstrate the power and generality of the method, called RoseTTAFold diffusion (RFdiffusion), by experimentally characterizing the structures and functions of hundreds of designed symmetric assemblies, metal-binding proteins and protein binders. The accuracy of RFdiffusion is confirmed by the cryogenic electron microscopy structure of a designed binder in complex with influenza haemagglutinin that is nearly identical to the design model. In a manner analogous to networks that produce images from user-specified inputs, RFdiffusion enables the design of diverse functional proteins from simple molecular specifications.",
+          "url": "https://doi.org/10.1038/s41586-023-06415-8"
+        },
+        {
           "id": "MED:37933859",
           "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences.",
           "method": "",
@@ -6973,34 +7011,6 @@
           ],
           "abstract": "The AlphaFold Database Protein Structure Database (AlphaFold DB, https://alphafold.ebi.ac.uk) has significantly impacted structural biology by amassing over 214 million predicted protein structures, expanding from the initial 300k structures released in 2021. Enabled by the groundbreaking AlphaFold2 artificial intelligence (AI) system, the predictions archived in AlphaFold DB have been integrated into primary data resources such as PDB, UniProt, Ensembl, InterPro and MobiDB. Our manuscript details subsequent enhancements in data archiving, covering successive releases encompassing model organisms, global health proteomes, Swiss-Prot integration, and a host of curated protein datasets. We detail the data access mechanisms of AlphaFold DB, from direct file access via FTP to advanced queries using Google Cloud Public Datasets and the programmatic access endpoints of the database. We also discuss the improvements and services added since its initial release, including enhancements to the Predicted Aligned Error viewer, customisation options for the 3D viewer, and improvements in the search engine of AlphaFold DB.",
           "url": "https://doi.org/10.1093/nar/gkad1011"
-        },
-        {
-          "id": "MED:37433327",
-          "title": "De novo design of protein structure and function with RFdiffusion.",
-          "method": "RFdiffusion",
-          "authors": "Watson JL, Juergens D, Bennett NR, Trippe BL, Yim J, Eisenach HE, Ahern W, Borst AJ, Ragotte RJ, Milles LF, Wicky BIM, Hanikel N, Pellock SJ, Courbet A, Sheffler W, Wang J, Venkatesh P, Sappington I, Torres SV, Lauko A, De Bortoli V, Mathieu E, Ovchinnikov S, Barzilay R, Jaakkola TS, DiMaio F, Baek M, Baker D.",
-          "journal": "Nature",
-          "year": "2023",
-          "date": "2023-07-11",
-          "doi": "10.1038/s41586-023-06415-8",
-          "cited": 2050,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC10468394?pdf=render",
-          "keywords": [
-            "Proteins",
-            "Deep Learning"
-          ],
-          "tasks": [
-            "structure",
-            "design",
-            "complexes"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "There has been considerable recent progress in designing new proteins using deep-learning methods 1-9 . Despite this progress, a general deep-learning framework for protein design that enables solution of a wide range of design challenges, including de novo binder design and design of higher-order symmetric architectures, has yet to be described. Diffusion models 10,11 have had considerable success in image and language generative modelling but limited success when applied to protein modelling, probably due to the complexity of protein backbone geometry and sequence-structure relationships. Here we show that by fine-tuning the RoseTTAFold structure prediction network on protein structure denoising tasks, we obtain a generative model of protein backbones that achieves outstanding performance on unconditional and topology-constrained protein monomer design, protein binder design, symmetric oligomer design, enzyme active site scaffolding and symmetric motif scaffolding for therapeutic and metal-binding protein design. We demonstrate the power and generality of the method, called RoseTTAFold diffusion (RFdiffusion), by experimentally characterizing the structures and functions of hundreds of designed symmetric assemblies, metal-binding proteins and protein binders. The accuracy of RFdiffusion is confirmed by the cryogenic electron microscopy structure of a designed binder in complex with influenza haemagglutinin that is nearly identical to the design model. In a manner analogous to networks that produce images from user-specified inputs, RFdiffusion enables the design of diverse functional proteins from simple molecular specifications.",
-          "url": "https://doi.org/10.1038/s41586-023-06415-8"
         },
         {
           "id": "MED:25883148",
@@ -7826,39 +7836,6 @@
           "url": "https://doi.org/10.1038/s41592-025-02656-9"
         },
         {
-          "id": "MED:39665266",
-          "title": "S-PLM: Structure-Aware Protein Language Model via Contrastive Learning Between Sequence and Structure.",
-          "method": "S-PLM",
-          "authors": "Wang D, Pourmirzaei M, Abbas UL, Zeng S, Manshour N, Esmaili F, Poudel B, Jiang Y, Shao Q, Chen J, Xu D.",
-          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-          "year": "2025",
-          "date": "2024-12-12",
-          "doi": "10.1002/advs.202404212",
-          "cited": 50,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11791933?pdf=render",
-          "keywords": [
-            "protein structure",
-            "Protein Function Prediction",
-            "Deep Learning",
-            "Contrastive Learning",
-            "Protein Language Model",
-            "Proteins",
-            "Computational Biology",
-            "Machine Learning"
-          ],
-          "tasks": [
-            "function",
-            "language-model"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Proteins play an essential role in various biological and engineering processes. Large protein language models (PLMs) present excellent potential to reshape protein research by accelerating the determination of protein functions and the design of proteins with the desired functions. The prediction and design capacity of PLMs relies on the representation gained from the protein sequences. However, the lack of crucial 3D structure information in most PLMs restricts the prediction capacity of PLMs in various applications, especially those heavily dependent on 3D structures. To address this issue, S-PLM is introduced as a 3D structure-aware PLM that utilizes multi-view contrastive learning to align the sequence and 3D structure of a protein in a coordinated latent space. S-PLM applies Swin-Transformer on AlphaFold-predicted protein structures to embed the structural information and fuses it into sequence-based embedding from ESM2. Additionally, a library of lightweight tuning tools is provided to adapt S-PLM for diverse downstream protein prediction tasks. The results demonstrate S-PLM's superior performance over sequence-only PLMs on all protein clustering and classification tasks, achieving competitiveness comparable to state-of-the-art methods requiring both sequence and structure inputs. S-PLM and its lightweight tuning tools are available at https://github.com/duolinwang/S-PLM/.",
-          "url": "https://doi.org/10.1002/advs.202404212"
-        },
-        {
           "id": "MED:40326518",
           "title": "ProteinsPlus: a publicly available resource for protein structure mining.",
           "method": "ProteinsPlus",
@@ -8284,6 +8261,32 @@
           "url": "https://doi.org/10.1016/j.bioactmat.2026.01.036"
         },
         {
+          "id": "MED:42754580",
+          "title": "Accelerating protein design by scaling experimental characterization.",
+          "method": "",
+          "authors": "Qian J, Milles LF, Wicky BIM, Ragotte RJ, Motmaen A, Borst AJ, Skotheim R, Ols S, Coventry B, Li X, Kibler RD, Goreshnik I, Expòsit M, Loré K, Stewart L, Baker D.",
+          "journal": "Nature communications",
+          "year": "2026",
+          "date": "2026-08-20",
+          "doi": "10.1038/s41467-026-76740-9",
+          "cited": 15,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13586242?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Protein Engineering"
+          ],
+          "tasks": [
+            "design"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Recent advances in de novo protein design have greatly outpaced standard protein biochemistry workflows, making experimental validation a bottleneck. Here, we describe workflows to address the scale, speed and reproducibility of common in vitro protein testing methods, enabling at least an order of magnitude increase in throughput while reducing wetlab time. Semi-Automated Protein Production (SAPP) is a rapid, modular, scalable and cost-effective protocol, enabling up to milligram-scale protein production and standardized characterization - including yield, dispersity, and oligomeric state - of hundreds of designs per day, at the cost-equivalent of a few DNA oligos per construct. End-to-end protocol execution takes 48 hours, with ~6 hours spent benchside using standard laboratory equipment. We showcase the platform by rapidly screening redesigned fluorescent proteins, as well as identifying de novo binders that potently neutralize respiratory syncytial virus. We also developed a barcoding and demultiplexing protocol (DMX) to further reduce gene synthesis cost 5-fold by leveraging oligo pools as input DNA for the generation of thousands of sequence-verified arrayed clones. These protocols which combine optimized molecular biology, automated analysis, and optional open-source robotics should be widely adoptable, accelerating protein design.",
+          "url": "https://doi.org/10.1038/s41467-026-76740-9"
+        },
+        {
           "id": "MED:41028845",
           "title": "Distance-AF improves predicted protein structure models by AlphaFold2 with user-specified distance constraints.",
           "method": "",
@@ -8598,7 +8601,7 @@
           "year": "2015",
           "date": "2014-10-28",
           "doi": "10.1093/nar/gku1003",
-          "cited": 8194,
+          "cited": 8225,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4383874?pdf=render",
           "keywords": [
@@ -8738,7 +8741,7 @@
           "year": "2019",
           "date": "2019-01-01",
           "doi": "10.1093/nar/gky1055",
-          "cited": 3837,
+          "cited": 3861,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC6323945?pdf=render",
           "keywords": [],
@@ -8792,7 +8795,7 @@
           "year": "2021",
           "date": "2021-01-01",
           "doi": "10.1093/nar/gkaa1113",
-          "cited": 3280,
+          "cited": 3327,
           "license": "cc by",
           "pdf": "https://academic.oup.com/nar/article-pdf/49/D1/D325/35364517/gkaa1113.pdf",
           "keywords": [
@@ -8820,7 +8823,7 @@
           "year": "2015",
           "date": "2014-11-26",
           "doi": "10.1093/nar/gku1179",
-          "cited": 2803,
+          "cited": 2816,
           "license": "cc by-nc",
           "pdf": "https://academic.oup.com/nar/article-pdf/43/D1/D1049/7329240/gku1179.pdf",
           "keywords": [
@@ -9327,7 +9330,7 @@
           "year": "2015",
           "date": "2014-11-06",
           "doi": "10.1093/nar/gku1113",
-          "cited": 506,
+          "cited": 513,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC4383930?pdf=render",
           "keywords": [
@@ -9407,7 +9410,7 @@
           "year": "2026",
           "date": "2026-01-01",
           "doi": "10.1093/nar/gkaf1292",
-          "cited": 337,
+          "cited": 411,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12807639?pdf=render",
           "keywords": [
@@ -9474,7 +9477,7 @@
           "year": "2025",
           "date": "2025-01-01",
           "doi": "10.1093/gigascience/giae082",
-          "cited": 26,
+          "cited": 27,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11702363?pdf=render",
           "keywords": [
@@ -9493,6 +9496,32 @@
           ],
           "abstract": "Background In recent years, large language models (LLMs) have shown promise in various domains, notably in biomedical sciences. However, their real-world application is often limited by issues like erroneous outputs and hallucinatory responses. Results We developed the knowledge graph-based thought (KGT) framework, an innovative solution that integrates LLMs with knowledge graphs (KGs) to improve their initial responses by utilizing verifiable information from KGs, thus significantly reducing factual errors in reasoning. The KGT framework demonstrates strong adaptability and performs well across various open-source LLMs. Notably, KGT can facilitate the discovery of new uses for existing drugs through potential drug-cancer associations and can assist in predicting resistance by analyzing relevant biomarkers and genetic mechanisms. To evaluate the knowledge graph question answering task within biomedicine, we utilize a pan-cancer knowledge graph to develop a pan-cancer question answering benchmark, named pan-cancer question answering. Conclusions The KGT framework substantially improves the accuracy and utility of LLMs in the biomedical field. This study serves as a proof of concept, demonstrating its exceptional performance in biomedical question answering.",
           "url": "https://doi.org/10.1093/gigascience/giae082"
+        },
+        {
+          "id": "MED:39695169",
+          "title": "Petagraph: A large-scale unifying knowledge graph framework for integrating biomolecular and biomedical data.",
+          "method": "Petagraph",
+          "authors": "Stear BJ, Mohseni Ahooyi T, Simmons JA, Kollar C, Hartman L, Beigel K, Lahiri A, Vasisht S, Callahan TJ, Nemarich CM, Silverstein JC, Taylor DM.",
+          "journal": "Scientific data",
+          "year": "2024",
+          "date": "2024-12-18",
+          "doi": "10.1038/s41597-024-04070-w",
+          "cited": 26,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11655564?pdf=render",
+          "keywords": [
+            "Genomics"
+          ],
+          "tasks": [
+            "knowledge-graph",
+            "ontology"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Over the past decade, there has been substantial growth in both the quantity and complexity of available biomedical data. In order to more efficiently harness this extensive data and alleviate challenges associated with integration of multi-omics data, we developed Petagraph, a biomedical knowledge graph that encompasses over 32 million nodes and 118 million relationships. Petagraph leverages more than 180 ontologies and standards in the Unified Biomedical Knowledge Graph (UBKG) to embed millions of quantitative genomics data points. Petagraph provides a cohesive data environment that enables users to efficiently analyze, annotate, and discern relationships within and across complex multi-omics datasets supported by UBKG's annotation scaffold. We demonstrate how queries on Petagraph can generate meaningful results across various research contexts and use cases.",
+          "url": "https://doi.org/10.1038/s41597-024-04070-w"
         },
         {
           "id": "MED:40700523",
@@ -9554,32 +9583,6 @@
           ],
           "abstract": "Protein-protein interactions (PPIs) play a fundamental role in cellular processes, and understanding these interactions is crucial for advances in both basic biological science and biomedical applications. This review presents an overview of recent progress in computational methods for modeling protein complexes and predicting PPIs based on 3D structures, focusing on the transformative role of artificial intelligence-based approaches. We further discuss the expanding biomedical applications of PPI research, including the elucidation of disease mechanisms, drug discovery, and therapeutic design. Despite these advances, significant challenges remain in predicting host-pathogen interactions, interactions between intrinsically disordered regions, and interactions related to immune responses. These challenges are worthwhile for future explorations and represent the frontier of research in this field.",
           "url": "https://doi.org/10.1016/j.ymthe.2025.04.003"
-        },
-        {
-          "id": "MED:39695169",
-          "title": "Petagraph: A large-scale unifying knowledge graph framework for integrating biomolecular and biomedical data.",
-          "method": "Petagraph",
-          "authors": "Stear BJ, Mohseni Ahooyi T, Simmons JA, Kollar C, Hartman L, Beigel K, Lahiri A, Vasisht S, Callahan TJ, Nemarich CM, Silverstein JC, Taylor DM.",
-          "journal": "Scientific data",
-          "year": "2024",
-          "date": "2024-12-18",
-          "doi": "10.1038/s41597-024-04070-w",
-          "cited": 21,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11655564?pdf=render",
-          "keywords": [
-            "Genomics"
-          ],
-          "tasks": [
-            "knowledge-graph",
-            "ontology"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Over the past decade, there has been substantial growth in both the quantity and complexity of available biomedical data. In order to more efficiently harness this extensive data and alleviate challenges associated with integration of multi-omics data, we developed Petagraph, a biomedical knowledge graph that encompasses over 32 million nodes and 118 million relationships. Petagraph leverages more than 180 ontologies and standards in the Unified Biomedical Knowledge Graph (UBKG) to embed millions of quantitative genomics data points. Petagraph provides a cohesive data environment that enables users to efficiently analyze, annotate, and discern relationships within and across complex multi-omics datasets supported by UBKG's annotation scaffold. We demonstrate how queries on Petagraph can generate meaningful results across various research contexts and use cases.",
-          "url": "https://doi.org/10.1038/s41597-024-04070-w"
         },
         {
           "id": "MED:40146985",
@@ -9893,35 +9896,6 @@
           ],
           "abstract": "Protein-protein interaction (PPI) networks, where nodes represent proteins and edges depict myriad interactions among them, are fundamental to understanding the dynamics within biological systems. Despite their pivotal role in modern biology, reliably discerning patterns from these intertwined networks remains a substantial challenge. The essence of the challenge lies in holistically characterizing the relationships of each node with others in the network and effectively using this information for accurate pattern discovery. In this work, we introduce a self-supervised network embedding framework termed discriminative network embedding (DNE). Unlike conventional methods that primarily focus on direct or limited-order node proximity, DNE characterizes a node both locally and globally by harnessing the contrast between representations from neighboring and distant nodes. Our experimental results demonstrate DNE's superior performance over existing techniques across various critical network analyses, including PPI inference and the identification of protein functional modules. DNE emerges as a robust strategy for node representation in PPI networks, offering promising avenues for diverse biomedical applications.",
           "url": "https://doi.org/10.1126/sciadv.adq4324"
-        },
-        {
-          "id": "MED:39660719",
-          "title": "Emergence of power law distributions in protein-protein interaction networks through study bias.",
-          "method": "",
-          "authors": "Blumenthal DB, Lucchetta M, Kleist L, Fekete SP, List M, Schaefer MH.",
-          "journal": "eLife",
-          "year": "2024",
-          "date": "2024-12-11",
-          "doi": "10.7554/elife.99951",
-          "cited": 14,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11718653?pdf=render",
-          "keywords": [
-            "Human",
-            "systems biology",
-            "computational biology",
-            "Study Bias",
-            "Protein-protein Interaction Networks",
-            "Power Law Distributions",
-            "Protein Interaction Maps"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Degree distributions in protein-protein interaction (PPI) networks are believed to follow a power law (PL). However, technical and study biases affect the experimental procedures for detecting PPIs. For instance, cancer-associated proteins have received disproportional attention. Moreover, bait proteins in large-scale experiments tend to have many false-positive interaction partners. Studying the degree distributions of thousands of PPI networks of controlled provenance, we address the question if PL distributions in observed PPI networks could be explained by these biases alone. Our findings are supported by mathematical models and extensive simulations, and indicate that study bias and technical bias suffice to produce the observed PL distribution. It is, hence, problematic to derive hypotheses about the topology of the true biological interactome from the PL distributions in observed PPI networks. Our study casts doubt on the use of the PL property of biological networks as a modeling assumption or quality criterion in network biology.",
-          "url": "https://doi.org/10.7554/elife.99951"
         },
         {
           "id": "MED:40592888",
@@ -10314,6 +10288,38 @@
           ],
           "abstract": "Background Neurodevelopmental conditions are crucial risk factors for catatonia in pediatric and adult populations. Recent case reports and studies have identified an increasing number of genetic abnormalities likely contributing to catatonia. Catatonia associated with genetic abnormalities is challenging in terms of identification, chronicity, and resistance to treatment. In addition, understanding these genetic abnormalities through identifying rare single nucleotide and copy number variants may offer valuable insights into the underlying pathophysiology. Methods We conducted a systematic review of all genetic abnormalities reported with catatonia and performed a gene-set enrichment analysis. Our systematic literature search for relevant articles published through July 15, 2024, using combinations of \"catatonia,\" \"catatonic syndrome,\" \"genetic,\" and \"genes\" in PubMed, yielded 317 articles. Of these, 94 were included, covering 374 cases of catatonia and 78 distinct genetic abnormalities. Results This review discusses the clinical presentation of catatonia for each genetic disorder, the treatment strategies, and the putative underlying mechanisms. Conclusions The review highlights that catatonia underpinned by genetic abnormalities presents specific clinical and treatment-response features. Therefore, we propose genetic testing guidelines for catatonia and advocate for systematically investigating catatonia in several genetic diseases. Regarding the pathophysiology of catatonia, the gene ontology of biological processes reveals significant enrichment of variants in synaptic and post-synaptic regulatory genes, particularly within GABAergic neurons, reinforcing the implication of the excitatory/inhibitory imbalance. Finally, genetic variants are enriched in microglial cells, highlighting the role of brain inflammation in triggering catatonia. This comprehensive insight could pave the way for more effective management strategies for this condition.",
           "url": "https://doi.org/10.1192/j.eurpsy.2025.2458"
+        },
+        {
+          "id": "MED:40843781",
+          "title": "Pathway Analysis Interpretation in the Multi-Omic Era.",
+          "method": "",
+          "authors": "Ryan V WG, Sahay S, Vergis J, Weistuch C, Meller J, McCullumsmith RE.",
+          "journal": "Biotech (Basel (Switzerland))",
+          "year": "2025",
+          "date": "2025-07-29",
+          "doi": "10.3390/biotech14030058",
+          "cited": 7,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12372084?pdf=render",
+          "keywords": [
+            "gene ontology",
+            "Pathway analysis",
+            "Semantic Similarity",
+            "Embeddings",
+            "Omics Interpretation"
+          ],
+          "tasks": [
+            "enrichment",
+            "ontology"
+          ],
+          "datasets": [
+            "db:go"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "In bioinformatics, pathway analyses are used to interpret biological data by mapping measured molecules with known pathways to discover their functional processes and relationships. Pathway analysis has become an essential tool for interpreting large-scale omics data, translating complex gene sets into actionable experimental insights. However, issues inherent to pathway databases and misinterpretations of pathway relevance often result in \"pathway fails,\" where findings, though statistically significant, lack biological applicability. For example, the Tumor Necrosis Factor (TNF) pathway was originally annotated based on its association with observed tumor necrosis, while it is multifunctional across diverse physiological processes in the body. This review broadly evaluates pathway analysis interpretation, including embedding-based, semantic similarity-based, and network-based approaches to clarify their ideal use-case scenarios. Each method for interpretation is assessed for its strengths, such as high-quality visualizations and ease of use, as well as its limitations, including data redundancy and database compatibility challenges. Despite advancements in the field, the principle of \"garbage in, garbage out\" (GIGO) shows that input quality and method choice are critical for reliable and biologically meaningful results. Methodological standardization, scalability improvements, and integration with diverse data sources remain areas for further development. By providing critical guidance with contextual examples such as TNF, we aim to help researchers align their objectives with the appropriate method. Advancing pathway analysis interpretation will further enhance the utility of pathway analysis, ultimately propelling progress in systems biology and personalized medicine.",
+          "url": "https://doi.org/10.3390/biotech14030058"
         }
       ]
     },
@@ -10360,7 +10366,7 @@
           "year": "2021",
           "date": "2021-01-28",
           "doi": "10.1038/s41573-020-00114-z",
-          "cited": 3666,
+          "cited": 3751,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC7841765?pdf=render",
           "keywords": [],
@@ -10776,6 +10782,30 @@
           "url": "https://doi.org/10.1038/s41573-021-00337-8"
         },
         {
+          "id": "MED:24909511",
+          "title": "Androgen receptor: structure, role in prostate cancer and drug discovery.",
+          "method": "Androgen receptor",
+          "authors": "Tan MH, Li J, Xu HE, Melcher K, Yong EL.",
+          "journal": "Acta pharmacologica Sinica",
+          "year": "2015",
+          "date": "2014-06-09",
+          "doi": "10.1038/aps.2014.18",
+          "cited": 729,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC4571323?pdf=render",
+          "keywords": [],
+          "tasks": [
+            "generation",
+            "affinity"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Androgens and androgen receptors (AR) play a pivotal role in expression of the male phenotype. Several diseases, such as androgen insensitivity syndrome (AIS) and prostate cancer, are associated with alterations in AR functions. Indeed, androgen blockade by drugs that prevent the production of androgens and/or block the action of the AR inhibits prostate cancer growth. However, resistance to these drugs often occurs after 2-3 years as the patients develop castration-resistant prostate cancer (CRPC). In CRPC, a functional AR remains a key regulator. Early studies focused on the functional domains of the AR and its crucial role in the pathology. The elucidation of the structures of the AR DNA binding domain (DBD) and ligand binding domain (LBD) provides a new framework for understanding the functions of this receptor and leads to the development of rational drug design for the treatment of prostate cancer. An overview of androgen receptor structure and activity, its actions in prostate cancer, and how structural information and high-throughput screening have been or can be used for drug discovery are provided herein.",
+          "url": "https://doi.org/10.1038/aps.2014.18"
+        },
+        {
           "id": "MED:33099022",
           "title": "Artificial intelligence in drug discovery and development.",
           "method": "",
@@ -10799,30 +10829,6 @@
           ],
           "abstract": "Artificial intelligence-integrated drug discovery and development has accelerated the growth of the pharmaceutical sector, leading to a revolutionary change in the pharma industry. Here, we discuss areas of integration, tools, and techniques utilized in enforcing AI, ongoing challenges, and ways to overcome them.",
           "url": "https://doi.org/10.1016/j.drudis.2020.10.010"
-        },
-        {
-          "id": "MED:24909511",
-          "title": "Androgen receptor: structure, role in prostate cancer and drug discovery.",
-          "method": "Androgen receptor",
-          "authors": "Tan MH, Li J, Xu HE, Melcher K, Yong EL.",
-          "journal": "Acta pharmacologica Sinica",
-          "year": "2015",
-          "date": "2014-06-09",
-          "doi": "10.1038/aps.2014.18",
-          "cited": 704,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC4571323?pdf=render",
-          "keywords": [],
-          "tasks": [
-            "generation",
-            "affinity"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Androgens and androgen receptors (AR) play a pivotal role in expression of the male phenotype. Several diseases, such as androgen insensitivity syndrome (AIS) and prostate cancer, are associated with alterations in AR functions. Indeed, androgen blockade by drugs that prevent the production of androgens and/or block the action of the AR inhibits prostate cancer growth. However, resistance to these drugs often occurs after 2-3 years as the patients develop castration-resistant prostate cancer (CRPC). In CRPC, a functional AR remains a key regulator. Early studies focused on the functional domains of the AR and its crucial role in the pathology. The elucidation of the structures of the AR DNA binding domain (DBD) and ligand binding domain (LBD) provides a new framework for understanding the functions of this receptor and leads to the development of rational drug design for the treatment of prostate cancer. An overview of androgen receptor structure and activity, its actions in prostate cancer, and how structural information and high-throughput screening have been or can be used for drug discovery are provided herein.",
-          "url": "https://doi.org/10.1038/aps.2014.18"
         },
         {
           "id": "MED:29799486",
@@ -11129,7 +11135,7 @@
           "year": "2022",
           "date": "2022-09-30",
           "doi": "10.1038/s41586-022-05165-3",
-          "cited": 579,
+          "cited": 590,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC9524349?pdf=render",
           "keywords": [
@@ -12594,6 +12600,32 @@
           "url": "https://doi.org/10.1093/nar/gkx1126"
         },
         {
+          "id": "MED:25633388",
+          "title": "DNA methylation age of blood predicts all-cause mortality in later life.",
+          "method": "",
+          "authors": "Marioni RE, Shah S, McRae AF, Chen BH, Colicino E, Harris SE, Gibson J, Henders AK, Redmond P, Cox SR, Pattie A, Corley J, Murphy L, Martin NG, Montgomery GW, Feinberg AP, Fallin MD, Multhaup ML, Jaffe AE, Joehanes R, Schwartz J, Just AC, Lunetta KL, Murabito JM, Starr JM, Horvath S, Baccarelli AA, Levy D, Visscher PM, Wray NR, Deary IJ.",
+          "journal": "Genome biology",
+          "year": "2015",
+          "date": "2015-01-30",
+          "doi": "10.1186/s13059-015-0584-6",
+          "cited": 1038,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC4350614?pdf=render",
+          "keywords": [
+            "Mortality",
+            "Cause of Death"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background DNA methylation levels change with age. Recent studies have identified biomarkers of chronological age based on DNA methylation levels. It is not yet known whether DNA methylation age captures aspects of biological age. Results Here we test whether differences between people's chronological ages and estimated ages, DNA methylation age, predict all-cause mortality in later life. The difference between DNA methylation age and chronological age (Δage) was calculated in four longitudinal cohorts of older people. Meta-analysis of proportional hazards models from the four cohorts was used to determine the association between Δage and mortality. A 5-year higher Δage is associated with a 21% higher mortality risk, adjusting for age and sex. After further adjustments for childhood IQ, education, social class, hypertension, diabetes, cardiovascular disease, and APOE e4 status, there is a 16% increased mortality risk for those with a 5-year higher Δage. A pedigree-based heritability analysis of Δage was conducted in a separate cohort. The heritability of Δage was 0.43. Conclusions DNA methylation-derived measures of accelerated aging are heritable traits that predict mortality independently of health status, lifestyle factors, and known genetic factors.",
+          "url": "https://doi.org/10.1186/s13059-015-0584-6"
+        },
+        {
           "id": "MED:17130149",
           "title": "VISTA Enhancer Browser--a database of tissue-specific human enhancers.",
           "method": "",
@@ -12658,32 +12690,6 @@
           ],
           "abstract": "Background Measures to quantify changes in the pace of biological aging in response to intervention are needed to evaluate geroprotective interventions for humans. Previously, we showed that quantification of the pace of biological aging from a DNA-methylation blood test was possible (Belsky et al., 2020). Here, we report a next-generation DNA-methylation biomarker of Pace of Aging, DunedinPACE (for Pace of Aging Calculated from the Epigenome). Methods We used data from the Dunedin Study 1972-1973 birth cohort tracking within-individual decline in 19 indicators of organ-system integrity across four time points spanning two decades to model Pace of Aging. We distilled this two-decade Pace of Aging into a single-time-point DNA-methylation blood-test using elastic-net regression and a DNA-methylation dataset restricted to exclude probes with low test-retest reliability. We evaluated the resulting measure, named DunedinPACE, in five additional datasets. Results DunedinPACE showed high test-retest reliability, was associated with morbidity, disability, and mortality, and indicated faster aging in young adults with childhood adversity. DunedinPACE effect-sizes were similar to GrimAge Clock effect-sizes. In analysis of incident morbidity, disability, and mortality, DunedinPACE and added incremental prediction beyond GrimAge. Conclusions DunedinPACE is a novel blood biomarker of the pace of aging for gerontology and geroscience. Funding This research was supported by US-National Institute on Aging grants AG032282, AG061378, AG066887, and UK Medical Research Council grant MR/P005918/1.",
           "url": "https://doi.org/10.7554/elife.73420"
-        },
-        {
-          "id": "MED:25633388",
-          "title": "DNA methylation age of blood predicts all-cause mortality in later life.",
-          "method": "",
-          "authors": "Marioni RE, Shah S, McRae AF, Chen BH, Colicino E, Harris SE, Gibson J, Henders AK, Redmond P, Cox SR, Pattie A, Corley J, Murphy L, Martin NG, Montgomery GW, Feinberg AP, Fallin MD, Multhaup ML, Jaffe AE, Joehanes R, Schwartz J, Just AC, Lunetta KL, Murabito JM, Starr JM, Horvath S, Baccarelli AA, Levy D, Visscher PM, Wray NR, Deary IJ.",
-          "journal": "Genome biology",
-          "year": "2015",
-          "date": "2015-01-30",
-          "doi": "10.1186/s13059-015-0584-6",
-          "cited": 994,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC4350614?pdf=render",
-          "keywords": [
-            "Mortality",
-            "Cause of Death"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background DNA methylation levels change with age. Recent studies have identified biomarkers of chronological age based on DNA methylation levels. It is not yet known whether DNA methylation age captures aspects of biological age. Results Here we test whether differences between people's chronological ages and estimated ages, DNA methylation age, predict all-cause mortality in later life. The difference between DNA methylation age and chronological age (Δage) was calculated in four longitudinal cohorts of older people. Meta-analysis of proportional hazards models from the four cohorts was used to determine the association between Δage and mortality. A 5-year higher Δage is associated with a 21% higher mortality risk, adjusting for age and sex. After further adjustments for childhood IQ, education, social class, hypertension, diabetes, cardiovascular disease, and APOE e4 status, there is a 16% increased mortality risk for those with a 5-year higher Δage. A pedigree-based heritability analysis of Δage was conducted in a separate cohort. The heritability of Δage was 0.43. Conclusions DNA methylation-derived measures of accelerated aging are heritable traits that predict mortality independently of health status, lifestyle factors, and known genetic factors.",
-          "url": "https://doi.org/10.1186/s13059-015-0584-6"
         },
         {
           "id": "MED:17072317",
@@ -13206,6 +13212,39 @@
           "url": "https://doi.org/10.1038/s41588-025-02246-7"
         },
         {
+          "id": "MED:40080526",
+          "title": "Mutation of SMARCA4 Induces Cancer Cell-Intrinsic Defects in the Enhancer Landscape and Resistance to Immunotherapy.",
+          "method": "",
+          "authors": "Wang Y, Meraz IM, Qudratullah M, Kotagiri S, Han Y, Xi Y, Wang J, Akdemir KC, Roth JA, Lissanu Y.",
+          "journal": "Cancer research",
+          "year": "2025",
+          "date": "2025-06-01",
+          "doi": "10.1158/0008-5472.can-24-2054",
+          "cited": 42,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12127800?pdf=render",
+          "keywords": [
+            "Lung Neoplasms",
+            "DNA Helicases",
+            "Nuclear Proteins",
+            "Transcription Factors",
+            "Drug Resistance, Neoplasm",
+            "Mutation",
+            "Enhancer Elements, Genetic"
+          ],
+          "tasks": [
+            "accessibility",
+            "tf-binding",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cancer genomic studies have identified frequent alterations in genes encoding components of the SWI/SNF chromatin remodeling complex, including SMARCA4 and ARID1A. Importantly, clinical reports indicate that SMARCA4-mutant lung cancers respond poorly to immunotherapy and have dismal prognosis. In this study, we corroborated the clinical findings by using immune-humanized, syngeneic, and genetically engineered mouse models of lung cancer harboring SMARCA4 deficiency. Specifically, models with SMARCA4 loss showed decreased response to anti-PD-1 immunotherapy associated with significantly reduced infiltration of dendritic cells and CD4+ T cells into the tumor microenvironment. SMARCA4 loss in tumor cells led to profound downregulation of STING1, IL1β, and other components of the innate immune system, as well as inflammatory cytokines that are required for efficient recruitment and activity of immune cells. The deregulation of gene expression was caused by cancer cell-intrinsic reprogramming of the enhancer landscape with marked loss of chromatin accessibility at enhancers of genes involved in innate immune response, such as STING1, IL1β, type I IFN, and inflammatory cytokines. Interestingly, the transcription factor NF-κB-binding motif was enriched in enhancers that lose accessibility upon SMARCA4 deficiency. Furthermore, SMARCA4 and NF-κB co-occupied the same genomic loci on enhancers associated with STING1 and IFNβ, indicating a functional interplay between SMARCA4 and NF-κB. Taken together, these findings provide the mechanistic basis for the poor response of SMARCA4-mutant tumors to immunotherapy and establish a functional link between SMARCA4 and NF-κB in innate immune and inflammatory gene expression regulation. Significance: Epigenetic reprogramming in SMARCA4-mutant cancer cells alters immune infiltration and limits immunotherapy efficacy by downregulating immunostimulatory gene expression, which could potentially be targeted to overcome immunotherapy resistance in SMARCA4-deficient tumors.",
+          "url": "https://doi.org/10.1158/0008-5472.can-24-2054"
+        },
+        {
           "id": "MED:39671497",
           "title": "Transcription processes compete with loop extrusion to homogenize promoter and enhancer dynamics.",
           "method": "",
@@ -13339,39 +13378,6 @@
           "url": "https://doi.org/10.1093/nar/gkaf223"
         },
         {
-          "id": "MED:40080526",
-          "title": "Mutation of SMARCA4 Induces Cancer Cell-Intrinsic Defects in the Enhancer Landscape and Resistance to Immunotherapy.",
-          "method": "",
-          "authors": "Wang Y, Meraz IM, Qudratullah M, Kotagiri S, Han Y, Xi Y, Wang J, Akdemir KC, Roth JA, Lissanu Y.",
-          "journal": "Cancer research",
-          "year": "2025",
-          "date": "2025-06-01",
-          "doi": "10.1158/0008-5472.can-24-2054",
-          "cited": 38,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12127800?pdf=render",
-          "keywords": [
-            "Lung Neoplasms",
-            "DNA Helicases",
-            "Nuclear Proteins",
-            "Transcription Factors",
-            "Drug Resistance, Neoplasm",
-            "Mutation",
-            "Enhancer Elements, Genetic"
-          ],
-          "tasks": [
-            "accessibility",
-            "tf-binding",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cancer genomic studies have identified frequent alterations in genes encoding components of the SWI/SNF chromatin remodeling complex, including SMARCA4 and ARID1A. Importantly, clinical reports indicate that SMARCA4-mutant lung cancers respond poorly to immunotherapy and have dismal prognosis. In this study, we corroborated the clinical findings by using immune-humanized, syngeneic, and genetically engineered mouse models of lung cancer harboring SMARCA4 deficiency. Specifically, models with SMARCA4 loss showed decreased response to anti-PD-1 immunotherapy associated with significantly reduced infiltration of dendritic cells and CD4+ T cells into the tumor microenvironment. SMARCA4 loss in tumor cells led to profound downregulation of STING1, IL1β, and other components of the innate immune system, as well as inflammatory cytokines that are required for efficient recruitment and activity of immune cells. The deregulation of gene expression was caused by cancer cell-intrinsic reprogramming of the enhancer landscape with marked loss of chromatin accessibility at enhancers of genes involved in innate immune response, such as STING1, IL1β, type I IFN, and inflammatory cytokines. Interestingly, the transcription factor NF-κB-binding motif was enriched in enhancers that lose accessibility upon SMARCA4 deficiency. Furthermore, SMARCA4 and NF-κB co-occupied the same genomic loci on enhancers associated with STING1 and IFNβ, indicating a functional interplay between SMARCA4 and NF-κB. Taken together, these findings provide the mechanistic basis for the poor response of SMARCA4-mutant tumors to immunotherapy and establish a functional link between SMARCA4 and NF-κB in innate immune and inflammatory gene expression regulation. Significance: Epigenetic reprogramming in SMARCA4-mutant cancer cells alters immune infiltration and limits immunotherapy efficacy by downregulating immunostimulatory gene expression, which could potentially be targeted to overcome immunotherapy resistance in SMARCA4-deficient tumors.",
-          "url": "https://doi.org/10.1158/0008-5472.can-24-2054"
-        },
-        {
           "id": "MED:40032852",
           "title": "Enhancer reprogramming: critical roles in cancer and promising therapeutic strategies.",
           "method": "Enhancer reprogramming",
@@ -13453,6 +13459,35 @@
           "url": "https://doi.org/10.1038/s41586-024-08333-9"
         },
         {
+          "id": "MED:42547575",
+          "title": "Mapping enhancer-gene regulatory interactions from single-cell data.",
+          "method": "",
+          "authors": "Sheth MU, Qiu WL, Ma XR, Gschwind AR, Jagoda E, Tan AS, Galante J, Ray J, Amgalan D, Einarsson H, Gorissen BL, Dubocanin D, McGinnis CS, Huang J, Munson G, Brand K, Satpathy AT, Jones TR, Steinmetz LM, Kundaje A, Ustun B, Engreitz JM, Andersson R.",
+          "journal": "Nature genetics",
+          "year": "2026",
+          "date": "2026-08-03",
+          "doi": "10.1038/s41588-026-02695-8",
+          "cited": 34,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13447104?pdf=render",
+          "keywords": [
+            "Chromosome Mapping",
+            "Gene Expression Regulation",
+            "Enhancer Elements, Genetic",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "accessibility",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Mapping enhancers and their target genes in specific cell types is crucial for understanding gene regulation and human disease genetics. However, accurately predicting enhancer-gene regulatory interactions from single-cell datasets has been challenging. Here we introduce a family of classification models, scE2G, to predict enhancer-gene regulation. These models use features from single-cell assay for transposase-accessible chromatin with sequencing (ATAC-seq) or multiomic RNA and ATAC-seq data, and are trained on a CRISPR perturbation dataset including >10,000 evaluated element-gene pairs. We benchmark scE2G models against CRISPR perturbations, fine-mapped expression quantitative trait loci and genome-wide association study variant-gene associations and demonstrate state-of-the-art performance at prediction tasks across several cell types and categories of perturbations. We apply scE2G to build maps of enhancer-gene regulatory interactions in heterogeneous tissues and interpret noncoding variants associated with complex traits, nominating regulatory interactions linking INPP4B and IL15 to lymphocyte count. The scE2G models will enable accurate mapping of enhancer-gene regulatory interactions across thousands of human cell types.",
+          "url": "https://doi.org/10.1038/s41588-026-02695-8"
+        },
+        {
           "id": "MED:41266596",
           "title": "From concept to clinic: a roadmap for DNA methylation biomarkers in liquid biopsies.",
           "method": "From concept to clinic",
@@ -13478,6 +13513,39 @@
           ],
           "abstract": "Global cancer incidence continues to rise, emphasizing the urgent need for improved diagnostics and management strategies. DNA methylation biomarkers in liquid biopsies offer a promising, minimally invasive solution. Despite their potential, only a few tests have successfully transitioned from research to clinical practice. This review addresses key aspects influencing successful biomarker development and clinical implementation-including liquid biopsy source selection, biomarker discovery workflow and targeted validation in clinical sample series-and provide strategies to improve accuracy, reproducibility and clinical utility. Altogether, these considerations could aid in bridging the translational gap from research to clinical application, and to increase the number of clinically implemented liquid biopsy tests.",
           "url": "https://doi.org/10.1038/s41388-025-03624-5"
+        },
+        {
+          "id": "MED:41218612",
+          "title": "Impact of disease-associated chromatin accessibility QTLs across immune cell types and contexts.",
+          "method": "",
+          "authors": "Mu Z, Randolph HE, Aguirre-Gamboa R, Ketter E, Dumaine A, Locher V, Brandolino C, Liu X, Kaufmann DE, Barreiro LB, Li YI.",
+          "journal": "Cell genomics",
+          "year": "2026",
+          "date": "2025-11-10",
+          "doi": "10.1016/j.xgen.2025.101061",
+          "cited": 34,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12926193?pdf=render",
+          "keywords": [
+            "immunology",
+            "Gwas",
+            "Eqtl",
+            "Human Complex Diseases",
+            "Covid-19",
+            "Caqtl",
+            "Chromatin",
+            "Quantitative Trait Loci",
+            "COVID-19"
+          ],
+          "tasks": [
+            "accessibility"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Only one-third of immune-associated genome-wide association study (GWAS) loci colocalize with expression quantitative trait loci (eQTLs), leaving most mechanisms unresolved. To address this, we created a unified single-cell chromatin accessibility (scATAC) map of ∼280,000 peripheral immune cells from 48 individuals, including 20 COVID-19 patients. Topic modeling of scATAC data identified continuous cell states and revealed disease-relevant cellular contexts. We identified 37,390 chromatin accessibility QTLs (caQTLs) at 10% false discovery rate and observed extensive sharing of caQTLs, with <20% confined to a single context. Notably, caQTLs explained ∼50% more GWAS loci compared to eQTLs, nominating putative causal genes for some unexplained loci. Yet most GWAS-colocalizing caQTLs lacked eQTL support, limiting causal inference from chromatin data alone. Thus, while caQTLs can improve GWAS interpretation, robust mechanistic insights require integration with gene expression and other functional evidence. Our work underscores that cellular context is critical for regulatory variant interpretation and emphasizes the need to map genetic effects in disease-relevant cell states.",
+          "url": "https://doi.org/10.1016/j.xgen.2025.101061"
         },
         {
           "id": "MED:40082405",
@@ -13543,39 +13611,6 @@
           ],
           "abstract": "Background The occurrence of post-traumatic stress disorder (PTSD) following a traumatic event is associated with biological differences that can represent the susceptibility to PTSD, the impact of trauma, or the sequelae of PTSD itself. These effects include differences in DNA methylation (DNAm), an important form of epigenetic gene regulation, at multiple CpG loci across the genome. Moreover, these effects can be shared or specific to both central and peripheral tissues. Here, we aim to identify blood DNAm differences associated with PTSD and characterize the underlying biological mechanisms by examining the extent to which they mirror associations across multiple brain regions. Methods As the Psychiatric Genomics Consortium (PGC) PTSD Epigenetics Workgroup, we conducted the largest cross-sectional meta-analysis of epigenome-wide association studies (EWASs) of PTSD to date, involving 5077 participants (2156 PTSD cases and 2921 trauma-exposed controls) from 23 civilian and military studies. PTSD diagnosis assessments were harmonized following the standardized guidelines established by the PGC-PTSD Workgroup. DNAm was assayed from blood using Illumina HumanMethylation450 or MethylationEPIC (850 K) BeadChips. Within each cohort, DNA methylation was regressed on PTSD, sex (if applicable), age, blood cell proportions, and ancestry. An inverse variance-weighted meta-analysis was performed. We conducted replication analyses in tissue from multiple brain regions, neuronal nuclei, and a cellular model of prolonged stress. Results We identified 11 CpG sites associated with PTSD in the overall meta-analysis (1.44e - 09 Conclusions This study identifies 11 PTSD-associated CpGs and leverages data from postmortem brain samples, GWAS, and genome-wide expression data to interpret the biology underlying these associations and prioritize genes whose regulation differs in those with PTSD.",
           "url": "https://doi.org/10.1186/s13073-024-01417-1"
-        },
-        {
-          "id": "MED:41218612",
-          "title": "Impact of disease-associated chromatin accessibility QTLs across immune cell types and contexts.",
-          "method": "",
-          "authors": "Mu Z, Randolph HE, Aguirre-Gamboa R, Ketter E, Dumaine A, Locher V, Brandolino C, Liu X, Kaufmann DE, Barreiro LB, Li YI.",
-          "journal": "Cell genomics",
-          "year": "2026",
-          "date": "2025-11-10",
-          "doi": "10.1016/j.xgen.2025.101061",
-          "cited": 33,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12926193?pdf=render",
-          "keywords": [
-            "immunology",
-            "Gwas",
-            "Eqtl",
-            "Human Complex Diseases",
-            "Covid-19",
-            "Caqtl",
-            "Chromatin",
-            "Quantitative Trait Loci",
-            "COVID-19"
-          ],
-          "tasks": [
-            "accessibility"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Only one-third of immune-associated genome-wide association study (GWAS) loci colocalize with expression quantitative trait loci (eQTLs), leaving most mechanisms unresolved. To address this, we created a unified single-cell chromatin accessibility (scATAC) map of ∼280,000 peripheral immune cells from 48 individuals, including 20 COVID-19 patients. Topic modeling of scATAC data identified continuous cell states and revealed disease-relevant cellular contexts. We identified 37,390 chromatin accessibility QTLs (caQTLs) at 10% false discovery rate and observed extensive sharing of caQTLs, with <20% confined to a single context. Notably, caQTLs explained ∼50% more GWAS loci compared to eQTLs, nominating putative causal genes for some unexplained loci. Yet most GWAS-colocalizing caQTLs lacked eQTL support, limiting causal inference from chromatin data alone. Thus, while caQTLs can improve GWAS interpretation, robust mechanistic insights require integration with gene expression and other functional evidence. Our work underscores that cellular context is critical for regulatory variant interpretation and emphasizes the need to map genetic effects in disease-relevant cell states.",
-          "url": "https://doi.org/10.1016/j.xgen.2025.101061"
         },
         {
           "id": "MED:40155623",
@@ -13729,34 +13764,6 @@
           ],
           "abstract": "Cancer development and response to treatment are evolutionary processes 1,2 , but characterizing evolutionary dynamics at a clinically meaningful scale has remained challenging 3 . Here we develop a new methodology called EVOFLUx, based on natural DNA methylation barcodes fluctuating over time 4 , that quantitatively infers evolutionary dynamics using only a bulk tumour methylation profile as input. We apply EVOFLUx to 1,976 well-characterized lymphoid cancer samples spanning a broad spectrum of diseases and show that initial tumour growth rate, malignancy age and epimutation rates vary by orders of magnitude across disease types. We measure that subclonal selection occurs only infrequently within bulk samples and detect occasional examples of multiple independent primary tumours. Clinically, we observe faster initial tumour growth in more aggressive disease subtypes, and that evolutionary histories are strong independent prognostic factors in two series of chronic lymphocytic leukaemia. Using EVOFLUx for phylogenetic analyses of aggressive Richter-transformed chronic lymphocytic leukaemia samples detected that the seed of the transformed clone existed decades before presentation. Orthogonal verification of EVOFLUx inferences is provided using additional genetic data, including long-read nanopore sequencing, and clinical variables. Collectively, we show how widely available, low-cost bulk DNA methylation data precisely measure cancer evolutionary dynamics, and provides new insights into cancer biology and clinical behaviour.",
           "url": "https://doi.org/10.1038/s41586-025-09374-4"
-        },
-        {
-          "id": "MED:40603633",
-          "title": "Single-cell Micro-C profiles 3D genome structures at high resolution and characterizes multi-enhancer hubs.",
-          "method": "",
-          "authors": "Wu H, Zhang J, Tan L, Xie XS.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-07-02",
-          "doi": "10.1038/s41588-025-02247-6",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12283367?pdf=render",
-          "keywords": [
-            "Genome",
-            "Enhancer Elements, Genetic",
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "3d-genome",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "In animal genomes, regulatory DNA elements called enhancers govern precise spatiotemporal gene expression patterns in specific cell types. However, the spatial organization of enhancers within the nucleus to regulate target genes remains poorly understood. Here we report single-cell Micro-C (scMicro-C), a micrococcal nuclease-based three-dimensional (3D) genome mapping technique with an improved spatial resolution of 5 kb, and identified a specialized 3D enhancer structure termed 'promoter-enhancer stripes (PESs)', connecting a gene's promoter to multiple enhancers. PES are formed by cohesin-mediated loop extrusion, which potentially brings multiple enhancers to the promoter. Further, we observed the prevalence of multi-enhancer hubs on genes with PES within single-cell 3D genome structures, wherein multiple enhancers form a spatial cluster in association with the gene promoter. Through its improved resolution, scMicro-C elucidates how enhancers are spatially coordinated to control genes.",
-          "url": "https://doi.org/10.1038/s41588-025-02247-6"
         }
       ]
     },
@@ -13774,7 +13781,7 @@
           "year": "2015",
           "date": "2015-08-12",
           "doi": "10.7554/elife.05005",
-          "cited": 5828,
+          "cited": 6176,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4532895?pdf=render",
           "keywords": [
@@ -14308,7 +14315,7 @@
           "year": "2015",
           "date": "2014-11-05",
           "doi": "10.1093/nar/gku1104",
-          "cited": 1433,
+          "cited": 1445,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4383922?pdf=render",
           "keywords": [
@@ -14333,7 +14340,7 @@
           "year": "2015",
           "date": "2015-05-14",
           "doi": "10.1093/nar/gkv403",
-          "cited": 1425,
+          "cited": 1438,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC4489228?pdf=render",
           "keywords": [
@@ -15329,8 +15336,8 @@
             "Endometrial Receptivity",
             "Molecular Biomarkers",
             "Implantation Failure",
-            "Circular Rnas (Circrnas)",
-            "Hoxa10"
+            "Hoxa10",
+            "Circular Rnas (Circrnas)"
           ],
           "tasks": [
             "mirna",
@@ -16108,6 +16115,33 @@
           "url": "https://doi.org/10.1038/s41598-017-13601-y"
         },
         {
+          "id": "MED:31695033",
+          "title": "Evaluation of 16S rRNA gene sequencing for species and strain-level microbiome analysis.",
+          "method": "",
+          "authors": "Johnson JS, Spakowicz DJ, Hong BY, Petersen LM, Demkowicz P, Chen L, Leopold SR, Hanson BM, Agresta HO, Gerstein M, Sodergren E, Weinstock GM.",
+          "journal": "Nature communications",
+          "year": "2019",
+          "date": "2019-11-06",
+          "doi": "10.1038/s41467-019-13036-1",
+          "cited": 1737,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC6834636?pdf=render",
+          "keywords": [
+            "Phylogeny",
+            "Genetic Variation"
+          ],
+          "tasks": [
+            "profiling",
+            "amplicon"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "The 16S rRNA gene has been a mainstay of sequence-based bacterial analysis for decades. However, high-throughput sequencing of the full gene has only recently become a realistic prospect. Here, we use in silico and sequence-based experiments to critically re-evaluate the potential of the 16S gene to provide taxonomic resolution at species and strain level. We demonstrate that targeting of 16S variable regions with short-read sequencing platforms cannot achieve the taxonomic resolution afforded by sequencing the entire (~1500 bp) gene. We further demonstrate that full-length sequencing platforms are sufficiently accurate to resolve subtle nucleotide substitutions (but not insertions/deletions) that exist between intragenomic copies of the 16S gene. In consequence, we argue that modern analysis approaches must necessarily account for intragenomic variation between 16S gene copies. In particular, we demonstrate that appropriate treatment of full-length 16S intragenomic copy variants has the potential to provide taxonomic resolution of bacterial communities at species and strain level.",
+          "url": "https://doi.org/10.1038/s41467-019-13036-1"
+        },
+        {
           "id": "MED:30531976",
           "title": "Gut microbiome structure and metabolic activity in inflammatory bowel disease.",
           "method": "",
@@ -16132,33 +16166,6 @@
           ],
           "abstract": "The inflammatory bowel diseases (IBDs), which include Crohn's disease (CD) and ulcerative colitis (UC), are multifactorial chronic conditions of the gastrointestinal tract. While IBD has been associated with dramatic changes in the gut microbiota, changes in the gut metabolome-the molecular interface between host and microbiota-are less well understood. To address this gap, we performed untargeted metabolomic and shotgun metagenomic profiling of cross-sectional stool samples from discovery (n = 155) and validation (n = 65) cohorts of CD, UC and non-IBD control patients. Metabolomic and metagenomic profiles were broadly correlated with faecal calprotectin levels (a measure of gut inflammation). Across >8,000 measured metabolite features, we identified chemicals and chemical classes that were differentially abundant in IBD, including enrichments for sphingolipids and bile acids, and depletions for triacylglycerols and tetrapyrroles. While > 50% of differentially abundant metabolite features were uncharacterized, many could be assigned putative roles through metabolomic 'guilt by association' (covariation with known metabolites). Differentially abundant species and functions from the metagenomic profiles reflected adaptation to oxidative stress in the IBD gut, and were individually consistent with previous findings. Integrating these data, however, we identified 122 robust associations between differentially abundant species and well-characterized differentially abundant metabolites, indicating possible mechanistic relationships that are perturbed in IBD. Finally, we found that metabolome- and metagenome-based classifiers of IBD status were highly accurate and, like the vast majority of individual trends, generalized well to the independent validation cohort. Our findings thus provide an improved understanding of perturbations of the microbiome-metabolome interface in IBD, including identification of many potential diagnostic and therapeutic targets.",
           "url": "https://doi.org/10.1038/s41564-018-0306-4"
-        },
-        {
-          "id": "MED:31695033",
-          "title": "Evaluation of 16S rRNA gene sequencing for species and strain-level microbiome analysis.",
-          "method": "",
-          "authors": "Johnson JS, Spakowicz DJ, Hong BY, Petersen LM, Demkowicz P, Chen L, Leopold SR, Hanson BM, Agresta HO, Gerstein M, Sodergren E, Weinstock GM.",
-          "journal": "Nature communications",
-          "year": "2019",
-          "date": "2019-11-06",
-          "doi": "10.1038/s41467-019-13036-1",
-          "cited": 1701,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC6834636?pdf=render",
-          "keywords": [
-            "Phylogeny",
-            "Genetic Variation"
-          ],
-          "tasks": [
-            "profiling",
-            "amplicon"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "The 16S rRNA gene has been a mainstay of sequence-based bacterial analysis for decades. However, high-throughput sequencing of the full gene has only recently become a realistic prospect. Here, we use in silico and sequence-based experiments to critically re-evaluate the potential of the 16S gene to provide taxonomic resolution at species and strain level. We demonstrate that targeting of 16S variable regions with short-read sequencing platforms cannot achieve the taxonomic resolution afforded by sequencing the entire (~1500 bp) gene. We further demonstrate that full-length sequencing platforms are sufficiently accurate to resolve subtle nucleotide substitutions (but not insertions/deletions) that exist between intragenomic copies of the 16S gene. In consequence, we argue that modern analysis approaches must necessarily account for intragenomic variation between 16S gene copies. In particular, we demonstrate that appropriate treatment of full-length 16S intragenomic copy variants has the potential to provide taxonomic resolution of bacterial communities at species and strain level.",
-          "url": "https://doi.org/10.1038/s41467-019-13036-1"
         },
         {
           "id": "MED:30356187",
@@ -16733,6 +16740,34 @@
           "url": "https://doi.org/10.1080/19490976.2025.2463567"
         },
         {
+          "id": "MED:40200054",
+          "title": "Microbiome-metabolome dynamics associated with impaired glucose control and responses to lifestyle changes.",
+          "method": "",
+          "authors": "Wu H, Lv B, Zhi L, Shao Y, Liu X, Mitteregger M, Chakaroun R, Tremaroli V, Hazen SL, Wang R, Bergström G, Bäckhed F.",
+          "journal": "Nature medicine",
+          "year": "2025",
+          "date": "2025-04-08",
+          "doi": "10.1038/s41591-025-03642-6",
+          "cited": 60,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12283354?pdf=render",
+          "keywords": [
+            "Diabetes Mellitus, Type 2",
+            "Life Style",
+            "Metabolome",
+            "Gastrointestinal Microbiome"
+          ],
+          "tasks": [
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Type 2 diabetes (T2D) is a complex disease shaped by genetic and environmental factors, including the gut microbiome. Recent research revealed pathophysiological heterogeneity and distinct subgroups in both T2D and prediabetes, prompting exploration of personalized risk factors. Using metabolomics in two Swedish cohorts (n = 1,167), we identified over 500 blood metabolites associated with impaired glucose control, with approximately one-third linked to an altered gut microbiome. Our findings identified metabolic disruptions in microbiome-metabolome dynamics as potential mediators of compromised glucose homeostasis, as illustrated by the potential interactions between Hominifimenecus microfluidus and Blautia wexlerae via hippurate. Short-term lifestyle changes, for example, diet and exercise, modulated microbiome-associated metabolites in a lifestyle-specific manner. This study suggests that the microbiome-metabolome axis is a modifiable target for T2D management, with optimal health benefits achievable through a combination of lifestyle modifications.",
+          "url": "https://doi.org/10.1038/s41591-025-03642-6"
+        },
+        {
           "id": "MED:39716883",
           "title": "From bugs to brain: unravelling the GABA signalling networks in the brain-gut-microbiome axis.",
           "method": "From bugs to brain",
@@ -17001,34 +17036,6 @@
           "url": "https://doi.org/10.1038/s41522-025-00883-8"
         },
         {
-          "id": "MED:40200054",
-          "title": "Microbiome-metabolome dynamics associated with impaired glucose control and responses to lifestyle changes.",
-          "method": "",
-          "authors": "Wu H, Lv B, Zhi L, Shao Y, Liu X, Mitteregger M, Chakaroun R, Tremaroli V, Hazen SL, Wang R, Bergström G, Bäckhed F.",
-          "journal": "Nature medicine",
-          "year": "2025",
-          "date": "2025-04-08",
-          "doi": "10.1038/s41591-025-03642-6",
-          "cited": 55,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12283354?pdf=render",
-          "keywords": [
-            "Diabetes Mellitus, Type 2",
-            "Life Style",
-            "Metabolome",
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Type 2 diabetes (T2D) is a complex disease shaped by genetic and environmental factors, including the gut microbiome. Recent research revealed pathophysiological heterogeneity and distinct subgroups in both T2D and prediabetes, prompting exploration of personalized risk factors. Using metabolomics in two Swedish cohorts (n = 1,167), we identified over 500 blood metabolites associated with impaired glucose control, with approximately one-third linked to an altered gut microbiome. Our findings identified metabolic disruptions in microbiome-metabolome dynamics as potential mediators of compromised glucose homeostasis, as illustrated by the potential interactions between Hominifimenecus microfluidus and Blautia wexlerae via hippurate. Short-term lifestyle changes, for example, diet and exercise, modulated microbiome-associated metabolites in a lifestyle-specific manner. This study suggests that the microbiome-metabolome axis is a modifiable target for T2D management, with optimal health benefits achievable through a combination of lifestyle modifications.",
-          "url": "https://doi.org/10.1038/s41591-025-03642-6"
-        },
-        {
           "id": "MED:40284650",
           "title": "The Oral-Gut Microbiome-Brain Axis in Cognition.",
           "method": "Cognition",
@@ -17142,6 +17149,37 @@
           "url": "https://doi.org/10.1038/s41522-025-00683-0"
         },
         {
+          "id": "MED:40027489",
+          "title": "EasyMetagenome: A user-friendly and flexible pipeline for shotgun metagenomic analysis in microbiome research.",
+          "method": "EasyMetagenome",
+          "authors": "Bai D, Chen T, Xun J, Ma C, Luo H, Yang H, Cao C, Cao X, Cui J, Deng YP, Deng Z, Dong W, Dong W, Du J, Fang Q, Fang W, Fang Y, Fu F, Fu M, Fu YT, Gao H, Ge J, Gong Q, Gu L, Guo P, Guo Y, Hai T, Liu H, He J, He ZY, Hou H, Huang C, Ji S, Jiang C, Jiang GL, Jiang L, Jin LN, Kan Y, Kang D, Kou J, Lam KL, Li C, Li C, Li F, Li L, Li M, Li X, Li Y, Li ZT, Liang J, Lin Y, Liu C, Liu D, Liu F, Liu J, Liu T, Liu T, Liu X, Liu Y, Liu B, Liu M, Lou W, Luan Y, Luo Y, Lv H, Ma T, Mai Z, Mo J, Niu D, Pan Z, Qi H, Shi Z, Song C, Sun F, Sun Y, Tian S, Wan X, Wang G, Wang H, Wang H, Wang H, Wang J, Wang J, Wang K, Wang L, Wang SK, Wang X, Wang Y, Xiao Z, Xing H, Xu Y, Yan SY, Yang L, Yang S, Yang Y, Yao X, Yousuf S, Yu H, Lei Y, Yuan Z, Zeng M, Zhang C, Zhang C, Zhang H, Zhang J, Zhang N, Zhang T, Zhang YB, Zhang Y, Zhang Z, Zhou M, Zhou Y, Zhu C, Zhu L, Zhu Y, Zhu Z, Zou H, Zuo A, Dong W, Wen T, Chen S, Li G, Gao Y, Liu YX.",
+          "journal": "iMeta",
+          "year": "2025",
+          "date": "2025-02-14",
+          "doi": "10.1002/imt2.70001",
+          "cited": 52,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11865343?pdf=render",
+          "keywords": [
+            "Microbiota",
+            "Visualization",
+            "metagenome",
+            "Microbiome",
+            "pipeline"
+          ],
+          "tasks": [
+            "profiling",
+            "binning",
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Shotgun metagenomics has become a pivotal technology in microbiome research, enabling in-depth analysis of microbial communities at both the high-resolution taxonomic and functional levels. This approach provides valuable insights of microbial diversity, interactions, and their roles in health and disease. However, the complexity of data processing and the need for reproducibility pose significant challenges to researchers. To address these challenges, we developed EasyMetagenome, a user-friendly pipeline that supports multiple analysis methods, including quality control and host removal, read-based, assembly-based, and binning, along with advanced genome analysis. The pipeline also features customizable settings, comprehensive data visualizations, and detailed parameter explanations, ensuring its adaptability across a wide range of data scenarios. Looking forward, we aim to refine the pipeline by addressing host contamination issues, optimizing workflows for third-generation sequencing data, and integrating emerging technologies like deep learning and network analysis, to further enhance microbiome insights and data accuracy. EasyMetageonome is freely available at https://github.com/YongxinLiu/EasyMetagenome.",
+          "url": "https://doi.org/10.1002/imt2.70001"
+        },
+        {
           "id": "MED:40431158",
           "title": "Metagenome-Assembled Genomes (MAGs): Advances, Challenges, and Ecological Insights.",
           "method": "Metagenome-Assembled Genomes (MAGs)",
@@ -17176,36 +17214,6 @@
           ],
           "abstract": "Metagenome-assembled genomes (MAGs) have revolutionized microbial ecology by enabling the genome-resolved study of uncultured microorganisms directly from environmental samples. By leveraging high-throughput sequencing, advanced assembly algorithms, and genome binning techniques, researchers can reconstruct microbial genomes without the need for cultivation. These methodological advances have expanded the known microbial diversity, revealing novel taxa and metabolic pathways involved in key biogeochemical cycles, including carbon, nitrogen, and sulfur transformations. MAG-based studies have identified microbial lineages form Archaea and Bacteria responsible for methane oxidation, carbon sequestration in marine sediments, ammonia oxidation, and sulfur metabolism, highlighting their critical roles in ecosystem stability. From a sustainability perspective, MAGs provide essential insights for climate change mitigation, sustainable agriculture, and bioremediation. The ability to characterize microbial communities in diverse environments, including soil, aquatic ecosystems, and extreme habitats, enhances biodiversity conservation and supports the development of microbial-based environmental management strategies. Despite these advancements, challenges such as assembly biases, incomplete metabolic reconstructions, and taxonomic uncertainties persist. Continued improvements in sequencing technologies, hybrid assembly approaches, and multi-omics integration will further refine MAG-based analyses. As methodologies advance, MAGs will remain a cornerstone for understanding microbial contributions to global biogeochemical processes and developing sustainable interventions for environmental resilience.",
           "url": "https://doi.org/10.3390/microorganisms13050985"
-        },
-        {
-          "id": "MED:40447574",
-          "title": "Soil microbial responses to multiple global change factors as assessed by metagenomics.",
-          "method": "",
-          "authors": "Rodríguez Del Río Á, Scheu S, Rillig MC.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-05-31",
-          "doi": "10.1038/s41467-025-60390-4",
-          "cited": 49,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12125317?pdf=render",
-          "keywords": [
-            "Bacteria",
-            "Soil Microbiology",
-            "Metagenomics",
-            "Climate Change"
-          ],
-          "tasks": [
-            "binning",
-            "functional",
-            "resistance"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Anthropogenic activities impose multiple concurrent pressures on soils globally, but responses of soil microbes to multiple global change factors are poorly understood. Here, we apply 10 treatments (warming, drought, nitrogen deposition, salinity, heavy metal, microplastics, antibiotics, fungicides, herbicides and insecticides) individually and in combinations of 8 factors to soil samples, and monitor their bacterial and viral composition by metagenomic analysis. We recover 742 mostly unknown bacterial and 1865 viral Metagenome-Assembled Genomes (MAGs), and leverage them to describe microbial populations under different treatment conditions. The application of multiple factors selects for prokaryotic and viral communities different from any individual factor, favouring the proliferation of potentially pathogenic mycobacteria and novel phages, which apparently play a role in shaping prokaryote communities. We also build a 25 M gene catalog to show that multiple factors select for metabolically diverse, sessile and non-biofilm-forming bacteria with a high load of antibiotic resistance genes. Finally, we show that novel genes are relevant for understanding microbial response to global change. Our study indicates that multiple factors impose selective pressures on soil prokaryotes and viruses not observed at the individual factor level, and emphasizes the need of studying the effect of concurrent global change treatments.",
-          "url": "https://doi.org/10.1038/s41467-025-60390-4"
         }
       ]
     },
@@ -17477,6 +17485,42 @@
           "url": "https://doi.org/10.1038/s41467-021-27130-w"
         },
         {
+          "id": "MED:42561913",
+          "title": "A complete diploid human genome benchmark for personalized genomics.",
+          "method": "",
+          "authors": "Hansen NF, Dwarshuis N, Ji HJ, Rhie A, Loucks H, Logsdon GA, Vollger MR, Storer JM, Kim J, Adam E, Altemose N, Antipov D, Asri M, Barreira S, Bohaczuk SC, Bzikadze AV, Carioscia SA, Carroll A, Chao KH, Chu Y, Das A, Ebert P, English A, Fleharty M, Fleming LE, Formenti G, Guarracino A, Hartley GA, Jenike K, Kalleberg J, Kang Y, King R, Lipovac J, Mastoras M, Mitchell MW, Negi S, Olson ND, Oshima KK, Paulin LF, Pickett BD, Porubsky D, Ranchalis J, Ranjan D, Rautiainen M, Riethman H, Schnabel RD, Sedlazeck FJ, Shafin K, Sikic M, Solar SJ, Sweeten AP, Timp W, Wagner J, Yoo D, Zhou Y, Garrison E, Eichler EE, Schatz MC, Stergachis AB, O'Neill RJ, Miga KH, Salzberg SL, Koren S, Zook JM, Phillippy AM.",
+          "journal": "Cell",
+          "year": "2026",
+          "date": "2026-08-01",
+          "doi": "10.1016/j.cell.2026.06.016",
+          "cited": 67,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13456413?pdf=render",
+          "keywords": [
+            "Diploid",
+            "Genome annotation",
+            "Genome sequencing",
+            "Genomics",
+            "haplotypes",
+            "Genome Assembly",
+            "Benchmarking",
+            "Telomere-to-telomere",
+            "Genomics",
+            "Diploidy",
+            "Genome, Human"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic",
+            "recent"
+          ],
+          "abstract": "Human genome sequencing typically relies on mapping reads to a reference genome to call variants, but this approach introduces technical biases, excluding duplicated and structurally polymorphic regions of the genome. To overcome this, we present a telomere-to-telomere genome benchmark with near-perfect accuracy across 99.4% of the diploid HG002 genome. This benchmark adds 701.4 Mb of autosomal sequence and both sex chromosomes (216.8 Mb), which were absent from prior benchmarks. We annotated genes and repeats on both haplotypes, including 19,956 protein-coding genes on the maternal haplotype and 19,190 on the paternal haplotype, and developed new methods to measure the accuracy of reads, phased variant call sets, and assemblies against a diploid reference. Genome-wide analyses show that de novo assembly resolves 2%-7% more sequence and outperforms variant calling accuracy by an order of magnitude, expanding the reach of genomic medicine to the entire genome and enabling a new era of personalized genomics.",
+          "url": "https://doi.org/10.1016/j.cell.2026.06.016"
+        },
+        {
           "id": "MED:37682111",
           "title": "An extensive benchmark study on biomedical text generation and mining with ChatGPT.",
           "method": "ChatGPT",
@@ -17530,42 +17574,6 @@
           ],
           "abstract": "We present a protein-DNA docking benchmark containing 47 unbound-unbound test cases of which 13 are classified as easy, 22 as intermediate and 12 as difficult cases. The latter shows considerable structural rearrangement upon complex formation. DNA-specific modifications such as flipped out bases and base modifications are included. The benchmark covers all major groups of DNA-binding proteins according to the classification of Luscombe et al., except for the zipper-type group. The variety in test cases make this non-redundant benchmark a useful tool for comparison and development of protein-DNA docking methods. The benchmark is freely available as download from the internet.",
           "url": "https://doi.org/10.1093/nar/gkn386"
-        },
-        {
-          "id": "MED:42561913",
-          "title": "A complete diploid human genome benchmark for personalized genomics.",
-          "method": "",
-          "authors": "Hansen NF, Dwarshuis N, Ji HJ, Rhie A, Loucks H, Logsdon GA, Vollger MR, Storer JM, Kim J, Adam E, Altemose N, Antipov D, Asri M, Barreira S, Bohaczuk SC, Bzikadze AV, Carioscia SA, Carroll A, Chao KH, Chu Y, Das A, Ebert P, English A, Fleharty M, Fleming LE, Formenti G, Guarracino A, Hartley GA, Jenike K, Kalleberg J, Kang Y, King R, Lipovac J, Mastoras M, Mitchell MW, Negi S, Olson ND, Oshima KK, Paulin LF, Pickett BD, Porubsky D, Ranchalis J, Ranjan D, Rautiainen M, Riethman H, Schnabel RD, Sedlazeck FJ, Shafin K, Sikic M, Solar SJ, Sweeten AP, Timp W, Wagner J, Yoo D, Zhou Y, Garrison E, Eichler EE, Schatz MC, Stergachis AB, O'Neill RJ, Miga KH, Salzberg SL, Koren S, Zook JM, Phillippy AM.",
-          "journal": "Cell",
-          "year": "2026",
-          "date": "2026-08-01",
-          "doi": "10.1016/j.cell.2026.06.016",
-          "cited": 59,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13456413?pdf=render",
-          "keywords": [
-            "Diploid",
-            "Genome annotation",
-            "Genome sequencing",
-            "Genomics",
-            "haplotypes",
-            "Genome Assembly",
-            "Benchmarking",
-            "Telomere-to-telomere",
-            "Genomics",
-            "Diploidy",
-            "Genome, Human"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic",
-            "recent"
-          ],
-          "abstract": "Human genome sequencing typically relies on mapping reads to a reference genome to call variants, but this approach introduces technical biases, excluding duplicated and structurally polymorphic regions of the genome. To overcome this, we present a telomere-to-telomere genome benchmark with near-perfect accuracy across 99.4% of the diploid HG002 genome. This benchmark adds 701.4 Mb of autosomal sequence and both sex chromosomes (216.8 Mb), which were absent from prior benchmarks. We annotated genes and repeats on both haplotypes, including 19,956 protein-coding genes on the maternal haplotype and 19,190 on the paternal haplotype, and developed new methods to measure the accuracy of reads, phased variant call sets, and assemblies against a diploid reference. Genome-wide analyses show that de novo assembly resolves 2%-7% more sequence and outperforms variant calling accuracy by an order of magnitude, expanding the reach of genomic medicine to the entire genome and enabling a new era of personalized genomics.",
-          "url": "https://doi.org/10.1016/j.cell.2026.06.016"
         },
         {
           "id": "MED:31921297",
@@ -18188,6 +18196,35 @@
           "url": "https://doi.org/10.3389/fcell.2025.1572405"
         },
         {
+          "id": "MED:42441075",
+          "title": "A systematic benchmark of bioinformatics methods for single-cell and spatial RNA-seq nanopore long reads data.",
+          "method": "",
+          "authors": "Hamraoui A, Onfroy A, Sénamaud-Beaufort C, Coulpier F, Lemoine S, Jourdren L, Thomas-Chollier M.",
+          "journal": "NAR genomics and bioinformatics",
+          "year": "2026",
+          "date": "2026-07-06",
+          "doi": "10.1093/nargab/lqag070",
+          "cited": 3,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13335474?pdf=render",
+          "keywords": [
+            "Sequence Analysis, RNA",
+            "Computational Biology",
+            "Single-Cell Analysis",
+            "RNA-Seq",
+            "Nanopore Sequencing"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Alternative splicing plays a crucial role in transcriptomic complexity, yet remains difficult to resolve at the single-cell level due to the limitations of short-read technologies. Coupling single-cell with long-read sequencing offers full-length transcript coverage, enabling more accurate isoform detection. Diverse computational tools tailored for single-cell and spatial long-read transcriptomics have been developed. To compare the effectiveness of these approaches, we generated paired short-read and Nanopore long-read single-cell datasets, tailored for benchmarking bioinformatics tools. We evaluated ten state-of-the-art methods, spanning four analytical dimensions: barcodes and unique molecular identifiers (UMI) detection, demultiplexing and UMI clustering, gene-level expression profiling, and isoform detection and quantification. Using real and simulated datasets across different protocols, sequencing depths and chemistries, we assessed the accuracy, robustness, and scalability of each tool. Our results revealed method-specific trade-offs, and highlight the importance of sequencing quality and UMI correction strategies. This benchmark provides a practical resource for optimizing isoform analysis and accurate gene expression profiling in single-cell and spatial transcriptomics using long-read sequencing. The workflow employed for benchmarking is designed to be reusable, thereby enabling method developers to compare their own approaches against the set of reference methods evaluated in this work.",
+          "url": "https://doi.org/10.1093/nargab/lqag070"
+        },
+        {
           "id": "MED:41087414",
           "title": "A comprehensive benchmark of single-cell Hi-C embedding tools.",
           "method": "",
@@ -18264,35 +18301,6 @@
           ],
           "abstract": "Bulk deconvolution with single-cell/nucleus RNA-seq data is critical for understanding heterogeneity in complex biological samples, yet the technological discrepancy across sequencing platforms limits deconvolution accuracy. To address this, we utilize an experimental design to match inter-platform biological signals, hence revealing the technological discrepancy, and then develop a deconvolution framework called DeMixSC using this well-matched, that is, benchmark, data. Built upon a novel weighted nonnegative least-squares framework, DeMixSC identifies and adjusts genes with high technological discrepancy and aligns the benchmark data with large patient cohorts of matched-tissue-type for large-scale deconvolution. Our results using two benchmark data sets of healthy retinas and ovarian cancer tissues suggest much-improved deconvolution accuracy. Leveraging tissue-specific benchmark data sets, we applied DeMixSC to a large cohort of 453 age-related macular degeneration patients and a cohort of 30 ovarian cancer patients with various responses to neoadjuvant chemotherapy. Only DeMixSC successfully unveiled biologically meaningful differences across patient groups, demonstrating its broad applicability in diverse real-world clinical scenarios. Our findings reveal the impact of technological discrepancy on deconvolution performance and underscore the importance of a well-matched data set to resolve this challenge. The developed DeMixSC framework is generally applicable for accurately deconvolving large cohorts of disease tissues, including cancers, when a well-matched benchmark data set is available.",
           "url": "https://doi.org/10.1101/gr.278822.123"
-        },
-        {
-          "id": "MED:42441075",
-          "title": "A systematic benchmark of bioinformatics methods for single-cell and spatial RNA-seq nanopore long reads data.",
-          "method": "",
-          "authors": "Hamraoui A, Onfroy A, Sénamaud-Beaufort C, Coulpier F, Lemoine S, Jourdren L, Thomas-Chollier M.",
-          "journal": "NAR genomics and bioinformatics",
-          "year": "2026",
-          "date": "2026-07-06",
-          "doi": "10.1093/nargab/lqag070",
-          "cited": 2,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13335474?pdf=render",
-          "keywords": [
-            "Sequence Analysis, RNA",
-            "Computational Biology",
-            "Single-Cell Analysis",
-            "RNA-Seq",
-            "Nanopore Sequencing"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Alternative splicing plays a crucial role in transcriptomic complexity, yet remains difficult to resolve at the single-cell level due to the limitations of short-read technologies. Coupling single-cell with long-read sequencing offers full-length transcript coverage, enabling more accurate isoform detection. Diverse computational tools tailored for single-cell and spatial long-read transcriptomics have been developed. To compare the effectiveness of these approaches, we generated paired short-read and Nanopore long-read single-cell datasets, tailored for benchmarking bioinformatics tools. We evaluated ten state-of-the-art methods, spanning four analytical dimensions: barcodes and unique molecular identifiers (UMI) detection, demultiplexing and UMI clustering, gene-level expression profiling, and isoform detection and quantification. Using real and simulated datasets across different protocols, sequencing depths and chemistries, we assessed the accuracy, robustness, and scalability of each tool. Our results revealed method-specific trade-offs, and highlight the importance of sequencing quality and UMI correction strategies. This benchmark provides a practical resource for optimizing isoform analysis and accurate gene expression profiling in single-cell and spatial transcriptomics using long-read sequencing. The workflow employed for benchmarking is designed to be reusable, thereby enabling method developers to compare their own approaches against the set of reference methods evaluated in this work.",
-          "url": "https://doi.org/10.1093/nargab/lqag070"
         },
         {
           "id": "MED:42268396",
@@ -18424,6 +18432,38 @@
           ],
           "abstract": "Motivation Protein language models (pLMs) have emerged as powerful tools for capturing the intricate information encoded in protein sequences, facilitating various downstream protein prediction tasks. With numerous pLMs available, there is a critical need for diverse benchmarks to systematically evaluate their performance across biologically relevant tasks. Here, we introduce DARKIN, a zero-shot classification benchmark designed to assign phosphosites to understudied kinases, termed dark kinases. Kinases, which catalyze phosphorylation, are central to cellular signaling pathways. While phosphoproteomics enables the large-scale identification of phosphosites, determining the cognate kinase responsible for the phosphorylation event remains an experimental challenge. Results In DARKIN, we prepared training, validation, and test folds that respect the zero-shot nature of this classification problem, incorporating stratification based on kinase groups and sequence similarity. We evaluated multiple pLMs using two zero-shot classifiers: a novel, training-free k-NN-based method, and a bilinear classifier. Our findings indicate that ESM, ProtT5-XL, and SaProt exhibit superior performance on this task. DARKIN provides a challenging benchmark for assessing pLM efficacy and fosters deeper exploration of under-characterized (dark) kinases by offering a biologically relevant test bed. Availability and implementation The DARKIN benchmark data and the scripts for generating additional splits are publicly available at: https://github.com/tastanlab/darkin.",
           "url": "https://doi.org/10.1093/bioinformatics/btaf480"
+        },
+        {
+          "id": "MED:43174508",
+          "title": "A Multi-Domain Benchmark of Pretrained Vision Architectures: Performance Analysis in Biomedical Image Classification.",
+          "method": "",
+          "authors": "Zavrak S, Yazıcı M, Dizdaroğlu B.",
+          "journal": "Diagnostics (Basel, Switzerland)",
+          "year": "2026",
+          "date": "2026-12-03",
+          "doi": "10.3390/diagnostics16234111",
+          "cited": 0,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13858064?pdf=render",
+          "keywords": [
+            "Biomedical Imaging",
+            "Benchmark",
+            "Medical Image Classification",
+            "Transfer Learning",
+            "Explainability",
+            "Vision Transformers",
+            "Pretrained Models"
+          ],
+          "tasks": [
+            "benchmark",
+            "foundation-eval"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background/Objectives: Transfer learning from pretrained models is standard in biomedical image classification. This study aimed to provide a multi-domain benchmark of modern architectures under standardized conditions, with repeated runs and patient-grouped splits where available. Methods: Twenty ImageNet-pretrained models were fine-tuned with shared hyperparameters on eight datasets from six imaging domains, with three random seeds on saved splits. Seven recent and domain-specific models were also trained, five of them on all datasets. The histopathology and pneumonia datasets were split by identifier and the brain MRI datasets by copy-aware grouping. The 20 models were compared with Friedman and Nemenyi tests. Results: Swin-B achieved the highest mean accuracy (87.17%), but the five leading models spanned only 0.87 percentage points, and only two models differed significantly from Swin-B in rank. Neither difference was stable across the sensitivity analyses. ConvNeXtV2-Atto (3.4M parameters) reached a mean accuracy of 85.55%. No recent or domain-specific model evaluated on all datasets reached the leading group in mean accuracy. For histopathology, eight-class accuracy averaged 52.61% under patient-disjoint evaluation and 86.01% under a count-matched image-level split. Three attribution methods showed little lesion-level localization on tuberculosis radiographs. Conclusions: Architecture choice within the leading group could not be resolved, whereas the splitting protocol had a far larger effect in histopathology. Reporting practice therefore deserves at least as much attention as model selection.",
+          "url": "https://doi.org/10.3390/diagnostics16234111"
         },
         {
           "id": "MED:43145140",
