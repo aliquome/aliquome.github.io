@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:03:01Z",
+  "generated_at": "2026-12-15T23:34:15Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -17,7 +17,7 @@
           "year": "2009",
           "date": "2009-05-18",
           "doi": "10.1093/bioinformatics/btp324",
-          "cited": 39107,
+          "cited": 38864,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC2705234?pdf=render",
           "keywords": [
@@ -531,7 +531,7 @@
           "year": "2009",
           "date": "2009-04-24",
           "doi": "10.1186/gb-2009-10-4-r42",
-          "cited": 852,
+          "cited": 859,
           "license": "cc by",
           "pdf": "http://genomebiology.com/content/pdf/gb-2009-10-4-R42.pdf",
           "keywords": [],
@@ -1227,37 +1227,6 @@
           "url": "https://doi.org/10.1038/s41588-024-02071-4"
         },
         {
-          "id": "MED:41324438",
-          "title": "MarpolBase: genome database for Marchantia polymorpha featuring high quality reference genome sequences.",
-          "method": "MarpolBase",
-          "authors": "Tanizawa Y, Mochizuki T, Yagura M, Sakamoto M, Fujisawa T, Kawamura S, Shimokawa E, Yamaoka S, Nishihama R, Bowman JL, Berger F, Yamato KT, Kohchi T, Nakamura Y.",
-          "journal": "Plant & cell physiology",
-          "year": "2026",
-          "date": "2026-04-01",
-          "doi": "10.1093/pcp/pcaf159",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13078153?pdf=render",
-          "keywords": [
-            "Genome",
-            "Database",
-            "Marchantia",
-            "Genome, Plant",
-            "Databases, Genetic"
-          ],
-          "tasks": [
-            "assembly",
-            "annotation",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The liverwort Marchantia polymorpha is a key model organism for understanding land plant evolution, development, and gene regulation. To support the growing demand for high-quality genomic resources, we present MarpolBase, a comprehensive and integrated genome database that hosts newly assembled, high-accuracy reference genomes for both the male Tak-1 and female Tak-2 accessions, designated as ver. 7.1 reference genomes. These new assemblies, generated using PacBio HiFi long-read sequencing, represent nearly telomere-to-telomere chromosome-level genomes, with improvements in assembly continuity, annotation accuracy, and structural resolution-especially for repeat-rich regions and sex chromosomes. MarpolBase offers not only access to genome sequences and gene annotations but also provides a unified platform for data exploration, comparative analysis, and community-driven gene nomenclature for M. polymorpha. It includes keyword-searchable gene pages with structural and functional annotations, expression data integration, genome browser visualization, and online analytical and utility tools. By unifying genome assembly, annotation, nomenclature, and analysis tools in a single platform, MarpolBase serves as a central resource for functional genomics and evolutionary studies in M. polymorpha, and a model for future plant genome databases. The genomic resources of MarpolBase are freely available at https://marchantia.info.",
-          "url": "https://doi.org/10.1093/pcp/pcaf159"
-        },
-        {
           "id": "MED:39874962",
           "title": "Chromosome-scale genome assembly reveals how repeat elements shape non-coding RNA landscapes active during newt limb regeneration.",
           "method": "",
@@ -1266,7 +1235,7 @@
           "year": "2025",
           "date": "2025-01-27",
           "doi": "10.1016/j.xgen.2025.100761",
-          "cited": 28,
+          "cited": 31,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11872487?pdf=render",
           "keywords": [
@@ -1297,6 +1266,37 @@
           ],
           "abstract": "Newts have large genomes harboring many repeat elements. How these elements shape the genome and relate to newts' unique regeneration ability remains unknown. We present here the chromosome-scale assembly of the 20.3 Gb genome of the Iberian ribbed newt, Pleurodeles waltl, with a hitherto unprecedented contiguity and completeness among giant genomes. Utilizing this assembly, we demonstrate conserved synteny as well as genetic rearrangements, such as in the major histocompatibility complex locus. We provide evidence suggesting that intronic repeat elements drive newt-specific circular RNA (circRNA) biogenesis and show their regeneration-specific expression. We also present a comprehensive in-depth annotation and chromosomal mapping of microRNAs, highlighting genomic expansion profiles as well as a distinct regulatory pattern in the regenerating limb. These data reveal links between repeat elements, non-coding RNAs, and adult regeneration and provide key resources for addressing developmental, regenerative, and evolutionary principles.",
           "url": "https://doi.org/10.1016/j.xgen.2025.100761"
+        },
+        {
+          "id": "MED:41324438",
+          "title": "MarpolBase: genome database for Marchantia polymorpha featuring high quality reference genome sequences.",
+          "method": "MarpolBase",
+          "authors": "Tanizawa Y, Mochizuki T, Yagura M, Sakamoto M, Fujisawa T, Kawamura S, Shimokawa E, Yamaoka S, Nishihama R, Bowman JL, Berger F, Yamato KT, Kohchi T, Nakamura Y.",
+          "journal": "Plant & cell physiology",
+          "year": "2026",
+          "date": "2026-04-01",
+          "doi": "10.1093/pcp/pcaf159",
+          "cited": 30,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13078153?pdf=render",
+          "keywords": [
+            "Genome",
+            "Database",
+            "Marchantia",
+            "Genome, Plant",
+            "Databases, Genetic"
+          ],
+          "tasks": [
+            "assembly",
+            "annotation",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The liverwort Marchantia polymorpha is a key model organism for understanding land plant evolution, development, and gene regulation. To support the growing demand for high-quality genomic resources, we present MarpolBase, a comprehensive and integrated genome database that hosts newly assembled, high-accuracy reference genomes for both the male Tak-1 and female Tak-2 accessions, designated as ver. 7.1 reference genomes. These new assemblies, generated using PacBio HiFi long-read sequencing, represent nearly telomere-to-telomere chromosome-level genomes, with improvements in assembly continuity, annotation accuracy, and structural resolution-especially for repeat-rich regions and sex chromosomes. MarpolBase offers not only access to genome sequences and gene annotations but also provides a unified platform for data exploration, comparative analysis, and community-driven gene nomenclature for M. polymorpha. It includes keyword-searchable gene pages with structural and functional annotations, expression data integration, genome browser visualization, and online analytical and utility tools. By unifying genome assembly, annotation, nomenclature, and analysis tools in a single platform, MarpolBase serves as a central resource for functional genomics and evolutionary studies in M. polymorpha, and a model for future plant genome databases. The genomic resources of MarpolBase are freely available at https://marchantia.info.",
+          "url": "https://doi.org/10.1093/pcp/pcaf159"
         },
         {
           "id": "MED:39810189",
@@ -2304,6 +2304,33 @@
           "url": "https://doi.org/10.1371/journal.pgen.0030115"
         },
         {
+          "id": "MED:26828793",
+          "title": "Iterative Usage of Fixed and Random Effect Models for Powerful and Efficient Genome-Wide Association Studies.",
+          "method": "",
+          "authors": "Liu X, Huang M, Fan B, Buckler ES, Zhang Z.",
+          "journal": "PLoS genetics",
+          "year": "2016",
+          "date": "2016-02-01",
+          "doi": "10.1371/journal.pgen.1005767",
+          "cited": 1249,
+          "license": "cc0",
+          "pdf": "https://europepmc.org/articles/PMC4734661?pdf=render",
+          "keywords": [
+            "Models, Genetic",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "gwas",
+            "ancestry"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "False positives in a Genome-Wide Association Study (GWAS) can be effectively controlled by a fixed effect and random effect Mixed Linear Model (MLM) that incorporates population structure and kinship among individuals to adjust association tests on markers; however, the adjustment also compromises true positives. The modified MLM method, Multiple Loci Linear Mixed Model (MLMM), incorporates multiple markers simultaneously as covariates in a stepwise MLM to partially remove the confounding between testing markers and kinship. To completely eliminate the confounding, we divided MLMM into two parts: Fixed Effect Model (FEM) and a Random Effect Model (REM) and use them iteratively. FEM contains testing markers, one at a time, and multiple associated markers as covariates to control false positives. To avoid model over-fitting problem in FEM, the associated markers are estimated in REM by using them to define kinship. The P values of testing markers and the associated markers are unified at each iteration. We named the new method as Fixed and random model Circulating Probability Unification (FarmCPU). Both real and simulated data analyses demonstrated that FarmCPU improves statistical power compared to current methods. Additional benefits include an efficient computing time that is linear to both number of individuals and number of markers. Now, a dataset with half million individuals and half million markers can be analyzed within three days.",
+          "url": "https://doi.org/10.1371/journal.pgen.1005767"
+        },
+        {
           "id": "MED:23974872",
           "title": "Genome-wide association analysis identifies 13 new risk loci for schizophrenia.",
           "method": "",
@@ -2328,33 +2355,6 @@
           ],
           "abstract": "Schizophrenia is an idiopathic mental disorder with a heritable component and a substantial public health impact. We conducted a multi-stage genome-wide association study (GWAS) for schizophrenia beginning with a Swedish national sample (5,001 cases and 6,243 controls) followed by meta-analysis with previous schizophrenia GWAS (8,832 cases and 12,067 controls) and finally by replication of SNPs in 168 genomic regions in independent samples (7,413 cases, 19,762 controls and 581 parent-offspring trios). We identified 22 loci associated at genome-wide significance; 13 of these are new, and 1 was previously implicated in bipolar disorder. Examination of candidate genes at these loci suggests the involvement of neuronal calcium signaling. We estimate that 8,300 independent, mostly common SNPs (95% credible interval of 6,300-10,200 SNPs) contribute to risk for schizophrenia and that these collectively account for at least 32% of the variance in liability. Common genetic variation has an important role in the etiology of schizophrenia, and larger studies will allow more detailed understanding of this disorder.",
           "url": "https://doi.org/10.1038/ng.2742"
-        },
-        {
-          "id": "MED:26828793",
-          "title": "Iterative Usage of Fixed and Random Effect Models for Powerful and Efficient Genome-Wide Association Studies.",
-          "method": "",
-          "authors": "Liu X, Huang M, Fan B, Buckler ES, Zhang Z.",
-          "journal": "PLoS genetics",
-          "year": "2016",
-          "date": "2016-02-01",
-          "doi": "10.1371/journal.pgen.1005767",
-          "cited": 1233,
-          "license": "cc0",
-          "pdf": "https://europepmc.org/articles/PMC4734661?pdf=render",
-          "keywords": [
-            "Models, Genetic",
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "gwas",
-            "ancestry"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "False positives in a Genome-Wide Association Study (GWAS) can be effectively controlled by a fixed effect and random effect Mixed Linear Model (MLM) that incorporates population structure and kinship among individuals to adjust association tests on markers; however, the adjustment also compromises true positives. The modified MLM method, Multiple Loci Linear Mixed Model (MLMM), incorporates multiple markers simultaneously as covariates in a stepwise MLM to partially remove the confounding between testing markers and kinship. To completely eliminate the confounding, we divided MLMM into two parts: Fixed Effect Model (FEM) and a Random Effect Model (REM) and use them iteratively. FEM contains testing markers, one at a time, and multiple associated markers as covariates to control false positives. To avoid model over-fitting problem in FEM, the associated markers are estimated in REM by using them to define kinship. The P values of testing markers and the associated markers are unified at each iteration. We named the new method as Fixed and random model Circulating Probability Unification (FarmCPU). Both real and simulated data analyses demonstrated that FarmCPU improves statistical power compared to current methods. Additional benefits include an efficient computing time that is linear to both number of individuals and number of markers. Now, a dataset with half million individuals and half million markers can be analyzed within three days.",
-          "url": "https://doi.org/10.1371/journal.pgen.1005767"
         },
         {
           "id": "MED:19212322",
@@ -2772,6 +2772,36 @@
           "url": "https://doi.org/10.1038/s41588-026-02583-1"
         },
         {
+          "id": "MED:40921788",
+          "title": "Multiancestry brain pQTL fine-mapping and integration with genome-wide association studies of 21 neurologic and psychiatric conditions.",
+          "method": "",
+          "authors": "Wingo AP, Liu Y, Vattathil SM, Gerasimov ES, Mei Z, Ravindran SP, Liu J, Shantaraman A, Seifar F, Wang E, Zhang B, Reddy J, Allen M, Ertekin-Taner N, De Jager PL, Fox EJ, Duong DM, Epstein MP, Cutler DJ, Levey AI, Bennett DA, Seyfried NT, Wingo TS.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-09-08",
+          "doi": "10.1038/s41588-025-02291-2",
+          "cited": 37,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12425806?pdf=render",
+          "keywords": [
+            "Brain",
+            "Nervous System Diseases",
+            "Mental Disorders",
+            "Quantitative Trait Loci",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "gwas",
+            "ancestry"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "To understand shared and ancestry-specific genetic control of brain protein expression and its ramifications for disease, we mapped protein quantitative trait loci (pQTLs) in 1,362 brain proteomes from African American, Hispanic/Latin American and non-Hispanic white donors. Among the pQTLs that multiancestry fine-mapping MESuSiE confidently assigned as putative causal pQTLs in a specific population, most were shared across the three studied populations and are referred to as multiancestry causal pQTLs. These multiancestry causal pQTLs were enriched for exonic and promoter regions. To investigate their effects on disease, we modeled the 858 multiancestry causal pQTLs as instrumental variables using Mendelian randomization and genome-wide association study results for neurologic and psychiatric conditions (21 traits in participants with European ancestry, 10 in those with African ancestry and 4 in Hispanic participants). We identified 119 multiancestry pQTL-protein pairs consistent with a causal role in these conditions. Remarkably, 29% of the multiancestry pQTLs in these pairs were coding variants. These results lay an important foundation for the creation of new molecular models of neurologic and psychiatric conditions that are likely to be relevant to individuals across different genetic ancestries.",
+          "url": "https://doi.org/10.1038/s41588-025-02291-2"
+        },
+        {
           "id": "MED:39796227",
           "title": "Advances in Whole Genome Sequencing: Methods, Tools, and Applications in Population Genomics.",
           "method": "",
@@ -2834,36 +2864,6 @@
           ],
           "abstract": "Principal component analysis (PCA) is widely used to control for population structure in genome-wide association studies (GWAS). Top principal components (PCs) typically reflect population structure, but challenges arise in deciding how many PCs are needed and ensuring that PCs do not capture other artifacts such as regions with atypical linkage disequilibrium (LD). In response to the latter, many groups suggest performing LD pruning or excluding known high LD regions prior to PCA. However, these suggestions are not universally implemented and the implications for GWAS are not fully understood, especially in the context of admixed populations. In this paper, we investigate the impact of pre-processing and the number of PCs included in GWAS models in African American samples from the Women's Health Initiative SNP Health Association Resource and two Trans-Omics for Precision Medicine Whole Genome Sequencing Project contributing studies (Jackson Heart Study and Genetic Epidemiology of Chronic Obstructive Pulmonary Disease Study). In all three samples, we find the first PC is highly correlated with genome-wide ancestry whereas later PCs often capture local genomic features. The pattern of which, and how many, genetic variants are highly correlated with individual PCs differs from what has been observed in prior studies focused on European populations and leads to distinct downstream consequences: adjusting for such PCs yields biased effect size estimates and elevated rates of spurious associations due to the phenomenon of collider bias. Excluding high LD regions identified in previous studies does not resolve these issues. LD pruning proves more effective, but the optimal choice of thresholds varies across datasets. Altogether, our work highlights unique issues that arise when using PCA to control for ancestral heterogeneity in admixed populations and demonstrates the importance of careful pre-processing and diagnostics to ensure that PCs capturing multiple local genomic features are not included in GWAS models.",
           "url": "https://doi.org/10.1371/journal.pgen.1011242"
-        },
-        {
-          "id": "MED:40921788",
-          "title": "Multiancestry brain pQTL fine-mapping and integration with genome-wide association studies of 21 neurologic and psychiatric conditions.",
-          "method": "",
-          "authors": "Wingo AP, Liu Y, Vattathil SM, Gerasimov ES, Mei Z, Ravindran SP, Liu J, Shantaraman A, Seifar F, Wang E, Zhang B, Reddy J, Allen M, Ertekin-Taner N, De Jager PL, Fox EJ, Duong DM, Epstein MP, Cutler DJ, Levey AI, Bennett DA, Seyfried NT, Wingo TS.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-09-08",
-          "doi": "10.1038/s41588-025-02291-2",
-          "cited": 36,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12425806?pdf=render",
-          "keywords": [
-            "Brain",
-            "Nervous System Diseases",
-            "Mental Disorders",
-            "Quantitative Trait Loci",
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "gwas",
-            "ancestry"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "To understand shared and ancestry-specific genetic control of brain protein expression and its ramifications for disease, we mapped protein quantitative trait loci (pQTLs) in 1,362 brain proteomes from African American, Hispanic/Latin American and non-Hispanic white donors. Among the pQTLs that multiancestry fine-mapping MESuSiE confidently assigned as putative causal pQTLs in a specific population, most were shared across the three studied populations and are referred to as multiancestry causal pQTLs. These multiancestry causal pQTLs were enriched for exonic and promoter regions. To investigate their effects on disease, we modeled the 858 multiancestry causal pQTLs as instrumental variables using Mendelian randomization and genome-wide association study results for neurologic and psychiatric conditions (21 traits in participants with European ancestry, 10 in those with African ancestry and 4 in Hispanic participants). We identified 119 multiancestry pQTL-protein pairs consistent with a causal role in these conditions. Remarkably, 29% of the multiancestry pQTLs in these pairs were coding variants. These results lay an important foundation for the creation of new molecular models of neurologic and psychiatric conditions that are likely to be relevant to individuals across different genetic ancestries.",
-          "url": "https://doi.org/10.1038/s41588-025-02291-2"
         },
         {
           "id": "MED:40436827",
@@ -3436,7 +3436,7 @@
           "year": "2020",
           "date": "2020-02-05",
           "doi": "10.1038/s41586-020-1969-6",
-          "cited": 2793,
+          "cited": 2818,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC7025898?pdf=render",
           "keywords": [
@@ -3993,6 +3993,40 @@
           "url": "https://doi.org/10.1038/ncomms4887"
         },
         {
+          "id": "MED:33831375",
+          "title": "Characterizing genetic intra-tumor heterogeneity across 2,658 human cancer genomes.",
+          "method": "",
+          "authors": "Dentro SC, Leshchiner I, Haase K, Tarabichi M, Wintersinger J, Deshwar AG, Yu K, Rubanova Y, Macintyre G, Demeulemeester J, Vázquez-García I, Kleinheinz K, Livitz DG, Malikic S, Donmez N, Sengupta S, Anur P, Jolly C, Cmero M, Rosebrock D, Schumacher SE, Fan Y, Fittall M, Drews RM, Yao X, Watkins TBK, Lee J, Schlesner M, Zhu H, Adams DJ, McGranahan N, Swanton C, Getz G, Boutros PC, Imielinski M, Beroukhim R, Sahinalp SC, Ji Y, Peifer M, Martincorena I, Markowetz F, Mustonen V, Yuan K, Gerstung M, Spellman PT, Wang W, Morris QD, Wedge DC, Van Loo P, PCAWG Evolution and Heterogeneity Working Group and the PCAWG Consortium.",
+          "journal": "Cell",
+          "year": "2021",
+          "date": "2021-04-07",
+          "doi": "10.1016/j.cell.2021.03.009",
+          "cited": 511,
+          "license": "cc by",
+          "pdf": "",
+          "keywords": [
+            "Whole-genome Sequencing",
+            "Intra-tumor Heterogeneity",
+            "Cancer Evolution",
+            "Branching Evolution",
+            "Cancer Driver Genes",
+            "Tumor Phylogeny",
+            "Subclonal Reconstruction",
+            "Pan-cancer Genomics",
+            "Genetic Heterogeneity"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "drug-response"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Intra-tumor heterogeneity (ITH) is a mechanism of therapeutic resistance and therefore an important clinical challenge. However, the extent, origin, and drivers of ITH across cancer types are poorly understood. To address this, we extensively characterize ITH across whole-genome sequences of 2,658 cancer samples spanning 38 cancer types. Nearly all informative samples (95.1%) contain evidence of distinct subclonal expansions with frequent branching relationships between subclones. We observe positive selection of subclonal driver mutations across most cancer types and identify cancer type-specific subclonal patterns of driver gene mutations, fusions, structural variants, and copy number alterations as well as dynamic changes in mutational processes between subclonal expansions. Our results underline the importance of ITH and its drivers in tumor evolution and provide a pan-cancer resource of comprehensively annotated subclonal events from whole-genome sequencing data.",
+          "url": "https://doi.org/10.1016/j.cell.2021.03.009"
+        },
+        {
           "id": "MED:2104919",
           "title": "Anti-DNA antibodies from autoimmune mice arise by clonal expansion and somatic mutation.",
           "method": "",
@@ -4017,40 +4051,6 @@
           ],
           "abstract": "The proximate cause of autoantibodies characteristic of systemic autoimmune diseases has been controversial. One hypothesis is that autoantibodies are the result of polyclonal nonspecific B cell activation. Alternatively, autoantibodies could be the result of antigen-driven B cell activation, as observed in secondary immune responses. We have approached this question by studying monoclonal anti-DNA autoantibodies derived from unmanipulated spleen cells of the autoimmune MRL/lpr mouse strain. This analysis shows that anti-DNAs, like rheumatoid factors (19), are the result of specific antigen-driven stimulation. In addition, correlation of sequences with fine specificity shows that: (a) somatic mutations can cause specificity for dsDNA and that such mutations are selected for; (b) arginine residues play an important role in determining specificity; and (c) anti-idiotypes that recognize the majority of anti-DNA are probably not specific for any one family of V regions.",
           "url": "https://doi.org/10.1084/jem.171.1.265"
-        },
-        {
-          "id": "MED:33831375",
-          "title": "Characterizing genetic intra-tumor heterogeneity across 2,658 human cancer genomes.",
-          "method": "",
-          "authors": "Dentro SC, Leshchiner I, Haase K, Tarabichi M, Wintersinger J, Deshwar AG, Yu K, Rubanova Y, Macintyre G, Demeulemeester J, Vázquez-García I, Kleinheinz K, Livitz DG, Malikic S, Donmez N, Sengupta S, Anur P, Jolly C, Cmero M, Rosebrock D, Schumacher SE, Fan Y, Fittall M, Drews RM, Yao X, Watkins TBK, Lee J, Schlesner M, Zhu H, Adams DJ, McGranahan N, Swanton C, Getz G, Boutros PC, Imielinski M, Beroukhim R, Sahinalp SC, Ji Y, Peifer M, Martincorena I, Markowetz F, Mustonen V, Yuan K, Gerstung M, Spellman PT, Wang W, Morris QD, Wedge DC, Van Loo P, PCAWG Evolution and Heterogeneity Working Group and the PCAWG Consortium.",
-          "journal": "Cell",
-          "year": "2021",
-          "date": "2021-04-07",
-          "doi": "10.1016/j.cell.2021.03.009",
-          "cited": 503,
-          "license": "cc by",
-          "pdf": "",
-          "keywords": [
-            "Whole-genome Sequencing",
-            "Intra-tumor Heterogeneity",
-            "Cancer Evolution",
-            "Subclonal Reconstruction",
-            "Pan-cancer Genomics",
-            "Branching Evolution",
-            "Cancer Driver Genes",
-            "Tumor Phylogeny",
-            "Genetic Heterogeneity"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "drug-response"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Intra-tumor heterogeneity (ITH) is a mechanism of therapeutic resistance and therefore an important clinical challenge. However, the extent, origin, and drivers of ITH across cancer types are poorly understood. To address this, we extensively characterize ITH across whole-genome sequences of 2,658 cancer samples spanning 38 cancer types. Nearly all informative samples (95.1%) contain evidence of distinct subclonal expansions with frequent branching relationships between subclones. We observe positive selection of subclonal driver mutations across most cancer types and identify cancer type-specific subclonal patterns of driver gene mutations, fusions, structural variants, and copy number alterations as well as dynamic changes in mutational processes between subclonal expansions. Our results underline the importance of ITH and its drivers in tumor evolution and provide a pan-cancer resource of comprehensively annotated subclonal events from whole-genome sequencing data.",
-          "url": "https://doi.org/10.1016/j.cell.2021.03.009"
         },
         {
           "id": "MED:36333338",
@@ -5070,6 +5070,36 @@
           "url": "https://doi.org/10.1038/s41746-025-01967-7"
         },
         {
+          "id": "MED:39910262",
+          "title": "Single-cell RNA sequencing reveals tumor heterogeneity in small cell neuroendocrine cervical carcinoma.",
+          "method": "",
+          "authors": "Xiang X, Tao X, Hua K, Jiang H, Ding J.",
+          "journal": "Communications biology",
+          "year": "2025",
+          "date": "2025-02-05",
+          "doi": "10.1038/s42003-025-07605-y",
+          "cited": 21,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11799506?pdf=render",
+          "keywords": [
+            "Carcinoma, Neuroendocrine",
+            "Carcinoma, Small Cell",
+            "Uterine Cervical Neoplasms",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "subtyping",
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Small cell neuroendocrine cervical carcinoma (SCNECC) is an aggressive gynecological malignancy with poor prognosis. The precision therapeutic strategies for SCNECC are severely limited by the complex tumor microenvironment. Here, we mapped the single-cell landscape of a total of six samples from matched SCNECC cancerous foci and normal adjacent cervical tissues. Through analysis of 68,455 high-quality cells, malignant epithelial cells were identified with increased neuroendocrine differentiation and reduced keratinization. Within four epithelial cell clusters, the key transcription factors ASCL1, NEUROD1, POU2F3, and YAP1 defined molecular subtypes. Transitional trajectory among subtypes characterized two distinct carcinogenesis pathways in SCNECC. The P-type SCNECC showed potentially enhanced immune infiltration over other subtypes. Intercellular communication analysis identified several immune checkpoints and differentially expressed signaling pathways among subtypes. Through western blotting, the TC-YIK cell line was identified as an N-type SCNECC cell with high expression of SLFN11 and mTOR. Based on immunohistochemical staining of malignant subtyping markers, a cohort of 66 SCNECC patients from our hospital were divided into five subtypes. We further combined YAP1 expression with other clinicopathological factors (Cox p < 0.05) to establish a prognostic nomogram. Overall, these findings provide clues for tumorigenesis, precision treatments and prognostic prediction in SCNECC.",
+          "url": "https://doi.org/10.1038/s42003-025-07605-y"
+        },
+        {
           "id": "MED:39749323",
           "title": "Spatial transcriptomics in breast cancer: providing insight into tumor heterogeneity and promoting individualized therapy.",
           "method": "",
@@ -5104,37 +5134,6 @@
           ],
           "abstract": "A comprehensive understanding of tumor heterogeneity, tumor microenvironment and the mechanisms of drug resistance is fundamental to advancing breast cancer research. While single-cell RNA sequencing has resolved the issue of \"temporal dynamic expression\" of genes at the single-cell level, the lack of spatial information still prevents us from gaining a comprehensive understanding of breast cancer. The introduction and application of spatial transcriptomics addresses this limitation. As the annual technical method of 2020, spatial transcriptomics preserves the spatial location of tissues and resolves RNA-seq data to help localize and differentiate the active expression of functional genes within a specific tissue region, enabling the study of spatial location attributes of gene locations and cellular tissue environments. In the context of breast cancer, spatial transcriptomics can assist in the identification of novel breast cancer subtypes and spatially discriminative features that show promise for individualized precise treatment. This article summarized the key technical approaches, recent advances in spatial transcriptomics and its applications in breast cancer, and discusses the limitations of current spatial transcriptomics methods and the prospects for future development, with a view to advancing the application of this technology in clinical practice.",
           "url": "https://doi.org/10.3389/fimmu.2024.1499301"
-        },
-        {
-          "id": "MED:40904351",
-          "title": "Bystin is a Prognosis and Immune Biomarker: From Pan-Cancer Analysis to Validation in Breast Cancer.",
-          "method": "",
-          "authors": "Aimaiti X, Wang Y, Ismtula D, Li Y, Ma H, Wang J, Elihamu D, Guo C.",
-          "journal": "Breast cancer (Dove Medical Press)",
-          "year": "2025",
-          "date": "2025-08-29",
-          "doi": "10.2147/bctt.s537429",
-          "cited": 20,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC12404263?pdf=render",
-          "keywords": [
-            "Methylation",
-            "Prognosis",
-            "tumor immunity",
-            "Pan-cancer",
-            "Bysl"
-          ],
-          "tasks": [
-            "prognosis"
-          ],
-          "datasets": [
-            "db:gdc"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Introduction The Bystin gene (BYSL) contributes to cancer development and is a probable therapeutic target in cancer therapy. However, no systematic studies have been conducted on BYSL value in pan-cancer diagnosis, prognosis, and immunology. Methods We performed a pan-cancer analysis of BYSL using TCGA, GEO, and other databases to assess its expression, clinical significance, genetic variants, methylation, and immune correlation. Enrichment analysis was applied to predict BYSL-related pathways. We analyzed BYSL protein levels in corresponding breast cancer (BRCA) tissue samples to validate our findings using Western blot assays. A tissue microarray was deployed to verify BYSL expression in BRCA tissues by immunohistochemical staining. Moreover, we comprehensively analyzed the function of BYSL in BRCA initiation and development through CCK-8, transwell invasion, migration assays, and cell scratch assays for migration ability assessment. Results Through the study, BYSL was significantly overexpressed in the majority of cancers relative to normal tissues, with different expression patterns at different clinicopathological stages. In most cancer types, BYSL exhibits moderate to high diagnostic value, and overexpressed BYSL represents an independent prognosis factor in patients having BRCA, HNSC, KICH, LIHC, OV, and SARC cancers. Mutations in BYSL are distributed in most cancers and are related to prognosis. Most tumors have elevated levels of m6A methylation compared to normal tissues, while their promoter regions exhibit low levels of methylation. Additionally, BYSL expression displayed a positive correlation with MDSC immune infiltration. Further enrichment analysis showed the involvement of BYSL in important biological processes (BP), In addition, BYSL was overexpressed in BRCA tissues and promoted their proliferation, invasion, and migration compared to matched normal breast tissues. Discussion Our study showed that BYSL is an important biological indicator for predicting pan-cancer survival outcomes and immune characteristics and elucidated BYSL expression and role in BRCA, which highlights its therapeutic potential in BRCA.",
-          "url": "https://doi.org/10.2147/bctt.s537429"
         }
       ]
     },
@@ -7021,7 +7020,7 @@
           "year": "2015",
           "date": "2015-04-16",
           "doi": "10.1093/nar/gkv342",
-          "cited": 1979,
+          "cited": 1990,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4489253?pdf=render",
           "keywords": [
@@ -7270,7 +7269,7 @@
           "year": "2022",
           "date": "2022-07-27",
           "doi": "10.1038/s41467-022-32007-7",
-          "cited": 627,
+          "cited": 681,
           "license": "cc by",
           "pdf": "https://www.nature.com/articles/s41467-022-32007-7.pdf",
           "keywords": [
@@ -7970,7 +7969,7 @@
           "year": "2025",
           "date": "2025-04-03",
           "doi": "10.3389/fphar.2025.1498662",
-          "cited": 34,
+          "cited": 37,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12003282?pdf=render",
           "keywords": [
@@ -7990,6 +7989,38 @@
           ],
           "abstract": "The application of deep learning algorithms in protein structure prediction has greatly influenced drug discovery and development. Accurate protein structures are crucial for understanding biological processes and designing effective therapeutics. Traditionally, experimental methods like X-ray crystallography, nuclear magnetic resonance, and cryo-electron microscopy have been the gold standard for determining protein structures. However, these approaches are often costly, inefficient, and time-consuming. At the same time, the number of known protein sequences far exceeds the number of experimentally determined structures, creating a gap that necessitates the use of computational approaches. Deep learning has emerged as a promising solution to address this challenge over the past decade. This review provides a comprehensive guide to applying deep learning methodologies and tools in protein structure prediction. We initially outline the databases related to the protein structure prediction, then delve into the recently developed large language models as well as state-of-the-art deep learning-based methods. The review concludes with a perspective on the future of predicting protein structure, highlighting potential challenges and opportunities.",
           "url": "https://doi.org/10.3389/fphar.2025.1498662"
+        },
+        {
+          "id": "MED:41052325",
+          "title": "ProT-VAE: Protein Transformer Variational AutoEncoder for functional protein design.",
+          "method": "ProT-VAE",
+          "authors": "Sevgen E, Moller J, Lange A, Parker J, Quigley S, Mayer J, Srivastava P, Gayatri S, Hosfield D, Dilks C, Buchanan C, Speltz T, Korshunova M, Livne M, Gill M, Ranganathan R, Costa AB, Ferguson AL.",
+          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+          "year": "2025",
+          "date": "2025-10-06",
+          "doi": "10.1073/pnas.2408737122",
+          "cited": 30,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12541330?pdf=render",
+          "keywords": [
+            "Protein design",
+            "Transformers",
+            "Generative Modeling",
+            "Variational Autoencoders",
+            "Protein Language Models",
+            "Proteins",
+            "Protein Engineering"
+          ],
+          "tasks": [
+            "design",
+            "language-model"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Deep generative models have demonstrated success in learning the protein sequence to function relationship and designing synthetic sequences with engineered functionality. We introduce the Protein Transformer Variational AutoEncoder (ProT-VAE) as an accurate, generative, fast, and transferable model for data-driven protein design that blends the merits of variational autoencoders to learn interpretable, low-dimensional latent embeddings for conditional sequence design with the expressive, alignment-free featurization offered by transformer-based protein language models. We implement the model using NVIDIA's BioNeMo framework and validate its performance in retrospective functional prediction and prospective functional design. The model identifies a phenylalanine hydroxylase enzyme with 2.5× catalytic activity over wild-type, and a γ -carbonic anhydrase enzyme with a melting temperature elevation of ΔT m = +61 ° C relative to the most thermostable sequence reported to date and activity in 23% v/v methyl diethanolamine at pH 11.25 and 93 ° C corresponding to industrially relevant conditions for enzymatic carbon capture technologies. The ProT-VAE model presents a powerful and experimentally validated platform for machine learning-guided directed evolution campaigns to discover synthetic proteins with engineered function.",
+          "url": "https://doi.org/10.1073/pnas.2408737122"
         },
         {
           "id": "MED:40335752",
@@ -8349,38 +8380,6 @@
           ],
           "abstract": "Machine learning applications in protein sciences have ushered in a new era for designing molecules in silico. Antibodies, which currently form the largest group of biologics in clinical use, stand to benefit greatly from this shift. Despite the proliferation of these protein design tools, their direct application to antibodies is often limited by the unique structural biology of these molecules. We note that multiple methods attempting antibody design focus on the discovery of an antigen-specific antibody. Here, we review the current computational methods for antibody design, focusing on binder discovery, contextualizing their role in the drug discovery process.",
           "url": "https://doi.org/10.3389/fimmu.2025.1571371"
-        },
-        {
-          "id": "MED:41052325",
-          "title": "ProT-VAE: Protein Transformer Variational AutoEncoder for functional protein design.",
-          "method": "ProT-VAE",
-          "authors": "Sevgen E, Moller J, Lange A, Parker J, Quigley S, Mayer J, Srivastava P, Gayatri S, Hosfield D, Dilks C, Buchanan C, Speltz T, Korshunova M, Livne M, Gill M, Ranganathan R, Costa AB, Ferguson AL.",
-          "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-          "year": "2025",
-          "date": "2025-10-06",
-          "doi": "10.1073/pnas.2408737122",
-          "cited": 14,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12541330?pdf=render",
-          "keywords": [
-            "Protein design",
-            "Transformers",
-            "Generative Modeling",
-            "Variational Autoencoders",
-            "Protein Language Models",
-            "Proteins",
-            "Protein Engineering"
-          ],
-          "tasks": [
-            "design",
-            "language-model"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Deep generative models have demonstrated success in learning the protein sequence to function relationship and designing synthetic sequences with engineered functionality. We introduce the Protein Transformer Variational AutoEncoder (ProT-VAE) as an accurate, generative, fast, and transferable model for data-driven protein design that blends the merits of variational autoencoders to learn interpretable, low-dimensional latent embeddings for conditional sequence design with the expressive, alignment-free featurization offered by transformer-based protein language models. We implement the model using NVIDIA's BioNeMo framework and validate its performance in retrospective functional prediction and prospective functional design. The model identifies a phenylalanine hydroxylase enzyme with 2.5× catalytic activity over wild-type, and a γ -carbonic anhydrase enzyme with a melting temperature elevation of ΔT m = +61 ° C relative to the most thermostable sequence reported to date and activity in 23% v/v methyl diethanolamine at pH 11.25 and 93 ° C corresponding to industrially relevant conditions for enzymatic carbon capture technologies. The ProT-VAE model presents a powerful and experimentally validated platform for machine learning-guided directed evolution campaigns to discover synthetic proteins with engineered function.",
-          "url": "https://doi.org/10.1073/pnas.2408737122"
         },
         {
           "id": "MED:41039042",
@@ -9108,7 +9107,7 @@
           "year": "2017",
           "date": "2017-07-01",
           "doi": "10.1093/nar/gkx356",
-          "cited": 1003,
+          "cited": 1014,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC5570149?pdf=render",
           "keywords": [
@@ -12109,7 +12108,7 @@
           "year": "2018",
           "date": "2018-03-14",
           "doi": "10.1038/nature26000",
-          "cited": 2564,
+          "cited": 2595,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC6093218?pdf=render",
           "keywords": [
@@ -12546,6 +12545,34 @@
           "url": "https://doi.org/10.1038/nature12433"
         },
         {
+          "id": "MED:29140473",
+          "title": "JASPAR 2018: update of the open-access database of transcription factor binding profiles and its web framework.",
+          "method": "JASPAR 2018",
+          "authors": "Khan A, Fornes O, Stigliani A, Gheorghe M, Castro-Mondragon JA, van der Lee R, Bessy A, Chèneby J, Kulkarni SR, Tan G, Baranasic D, Arenillas DJ, Sandelin A, Vandepoele K, Lenhard B, Ballester B, Wasserman WW, Parcy F, Mathelier A.",
+          "journal": "Nucleic acids research",
+          "year": "2018",
+          "date": "2018-01-01",
+          "doi": "10.1093/nar/gkx1126",
+          "cited": 1058,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC5753243?pdf=render",
+          "keywords": [
+            "Databases, Genetic"
+          ],
+          "tasks": [
+            "tf-binding"
+          ],
+          "datasets": [
+            "db:jaspar",
+            "db:ucsc"
+          ],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "JASPAR (http://jaspar.genereg.net) is an open-access database of curated, non-redundant transcription factor (TF)-binding profiles stored as position frequency matrices (PFMs) and TF flexible models (TFFMs) for TFs across multiple species in six taxonomic groups. In the 2018 release of JASPAR, the CORE collection has been expanded with 322 new PFMs (60 for vertebrates and 262 for plants) and 33 PFMs were updated (24 for vertebrates, 8 for plants and 1 for insects). These new profiles represent a 30% expansion compared to the 2016 release. In addition, we have introduced 316 TFFMs (95 for vertebrates, 218 for plants and 3 for insects). This release incorporates clusters of similar PFMs in each taxon and each TF class per taxon. The JASPAR 2018 CORE vertebrate collection of PFMs was used to predict TF-binding sites in the human genome. The predictions are made available to the scientific community through a UCSC Genome Browser track data hub. Finally, this update comes with a new web framework with an interactive and responsive user-interface, along with new features. All the underlying data can be retrieved programmatically using a RESTful API and through the JASPAR 2018 R/Bioconductor package.",
+          "url": "https://doi.org/10.1093/nar/gkx1126"
+        },
+        {
           "id": "MED:27526324",
           "title": "Lineage-specific and single-cell chromatin accessibility charts human hematopoiesis and leukemia evolution.",
           "method": "",
@@ -12570,34 +12597,6 @@
           ],
           "abstract": "We define the chromatin accessibility and transcriptional landscapes in 13 human primary blood cell types that span the hematopoietic hierarchy. Exploiting the finding that the enhancer landscape better reflects cell identity than mRNA levels, we enable 'enhancer cytometry' for enumeration of pure cell types from complex populations. We identify regulators governing hematopoietic differentiation and further show the lineage ontogeny of genetic elements linked to diverse human diseases. In acute myeloid leukemia (AML), chromatin accessibility uncovers unique regulatory evolution in cancer cells with a progressively increasing mutation burden. Single AML cells exhibit distinctive mixed regulome profiles corresponding to disparate developmental stages. A method to account for this regulatory heterogeneity identified cancer-specific deviations and implicated HOX factors as key regulators of preleukemic hematopoietic stem cell characteristics. Thus, regulome dynamics can provide diverse insights into hematopoietic development and disease.",
           "url": "https://doi.org/10.1038/ng.3646"
-        },
-        {
-          "id": "MED:29140473",
-          "title": "JASPAR 2018: update of the open-access database of transcription factor binding profiles and its web framework.",
-          "method": "JASPAR 2018",
-          "authors": "Khan A, Fornes O, Stigliani A, Gheorghe M, Castro-Mondragon JA, van der Lee R, Bessy A, Chèneby J, Kulkarni SR, Tan G, Baranasic D, Arenillas DJ, Sandelin A, Vandepoele K, Lenhard B, Ballester B, Wasserman WW, Parcy F, Mathelier A.",
-          "journal": "Nucleic acids research",
-          "year": "2018",
-          "date": "2018-01-01",
-          "doi": "10.1093/nar/gkx1126",
-          "cited": 1047,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC5753243?pdf=render",
-          "keywords": [
-            "Databases, Genetic"
-          ],
-          "tasks": [
-            "tf-binding"
-          ],
-          "datasets": [
-            "db:jaspar",
-            "db:ucsc"
-          ],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "JASPAR (http://jaspar.genereg.net) is an open-access database of curated, non-redundant transcription factor (TF)-binding profiles stored as position frequency matrices (PFMs) and TF flexible models (TFFMs) for TFs across multiple species in six taxonomic groups. In the 2018 release of JASPAR, the CORE collection has been expanded with 322 new PFMs (60 for vertebrates and 262 for plants) and 33 PFMs were updated (24 for vertebrates, 8 for plants and 1 for insects). These new profiles represent a 30% expansion compared to the 2016 release. In addition, we have introduced 316 TFFMs (95 for vertebrates, 218 for plants and 3 for insects). This release incorporates clusters of similar PFMs in each taxon and each TF class per taxon. The JASPAR 2018 CORE vertebrate collection of PFMs was used to predict TF-binding sites in the human genome. The predictions are made available to the scientific community through a UCSC Genome Browser track data hub. Finally, this update comes with a new web framework with an interactive and responsive user-interface, along with new features. All the underlying data can be retrieved programmatically using a RESTful API and through the JASPAR 2018 R/Bioconductor package.",
-          "url": "https://doi.org/10.1093/nar/gkx1126"
         },
         {
           "id": "MED:25633388",
@@ -12725,7 +12724,7 @@
           "year": "2016",
           "date": "2016-09-01",
           "doi": "10.18632/aging.101020",
-          "cited": 957,
+          "cited": 977,
           "license": "cc by",
           "pdf": "https://kclpure.kcl.ac.uk/ws/files/58754269/a4YqjiSauBRXHwfiX.pdf",
           "keywords": [
@@ -12780,7 +12779,7 @@
           "year": "2018",
           "date": "2018-03-26",
           "doi": "10.1038/s41598-018-23276-8",
-          "cited": 915,
+          "cited": 926,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC5979957?pdf=render",
           "keywords": [],
@@ -12876,6 +12875,36 @@
           "url": "https://doi.org/10.1038/nmeth.3630"
         },
         {
+          "id": "MED:41325984",
+          "title": "JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models.",
+          "method": "JASPAR 2026",
+          "authors": "Ovek Baydar D, Rauluseviciute I, Aronsen DR, Blanc-Mathieu R, Bonthuis I, de Beukelaer H, Ferenc K, Jegou A, Kumar V, Lemma RB, Lucas J, Pochon M, Yun CM, Ramalingam V, Deshpande SS, Patel A, Marinov GK, Wang AT, Aguirre A, Castro-Mondragon JA, Baranasic D, Chèneby J, Gundersen S, Johansen M, Khan A, Kuijjer ML, Hovig E, Lenhard B, Sandelin A, Vandepoele K, Wasserman WW, Parcy F, Kundaje A, Mathelier A.",
+          "journal": "Nucleic acids research",
+          "year": "2026",
+          "date": "2026-01-01",
+          "doi": "10.1093/nar/gkaf1209",
+          "cited": 177,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12807658?pdf=render",
+          "keywords": [
+            "Transcription Factors",
+            "Software",
+            "Databases, Genetic",
+            "Deep Learning"
+          ],
+          "tasks": [
+            "tf-binding"
+          ],
+          "datasets": [
+            "db:jaspar"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "JASPAR (https://jaspar.elixir.no/) is an open-access database that has provided high-quality, manually curated, and non-redundant DNA binding profiles for transcription factors (TFs) as position frequency matrices (PFMs) for over 20 years. We expanded the CORE (306 new profiles, 12% increase) and UNVALIDATED (433, 60% increase) collections with new PFMs and updated 13 existing profiles. We updated the TF binding site predictions and genome tracks for eight species. TF binding profile clusters and familial TF binding sites were updated accordingly. We integrate the inMOTIFin software to easily simulate regulatory sequences using JASPAR PFMs. To enrich TFs' annotations, we provide scientific literature-based human TF target information. Notably, this release features a deep learning (DL) collection, providing a paradigm shift in modeling and characterizing TF-DNA interactions with 1259 BPNet models trained on Homo sapiens ENCODE chromatin immunoprecipitation followed by sequencing (ChIP-seq) datasets from 240 TFs and interpreted to reveal predictive motif patterns for the models. The motifs associated with the same TF were clustered to provide a summary of the binding properties, resulting in 240 primary and 113 alternative motif patterns in the DL collection. The JASPAR 2026 collections lay a foundation for future endeavors in genomic research, serving the scientific community in uncovering the mechanisms of gene regulation.",
+          "url": "https://doi.org/10.1093/nar/gkaf1209"
+        },
+        {
           "id": "MED:39900648",
           "title": "Individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks of biological aging in older adults from the DO-HEALTH trial.",
           "method": "",
@@ -12903,36 +12932,6 @@
           ],
           "abstract": "While observational studies and small pilot trials suggest that vitamin D, omega-3 and exercise may slow biological aging, larger clinical trials testing these treatments individually or in combination are lacking. Here, we report the results of a post hoc analysis among 777 participants of the DO-HEALTH trial on the effect of vitamin D (2,000 IU per day) and/or omega-3 (1 g per day) and/or a home exercise program on four next-generation DNA methylation (DNAm) measures of biological aging (PhenoAge, GrimAge, GrimAge2 and DunedinPACE) over 3 years. Omega-3 alone slowed the DNAm clocks PhenoAge, GrimAge2 and DunedinPACE, and all three treatments had additive benefits on PhenoAge. Overall, from baseline to year 3, standardized effects ranged from 0.16 to 0.32 units (2.9-3.8 months). In summary, our trial indicates a small protective effect of omega-3 treatment on slowing biological aging over 3 years across several clocks, with an additive protective effect of omega-3, vitamin D and exercise based on PhenoAge.",
           "url": "https://doi.org/10.1038/s43587-024-00793-y"
-        },
-        {
-          "id": "MED:41325984",
-          "title": "JASPAR 2026: expansion of transcription factor binding profiles and integration of deep learning models.",
-          "method": "JASPAR 2026",
-          "authors": "Ovek Baydar D, Rauluseviciute I, Aronsen DR, Blanc-Mathieu R, Bonthuis I, de Beukelaer H, Ferenc K, Jegou A, Kumar V, Lemma RB, Lucas J, Pochon M, Yun CM, Ramalingam V, Deshpande SS, Patel A, Marinov GK, Wang AT, Aguirre A, Castro-Mondragon JA, Baranasic D, Chèneby J, Gundersen S, Johansen M, Khan A, Kuijjer ML, Hovig E, Lenhard B, Sandelin A, Vandepoele K, Wasserman WW, Parcy F, Kundaje A, Mathelier A.",
-          "journal": "Nucleic acids research",
-          "year": "2026",
-          "date": "2026-01-01",
-          "doi": "10.1093/nar/gkaf1209",
-          "cited": 116,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12807658?pdf=render",
-          "keywords": [
-            "Transcription Factors",
-            "Software",
-            "Databases, Genetic",
-            "Deep Learning"
-          ],
-          "tasks": [
-            "tf-binding"
-          ],
-          "datasets": [
-            "db:jaspar"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "JASPAR (https://jaspar.elixir.no/) is an open-access database that has provided high-quality, manually curated, and non-redundant DNA binding profiles for transcription factors (TFs) as position frequency matrices (PFMs) for over 20 years. We expanded the CORE (306 new profiles, 12% increase) and UNVALIDATED (433, 60% increase) collections with new PFMs and updated 13 existing profiles. We updated the TF binding site predictions and genome tracks for eight species. TF binding profile clusters and familial TF binding sites were updated accordingly. We integrate the inMOTIFin software to easily simulate regulatory sequences using JASPAR PFMs. To enrich TFs' annotations, we provide scientific literature-based human TF target information. Notably, this release features a deep learning (DL) collection, providing a paradigm shift in modeling and characterizing TF-DNA interactions with 1259 BPNet models trained on Homo sapiens ENCODE chromatin immunoprecipitation followed by sequencing (ChIP-seq) datasets from 240 TFs and interpreted to reveal predictive motif patterns for the models. The motifs associated with the same TF were clustered to provide a summary of the binding properties, resulting in 240 primary and 113 alternative motif patterns in the DL collection. The JASPAR 2026 collections lay a foundation for future endeavors in genomic research, serving the scientific community in uncovering the mechanisms of gene regulation.",
-          "url": "https://doi.org/10.1093/nar/gkaf1209"
         },
         {
           "id": "MED:40403704",
@@ -13107,7 +13106,7 @@
           "year": "2025",
           "date": "2025-04-12",
           "doi": "10.1038/s41514-025-00217-0",
-          "cited": 56,
+          "cited": 57,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11993638?pdf=render",
           "keywords": [],
@@ -13149,6 +13148,36 @@
           ],
           "abstract": "Liver fibrosis is a critical liver disease that can progress to more severe manifestations, such as cirrhosis, yet no effective targeted therapies are available. Here, we identify that ATF4, a master transcription factor in ER stress response, promotes liver fibrosis by facilitating a stress response-independent epigenetic program in hepatic stellate cells (HSCs). Unlike its canonical role in regulating UPR genes during ER stress, ATF4 activates epithelial-mesenchymal transition (EMT) gene transcription under fibrogenic conditions. HSC-specific depletion of ATF4 suppresses liver fibrosis in vivo. Mechanistically, TGFβ resets ATF4 to orchestrate a unique enhancer program for the transcriptional activation of pro-fibrotic EMT genes. Analysis of human data confirms a strong correlation between HSC ATF4 expression and liver fibrosis progression. Importantly, a small molecule inhibitor targeting ATF4 translation effectively mitigates liver fibrosis. Together, our findings identify a mechanism promoting liver fibrosis and reveal new opportunities for treating this otherwise non-targetable disease.",
           "url": "https://doi.org/10.1038/s41467-024-55738-1"
+        },
+        {
+          "id": "MED:39695228",
+          "title": "Nucleosome fibre topology guides transcription factor binding to enhancers.",
+          "method": "",
+          "authors": "O'Dwyer MR, Azagury M, Furlong K, Alsheikh A, Hall-Ponsele E, Pinto H, Fyodorov DV, Jaber M, Papachristoforou E, Benchetrit H, Ashmore J, Makedonski K, Rahamim M, Hanzevacki M, Yassen H, Skoda S, Levy A, Pollard SM, Skoultchi AI, Buganim Y, Soufi A.",
+          "journal": "Nature",
+          "year": "2025",
+          "date": "2024-12-18",
+          "doi": "10.1038/s41586-024-08333-9",
+          "cited": 47,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11798873?pdf=render",
+          "keywords": [
+            "Nucleosomes",
+            "Transcription Factors",
+            "Enhancer Elements, Genetic"
+          ],
+          "tasks": [
+            "accessibility",
+            "tf-binding",
+            "3d-genome",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cellular identity requires the concerted action of multiple transcription factors (TFs) bound together to enhancers of cell-type-specific genes. Despite TFs recognizing specific DNA motifs within accessible chromatin, this information is insufficient to explain how TFs select enhancers 1 . Here we compared four different TF combinations that induce different cell states, analysing TF genome occupancy, chromatin accessibility, nucleosome positioning and 3D genome organization at the nucleosome resolution. We show that motif recognition on mononucleosomes can decipher only the individual binding of TFs. When bound together, TFs act cooperatively or competitively to target nucleosome arrays with defined 3D organization, displaying motifs in particular patterns. In one combination, motif directionality funnels TF combinatorial binding along chromatin loops, before infiltrating laterally to adjacent enhancers. In other combinations, TFs assemble on motif-dense and highly interconnected loop junctions, and subsequently translocate to nearby lineage-specific sites. We propose a guided-search model in which motif grammar on nucleosome fibres acts as signpost elements, directing TF combinatorial binding to enhancers.",
+          "url": "https://doi.org/10.1038/s41586-024-08333-9"
         },
         {
           "id": "MED:39689711",
@@ -13243,33 +13272,6 @@
           ],
           "abstract": "Cancer genomic studies have identified frequent alterations in genes encoding components of the SWI/SNF chromatin remodeling complex, including SMARCA4 and ARID1A. Importantly, clinical reports indicate that SMARCA4-mutant lung cancers respond poorly to immunotherapy and have dismal prognosis. In this study, we corroborated the clinical findings by using immune-humanized, syngeneic, and genetically engineered mouse models of lung cancer harboring SMARCA4 deficiency. Specifically, models with SMARCA4 loss showed decreased response to anti-PD-1 immunotherapy associated with significantly reduced infiltration of dendritic cells and CD4+ T cells into the tumor microenvironment. SMARCA4 loss in tumor cells led to profound downregulation of STING1, IL1β, and other components of the innate immune system, as well as inflammatory cytokines that are required for efficient recruitment and activity of immune cells. The deregulation of gene expression was caused by cancer cell-intrinsic reprogramming of the enhancer landscape with marked loss of chromatin accessibility at enhancers of genes involved in innate immune response, such as STING1, IL1β, type I IFN, and inflammatory cytokines. Interestingly, the transcription factor NF-κB-binding motif was enriched in enhancers that lose accessibility upon SMARCA4 deficiency. Furthermore, SMARCA4 and NF-κB co-occupied the same genomic loci on enhancers associated with STING1 and IFNβ, indicating a functional interplay between SMARCA4 and NF-κB. Taken together, these findings provide the mechanistic basis for the poor response of SMARCA4-mutant tumors to immunotherapy and establish a functional link between SMARCA4 and NF-κB in innate immune and inflammatory gene expression regulation. Significance: Epigenetic reprogramming in SMARCA4-mutant cancer cells alters immune infiltration and limits immunotherapy efficacy by downregulating immunostimulatory gene expression, which could potentially be targeted to overcome immunotherapy resistance in SMARCA4-deficient tumors.",
           "url": "https://doi.org/10.1158/0008-5472.can-24-2054"
-        },
-        {
-          "id": "MED:39671497",
-          "title": "Transcription processes compete with loop extrusion to homogenize promoter and enhancer dynamics.",
-          "method": "",
-          "authors": "Platania A, Erb C, Barbieri M, Molcrette B, Grandgirard E, de Kort MAC, Pomp W, Meaburn K, Taylor T, Shchuka VM, Kocanova S, Nazarova M, Oliveira GM, Mitchell JA, Soutoglou E, Lenstra TL, Molina N, Papantonis A, Bystricky K, Sexton T.",
-          "journal": "Science advances",
-          "year": "2024",
-          "date": "2024-12-13",
-          "doi": "10.1126/sciadv.adq0987",
-          "cited": 42,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11641109?pdf=render",
-          "keywords": [
-            "Transcription, Genetic",
-            "Enhancer Elements, Genetic",
-            "Promoter Regions, Genetic"
-          ],
-          "tasks": [
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The spatiotemporal configuration of genes with distal regulatory elements is believed to be crucial for transcriptional control, but full mechanistic understanding is lacking. We combine simultaneous live tracking of pairs of genomic loci and nascent transcripts with molecular dynamics simulations to assess the Sox2 gene and its enhancer. We find that both loci exhibit more constrained mobility than control sequences due to stalled cohesin at CCCTC-binding factor sites. Strikingly, enhancer mobility becomes constrained on transcriptional firing, homogenizing its dynamics with the gene promoter, suggestive of their cotranscriptional sharing of a nuclear microenvironment. Furthermore, we find transcription and loop extrusion to be antagonistic processes constraining regulatory loci. These findings indicate that modulating chromatin mobility can be an additional, underestimated means for effective gene regulation.",
-          "url": "https://doi.org/10.1126/sciadv.adq0987"
         },
         {
           "id": "MED:40659845",
@@ -13427,36 +13429,6 @@
           ],
           "abstract": "Enhancers and promoters interact in three-dimensional (3D) chromatin structures to regulate gene expression. Here we characterize the mechanisms that drive the formation and function of these structures in a lymphoid-to-myeloid transdifferentiation system. Based on analyses at base pair resolution, we demonstrate a close correlation between binding of regulatory proteins, formation of chromatin interactions and gene expression. Multi-way interaction analyses and computational modeling show that tissue-specific gene loci are organized into chromatin hubs, characterized by cooperative interactions between multiple enhancers, promoters and CTCF-binding sites. While depletion of CTCF strongly impairs the formation of these chromatin hubs, the effects of CTCF depletion on gene expression are modest and can be explained by rewired enhancer-promoter interactions. These findings demonstrate a role for enhancer-promoter interactions in gene regulation that is independent of cooperative interactions in chromatin hubs. Together, these results contribute to our understanding of the structure-function relationship of the genome during cellular differentiation.",
           "url": "https://doi.org/10.1038/s41594-025-01555-z"
-        },
-        {
-          "id": "MED:39695228",
-          "title": "Nucleosome fibre topology guides transcription factor binding to enhancers.",
-          "method": "",
-          "authors": "O'Dwyer MR, Azagury M, Furlong K, Alsheikh A, Hall-Ponsele E, Pinto H, Fyodorov DV, Jaber M, Papachristoforou E, Benchetrit H, Ashmore J, Makedonski K, Rahamim M, Hanzevacki M, Yassen H, Skoda S, Levy A, Pollard SM, Skoultchi AI, Buganim Y, Soufi A.",
-          "journal": "Nature",
-          "year": "2025",
-          "date": "2024-12-18",
-          "doi": "10.1038/s41586-024-08333-9",
-          "cited": 35,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11798873?pdf=render",
-          "keywords": [
-            "Nucleosomes",
-            "Transcription Factors",
-            "Enhancer Elements, Genetic"
-          ],
-          "tasks": [
-            "accessibility",
-            "tf-binding",
-            "3d-genome",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cellular identity requires the concerted action of multiple transcription factors (TFs) bound together to enhancers of cell-type-specific genes. Despite TFs recognizing specific DNA motifs within accessible chromatin, this information is insufficient to explain how TFs select enhancers 1 . Here we compared four different TF combinations that induce different cell states, analysing TF genome occupancy, chromatin accessibility, nucleosome positioning and 3D genome organization at the nucleosome resolution. We show that motif recognition on mononucleosomes can decipher only the individual binding of TFs. When bound together, TFs act cooperatively or competitively to target nucleosome arrays with defined 3D organization, displaying motifs in particular patterns. In one combination, motif directionality funnels TF combinatorial binding along chromatin loops, before infiltrating laterally to adjacent enhancers. In other combinations, TFs assemble on motif-dense and highly interconnected loop junctions, and subsequently translocate to nearby lineage-specific sites. We propose a guided-search model in which motif grammar on nucleosome fibres acts as signpost elements, directing TF combinatorial binding to enhancers.",
-          "url": "https://doi.org/10.1038/s41586-024-08333-9"
         },
         {
           "id": "MED:42547575",
@@ -13764,6 +13736,34 @@
           ],
           "abstract": "Cancer development and response to treatment are evolutionary processes 1,2 , but characterizing evolutionary dynamics at a clinically meaningful scale has remained challenging 3 . Here we develop a new methodology called EVOFLUx, based on natural DNA methylation barcodes fluctuating over time 4 , that quantitatively infers evolutionary dynamics using only a bulk tumour methylation profile as input. We apply EVOFLUx to 1,976 well-characterized lymphoid cancer samples spanning a broad spectrum of diseases and show that initial tumour growth rate, malignancy age and epimutation rates vary by orders of magnitude across disease types. We measure that subclonal selection occurs only infrequently within bulk samples and detect occasional examples of multiple independent primary tumours. Clinically, we observe faster initial tumour growth in more aggressive disease subtypes, and that evolutionary histories are strong independent prognostic factors in two series of chronic lymphocytic leukaemia. Using EVOFLUx for phylogenetic analyses of aggressive Richter-transformed chronic lymphocytic leukaemia samples detected that the seed of the transformed clone existed decades before presentation. Orthogonal verification of EVOFLUx inferences is provided using additional genetic data, including long-read nanopore sequencing, and clinical variables. Collectively, we show how widely available, low-cost bulk DNA methylation data precisely measure cancer evolutionary dynamics, and provides new insights into cancer biology and clinical behaviour.",
           "url": "https://doi.org/10.1038/s41586-025-09374-4"
+        },
+        {
+          "id": "MED:40603633",
+          "title": "Single-cell Micro-C profiles 3D genome structures at high resolution and characterizes multi-enhancer hubs.",
+          "method": "",
+          "authors": "Wu H, Zhang J, Tan L, Xie XS.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-07-02",
+          "doi": "10.1038/s41588-025-02247-6",
+          "cited": 30,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12283367?pdf=render",
+          "keywords": [
+            "Genome",
+            "Enhancer Elements, Genetic",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "3d-genome",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "In animal genomes, regulatory DNA elements called enhancers govern precise spatiotemporal gene expression patterns in specific cell types. However, the spatial organization of enhancers within the nucleus to regulate target genes remains poorly understood. Here we report single-cell Micro-C (scMicro-C), a micrococcal nuclease-based three-dimensional (3D) genome mapping technique with an improved spatial resolution of 5 kb, and identified a specialized 3D enhancer structure termed 'promoter-enhancer stripes (PESs)', connecting a gene's promoter to multiple enhancers. PES are formed by cohesin-mediated loop extrusion, which potentially brings multiple enhancers to the promoter. Further, we observed the prevalence of multi-enhancer hubs on genes with PES within single-cell 3D genome structures, wherein multiple enhancers form a spatial cluster in association with the gene promoter. Through its improved resolution, scMicro-C elucidates how enhancers are spatially coordinated to control genes.",
+          "url": "https://doi.org/10.1038/s41588-025-02247-6"
         }
       ]
     },
@@ -14781,6 +14781,35 @@
           "url": "https://doi.org/10.1136/gutjnl-2024-333522"
         },
         {
+          "id": "MED:40683866",
+          "title": "Single cell and spatial alternative splicing analysis with Nanopore long read sequencing.",
+          "method": "",
+          "authors": "Fu Y, Kim H, Roy S, Huang S, Adams JI, Grimes SM, Lau BT, Sathe A, Ji HP, Zhang NR.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-07-19",
+          "doi": "10.1038/s41467-025-60902-2",
+          "cited": 40,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12276307?pdf=render",
+          "keywords": [
+            "Alternative Splicing",
+            "Nanopores",
+            "Single-Cell Analysis",
+            "Nanopore Sequencing"
+          ],
+          "tasks": [
+            "mirna",
+            "splicing"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Long-read sequencing boosts alternative splicing analysis but faces technical and computational barriers in single-cell and spatial settings. High Nanopore error rates compromise cell barcode and UMI recovery, while read truncation and misalignment undermine isoform quantification. Downstream, a statistical framework to assess splicing variation within and between cells or spatial spots is lacking. We introduce Longcell, a statistical and computational pipeline for isoform quantification from single-cell and spatially barcoded Nanopore long reads. Longcell efficiently recovers cell barcodes and UMIs, corrects sequencing errors, and models splicing diversity within and between cells or spots. Applied across multiple datasets, Longcell allows accurate identification of spatial isoform switching. Longcell also reveals widespread high intra-cell isoform heterogeneity for highly expressed genes. Finally, on a perturbation experiment for 9 splicing factors, Longcell identifies regulatory targets that are validated by targeted sequencing.",
+          "url": "https://doi.org/10.1038/s41467-025-60902-2"
+        },
+        {
           "id": "MED:40083919",
           "title": "NSUN2-mediated m5C modification drives alternative splicing reprogramming and promotes multidrug resistance in anaplastic thyroid cancer through the NSUN2/SRSF6/UAP1 signaling axis.",
           "method": "",
@@ -14816,35 +14845,6 @@
           ],
           "abstract": "Rationale: Anaplastic thyroid carcinoma (ATC) is an extraordinarily aggressive form of thyroid cancer, frequently presenting with locally advanced infiltration or distant metastases at the time of initial diagnosis, thus missing the optimal window for surgical intervention. Consequently, systemic chemotherapy and targeted therapies are vital for improving the prognosis of ATC. However, ATC exhibits significant resistance to conventional treatments, highlighting the need to elucidate the biological mechanisms underlying this drug resistance and identify novel therapeutic targets to overcome it. Methods: We conducted a comprehensive analysis of both bulk and single-cell RNA sequencing (scRNA-seq) data from ATC samples to screen for m 5 C modification-related genes associated with multidrug resistance (MDR). We then performed IC 50 assays, flow cytometry, and employed a spontaneous tumorigenic ATC mouse model with Nsun2 knockout to demonstrate that NSUN2 promotes MDR in ATC. To investigate the mechanisms of NSUN2-mediated drug resistance, we generated NSUN2-knockout ATC cell lines and performed transcriptomic, proteomic, and MeRIP-seq analyses. Additionally, RNA sequencing and alternative splicing analyses were conducted to determine global changes upon NSUN2 knockout. We further explored the underlying mechanisms of the NSUN2/SRSF6/UAP1 axis through glycoprotein staining, denaturing IP ubiquitination, nuclear-cytoplasmic fractionation, and PCR. Lastly, we evaluated the synergistic effects of a small-molecule NSUN2 inhibitor with anticancer agents both in vitro and in vivo . Results: Our findings reveal that NSUN2 expression correlates significantly with MDR in ATC. NSUN2 operates as a \"writer\" and ALYREF as a \"reader\" of m 5 C on SRSF6 mRNA, inducing alternative splicing reprogramming and redirecting the splice form of the UAP1 gene from AGX1 to AGX2. As a result, AGX2 enhances the N-linked glycosylation of ABC transporters, stabilizing them by preventing ubiquitination-mediated degradation. Furthermore, an NSUN2 inhibitor reduces NSUN2 enzymatic activity and diminishes downstream target expression, presenting a novel, promising therapeutic approach to overcome MDR in ATC. Conclusions: These findings suggest that the NSUN2/SRSF6/UAP1 signaling axis plays a vital role in MDR of ATC and identify NSUN2 as a synergistic target for chemotherapy and targeted therapy in ATC.",
           "url": "https://doi.org/10.7150/thno.104713"
-        },
-        {
-          "id": "MED:40683866",
-          "title": "Single cell and spatial alternative splicing analysis with Nanopore long read sequencing.",
-          "method": "",
-          "authors": "Fu Y, Kim H, Roy S, Huang S, Adams JI, Grimes SM, Lau BT, Sathe A, Ji HP, Zhang NR.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-07-19",
-          "doi": "10.1038/s41467-025-60902-2",
-          "cited": 38,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12276307?pdf=render",
-          "keywords": [
-            "Alternative Splicing",
-            "Nanopores",
-            "Single-Cell Analysis",
-            "Nanopore Sequencing"
-          ],
-          "tasks": [
-            "mirna",
-            "splicing"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Long-read sequencing boosts alternative splicing analysis but faces technical and computational barriers in single-cell and spatial settings. High Nanopore error rates compromise cell barcode and UMI recovery, while read truncation and misalignment undermine isoform quantification. Downstream, a statistical framework to assess splicing variation within and between cells or spatial spots is lacking. We introduce Longcell, a statistical and computational pipeline for isoform quantification from single-cell and spatially barcoded Nanopore long reads. Longcell efficiently recovers cell barcodes and UMIs, corrects sequencing errors, and models splicing diversity within and between cells or spots. Applied across multiple datasets, Longcell allows accurate identification of spatial isoform switching. Longcell also reveals widespread high intra-cell isoform heterogeneity for highly expressed genes. Finally, on a perturbation experiment for 9 splicing factors, Longcell identifies regulatory targets that are validated by targeted sequencing.",
-          "url": "https://doi.org/10.1038/s41467-025-60902-2"
         },
         {
           "id": "MED:39867482",
@@ -14935,6 +14935,45 @@
           "url": "https://doi.org/10.1021/acs.analchem.4c02619"
         },
         {
+          "id": "MED:39874962",
+          "title": "Chromosome-scale genome assembly reveals how repeat elements shape non-coding RNA landscapes active during newt limb regeneration.",
+          "method": "",
+          "authors": "Brown T, Mishra K, Elewa A, Iarovenko S, Subramanian E, Araus AJ, Petzold A, Fromm B, Friedländer MR, Rikk L, Suzuki M, Suzuki KT, Hayashi T, Toyoda A, Oliveira CR, Osipova E, Leigh ND, Yun MH, Simon A.",
+          "journal": "Cell genomics",
+          "year": "2025",
+          "date": "2025-01-27",
+          "doi": "10.1016/j.xgen.2025.100761",
+          "cited": 31,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11872487?pdf=render",
+          "keywords": [
+            "Regeneration",
+            "Transposable element",
+            "non-coding RNA",
+            "amphibian",
+            "Salamander",
+            "MicroRNA",
+            "Pacbio",
+            "Blastema",
+            "Circular Rna",
+            "Giant Genome",
+            "Extremities",
+            "Salamandridae",
+            "RNA, Untranslated",
+            "Regeneration",
+            "Repetitive Sequences, Nucleic Acid"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Newts have large genomes harboring many repeat elements. How these elements shape the genome and relate to newts' unique regeneration ability remains unknown. We present here the chromosome-scale assembly of the 20.3 Gb genome of the Iberian ribbed newt, Pleurodeles waltl, with a hitherto unprecedented contiguity and completeness among giant genomes. Utilizing this assembly, we demonstrate conserved synteny as well as genetic rearrangements, such as in the major histocompatibility complex locus. We provide evidence suggesting that intronic repeat elements drive newt-specific circular RNA (circRNA) biogenesis and show their regeneration-specific expression. We also present a comprehensive in-depth annotation and chromosomal mapping of microRNAs, highlighting genomic expansion profiles as well as a distinct regulatory pattern in the regenerating limb. These data reveal links between repeat elements, non-coding RNAs, and adult regeneration and provide key resources for addressing developmental, regenerative, and evolutionary principles.",
+          "url": "https://doi.org/10.1016/j.xgen.2025.100761"
+        },
+        {
           "id": "MED:40994128",
           "title": "MicroRNA-Enriched Plant-Derived Exosomes Alleviate Colitis by Modulating Systemic Immunity, Metabolic Homeostasis, and Gut Microbiota.",
           "method": "",
@@ -14967,45 +15006,6 @@
           ],
           "abstract": "Ulcerative colitis (UC) is a condition with complex immune dysregulation and chronic intestinal inflammation. Currently, there are still a lack of natural and low-toxicity therapeutic approaches for UC. Emerging research has underscored the potential of plant-derived exosomes for UC treatment. In this study, it is found that Centella Asiatica-derived exosomes (CAEs) have anti-colitis effects. CAEs selectively accumulate in inflamed colons, enabling targeted delivery of RNA cargos. MicroRNA (miRNA)-enriched CAEs not only mitigate inflammation but also facilitate the reconstitution of a balanced gut microbiota, characterized by a deceased abundance of pathogenic bacteria (e.g., Salmonella enterica), as well as regulating 880 serum metabolites. Furthermore, the results indicate the remarkable impact of specific miRNAs from CAEs, such as aof-miR396b and fve-miR396c-3p, on Peak1 target. CAEs attenuate inflammatory responses and enhance the functions of immune cells in the intestinal milieu. Importantly, the safety profile of CAEs is exemplary, with no discernible adverse effects observed in both in vitro and in vivo assays. This study posits plant-derived exosomes as a potent, targeted, and safe therapeutic modality for UC, representing an alternative to conventional treatments by leveraging the inherent bioactive properties of botanically derived nanovesicles and the cross-kingdom regulatory potential of plant-derived miRNAs on mammalian genes.",
           "url": "https://doi.org/10.1002/advs.202505921"
-        },
-        {
-          "id": "MED:39874962",
-          "title": "Chromosome-scale genome assembly reveals how repeat elements shape non-coding RNA landscapes active during newt limb regeneration.",
-          "method": "",
-          "authors": "Brown T, Mishra K, Elewa A, Iarovenko S, Subramanian E, Araus AJ, Petzold A, Fromm B, Friedländer MR, Rikk L, Suzuki M, Suzuki KT, Hayashi T, Toyoda A, Oliveira CR, Osipova E, Leigh ND, Yun MH, Simon A.",
-          "journal": "Cell genomics",
-          "year": "2025",
-          "date": "2025-01-27",
-          "doi": "10.1016/j.xgen.2025.100761",
-          "cited": 28,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11872487?pdf=render",
-          "keywords": [
-            "Regeneration",
-            "Transposable element",
-            "non-coding RNA",
-            "amphibian",
-            "Salamander",
-            "MicroRNA",
-            "Pacbio",
-            "Blastema",
-            "Circular Rna",
-            "Giant Genome",
-            "Extremities",
-            "Salamandridae",
-            "RNA, Untranslated",
-            "Regeneration",
-            "Repetitive Sequences, Nucleic Acid"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Newts have large genomes harboring many repeat elements. How these elements shape the genome and relate to newts' unique regeneration ability remains unknown. We present here the chromosome-scale assembly of the 20.3 Gb genome of the Iberian ribbed newt, Pleurodeles waltl, with a hitherto unprecedented contiguity and completeness among giant genomes. Utilizing this assembly, we demonstrate conserved synteny as well as genetic rearrangements, such as in the major histocompatibility complex locus. We provide evidence suggesting that intronic repeat elements drive newt-specific circular RNA (circRNA) biogenesis and show their regeneration-specific expression. We also present a comprehensive in-depth annotation and chromosomal mapping of microRNAs, highlighting genomic expansion profiles as well as a distinct regulatory pattern in the regenerating limb. These data reveal links between repeat elements, non-coding RNAs, and adult regeneration and provide key resources for addressing developmental, regenerative, and evolutionary principles.",
-          "url": "https://doi.org/10.1016/j.xgen.2025.100761"
         },
         {
           "id": "MED:40379606",
@@ -15146,6 +15146,41 @@
           ],
           "abstract": "Staphylococcus aureus has evolved mechanisms to cope with low iron (Fe) availability in host tissues. Staphylococcus aureus uses the ferric uptake transcriptional regulator (Fur) to sense titers of cytosolic Fe. Upon Fe depletion, apo-Fur relieves transcriptional repression of genes utilized for Fe uptake. We demonstrate that an S. aureus Δfur mutant has decreased expression of acnA, which codes for the Fe-dependent enzyme aconitase. This prevents the Δfur mutant from growing with amino acids as sole carbon and energy sources. We used a suppressor screen to exploit this phenotype and determined that a mutation that decreases the transcription of isrR, which produces a regulatory RNA, increased acnA expression, thereby enabling growth. Directed mutation of bases predicted to facilitate the interaction between the acnA transcript and IsrR, decreased the ability of IsrR to control acnA expression in vivo and IsrR bound to the acnA transcript in vitro. IsrR also bound transcripts coding the alternate tricarboxylic acid cycle proteins sdhC, mqo, citZ and citM. Whole-cell metal analyses suggest that IsrR promotes Fe uptake and increases intracellular Fe not ligated by macromolecules. Lastly, we determined that Fur and IsrR promote infection using murine skin and acute pneumonia models.",
           "url": "https://doi.org/10.1093/nar/gkae1243"
+        },
+        {
+          "id": "MED:40270362",
+          "title": "Targeting PTBP3-Mediated Alternative Splicing of COX11 Induces Cuproptosis for Inhibiting Gastric Cancer Peritoneal Metastasis.",
+          "method": "",
+          "authors": "Zhou Y, Dong C, Shen X, Wang P, Chen T, Li W, Sun X, Li P, Xu C, Duan K, Li D, Zhou J.",
+          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+          "year": "2025",
+          "date": "2025-04-24",
+          "doi": "10.1002/advs.202415983",
+          "cited": 24,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12140345?pdf=render",
+          "keywords": [
+            "Alternative splicing",
+            "Cuproptosis",
+            "Gastric Cancer Peritoneal Metastasis",
+            "Patient‐derived Organoids‐based Xenograft",
+            "Antisense Oligonucleotide Drugs",
+            "Peritoneal Neoplasms",
+            "Stomach Neoplasms",
+            "Copper",
+            "Polypyrimidine Tract-Binding Protein",
+            "Alternative Splicing"
+          ],
+          "tasks": [
+            "mirna",
+            "splicing"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Numerous aberrant splicing events are implicated in tumor progression, yet comprehensive reports on splicing factors and events associated with peritoneal metastasis in gastric cancer (GCPM) are lacking. In this study, PTBP3 is found to be significantly overexpressed in peritoneal metastatic tissues of gastric cancer compared to primary tumor tissues, and higher PTBP3 expression correlates with poorer prognosis. Using gastric cancer cells and patient-derived organoids (PDO), the role of PTBP3 in promoting tumor invasion and proliferation is investigated. Mechanistically, through full-length transcriptome sequencing, PTBP3 mediates exon 4 skipping in its target gene COX11, leading to shorter transcripts that impair COX11 protein function, reducing mitochondrial copper content and enabling tumor cells to evade cuproptosis. Antisense oligonucleotide (ASO) drugs targeting the short COX11 transcripts effectively degrade mRNA, disrupting copper homeostasis. In PDO-based xenograft models, exogenous copper ionophores combined with ASO drugs induce excessive copper accumulation in mitochondria, triggering proteotoxic stress and cuproptosis. Overall, PTBP3-mediated exon 4 skipping in COX11 pre-mRNA is critical for tumor cell survival and progression in GCPM, offering potential therapeutic strategies targeting copper metabolism.",
+          "url": "https://doi.org/10.1002/advs.202415983"
         },
         {
           "id": "MED:39707465",
@@ -15473,41 +15508,6 @@
           ],
           "abstract": "RNA viruses like SARS-CoV-2 have high mutation rates, which contribute to their rapid evolution. Mutation rates depend on mutation type and can vary between sites in a virus's genome. Understanding this variation can shed light on the mutational processes at play, and is crucial for quantitative modeling of viral evolution. Using millions of SARS-CoV-2 full-genome sequences, we estimate rates of synonymous mutations for each mutation type and examine how much these rates vary between sites. We find a surprisingly high level of variability. A substantial fraction of this variability can be explained by local sequence context, genomic region, and RNA secondary structure. We estimate fitness effects of each mutation based on the number of times it actually occurs versus the number of times it is expected to occur based on a model of the above features. We identify small regions of the genome where synonymous or noncoding mutations occur much less often than expected, indicative of strong purifying selection on the RNA sequence independent of protein sequence. Overall, this work expands our basic understanding of SARS-CoV-2's evolution by characterizing the virus's mutation process at the level of individual sites and uncovering several striking mutational patterns that arise from unknown mechanisms.",
           "url": "https://doi.org/10.1093/nar/gkaf503"
-        },
-        {
-          "id": "MED:39921484",
-          "title": "hnRNPC Functions with HuR to Regulate Alternative Splicing in an m6A-Dependent Manner and is Essential for Meiosis.",
-          "method": "",
-          "authors": "Xiong X, Feng S, Ma X, Liu K, Gui Y, Chen B, Fan X, Wang F, Wang X, Yuan S.",
-          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-          "year": "2025",
-          "date": "2025-02-08",
-          "doi": "10.1002/advs.202412196",
-          "cited": 20,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11967818?pdf=render",
-          "keywords": [
-            "Germ cells",
-            "Meiosis",
-            "Hur",
-            "Hnrnpc",
-            "M6a Modification",
-            "Heterogeneous-Nuclear Ribonucleoprotein Group C",
-            "Adenosine",
-            "Meiosis",
-            "Alternative Splicing",
-            "ELAV-Like Protein 1"
-          ],
-          "tasks": [
-            "modification",
-            "splicing"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "N6-methyladenosine (m6A) and its reader proteins are involved in pre-mRNA processing and play a variety of roles in numerous biological processes. However, much remains to be understood about the regulation of m6A and the function of its specific readers during meiotic processes. Here, this study shows that the potential m6A reader protein hnRNPC is essential for both male and female meiosis in mice. Germ cell-specific knockout of Hnrnpc causes meiotic arrest at pachynema in male mice. Specifically, hnRNPC-deficient males show abnormal meiosis initiation and defective meiotic progression, ultimately leading to meiotic arrest at the pachytene stage. Interestingly, hnRNPC-null females show similar meiotic defects to males. Mechanistically, this study discovers that in male germ cells, hnRNPC works with HuR to directly bind and modulate alternative splicing of meiotic-related genes (e.g., Sycp1, Brca1, and Smc5) in an m6A-dependent manner during spermatogenesis. Collectively, these findings reveal hnRNPC as a critical factor for meiosis and contribute to a mechanistic understanding of the hnRNPC-HuR interaction in alternative splicing of mRNAs during germ cell development.",
-          "url": "https://doi.org/10.1002/advs.202412196"
         }
       ]
     },
@@ -15796,7 +15796,7 @@
           "year": "2008",
           "date": "2008-09-19",
           "doi": "10.1186/1471-2105-9-386",
-          "cited": 2381,
+          "cited": 2416,
           "license": "cc by",
           "pdf": "http://www.biomedcentral.com/content/pdf/1471-2105-9-386.pdf",
           "keywords": [
@@ -18016,21 +18016,21 @@
           "url": "https://doi.org/10.1038/s41598-022-19608-4"
         },
         {
-          "id": "MED:18439277",
-          "title": "A new protein linear motif benchmark for multiple sequence alignment software.",
-          "method": "",
-          "authors": "Perrodou E, Chica C, Poch O, Gibson TJ, Thompson JD.",
-          "journal": "BMC bioinformatics",
-          "year": "2008",
-          "date": "2008-04-25",
-          "doi": "10.1186/1471-2105-9-213",
+          "id": "MED:35639501",
+          "title": "3DGenBench: a web-server to benchmark computational models for 3D Genomics.",
+          "method": "3DGenBench",
+          "authors": "International Nucleome Consortium.",
+          "journal": "Nucleic acids research",
+          "year": "2022",
+          "date": "2022-07-01",
+          "doi": "10.1093/nar/gkac396",
           "cited": 18,
-          "license": "cc by",
-          "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-9-213",
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC9252746?pdf=render",
           "keywords": [
-            "Amino Acid Motifs",
-            "Software Validation",
-            "User-Computer Interface"
+            "Computational Biology",
+            "Genomics",
+            "Software"
           ],
           "tasks": [
             "benchmark"
@@ -18039,8 +18039,8 @@
           "lists": [
             "classic"
           ],
-          "abstract": "Background Linear motifs (LMs) are abundant short regulatory sites used for modulating the functions of many eukaryotic proteins. They play important roles in post-translational modification, cell compartment targeting, docking sites for regulatory complex assembly and protein processing and cleavage. Methods for LM detection are now being developed that are strongly dependent on scores for motif conservation in homologous proteins. However, most LMs are found in natively disordered polypeptide segments that evolve rapidly, unhindered by structural constraints on the sequence. These regions of modular proteins are difficult to align using classical multiple sequence alignment programs that are specifically optimised to align the globular domains. As a consequence, poor motif alignment quality is hindering efforts to detect new LMs. Results We have developed a new benchmark, as part of the BAliBASE suite, designed to assess the ability of standard multiple alignment methods to detect and align LMs. The reference alignments are organised into different test sets representing real alignment problems and contain examples of experimentally verified functional motifs, extracted from the Eukaryotic Linear Motif (ELM) database. The benchmark has been used to evaluate and compare a number of multiple alignment programs. With distantly related proteins, the worst alignment program correctly aligns 48% of LMs compared to 73% for the best program. However, the performance of all the programs is adversely affected by the introduction of other sequences containing false positive motifs. The ranking of the alignment programs based on LM alignment quality is similar to that observed when considering full-length protein alignments, however little correlation was observed between LM and overall alignment quality for individual alignment test cases. Conclusion We have shown that none of the programs currently available is capable of reliably aligning LMs in distantly related sequences and we have highlighted a number of specific problems. The results of the tests suggest possible ways to improve program accuracy for difficult, divergent sequences.",
-          "url": "https://doi.org/10.1186/1471-2105-9-213"
+          "abstract": "Modeling 3D genome organisation has been booming in the last years thanks to the availability of experimental datasets of genomic contacts. However, the field is currently missing the standardisation of methods and metrics to compare predictions and experiments. We present 3DGenBench, a web server available at https://inc-cost.eu/benchmarking/, that allows benchmarking computational models of 3D Genomics. The benchmark is performed using a manually curated dataset of 39 capture Hi-C profiles in wild type and genome-edited mouse cells, and five genome-wide Hi-C profiles in human, mouse, and Drosophila cells. 3DGenBench performs two kinds of analysis, each supplied with a specific scoring module that compares predictions of a computational method to experimental data using several metrics. With 3DGenBench, the user obtains model performance scores, allowing an unbiased comparison with other models. 3DGenBench aims to become a reference web server to test new 3D genomics models and is conceived as an evolving platform where new types of analysis will be implemented in the future.",
+          "url": "https://doi.org/10.1093/nar/gkac396"
         },
         {
           "id": "MED:40546234",
@@ -18051,7 +18051,7 @@
           "year": "2025",
           "date": "2025-06-23",
           "doi": "10.1002/prot.70008",
-          "cited": 10,
+          "cited": 16,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12517241?pdf=render",
           "keywords": [
@@ -18196,6 +18196,32 @@
           "url": "https://doi.org/10.3389/fcell.2025.1572405"
         },
         {
+          "id": "MED:39586714",
+          "title": "A deconvolution framework that uses single-cell sequencing plus a small benchmark data set for accurate analysis of cell type ratios in complex tissue samples.",
+          "method": "",
+          "authors": "Guo S, Liu X, Cheng X, Jiang Y, Ji S, Liang Q, Koval A, Li Y, Owen LA, Kim IK, Aparicio A, Lee S, Sood AK, Kopetz S, Shen JP, Weinstein JN, DeAngelis MM, Chen R, Wang W.",
+          "journal": "Genome research",
+          "year": "2025",
+          "date": "2025-01-22",
+          "doi": "10.1101/gr.278822.123",
+          "cited": 4,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11789644?pdf=render",
+          "keywords": [
+            "Ovarian Neoplasms",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Bulk deconvolution with single-cell/nucleus RNA-seq data is critical for understanding heterogeneity in complex biological samples, yet the technological discrepancy across sequencing platforms limits deconvolution accuracy. To address this, we utilize an experimental design to match inter-platform biological signals, hence revealing the technological discrepancy, and then develop a deconvolution framework called DeMixSC using this well-matched, that is, benchmark, data. Built upon a novel weighted nonnegative least-squares framework, DeMixSC identifies and adjusts genes with high technological discrepancy and aligns the benchmark data with large patient cohorts of matched-tissue-type for large-scale deconvolution. Our results using two benchmark data sets of healthy retinas and ovarian cancer tissues suggest much-improved deconvolution accuracy. Leveraging tissue-specific benchmark data sets, we applied DeMixSC to a large cohort of 453 age-related macular degeneration patients and a cohort of 30 ovarian cancer patients with various responses to neoadjuvant chemotherapy. Only DeMixSC successfully unveiled biologically meaningful differences across patient groups, demonstrating its broad applicability in diverse real-world clinical scenarios. Our findings reveal the impact of technological discrepancy on deconvolution performance and underscore the importance of a well-matched data set to resolve this challenge. The developed DeMixSC framework is generally applicable for accurately deconvolving large cohorts of disease tissues, including cancers, when a well-matched benchmark data set is available.",
+          "url": "https://doi.org/10.1101/gr.278822.123"
+        },
+        {
           "id": "MED:42441075",
           "title": "A systematic benchmark of bioinformatics methods for single-cell and spatial RNA-seq nanopore long reads data.",
           "method": "",
@@ -18275,32 +18301,6 @@
           ],
           "abstract": "Oxidative damage plays a critical role in various diseases including cardiovascular and neurological disorders. Thiol redox reactions, acting as oxidative stress sensors, influence protein structure and function. Redox proteomics, based on the differential alkylation of cysteine sites followed by mass spectrometry, enables the comprehensive analysis of thiol redox status in cells and tissues. However, these approaches require extensive sample manipulation and are not compatible with data-independent acquisition techniques. Here, we introduce PACREDOX, an innovative strategy based on protein aggregation capture (PAC), and demonstrate its compatibility with library-free DIA. Compared with traditional methods such as FASILOX, PACREDOX reduces preparation time and costs while maintaining thiol and proteome coverage. To enable library-free DIA, we corrected in silico spectral libraries in DIA-NN using experimental retention time data from methylthiolated-Cys peptides. PACREDOX with DIA was benchmarked against FASILOX in a myocardial infarction model, yielding the same biological insights, while enhancing peptide and protein coverage. Our results underscore the potential and efficiency of this methodology for studying oxidative damage. Overall, PACREDOX offers an automatable, high-throughput, and cost-effective strategy for redox proteomics.",
           "url": "https://doi.org/10.1021/acs.analchem.5c03294"
-        },
-        {
-          "id": "MED:39586714",
-          "title": "A deconvolution framework that uses single-cell sequencing plus a small benchmark data set for accurate analysis of cell type ratios in complex tissue samples.",
-          "method": "",
-          "authors": "Guo S, Liu X, Cheng X, Jiang Y, Ji S, Liang Q, Koval A, Li Y, Owen LA, Kim IK, Aparicio A, Lee S, Sood AK, Kopetz S, Shen JP, Weinstein JN, DeAngelis MM, Chen R, Wang W.",
-          "journal": "Genome research",
-          "year": "2025",
-          "date": "2025-01-22",
-          "doi": "10.1101/gr.278822.123",
-          "cited": 3,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11789644?pdf=render",
-          "keywords": [
-            "Ovarian Neoplasms",
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Bulk deconvolution with single-cell/nucleus RNA-seq data is critical for understanding heterogeneity in complex biological samples, yet the technological discrepancy across sequencing platforms limits deconvolution accuracy. To address this, we utilize an experimental design to match inter-platform biological signals, hence revealing the technological discrepancy, and then develop a deconvolution framework called DeMixSC using this well-matched, that is, benchmark, data. Built upon a novel weighted nonnegative least-squares framework, DeMixSC identifies and adjusts genes with high technological discrepancy and aligns the benchmark data with large patient cohorts of matched-tissue-type for large-scale deconvolution. Our results using two benchmark data sets of healthy retinas and ovarian cancer tissues suggest much-improved deconvolution accuracy. Leveraging tissue-specific benchmark data sets, we applied DeMixSC to a large cohort of 453 age-related macular degeneration patients and a cohort of 30 ovarian cancer patients with various responses to neoadjuvant chemotherapy. Only DeMixSC successfully unveiled biologically meaningful differences across patient groups, demonstrating its broad applicability in diverse real-world clinical scenarios. Our findings reveal the impact of technological discrepancy on deconvolution performance and underscore the importance of a well-matched data set to resolve this challenge. The developed DeMixSC framework is generally applicable for accurately deconvolving large cohorts of disease tissues, including cancers, when a well-matched benchmark data set is available.",
-          "url": "https://doi.org/10.1101/gr.278822.123"
         },
         {
           "id": "MED:42268396",
@@ -18434,6 +18434,31 @@
           "url": "https://doi.org/10.1093/bioinformatics/btaf480"
         },
         {
+          "id": "MED:43181543",
+          "title": "Development and benchmark validation of PubChat for PubMed-grounded multilingual biomedical literature retrieval.",
+          "method": "",
+          "authors": "Zhuang X, Cao D, Chen R, Wu Y, Feng Q, Guo PY, Urgese G, Fu S, Lin KY, Lin Z, Zhang Z, Yuan Z, Borrelli E, Wen F, Pu J, Li M, Liang A, Xu Z, Xu Z, Huang D, Li T, Hojas IM, Gui M, Huang J, Li J, Wang X, Chen Q, Zhong Y, Chen P, Zhang L, Jiang J, Lu H.",
+          "journal": "NPJ digital medicine",
+          "year": "2026",
+          "date": "2026-09-02",
+          "doi": "10.1038/s41746-026-03186-0",
+          "cited": 0,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC13864710?pdf=render",
+          "keywords": [],
+          "tasks": [
+            "benchmark",
+            "foundation-eval",
+            "llm"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The rapid growth of biomedical literature has rendered traditional systematic reviews unsustainable. Although large language models (LLMs) offer automation potential, citation fabrication and unreliable evidence discrimination remain critical barriers. Here, using PubChat as a PubMed E-utilities-grounded retrieval framework, we tested whether source-verifiable AI-assisted retrieval could preserve recall, criterion-driven relevance stratification, and multilingual accessibility in systematic-review benchmarking. The system comprises Phase I, hierarchical decomposition of the research question into five relevance levels, and Phase II, multi-round retrieval with embedding-based pre-filtering and three-round LLM verification. Validated against 20 Cochrane systematic reviews (585 ground-truth articles) across eight languages, PubChat was benchmarked against four general LLMs (GPT-5.2-Thinking, Gemini 3.0 Pro, Grok-4.1-Thinking, Qwen3-Max), one search-augmented retrieval tool (Perplexity-Sonar), and three specialized retrieval tools (Elicit, ASTA, and Consensus). PubChat produced no fabricated citations in this benchmark and showed distinct recall-precision profiles across its three operating modes. Among the evaluated configurations, PubChat-Broad achieved the highest observed recall and nDCG, whereas PubChat-Core achieved the highest observed F1- and F2-scores. In a user evaluation of 279 biomedical researchers across 18 countries, PubChat scored above 80/100 for reliability, innovation, efficiency, user experience, and self-reported preference over the evaluated alternatives (78% vs. specialized tools and 72% vs. manual search). An exploratory MIDE case study further illustrates how PubChat-derived corpora can be organized into evidence-traceable research-gap candidates for hypothesis prioritization. PubChat provides a benchmark-validated PubMed-grounded framework for source-faithful biomedical literature retrieval, relevance stratification, and structured evidence organization.",
+          "url": "https://doi.org/10.1038/s41746-026-03186-0"
+        },
+        {
           "id": "MED:43174508",
           "title": "A Multi-Domain Benchmark of Pretrained Vision Architectures: Performance Analysis in Biomedical Image Classification.",
           "method": "",
@@ -18451,8 +18476,8 @@
             "Medical Image Classification",
             "Transfer Learning",
             "Explainability",
-            "Vision Transformers",
-            "Pretrained Models"
+            "Pretrained Models",
+            "Vision Transformers"
           ],
           "tasks": [
             "benchmark",
