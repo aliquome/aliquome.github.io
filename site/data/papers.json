@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:34:15Z",
+  "generated_at": "2026-12-17T10:04:47Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -13121,6 +13121,34 @@
           "url": "https://doi.org/10.1038/s41514-025-00217-0"
         },
         {
+          "id": "MED:40789919",
+          "title": "Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize.",
+          "method": "",
+          "authors": "Engelhorn J, Snodgrass SJ, Kok A, Seetharam AS, Schneider M, Kiwit T, Singh A, Banf M, Doan DTH, Khaipho-Burch M, Runcie DE, Sánchez-Camargo VA, Bader R, Vladimir Torres-Rodriguez J, Sun G, Stam M, Fiorani F, Beier S, Schnable JC, Bass HW, Hufford MB, Stich B, Frommer WB, Ross-Ibarra J, Hartwig T.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-08-11",
+          "doi": "10.1038/s41588-025-02246-7",
+          "cited": 47,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12425805?pdf=render",
+          "keywords": [
+            "Zea mays",
+            "Transcription Factors",
+            "Genetic Variation"
+          ],
+          "tasks": [
+            "accessibility",
+            "tf-binding"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Comprehensive maps of functional variation at transcription factor (TF) binding sites (cis-elements) are crucial for elucidating how genotype shapes phenotype. Here, we report the construction of a pan-cistrome of the maize leaf under well-watered and drought conditions. We quantified haplotype-specific TF footprints across a pan-genome of 25 maize hybrids and mapped over 200,000 variants, genetic, epigenetic, or both (termed binding quantitative trait loci (bQTL)), linked to cis-element occupancy. Three lines of evidence support the functional significance of bQTL: (1) coincidence with causative loci that regulate traits, including vgt1, ZmTRE1 and the MITE transposon near ZmNAC111 under drought; (2) bQTL allelic bias is shared between inbred parents and matches chromatin immunoprecipitation sequencing results; and (3) partitioning genetic variation across genomic regions demonstrates that bQTL capture the majority of heritable trait variation across ~72% of 143 phenotypes. Our study provides an auspicious approach to make functional cis-variation accessible at scale for genetic studies and targeted engineering of complex traits.",
+          "url": "https://doi.org/10.1038/s41588-025-02246-7"
+        },
+        {
           "id": "MED:39789010",
           "title": "Alleviation of liver fibrosis by inhibiting a non-canonical ATF4-regulated enhancer program in hepatic stellate cells.",
           "method": "",
@@ -13178,67 +13206,6 @@
           ],
           "abstract": "Cellular identity requires the concerted action of multiple transcription factors (TFs) bound together to enhancers of cell-type-specific genes. Despite TFs recognizing specific DNA motifs within accessible chromatin, this information is insufficient to explain how TFs select enhancers 1 . Here we compared four different TF combinations that induce different cell states, analysing TF genome occupancy, chromatin accessibility, nucleosome positioning and 3D genome organization at the nucleosome resolution. We show that motif recognition on mononucleosomes can decipher only the individual binding of TFs. When bound together, TFs act cooperatively or competitively to target nucleosome arrays with defined 3D organization, displaying motifs in particular patterns. In one combination, motif directionality funnels TF combinatorial binding along chromatin loops, before infiltrating laterally to adjacent enhancers. In other combinations, TFs assemble on motif-dense and highly interconnected loop junctions, and subsequently translocate to nearby lineage-specific sites. We propose a guided-search model in which motif grammar on nucleosome fibres acts as signpost elements, directing TF combinatorial binding to enhancers.",
           "url": "https://doi.org/10.1038/s41586-024-08333-9"
-        },
-        {
-          "id": "MED:39689711",
-          "title": "Multiome Perturb-seq unlocks scalable discovery of integrated perturbation effects on the transcriptome and epigenome.",
-          "method": "",
-          "authors": "Metzner E, Southard KM, Norman TM.",
-          "journal": "Cell systems",
-          "year": "2025",
-          "date": "2024-12-16",
-          "doi": "10.1016/j.cels.2024.12.002",
-          "cited": 47,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11738662?pdf=render",
-          "keywords": [
-            "Functional genomics",
-            "Gene Regulatory Networks",
-            "Chromatin Accessibility",
-            "Single-cell Genomics",
-            "Crispri",
-            "Perturb-seq",
-            "Multiome",
-            "Transcriptome",
-            "Epigenome"
-          ],
-          "tasks": [
-            "accessibility"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Single-cell CRISPR screens link genetic perturbations to transcriptional states, but high-throughput methods connecting these induced changes to their regulatory foundations are limited. Here, we introduce Multiome Perturb-seq, extending single-cell CRISPR screens to simultaneously measure perturbation-induced changes in gene expression and chromatin accessibility. We apply Multiome Perturb-seq in a CRISPRi screen of 13 chromatin remodelers in human RPE-1 cells, achieving efficient assignment of sgRNA identities to single nuclei via an improved method for capturing barcode transcripts from nuclear RNA. We organize expression and accessibility measurements into coherent programs describing the integrated effects of perturbations on cell state, finding that ARID1A and SUZ12 knockdowns induce programs enriched for developmental features. Modeling of perturbation-induced heterogeneity connects accessibility changes to changes in gene expression, highlighting the value of multimodal profiling. Overall, our method provides a scalable and simply implemented system to dissect the regulatory logic underpinning cell state. A record of this paper's transparent peer review process is included in the supplemental information.",
-          "url": "https://doi.org/10.1016/j.cels.2024.12.002"
-        },
-        {
-          "id": "MED:40789919",
-          "title": "Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize.",
-          "method": "",
-          "authors": "Engelhorn J, Snodgrass SJ, Kok A, Seetharam AS, Schneider M, Kiwit T, Singh A, Banf M, Doan DTH, Khaipho-Burch M, Runcie DE, Sánchez-Camargo VA, Bader R, Vladimir Torres-Rodriguez J, Sun G, Stam M, Fiorani F, Beier S, Schnable JC, Bass HW, Hufford MB, Stich B, Frommer WB, Ross-Ibarra J, Hartwig T.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-08-11",
-          "doi": "10.1038/s41588-025-02246-7",
-          "cited": 44,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12425805?pdf=render",
-          "keywords": [
-            "Zea mays",
-            "Transcription Factors",
-            "Genetic Variation"
-          ],
-          "tasks": [
-            "accessibility",
-            "tf-binding"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Comprehensive maps of functional variation at transcription factor (TF) binding sites (cis-elements) are crucial for elucidating how genotype shapes phenotype. Here, we report the construction of a pan-cistrome of the maize leaf under well-watered and drought conditions. We quantified haplotype-specific TF footprints across a pan-genome of 25 maize hybrids and mapped over 200,000 variants, genetic, epigenetic, or both (termed binding quantitative trait loci (bQTL)), linked to cis-element occupancy. Three lines of evidence support the functional significance of bQTL: (1) coincidence with causative loci that regulate traits, including vgt1, ZmTRE1 and the MITE transposon near ZmNAC111 under drought; (2) bQTL allelic bias is shared between inbred parents and matches chromatin immunoprecipitation sequencing results; and (3) partitioning genetic variation across genomic regions demonstrates that bQTL capture the majority of heritable trait variation across ~72% of 143 phenotypes. Our study provides an auspicious approach to make functional cis-variation accessible at scale for genetic studies and targeted engineering of complex traits.",
-          "url": "https://doi.org/10.1038/s41588-025-02246-7"
         },
         {
           "id": "MED:40080526",
@@ -13429,6 +13396,42 @@
           ],
           "abstract": "Enhancers and promoters interact in three-dimensional (3D) chromatin structures to regulate gene expression. Here we characterize the mechanisms that drive the formation and function of these structures in a lymphoid-to-myeloid transdifferentiation system. Based on analyses at base pair resolution, we demonstrate a close correlation between binding of regulatory proteins, formation of chromatin interactions and gene expression. Multi-way interaction analyses and computational modeling show that tissue-specific gene loci are organized into chromatin hubs, characterized by cooperative interactions between multiple enhancers, promoters and CTCF-binding sites. While depletion of CTCF strongly impairs the formation of these chromatin hubs, the effects of CTCF depletion on gene expression are modest and can be explained by rewired enhancer-promoter interactions. These findings demonstrate a role for enhancer-promoter interactions in gene regulation that is independent of cooperative interactions in chromatin hubs. Together, these results contribute to our understanding of the structure-function relationship of the genome during cellular differentiation.",
           "url": "https://doi.org/10.1038/s41594-025-01555-z"
+        },
+        {
+          "id": "MED:40325471",
+          "title": "Recent advances on gene-related DNA methylation in cancer diagnosis, prognosis, and treatment: a clinical perspective.",
+          "method": "",
+          "authors": "Lavoro A, Ricci D, Gattuso G, Longo F, Spoto G, Vitale ACV, Giuliana MC, Falzone L, Libra M, Candido S.",
+          "journal": "Clinical epigenetics",
+          "year": "2025",
+          "date": "2025-05-05",
+          "doi": "10.1186/s13148-025-01884-2",
+          "cited": 35,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12054201?pdf=render",
+          "keywords": [
+            "Cancer",
+            "DNA methylation",
+            "5-azacytidine",
+            "Biomarker",
+            "therapeutic target",
+            "Epigenetics",
+            "Decitabine",
+            "Crispr-cas9",
+            "Epidrugs",
+            "Differential Methylated Region",
+            "Neoplasms",
+            "DNA Methylation"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Recent advances in screening programs and the development of innovative therapeutic strategies have significantly improved the clinical outcomes of cancer patients. However, many patients still experience treatment failure, primarily due to inherent or acquired drug resistance mechanisms. This challenge underscores the urgent need for novel therapeutic targets for the effective treatment of malignancies, as well as cancer-specific biomarkers to enhance early diagnosis and guide interventions. Epigenetic mechanisms, including DNA methylation, have recently garnered growing interest as key regulators of gene expression under both physiological and pathological conditions. Although epigenetic dysregulations are reliable tumor hallmarks, DNA methylation is still not routinely integrated into clinical practice, highlighting the need for further research to translate preclinical findings from the bench to the bedside. On these bases, the present review aims to illustrate the state of the art regarding the role of DNA methylation in cancer, describing the technologies currently available for DNA methylation profiling. Furthermore, the latest evidence on the application of DNA methylation hotspots in cancer diagnosis and prognosis, as well as the impact of epidrugs in cancer care, is discussed to provide a comprehensive overview of the potential clinical relevance of DNA methylation in advancing personalized medicine.",
+          "url": "https://doi.org/10.1186/s13148-025-01884-2"
         },
         {
           "id": "MED:42547575",
@@ -14697,7 +14700,7 @@
           "year": "2025",
           "date": "2025-03-28",
           "doi": "10.1038/s41592-025-02631-4",
-          "cited": 65,
+          "cited": 69,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11978507?pdf=render",
           "keywords": [
@@ -15163,8 +15166,8 @@
             "Alternative splicing",
             "Cuproptosis",
             "Gastric Cancer Peritoneal Metastasis",
-            "Patient‐derived Organoids‐based Xenograft",
             "Antisense Oligonucleotide Drugs",
+            "Patient‐derived Organoids‐based Xenograft",
             "Peritoneal Neoplasms",
             "Stomach Neoplasms",
             "Copper",
@@ -15525,7 +15528,7 @@
           "year": "2013",
           "date": "2013-04-22",
           "doi": "10.1371/journal.pone.0061217",
-          "cited": 16118,
+          "cited": 16293,
           "license": "cc by",
           "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0061217&type=printable",
           "keywords": [
@@ -18331,6 +18334,36 @@
           "url": "https://doi.org/10.1021/acs.jcim.6c01457"
         },
         {
+          "id": "MED:42105210",
+          "title": "Protein language model embeddings improve HIV drug resistance prediction: a comprehensive benchmark with attention-based interpretability.",
+          "method": "",
+          "authors": "Farquhar H.",
+          "journal": "Bioinformatics (Oxford, England)",
+          "year": "2026",
+          "date": "2026-05-01",
+          "doi": "10.1093/bioinformatics/btag260",
+          "cited": 2,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13198382?pdf=render",
+          "keywords": [
+            "HIV-1",
+            "HIV Infections",
+            "Anti-HIV Agents",
+            "Computational Biology",
+            "Drug Resistance, Viral"
+          ],
+          "tasks": [
+            "benchmark",
+            "foundation-eval"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Motivation Accurate prediction of HIV drug resistance from viral sequences is critical for optimizing antiretroviral therapy. Traditional machine-learning approaches using binary mutation encoding achieve strong accuracy but may fail to capture epistatic interactions and structural features relevant to resistance mechanisms. Protein language models (PLMs) offer learned representations encoding evolutionary and structural information, but have not been systematically benchmarked for HIV resistance prediction across the modern antiretroviral drug set. Results We evaluated ESM-2 (650 M parameters) with attention-weighted pooling for predicting resistance to 18 drugs across three classes (protease inhibitors, NRTIs, NNRTIs) on the Stanford HIVDB dataset (n = 6308 sequences). Attention-weighted ESM-2 embeddings significantly outperformed XGBoost baselines with binary mutation encoding (mean AUC 0.968 versus 0.955, P = .0017), with gains across 15 of 18 drugs and the largest improvements for drugs with complex resistance patterns. Attention weights showed 2.48-fold enrichment at known drug-resistance-mutation positions (P Availability and implementation Source code is available at https://github.com/hayden-farquhar/HIV-ESM-2 under an MIT license and archived at https://doi.org/10.5281/zenodo.19466629. Stanford HIVDB genotype-phenotype data are publicly available at https://hivdb.stanford.edu/.",
+          "url": "https://doi.org/10.1093/bioinformatics/btag260"
+        },
+        {
           "id": "MED:42683627",
           "title": "A standardized SBML/PRISM benchmark library for stochastic model checking in synthetic biology.",
           "method": "",
@@ -18825,36 +18858,6 @@
           ],
           "abstract": "Biomedical information extraction (BIE) is fundamental for transforming unstructured biomedical text into structured, computable knowledge, yet the effectiveness of large language models (LLMs) remains limited by dataset heterogeneity and lack of unified benchmarks. We present InfoFlowEX, a unified framework for generalizable biomedical knowledge extraction with LLMs. InfoFlowEX incorporates an automated data integration pipeline using ontology-guided alignment to construct BIE-Corpus, a large-scale multi-domain benchmark unifying 40 public datasets for named entity recognition and relation extraction. We further introduce a task-conditioned schema instruction tuning strategy encoding 28 biomedical entity and relation types into a schema codebase, enabling LLMs to align heterogeneous annotations and generalize across settings. Finally, we evaluated InfoFlowEX in diverse applications, including evidence retrieval for question-answering, clinical diagnosis from electronic health records, and knowledge graph expansion. Results demonstrate that InfoFlowEX equips LLMs with robust adaptability, achieving consistent gains over baselines with minimal task-specific customization, highlighting InfoFlowEX for real-world biomedical applications.",
           "url": "https://doi.org/10.1016/j.xcrm.2026.102975"
-        },
-        {
-          "id": "MED:42105210",
-          "title": "Protein language model embeddings improve HIV drug resistance prediction: a comprehensive benchmark with attention-based interpretability.",
-          "method": "",
-          "authors": "Farquhar H.",
-          "journal": "Bioinformatics (Oxford, England)",
-          "year": "2026",
-          "date": "2026-05-01",
-          "doi": "10.1093/bioinformatics/btag260",
-          "cited": 0,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13198382?pdf=render",
-          "keywords": [
-            "HIV-1",
-            "HIV Infections",
-            "Anti-HIV Agents",
-            "Computational Biology",
-            "Drug Resistance, Viral"
-          ],
-          "tasks": [
-            "benchmark",
-            "foundation-eval"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Motivation Accurate prediction of HIV drug resistance from viral sequences is critical for optimizing antiretroviral therapy. Traditional machine-learning approaches using binary mutation encoding achieve strong accuracy but may fail to capture epistatic interactions and structural features relevant to resistance mechanisms. Protein language models (PLMs) offer learned representations encoding evolutionary and structural information, but have not been systematically benchmarked for HIV resistance prediction across the modern antiretroviral drug set. Results We evaluated ESM-2 (650 M parameters) with attention-weighted pooling for predicting resistance to 18 drugs across three classes (protease inhibitors, NRTIs, NNRTIs) on the Stanford HIVDB dataset (n = 6308 sequences). Attention-weighted ESM-2 embeddings significantly outperformed XGBoost baselines with binary mutation encoding (mean AUC 0.968 versus 0.955, P = .0017), with gains across 15 of 18 drugs and the largest improvements for drugs with complex resistance patterns. Attention weights showed 2.48-fold enrichment at known drug-resistance-mutation positions (P Availability and implementation Source code is available at https://github.com/hayden-farquhar/HIV-ESM-2 under an MIT license and archived at https://doi.org/10.5281/zenodo.19466629. Stanford HIVDB genotype-phenotype data are publicly available at https://hivdb.stanford.edu/.",
-          "url": "https://doi.org/10.1093/bioinformatics/btag260"
         },
         {
           "id": "MED:39767019",
