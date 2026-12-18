@@ -375,12 +375,25 @@ export function requestThumb(img) {
   idle(pump);
 }
 
+function makeRenderer(canvas, preserveDrawingBuffer = false) {
+  const attributes = { antialias: true, alpha: true, stencil: true, preserveDrawingBuffer };
+  const context = canvas.getContext("webgl2", attributes) || canvas.getContext("webgl", attributes);
+  return context ? new THREE.WebGLRenderer({ canvas, context, ...attributes }) : null;
+}
+
+let thumbnailWebGLUnavailable = false;
+
 export function thumb(name, shape) {
   const key = shape + "|" + name;
   if (cache.has(key)) return cache.get(key);
+  if (thumbnailWebGLUnavailable) return "";
   try {
     if (!still) {
-      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+      const renderer = makeRenderer(document.createElement("canvas"), true);
+      if (!renderer) {
+        thumbnailWebGLUnavailable = true;
+        return "";
+      }
       renderer.setSize(352, 220, false);
       const camera = new THREE.PerspectiveCamera(32, 352 / 220, 0.1, 50);
       camera.position.set(0, 0, 6.2);
@@ -405,10 +418,11 @@ export function thumb(name, shape) {
 export function mountLive(canvas, name, shape) {
   let renderer;
   try {
-    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer = makeRenderer(canvas);
   } catch (err) {
     return () => {};
   }
+  if (!renderer) return () => {};
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   const scene = new THREE.Scene();
   light(scene);
