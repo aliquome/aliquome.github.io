@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:04:47Z",
+  "generated_at": "2026-12-18T13:32:40Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -371,7 +371,7 @@
           "year": "2018",
           "date": "2018-07-01",
           "doi": "10.1093/bioinformatics/bty266",
-          "cited": 1349,
+          "cited": 1394,
           "license": "cc by-nc",
           "pdf": "https://academic.oup.com/bioinformatics/article-pdf/34/13/i142/25098102/bty266.pdf",
           "keywords": [
@@ -397,7 +397,7 @@
           "year": "2023",
           "date": "2023-05-10",
           "doi": "10.1038/s41586-023-05896-x",
-          "cited": 1297,
+          "cited": 1345,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC10172123?pdf=render",
           "keywords": [
@@ -1115,6 +1115,40 @@
           "url": "https://doi.org/10.1101/gr.279620.124"
         },
         {
+          "id": "MED:39810189",
+          "title": "Pangenome mining of the Streptomyces genus redefines species' biosynthetic potential.",
+          "method": "",
+          "authors": "Mohite OS, Jørgensen TS, Booth TJ, Charusanti P, Phaneuf PV, Weber T, Palsson BO.",
+          "journal": "Genome biology",
+          "year": "2025",
+          "date": "2025-01-14",
+          "doi": "10.1186/s13059-024-03471-9",
+          "cited": 43,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11734326?pdf=render",
+          "keywords": [
+            "Metabolism",
+            "Streptomyces",
+            "Phylogenetic analysis",
+            "Genome Mining",
+            "Pangenome Analysis",
+            "Biosynthetic Gene Clusters",
+            "Streptomyces",
+            "Genome, Bacterial",
+            "Biosynthetic Pathways"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background Streptomyces is a highly diverse genus known for the production of secondary or specialized metabolites with a wide range of applications in the medical and agricultural industries. Several thousand complete or nearly complete Streptomyces genome sequences are now available, affording the opportunity to deeply investigate the biosynthetic potential within these organisms and to advance natural product discovery initiatives. Results We perform pangenome analysis on 2371 Streptomyces genomes, including approximately 1200 complete assemblies. Employing a data-driven approach based on genome similarities, the Streptomyces genus was classified into 7 primary and 42 secondary Mash-clusters, forming the basis for comprehensive pangenome mining. A refined workflow for grouping biosynthetic gene clusters (BGCs) redefines their diversity across different Mash-clusters. This workflow also reassigns 2729 known BGC families to only 440 families, a reduction caused by inaccuracies in BGC boundary detections. When the genomic location of BGCs is included in the analysis, a conserved genomic structure, or synteny, among BGCs becomes apparent within species and Mash-clusters. This synteny suggests that vertical inheritance is a major factor in the diversification of BGCs. Conclusions Our analysis of a genomic dataset at a scale of thousands of genomes refines predictions of BGC diversity using Mash-clusters as a basis for pangenome analysis. The observed conservation in the order of BGCs' genomic locations shows that the BGCs are vertically inherited. The presented workflow and the in-depth analysis pave the way for large-scale pangenome investigations and enhance our understanding of the biosynthetic potential of the Streptomyces genus.",
+          "url": "https://doi.org/10.1186/s13059-024-03471-9"
+        },
+        {
           "id": "MED:40940351",
           "title": "The reference genome of the human diploid cell line RPE-1.",
           "method": "",
@@ -1299,40 +1333,6 @@
           "url": "https://doi.org/10.1093/pcp/pcaf159"
         },
         {
-          "id": "MED:39810189",
-          "title": "Pangenome mining of the Streptomyces genus redefines species' biosynthetic potential.",
-          "method": "",
-          "authors": "Mohite OS, Jørgensen TS, Booth TJ, Charusanti P, Phaneuf PV, Weber T, Palsson BO.",
-          "journal": "Genome biology",
-          "year": "2025",
-          "date": "2025-01-14",
-          "doi": "10.1186/s13059-024-03471-9",
-          "cited": 28,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11734326?pdf=render",
-          "keywords": [
-            "Metabolism",
-            "Streptomyces",
-            "Phylogenetic analysis",
-            "Genome Mining",
-            "Pangenome Analysis",
-            "Biosynthetic Gene Clusters",
-            "Streptomyces",
-            "Genome, Bacterial",
-            "Biosynthetic Pathways"
-          ],
-          "tasks": [
-            "assembly",
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background Streptomyces is a highly diverse genus known for the production of secondary or specialized metabolites with a wide range of applications in the medical and agricultural industries. Several thousand complete or nearly complete Streptomyces genome sequences are now available, affording the opportunity to deeply investigate the biosynthetic potential within these organisms and to advance natural product discovery initiatives. Results We perform pangenome analysis on 2371 Streptomyces genomes, including approximately 1200 complete assemblies. Employing a data-driven approach based on genome similarities, the Streptomyces genus was classified into 7 primary and 42 secondary Mash-clusters, forming the basis for comprehensive pangenome mining. A refined workflow for grouping biosynthetic gene clusters (BGCs) redefines their diversity across different Mash-clusters. This workflow also reassigns 2729 known BGC families to only 440 families, a reduction caused by inaccuracies in BGC boundary detections. When the genomic location of BGCs is included in the analysis, a conserved genomic structure, or synteny, among BGCs becomes apparent within species and Mash-clusters. This synteny suggests that vertical inheritance is a major factor in the diversification of BGCs. Conclusions Our analysis of a genomic dataset at a scale of thousands of genomes refines predictions of BGC diversity using Mash-clusters as a basis for pangenome analysis. The observed conservation in the order of BGCs' genomic locations shows that the BGCs are vertically inherited. The presented workflow and the in-depth analysis pave the way for large-scale pangenome investigations and enhance our understanding of the biosynthetic potential of the Streptomyces genus.",
-          "url": "https://doi.org/10.1186/s13059-024-03471-9"
-        },
-        {
           "id": "MED:39436044",
           "title": "PneumoBrowse 2: an integrated visual platform for curated genome annotation and multiomics data analysis of Streptococcus pneumoniae.",
           "method": "PneumoBrowse 2",
@@ -1341,7 +1341,7 @@
           "year": "2025",
           "date": "2025-01-01",
           "doi": "10.1093/nar/gkae923",
-          "cited": 26,
+          "cited": 27,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11701578?pdf=render",
           "keywords": [
@@ -1456,6 +1456,35 @@
           "url": "https://doi.org/10.1101/gr.279064.124"
         },
         {
+          "id": "MED:41162711",
+          "title": "A pangenome and pantranscriptome of hexaploid oat.",
+          "method": "",
+          "authors": "Avni R, Kamal N, Bitz L, Jellen EN, Bekele WA, Angessa TT, Auvinen P, Bitz O, Boyle B, Canales FJ, Carlson CH, Chapman B, Chawla HS, Chen Y, Copetti D, Correia de Lemos S, Dang V, Eichten SR, Klos KE, Fenn AM, Fiebig A, Fu YB, Gundlach H, Gupta R, Haberer G, He T, Herrmann MH, Himmelbach A, Howarth CJ, Hu H, Isidro Y Sánchez J, Itaya A, Jannink JL, Jia Y, Kaur R, Knauft M, Langdon T, Lux T, Marmon S, Marosi V, Mayer KFX, Michel S, Nandety RS, Nilsen KT, Paczos-Grzęda E, Pasha A, Prats E, Provart NJ, Ravagnani A, Reid RW, Schlueter JA, Schulman AH, Sen TZ, Singh J, Singh M, Sirijovski N, Stein N, Studer B, Viitala S, Vronces S, Walkowiak S, Wang P, Waters AJ, Wight CP, Yan W, Yao E, Zhang XQ, Zhou G, Zhou Z, Tinker NA, Fiedler JD, Li C, Maughan PJ, Spannagl M, Mascher M.",
+          "journal": "Nature",
+          "year": "2026",
+          "date": "2025-10-29",
+          "doi": "10.1038/s41586-025-09676-7",
+          "cited": 23,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12727504?pdf=render",
+          "keywords": [
+            "Polyploidy",
+            "Genome, Plant",
+            "Transcriptome",
+            "Avena"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Oat grain is a traditional human food that is rich in dietary fibre and contributes to improved human health 1,2 . Interest in the crop has surged in recent years owing to its use as the basis for plant-based milk analogues 3 . Oat is an allohexaploid with a large, repeat-rich genome that was shaped by subgenome exchanges over evolutionary timescales 4 . In contrast to many other cereal species, genomic research in oat is still at an early stage, and surveys of structural genome diversity and gene expression variability are scarce. Here we present annotated chromosome-scale sequence assemblies of 33 wild and domesticated oat lines, along with an atlas of gene expression across 6 tissues of different developmental stages in 23 of these lines. We construct an atlas of gene-expression diversity across subgenomes, accessions and tissues. Gene loss in the hexaploid is accompanied by compensatory upregulation of the remaining homeologues, but this process is constrained by subgenome divergence. Chromosomal rearrangements have substantially affected recent oat breeding. A large pericentric inversion associated with early flowering explains distorted segregation on chromosome 7D and a homeologous sequence exchange between chromosomes 2A and 2C in a semi-dwarf mutant has risen to prominence in Australian elite varieties. The oat pangenome will promote the adoption of genomic approaches to understanding the evolution and adaptation of domesticated oats and will accelerate their improvement.",
+          "url": "https://doi.org/10.1038/s41586-025-09676-7"
+        },
+        {
           "id": "MED:40664475",
           "title": "CGC1, a new reference genome for Caenorhabditis elegans.",
           "method": "",
@@ -1511,6 +1540,40 @@
           ],
           "abstract": "Gossypium barbadense is renowned for its superior fiber quality, particularly its extra-long fibers, although its fiber yield is lower compared to G. hirsutum. Here, to further reveal fiber-related genomic variants of G. barbadense, we de novo assemble 12 genomes of G. barbadense that span the wild-to-domesticated continuum, and construct a graph-based pangenome by integrating these assemblies and 17 publicly available tetraploid cotton genome assemblies. We uncover the divergent evolutionary trajectories and subsequent exchanges between G. barbadense and G. hirsutum through investigation of structural variants (SVs). We perform the SV-based GWAS analysis in G. barbadense and identify four, three, and seven candidate SVs for fiber length, fiber strength, and lint percentage, respectively. Furthermore, we detect the underlying candidate genes and uncover the origin and distribution of favorable alleles, and reveal the tradeoff between lint percentage and fiber quality. These pangenome and trait-associated SVs provide insights into and resources for improving cotton fiber.",
           "url": "https://doi.org/10.1038/s41467-025-60254-x"
+        },
+        {
+          "id": "MED:40050975",
+          "title": "Genome assembly of the maize B chromosome provides insight into its epigenetic characteristics and effects on the host genome.",
+          "method": "",
+          "authors": "Liu Q, Liu Y, Yi C, Gao Z, Zhang Z, Zhu C, Birchler JA, Han F.",
+          "journal": "Genome biology",
+          "year": "2025",
+          "date": "2025-03-06",
+          "doi": "10.1186/s13059-025-03517-6",
+          "cited": 22,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11887103?pdf=render",
+          "keywords": [
+            "B chromosome",
+            "Centromere",
+            "R-loop",
+            "High-quality Genome",
+            "Epigenetic Characteristics",
+            "Chromosomes, Plant",
+            "Zea mays",
+            "Epigenesis, Genetic",
+            "Genome, Plant"
+          ],
+          "tasks": [
+            "assembly",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background B chromosomes contribute to the genetic variation in numerous eukaryotes. Yet their genetic and epigenetic characteristics, as well as their effects on the host genome remain poorly understood. Results Here, we present a comprehensive genome assembly of diploid maize B73 with two copies of B chromosomes using long-read sequencing. We annotate a total of 1124 high-confidence protein-coding genes and 119,579,190 bp repeat elements representing 88.55% of the B chromosome assembly. Using CENH3 ChIP-seq data, we accurately determined the position of the B chromosome centromere, which features a unique monomer-composed satellite array distinct from that found on the chromosome arms. Our research provides detailed genetic and epigenetic maps of the B chromosome, shedding light on its molecular landscape, including DNA sequence composition, DNA methylation patterns, histone modifications, and R-loop distributions across various chromatin regions. Consistent with the cytological morphology of the B chromosome, the less condensed euchromatin regions displayed high levels of H3K4me3, H3K9ac, gene expression, and dense R-loop distributions. DNA methylation on the B chromosome was primarily observed at CG sites. The centromeric region is notably enriched with H3K4me3 and H3K9ac histone modifications and has lower CHG methylation compared to the pericentromeric regions. Moreover, our findings reveal that B chromosome accumulation affects R-loop formation on A chromosomes, and exerts tissue-specific influences on A chromosome gene expression. Conclusions The accurate assembly and detailed epigenetic maps of the maize B chromosome will help understand the drive mechanism, reveal its conflict with the host genome, and accelerate the construction of artificial chromosomes.",
+          "url": "https://doi.org/10.1186/s13059-025-03517-6"
         },
         {
           "id": "MED:39742300",
@@ -1627,69 +1690,6 @@
           ],
           "abstract": "Pangenome methods have the potential to uncover hitherto undiscovered sequences missing from established reference genomes, making them useful to study evolutionary and speciation processes in diverse organisms. The cichlid fishes of the East African Rift Lakes represent one of nature's most phenotypically diverse vertebrate radiations, but single-nucleotide polymorphism (SNP)-based studies have revealed little sequence difference, with 0.1%-0.25% pairwise divergence between Lake Malawi species. These were based on aligning short reads to a single linear reference genome and ignored the contribution of larger-scale structural variants (SVs). We constructed a pangenome graph that integrates six new and two existing long-read genome assemblies of Lake Malawi haplochromine cichlids. This graph intuitively represents complex and nested variation between the genomes and reveals that the SV landscape is dominated by large insertions, many exclusive to individual assemblies. The graph incorporates a substantial amount of extra sequence across seven species, the total size of which is 33.1% longer than that of a single cichlid genome. Approximately 4.73% to 9.86% of the assembly lengths are estimated as interspecies structural variation between cichlids, suggesting substantial genomic diversity underappreciated in SNP studies. Although coding regions remain highly conserved, our analysis uncovers a significant proportion of SV sequences as transposable element (TE) insertions, especially DNA, LINE, and LTR TEs. These findings underscore that the cichlid genome is shaped both by small-nucleotide mutations and large, TE-derived sequence alterations, both of which merit study to understand their interplay in cichlid evolution.",
           "url": "https://doi.org/10.1101/gr.279674.124"
-        },
-        {
-          "id": "MED:41162711",
-          "title": "A pangenome and pantranscriptome of hexaploid oat.",
-          "method": "",
-          "authors": "Avni R, Kamal N, Bitz L, Jellen EN, Bekele WA, Angessa TT, Auvinen P, Bitz O, Boyle B, Canales FJ, Carlson CH, Chapman B, Chawla HS, Chen Y, Copetti D, Correia de Lemos S, Dang V, Eichten SR, Klos KE, Fenn AM, Fiebig A, Fu YB, Gundlach H, Gupta R, Haberer G, He T, Herrmann MH, Himmelbach A, Howarth CJ, Hu H, Isidro Y Sánchez J, Itaya A, Jannink JL, Jia Y, Kaur R, Knauft M, Langdon T, Lux T, Marmon S, Marosi V, Mayer KFX, Michel S, Nandety RS, Nilsen KT, Paczos-Grzęda E, Pasha A, Prats E, Provart NJ, Ravagnani A, Reid RW, Schlueter JA, Schulman AH, Sen TZ, Singh J, Singh M, Sirijovski N, Stein N, Studer B, Viitala S, Vronces S, Walkowiak S, Wang P, Waters AJ, Wight CP, Yan W, Yao E, Zhang XQ, Zhou G, Zhou Z, Tinker NA, Fiedler JD, Li C, Maughan PJ, Spannagl M, Mascher M.",
-          "journal": "Nature",
-          "year": "2026",
-          "date": "2025-10-29",
-          "doi": "10.1038/s41586-025-09676-7",
-          "cited": 19,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12727504?pdf=render",
-          "keywords": [
-            "Polyploidy",
-            "Genome, Plant",
-            "Transcriptome",
-            "Avena"
-          ],
-          "tasks": [
-            "assembly",
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Oat grain is a traditional human food that is rich in dietary fibre and contributes to improved human health 1,2 . Interest in the crop has surged in recent years owing to its use as the basis for plant-based milk analogues 3 . Oat is an allohexaploid with a large, repeat-rich genome that was shaped by subgenome exchanges over evolutionary timescales 4 . In contrast to many other cereal species, genomic research in oat is still at an early stage, and surveys of structural genome diversity and gene expression variability are scarce. Here we present annotated chromosome-scale sequence assemblies of 33 wild and domesticated oat lines, along with an atlas of gene expression across 6 tissues of different developmental stages in 23 of these lines. We construct an atlas of gene-expression diversity across subgenomes, accessions and tissues. Gene loss in the hexaploid is accompanied by compensatory upregulation of the remaining homeologues, but this process is constrained by subgenome divergence. Chromosomal rearrangements have substantially affected recent oat breeding. A large pericentric inversion associated with early flowering explains distorted segregation on chromosome 7D and a homeologous sequence exchange between chromosomes 2A and 2C in a semi-dwarf mutant has risen to prominence in Australian elite varieties. The oat pangenome will promote the adoption of genomic approaches to understanding the evolution and adaptation of domesticated oats and will accelerate their improvement.",
-          "url": "https://doi.org/10.1038/s41586-025-09676-7"
-        },
-        {
-          "id": "MED:40050975",
-          "title": "Genome assembly of the maize B chromosome provides insight into its epigenetic characteristics and effects on the host genome.",
-          "method": "",
-          "authors": "Liu Q, Liu Y, Yi C, Gao Z, Zhang Z, Zhu C, Birchler JA, Han F.",
-          "journal": "Genome biology",
-          "year": "2025",
-          "date": "2025-03-06",
-          "doi": "10.1186/s13059-025-03517-6",
-          "cited": 18,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11887103?pdf=render",
-          "keywords": [
-            "B chromosome",
-            "Centromere",
-            "R-loop",
-            "High-quality Genome",
-            "Epigenetic Characteristics",
-            "Chromosomes, Plant",
-            "Zea mays",
-            "Epigenesis, Genetic",
-            "Genome, Plant"
-          ],
-          "tasks": [
-            "assembly",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background B chromosomes contribute to the genetic variation in numerous eukaryotes. Yet their genetic and epigenetic characteristics, as well as their effects on the host genome remain poorly understood. Results Here, we present a comprehensive genome assembly of diploid maize B73 with two copies of B chromosomes using long-read sequencing. We annotate a total of 1124 high-confidence protein-coding genes and 119,579,190 bp repeat elements representing 88.55% of the B chromosome assembly. Using CENH3 ChIP-seq data, we accurately determined the position of the B chromosome centromere, which features a unique monomer-composed satellite array distinct from that found on the chromosome arms. Our research provides detailed genetic and epigenetic maps of the B chromosome, shedding light on its molecular landscape, including DNA sequence composition, DNA methylation patterns, histone modifications, and R-loop distributions across various chromatin regions. Consistent with the cytological morphology of the B chromosome, the less condensed euchromatin regions displayed high levels of H3K4me3, H3K9ac, gene expression, and dense R-loop distributions. DNA methylation on the B chromosome was primarily observed at CG sites. The centromeric region is notably enriched with H3K4me3 and H3K9ac histone modifications and has lower CHG methylation compared to the pericentromeric regions. Moreover, our findings reveal that B chromosome accumulation affects R-loop formation on A chromosomes, and exerts tissue-specific influences on A chromosome gene expression. Conclusions The accurate assembly and detailed epigenetic maps of the maize B chromosome will help understand the drive mechanism, reveal its conflict with the host genome, and accelerate the construction of artificial chromosomes.",
-          "url": "https://doi.org/10.1186/s13059-025-03517-6"
         }
       ]
     },
@@ -1815,7 +1815,7 @@
           "year": "2009",
           "date": "2009-06-19",
           "doi": "10.1371/journal.pgen.1000529",
-          "cited": 3427,
+          "cited": 3446,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC2689936?pdf=render",
           "keywords": [],
@@ -1892,7 +1892,7 @@
           "year": "2008",
           "date": "2008-09-25",
           "doi": "10.1038/ng.257",
-          "cited": 2736,
+          "cited": 2766,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC2597056?pdf=render",
           "keywords": [
@@ -2157,7 +2157,7 @@
           "year": "2021",
           "date": "2021-05-17",
           "doi": "10.1038/s41588-021-00857-4",
-          "cited": 1526,
+          "cited": 1549,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC8192451?pdf=render",
           "keywords": [
@@ -2668,7 +2668,7 @@
           "year": "2025",
           "date": "2025-08-11",
           "doi": "10.1038/s41588-025-02246-7",
-          "cited": 44,
+          "cited": 47,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12425805?pdf=render",
           "keywords": [
@@ -2836,36 +2836,6 @@
           "url": "https://doi.org/10.3390/ijms26010372"
         },
         {
-          "id": "MED:39680601",
-          "title": "Adjusting for principal components can induce collider bias in genome-wide association studies.",
-          "method": "",
-          "authors": "Grinde KE, Browning BL, Reiner AP, Thornton TA, Browning SR.",
-          "journal": "PLoS genetics",
-          "year": "2024",
-          "date": "2024-12-16",
-          "doi": "10.1371/journal.pgen.1011242",
-          "cited": 37,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11684764?pdf=render",
-          "keywords": [
-            "Linkage Disequilibrium",
-            "Polymorphism, Single Nucleotide",
-            "Principal Component Analysis",
-            "Genome-Wide Association Study",
-            "Black or African American"
-          ],
-          "tasks": [
-            "gwas",
-            "ancestry"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Principal component analysis (PCA) is widely used to control for population structure in genome-wide association studies (GWAS). Top principal components (PCs) typically reflect population structure, but challenges arise in deciding how many PCs are needed and ensuring that PCs do not capture other artifacts such as regions with atypical linkage disequilibrium (LD). In response to the latter, many groups suggest performing LD pruning or excluding known high LD regions prior to PCA. However, these suggestions are not universally implemented and the implications for GWAS are not fully understood, especially in the context of admixed populations. In this paper, we investigate the impact of pre-processing and the number of PCs included in GWAS models in African American samples from the Women's Health Initiative SNP Health Association Resource and two Trans-Omics for Precision Medicine Whole Genome Sequencing Project contributing studies (Jackson Heart Study and Genetic Epidemiology of Chronic Obstructive Pulmonary Disease Study). In all three samples, we find the first PC is highly correlated with genome-wide ancestry whereas later PCs often capture local genomic features. The pattern of which, and how many, genetic variants are highly correlated with individual PCs differs from what has been observed in prior studies focused on European populations and leads to distinct downstream consequences: adjusting for such PCs yields biased effect size estimates and elevated rates of spurious associations due to the phenomenon of collider bias. Excluding high LD regions identified in previous studies does not resolve these issues. LD pruning proves more effective, but the optimal choice of thresholds varies across datasets. Altogether, our work highlights unique issues that arise when using PCA to control for ancestral heterogeneity in admixed populations and demonstrates the importance of careful pre-processing and diagnostics to ensure that PCs capturing multiple local genomic features are not included in GWAS models.",
-          "url": "https://doi.org/10.1371/journal.pgen.1011242"
-        },
-        {
           "id": "MED:40436827",
           "title": "Genome-wide association studies in a large Korean cohort identify quantitative trait loci for 36 traits and illuminate their genetic architectures.",
           "method": "",
@@ -2959,7 +2929,7 @@
           "year": "2025",
           "date": "2025-10-31",
           "doi": "10.1038/s41467-025-64547-z",
-          "cited": 28,
+          "cited": 32,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC12579226?pdf=render",
           "keywords": [
@@ -3356,6 +3326,32 @@
           ],
           "abstract": "(1) Background: The Hu sheep is a renowned breed characterized by high reproduction, year-round estrus, and resistance to high humidity and temperature conditions. However, the breed exhibits lower growth rates and meat yields, which necessitate improvements through selective breeding. The integration of molecular markers in sheep breeding programs has the potential to enhance growth performance, reduce breeding cycles, and increase meat production. Currently, the applications of SNP chips for genotyping in conjunction with genome-wide association studies (GWAS) have become a prevalent approach for identifying candidate genes associated with economically significant traits in livestock. (2) Methods: To pinpoint candidate genes influencing growth traits in Hu sheep, we recorded the birth weight, weaning weight, and weights at 3, 4, 5, 6, and 7 months for a total of 567 Hu sheep, and genotyping was performed using the Ovine 40K SNP chip. (3) Results: Through GWAS analysis and KEGG pathway enrichment, we identified three candidate genes associated with birth weight ( CAMK2B , CACNA2D1 , and CACNA1C ). Additionally, we found two candidate genes linked to weaning weight ( FGF9 and BMPR1B ), with CACNA2D1 also serving as a shared gene between birth weight and weaning weight traits. Furthermore, we identified eight candidate genes related to monthly weight ( FIGF , WT1 , KCNIP4 , JAK2 , WWP1 , PLCL1 , GPRIN3 , and CCSER1 ). (4) Conclusion: Our findings revealed a total of 13 candidate genetic markers that can be utilized for molecular marker-assisted selection, aiming to improve meat production in sheep breeding programs.",
           "url": "https://doi.org/10.3390/genes15121637"
+        },
+        {
+          "id": "MED:40670076",
+          "title": "Genetic variation in recalcitrant repetitive regions of the Drosophila melanogaster genome.",
+          "method": "",
+          "authors": "Shukla HG, Chakraborty M, Emerson JJ.",
+          "journal": "Genome research",
+          "year": "2025",
+          "date": "2025-09-02",
+          "doi": "10.1101/gr.280728.125",
+          "cited": 20,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12400953?pdf=render",
+          "keywords": [
+            "Drosophila melanogaster",
+            "Repetitive Sequences, Nucleic Acid",
+            "Genome, Insect",
+            "Genetic Variation"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Many essential functions of organisms are encoded in highly repetitive genomic regions, including histones involved in DNA packaging, centromeres that are core components of chromosome segregation, ribosomal RNA comprising the protein translation machinery, telomeres that ensure chromosome integrity, piRNA clusters encoding host defenses against selfish elements, and virtually the entire Y Chromosome. These regions, formed by highly similar tandem arrays, pose significant challenges for experimental and computational studies, impeding sequence-level descriptions essential for understanding genetic variation. Here, we report the assembly and variation analysis of such repetitive regions in Drosophila melanogaster , offering significant improvements to the existing community reference assembly. Our work successfully recovers previously elusive segments, including complete reconstructions of the histone locus and the pericentric heterochromatin of the X Chromosome, spanning the Stellate locus to the distal flank of the rDNA cluster. To infer structural changes in these regions where alignments are often not practicable, we introduce landmark anchors based on unique variants that are putatively orthologous. These regions display considerable structural variation between different D. melanogaster strains, exhibiting differences in copy number and organization of homologous repeat units between haplotypes. In the histone cluster, although we observe minimal genetic exchange indicative of meiotic crossing over, the variation patterns suggest mechanisms such as unequal sister chromatid exchange. We also examine the prevalence and scale of concerted evolution in the histone and Stellate clusters and discuss the mechanisms underlying these observed patterns.",
+          "url": "https://doi.org/10.1101/gr.280728.125"
         }
       ]
     },
@@ -4229,6 +4225,40 @@
           "url": "https://doi.org/10.1002/imt2.70011"
         },
         {
+          "id": "MED:40855431",
+          "title": "Single-cell multi-omics in cancer immunotherapy: from tumor heterogeneity to personalized precision treatment.",
+          "method": "",
+          "authors": "Le J, Dian Y, Zhao D, Guo Z, Luo Z, Chen X, Zeng F, Deng G.",
+          "journal": "Molecular cancer",
+          "year": "2025",
+          "date": "2025-08-25",
+          "doi": "10.1186/s12943-025-02426-3",
+          "cited": 91,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12376342?pdf=render",
+          "keywords": [
+            "Immunotherapy",
+            "Personalized Therapy",
+            "Tumor Heterogeneity",
+            "Single-cell Sequencing",
+            "Neoplasms",
+            "Immunotherapy",
+            "Genomics",
+            "Single-Cell Analysis",
+            "Precision Medicine"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "drug-response"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cancer immunotherapy has revolutionized clinical oncology; however, the inherent complexity and heterogeneity of cancer present substantial challenges to achieving broad therapeutic efficacy. Tumor heterogeneity manifests not only among different patients but also within individual tumors, further complicating personalized treatment approaches. Single-cell sequencing technologies encompassing genomics, transcriptomics, epigenomics, proteomics, and spatial omics have significantly enhanced our ability to dissect tumor heterogeneity at single-cell resolution with multi-layered depth. These approaches have illuminated tumor biology, immune escape mechanisms, treatment resistance, and patient-specific immune response mechanisms, thereby substantially advancing precision oncology strategies. This review systematically examines recent advances in single-cell multi-omics technologies across various cancer research areas, emphasizing their transformative impacts on understanding tumor heterogeneity, immunotherapy, minimal residual disease monitoring, and neoantigen discovery. Additionally, we discuss current technical and analytical limitations and unresolved questions associated with single-cell technologies. We anticipate single-cell multi-omics technologies will become central to precision oncology, facilitating truly personalized therapeutic interventions.",
+          "url": "https://doi.org/10.1186/s12943-025-02426-3"
+        },
+        {
           "id": "MED:41062696",
           "title": "Somatic mutation and selection at population scale.",
           "method": "",
@@ -4255,40 +4285,6 @@
           ],
           "abstract": "As we age, many tissues become colonized by microscopic clones carrying somatic driver mutations 1-7 . Some of these clones represent a first step towards cancer whereas others may contribute to ageing and other diseases. However, our understanding of this phenomenon remains limited due to the challenge of detecting mutations in small clones. Here we introduce a new version of nanorate sequencing (NanoSeq) 8 , a duplex sequencing method with an error rate lower than five errors per billion base pairs, which is compatible with whole-exome and targeted capture. Deep sequencing of polyclonal samples with single-molecule sensitivity simultaneously profiles large numbers of clones, providing accurate mutation rates, signatures and driver frequencies in any tissue. Applying targeted NanoSeq to 1,042 non-invasive samples of oral epithelium and 371 blood samples from a twin cohort, we report an extremely rich selection landscape, with 46 genes under positive selection in oral epithelium, more than 62,000 driver mutations and evidence of negative selection in essential genes. High-resolution maps of selection across coding and non-coding sites are obtained for many genes: a form of in vivo saturation mutagenesis. Multivariate regression models enable mutational epidemiology studies on how exposures and cancer risk factors, such as age, tobacco or alcohol, alter the acquisition or selection of somatic mutations. Accurate single-molecule sequencing provides a powerful tool to study early carcinogenesis, cancer prevention and the role of somatic mutations in ageing and disease.",
           "url": "https://doi.org/10.1038/s41586-025-09584-w"
-        },
-        {
-          "id": "MED:40855431",
-          "title": "Single-cell multi-omics in cancer immunotherapy: from tumor heterogeneity to personalized precision treatment.",
-          "method": "",
-          "authors": "Le J, Dian Y, Zhao D, Guo Z, Luo Z, Chen X, Zeng F, Deng G.",
-          "journal": "Molecular cancer",
-          "year": "2025",
-          "date": "2025-08-25",
-          "doi": "10.1186/s12943-025-02426-3",
-          "cited": 70,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12376342?pdf=render",
-          "keywords": [
-            "Immunotherapy",
-            "Personalized Therapy",
-            "Tumor Heterogeneity",
-            "Single-cell Sequencing",
-            "Neoplasms",
-            "Immunotherapy",
-            "Genomics",
-            "Single-Cell Analysis",
-            "Precision Medicine"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "drug-response"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cancer immunotherapy has revolutionized clinical oncology; however, the inherent complexity and heterogeneity of cancer present substantial challenges to achieving broad therapeutic efficacy. Tumor heterogeneity manifests not only among different patients but also within individual tumors, further complicating personalized treatment approaches. Single-cell sequencing technologies encompassing genomics, transcriptomics, epigenomics, proteomics, and spatial omics have significantly enhanced our ability to dissect tumor heterogeneity at single-cell resolution with multi-layered depth. These approaches have illuminated tumor biology, immune escape mechanisms, treatment resistance, and patient-specific immune response mechanisms, thereby substantially advancing precision oncology strategies. This review systematically examines recent advances in single-cell multi-omics technologies across various cancer research areas, emphasizing their transformative impacts on understanding tumor heterogeneity, immunotherapy, minimal residual disease monitoring, and neoantigen discovery. Additionally, we discuss current technical and analytical limitations and unresolved questions associated with single-cell technologies. We anticipate single-cell multi-omics technologies will become central to precision oncology, facilitating truly personalized therapeutic interventions.",
-          "url": "https://doi.org/10.1186/s12943-025-02426-3"
         },
         {
           "id": "MED:40108450",
@@ -5151,7 +5147,7 @@
           "year": "2014",
           "date": "2014-01-01",
           "doi": "10.1186/s13059-014-0550-8",
-          "cited": 86027,
+          "cited": 87188,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4302049?pdf=render",
           "keywords": [
@@ -5322,7 +5318,7 @@
           "year": "2009",
           "date": "2009-03-16",
           "doi": "10.1093/bioinformatics/btp120",
-          "cited": 9622,
+          "cited": 9693,
           "license": "cc by-nc",
           "pdf": "https://academic.oup.com/bioinformatics/article-pdf/25/9/1105/48984105/bioinformatics_25_9_1105.pdf",
           "keywords": [
@@ -5522,6 +5518,33 @@
           "url": "https://doi.org/10.1038/s41590-018-0276-y"
         },
         {
+          "id": "MED:28825705",
+          "title": "Reversed graph embedding resolves complex single-cell trajectories.",
+          "method": "",
+          "authors": "Qiu X, Mao Q, Tang Y, Wang L, Chawla R, Pliner HA, Trapnell C.",
+          "journal": "Nature methods",
+          "year": "2017",
+          "date": "2017-08-21",
+          "doi": "10.1038/nmeth.4402",
+          "cited": 4661,
+          "license": "",
+          "pdf": "https://europepmc.org/articles/PMC5764547?pdf=render",
+          "keywords": [
+            "Algorithms",
+            "Models, Biological",
+            "Computer Simulation"
+          ],
+          "tasks": [
+            "trajectory"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Single-cell trajectories can unveil how gene regulation governs cell fate decisions. However, learning the structure of complex trajectories with multiple branches remains a challenging computational problem. We present Monocle 2, an algorithm that uses reversed graph embedding to describe multiple fate decisions in a fully unsupervised manner. We applied Monocle 2 to two studies of blood development and found that mutations in the genes encoding key lineage transcription factors divert cells to alternative fates.",
+          "url": "https://doi.org/10.1038/nmeth.4402"
+        },
+        {
           "id": "MED:30787437",
           "title": "The single-cell transcriptional landscape of mammalian organogenesis.",
           "method": "",
@@ -5572,33 +5595,6 @@
           ],
           "abstract": "A flexible statistical framework is developed for the analysis of read counts from RNA-Seq gene expression studies. It provides the ability to analyse complex experiments involving multiple treatment conditions and blocking variables while still taking full account of biological variation. Biological variation between RNA samples is estimated separately from the technical variation associated with sequencing technologies. Novel empirical Bayes methods allow each gene to have its own specific variability, even when there are relatively few biological replicates from which to estimate such variability. The pipeline is implemented in the edgeR package of the Bioconductor project. A case study analysis of carcinoma data demonstrates the ability of generalized linear model methods (GLMs) to detect differential expression in a paired design, and even to detect tumour-specific expression changes. The case study demonstrates the need to allow for gene-specific variability, rather than assuming a common dispersion across genes or a fixed relationship between abundance and variability. Genewise dispersions de-prioritize genes with inconsistent results and allow the main analysis to focus on changes that are consistent between biological replicates. Parallel computational approaches are developed to make non-linear model fitting faster and more reliable, making the application of GLMs to genomic data more convenient and practical. Simulations demonstrate the ability of adjusted profile likelihood estimators to return accurate estimators of biological variability in complex situations. When variation is gene-specific, empirical Bayes estimators provide an advantageous compromise between the extremes of assuming common dispersion or separate genewise dispersion. The methods developed here can also be applied to count data arising from DNA-Seq applications, including ChIP-Seq for epigenetic marks and DNA methylation analyses.",
           "url": "https://doi.org/10.1093/nar/gks042"
-        },
-        {
-          "id": "MED:28825705",
-          "title": "Reversed graph embedding resolves complex single-cell trajectories.",
-          "method": "",
-          "authors": "Qiu X, Mao Q, Tang Y, Wang L, Chawla R, Pliner HA, Trapnell C.",
-          "journal": "Nature methods",
-          "year": "2017",
-          "date": "2017-08-21",
-          "doi": "10.1038/nmeth.4402",
-          "cited": 4435,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC5764547?pdf=render",
-          "keywords": [
-            "Algorithms",
-            "Models, Biological",
-            "Computer Simulation"
-          ],
-          "tasks": [
-            "trajectory"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Single-cell trajectories can unveil how gene regulation governs cell fate decisions. However, learning the structure of complex trajectories with multiple branches remains a challenging computational problem. We present Monocle 2, an algorithm that uses reversed graph embedding to describe multiple fate decisions in a fully unsupervised manner. We applied Monocle 2 to two studies of blood development and found that mutations in the genes encoding key lineage transcription factors divert cells to alternative fates.",
-          "url": "https://doi.org/10.1038/nmeth.4402"
         },
         {
           "id": "MED:31870423",
@@ -5666,7 +5662,7 @@
           "year": "2015",
           "date": "2015-12-10",
           "doi": "10.1186/s13059-015-0844-5",
-          "cited": 3195,
+          "cited": 3239,
           "license": "cc by",
           "pdf": "https://genomebiology.biomedcentral.com/track/pdf/10.1186/s13059-015-0844-5",
           "keywords": [],
@@ -6109,6 +6105,33 @@
           "url": "https://doi.org/10.1038/s41467-024-55325-4"
         },
         {
+          "id": "MED:39820750",
+          "title": "Enhanced sensitivity and scalability with a Chip-Tip workflow enables deep single-cell proteomics.",
+          "method": "",
+          "authors": "Ye Z, Sabatier P, van der Hoeven L, Lechner MY, Phlairaharn T, Guzman UH, Liu Z, Huang H, Huang M, Li X, Hartlmayr D, Izaguirre F, Seth A, Joshi HJ, Rodin S, Grinnemo KH, Hørning OB, Bekker-Jensen DB, Bache N, Olsen JV.",
+          "journal": "Nature methods",
+          "year": "2025",
+          "date": "2025-01-16",
+          "doi": "10.1038/s41592-024-02558-2",
+          "cited": 133,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11903336?pdf=render",
+          "keywords": [
+            "Proteome",
+            "Proteomics",
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "trajectory"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Single-cell proteomics (SCP) promises to revolutionize biomedicine by providing an unparalleled view of the proteome in individual cells. Here, we present a high-sensitivity SCP workflow named Chip-Tip, identifying >5,000 proteins in individual HeLa cells. It also facilitated direct detection of post-translational modifications in single cells, making the need for specific post-translational modification-enrichment unnecessary. Our study demonstrates the feasibility of processing up to 120 label-free SCP samples per day. An optimized tissue dissociation buffer enabled effective single-cell disaggregation of drug-treated cancer cell spheroids, refining overall SCP analysis. Analyzing nondirected human-induced pluripotent stem cell differentiation, we consistently quantified stem cell markers OCT4 and SOX2 in human-induced pluripotent stem cells and lineage markers such as GATA4 (endoderm), HAND1 (mesoderm) and MAP2 (ectoderm) in different embryoid body cells. Our workflow sets a benchmark in SCP for sensitivity and throughput, with broad applications in basic biology and biomedicine for identification of cell type-specific markers and therapeutic targets.",
+          "url": "https://doi.org/10.1038/s41592-024-02558-2"
+        },
+        {
           "id": "MED:40081369",
           "title": "Simultaneous CRISPR screening and spatial transcriptomics reveal intracellular, intercellular, and functional transcriptional circuits.",
           "method": "",
@@ -6144,33 +6167,6 @@
           "url": "https://doi.org/10.1016/j.cell.2025.02.012"
         },
         {
-          "id": "MED:39820750",
-          "title": "Enhanced sensitivity and scalability with a Chip-Tip workflow enables deep single-cell proteomics.",
-          "method": "",
-          "authors": "Ye Z, Sabatier P, van der Hoeven L, Lechner MY, Phlairaharn T, Guzman UH, Liu Z, Huang H, Huang M, Li X, Hartlmayr D, Izaguirre F, Seth A, Joshi HJ, Rodin S, Grinnemo KH, Hørning OB, Bekker-Jensen DB, Bache N, Olsen JV.",
-          "journal": "Nature methods",
-          "year": "2025",
-          "date": "2025-01-16",
-          "doi": "10.1038/s41592-024-02558-2",
-          "cited": 126,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11903336?pdf=render",
-          "keywords": [
-            "Proteome",
-            "Proteomics",
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "trajectory"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Single-cell proteomics (SCP) promises to revolutionize biomedicine by providing an unparalleled view of the proteome in individual cells. Here, we present a high-sensitivity SCP workflow named Chip-Tip, identifying >5,000 proteins in individual HeLa cells. It also facilitated direct detection of post-translational modifications in single cells, making the need for specific post-translational modification-enrichment unnecessary. Our study demonstrates the feasibility of processing up to 120 label-free SCP samples per day. An optimized tissue dissociation buffer enabled effective single-cell disaggregation of drug-treated cancer cell spheroids, refining overall SCP analysis. Analyzing nondirected human-induced pluripotent stem cell differentiation, we consistently quantified stem cell markers OCT4 and SOX2 in human-induced pluripotent stem cells and lineage markers such as GATA4 (endoderm), HAND1 (mesoderm) and MAP2 (ectoderm) in different embryoid body cells. Our workflow sets a benchmark in SCP for sensitivity and throughput, with broad applications in basic biology and biomedicine for identification of cell type-specific markers and therapeutic targets.",
-          "url": "https://doi.org/10.1038/s41592-024-02558-2"
-        },
-        {
           "id": "MED:41107232",
           "title": "Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors.",
           "method": "",
@@ -6197,6 +6193,33 @@
           ],
           "abstract": "Recent advancements in spatial transcriptomics technologies have significantly enhanced resolution and throughput, underscoring an urgent need for systematic benchmarking. Here, we generate serial tissue sections from colon adenocarcinoma, hepatocellular carcinoma, and ovarian cancer samples for systematic evaluation. Using these uniformly processed samples, we generate spatial transcriptomics data across four high-throughput platforms with subcellular resolution: Stereo-seq v1.3, Visium HD FFPE, CosMx 6K, and Xenium 5K. To establish ground truth datasets, we profile proteins on tissue sections adjacent to all platforms using CODEX and perform single-cell RNA sequencing on the same samples. Leveraging manual nuclear segmentation and detailed annotations, we systematically assess each platform's performance across capture sensitivity, specificity, diffusion control, cell segmentation, cell annotation, spatial clustering, and concordance with adjacent CODEX. The uniformly generated and processed multi-omics dataset could advance computational method development and biological discoveries. The dataset is accessible via SPATCH, a user-friendly web server for visualization and download.",
           "url": "https://doi.org/10.1038/s41467-025-64292-3"
+        },
+        {
+          "id": "MED:40294241",
+          "title": "Single-cell Transcriptional Atlas of Human Hematopoiesis Reveals Genetic and Hierarchy-Based Determinants of Aberrant AML Differentiation.",
+          "method": "",
+          "authors": "Zeng AGX, Iacobucci I, Shah S, Mitchell A, Wong G, Bansal S, Chen D, Gao Q, Kim H, Kennedy JA, Arruda A, Minden MD, Haferlach T, Mullighan CG, Dick JE.",
+          "journal": "Blood cancer discovery",
+          "year": "2025",
+          "date": "2025-07-01",
+          "doi": "10.1158/2643-3230.bcd-24-0342",
+          "cited": 116,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12209776?pdf=render",
+          "keywords": [
+            "Cell Differentiation",
+            "Hematopoiesis",
+            "Leukemia, Myeloid, Acute",
+            "Single-Cell Analysis",
+            "Transcriptome"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Therapeutic targeting of acute myeloid leukemia (AML) is hampered by intra- and inter-tumoral cell state heterogeneity. To develop a more precise understanding of AML cell states, we constructed a reference atlas of human hematopoiesis from 263,159 single-cell transcriptomes spanning 55 cellular states. Using this atlas, we mapped more than 1.2 million cells spanning 318 leukemia samples, revealing 12 recurrent patterns of aberrant differentiation in AML. Notably, this uncovered unexpected AML cell states resembling lymphoid and erythroid progenitors that were prognostic within the clinically heterogeneous context of normal karyotype AML, independent of genomic classifications. Systematic mapping of genotype-to-phenotype associations revealed specific differentiation landscapes associated with more than 45 genetic drivers. Importantly, distinct cellular hierarchies can arise from samples sharing the same genetic driver, potentially reflecting distinct cellular origins for disease-sustaining leukemia stem cells. Thus, precise mapping of malignant cell states provides insights into leukemogenesis and refines disease classification in acute leukemia. Significance We present a single-cell reference atlas of human hematopoiesis and a computational tool for rapid mapping and classification of healthy and leukemic cells. Applied to AML, this has enabled single-cell analysis at the scale of hundreds of patient samples, revealing the full breadth of derailment of differentiation in AML. See related commentary by Berger and Penter, p. 280.",
+          "url": "https://doi.org/10.1158/2643-3230.bcd-24-0342"
         },
         {
           "id": "MED:41266321",
@@ -6348,7 +6371,7 @@
           "year": "2025",
           "date": "2025-05-09",
           "doi": "10.1038/s41588-025-02168-4",
-          "cited": 96,
+          "cited": 103,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC12081298?pdf=render",
           "keywords": [
@@ -6370,31 +6393,66 @@
           "url": "https://doi.org/10.1038/s41588-025-02168-4"
         },
         {
-          "id": "MED:40294241",
-          "title": "Single-cell Transcriptional Atlas of Human Hematopoiesis Reveals Genetic and Hierarchy-Based Determinants of Aberrant AML Differentiation.",
+          "id": "MED:40307555",
+          "title": "Single-cell transcriptomics reveal how root tissues adapt to soil stress.",
           "method": "",
-          "authors": "Zeng AGX, Iacobucci I, Shah S, Mitchell A, Wong G, Bansal S, Chen D, Gao Q, Kim H, Kennedy JA, Arruda A, Minden MD, Haferlach T, Mullighan CG, Dick JE.",
-          "journal": "Blood cancer discovery",
+          "authors": "Zhu M, Hsu CW, Peralta Ogorek LL, Taylor IW, La Cavera S, Oliveira DM, Verma L, Mehra P, Mijar M, Sadanandom A, Perez-Cota F, Boerjan W, Nolan TM, Bennett MJ, Benfey PN, Pandey BK.",
+          "journal": "Nature",
           "year": "2025",
-          "date": "2025-07-01",
-          "doi": "10.1158/2643-3230.bcd-24-0342",
-          "cited": 93,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12209776?pdf=render",
+          "date": "2025-04-30",
+          "doi": "10.1038/s41586-025-08941-z",
+          "cited": 99,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12176638?pdf=render",
           "keywords": [
-            "Cell Differentiation",
-            "Hematopoiesis",
-            "Leukemia, Myeloid, Acute",
+            "Plant Roots",
+            "Soil",
             "Single-Cell Analysis",
-            "Transcriptome"
+            "Transcriptome",
+            "Oryza"
           ],
-          "tasks": [],
+          "tasks": [
+            "spatial"
+          ],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "Therapeutic targeting of acute myeloid leukemia (AML) is hampered by intra- and inter-tumoral cell state heterogeneity. To develop a more precise understanding of AML cell states, we constructed a reference atlas of human hematopoiesis from 263,159 single-cell transcriptomes spanning 55 cellular states. Using this atlas, we mapped more than 1.2 million cells spanning 318 leukemia samples, revealing 12 recurrent patterns of aberrant differentiation in AML. Notably, this uncovered unexpected AML cell states resembling lymphoid and erythroid progenitors that were prognostic within the clinically heterogeneous context of normal karyotype AML, independent of genomic classifications. Systematic mapping of genotype-to-phenotype associations revealed specific differentiation landscapes associated with more than 45 genetic drivers. Importantly, distinct cellular hierarchies can arise from samples sharing the same genetic driver, potentially reflecting distinct cellular origins for disease-sustaining leukemia stem cells. Thus, precise mapping of malignant cell states provides insights into leukemogenesis and refines disease classification in acute leukemia. Significance We present a single-cell reference atlas of human hematopoiesis and a computational tool for rapid mapping and classification of healthy and leukemic cells. Applied to AML, this has enabled single-cell analysis at the scale of hundreds of patient samples, revealing the full breadth of derailment of differentiation in AML. See related commentary by Berger and Penter, p. 280.",
-          "url": "https://doi.org/10.1158/2643-3230.bcd-24-0342"
+          "abstract": "Land plants thrive in soils showing vastly different properties and environmental stresses 1 . Root systems can adapt to contrasting soil conditions and stresses, yet how their responses are programmed at the individual cell scale remains unclear. Using single-cell RNA sequencing and spatial transcriptomic approaches, we showed major expression changes in outer root cell types when comparing the single-cell transcriptomes of rice roots grown in gel versus soil conditions. These tissue-specific transcriptional responses are related to nutrient homeostasis, cell wall integrity and defence in response to heterogeneous soil versus homogeneous gel growth conditions. We also demonstrate how the model soil stress, termed compaction, triggers expression changes in cell wall remodelling and barrier formation in outer and inner root tissues, regulated by abscisic acid released from phloem cells. Our study reveals how root tissues communicate and adapt to contrasting soil conditions at single-cell resolution.",
+          "url": "https://doi.org/10.1038/s41586-025-08941-z"
+        },
+        {
+          "id": "MED:40855431",
+          "title": "Single-cell multi-omics in cancer immunotherapy: from tumor heterogeneity to personalized precision treatment.",
+          "method": "",
+          "authors": "Le J, Dian Y, Zhao D, Guo Z, Luo Z, Chen X, Zeng F, Deng G.",
+          "journal": "Molecular cancer",
+          "year": "2025",
+          "date": "2025-08-25",
+          "doi": "10.1186/s12943-025-02426-3",
+          "cited": 91,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12376342?pdf=render",
+          "keywords": [
+            "Immunotherapy",
+            "Personalized Therapy",
+            "Tumor Heterogeneity",
+            "Single-cell Sequencing",
+            "Neoplasms",
+            "Immunotherapy",
+            "Genomics",
+            "Single-Cell Analysis",
+            "Precision Medicine"
+          ],
+          "tasks": [
+            "spatial"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cancer immunotherapy has revolutionized clinical oncology; however, the inherent complexity and heterogeneity of cancer present substantial challenges to achieving broad therapeutic efficacy. Tumor heterogeneity manifests not only among different patients but also within individual tumors, further complicating personalized treatment approaches. Single-cell sequencing technologies encompassing genomics, transcriptomics, epigenomics, proteomics, and spatial omics have significantly enhanced our ability to dissect tumor heterogeneity at single-cell resolution with multi-layered depth. These approaches have illuminated tumor biology, immune escape mechanisms, treatment resistance, and patient-specific immune response mechanisms, thereby substantially advancing precision oncology strategies. This review systematically examines recent advances in single-cell multi-omics technologies across various cancer research areas, emphasizing their transformative impacts on understanding tumor heterogeneity, immunotherapy, minimal residual disease monitoring, and neoantigen discovery. Additionally, we discuss current technical and analytical limitations and unresolved questions associated with single-cell technologies. We anticipate single-cell multi-omics technologies will become central to precision oncology, facilitating truly personalized therapeutic interventions.",
+          "url": "https://doi.org/10.1186/s12943-025-02426-3"
         },
         {
           "id": "MED:40205583",
@@ -6463,35 +6521,6 @@
           ],
           "abstract": "In recent years, significant advancements in biochemistry, materials science, engineering, and computer-aided testing have driven the development of high-throughput tools for profiling genetic information. Single-cell RNA sequencing (scRNA-seq) technologies have established themselves as key tools for dissecting genetic sequences at the level of single cells. These technologies reveal cellular diversity and allow for the exploration of cell states and transformations with exceptional resolution. Unlike bulk sequencing, which provides population-averaged data, scRNA-seq can detect cell subtypes or gene expression variations that would otherwise be overlooked. However, a key limitation of scRNA-seq is its inability to preserve spatial information about the RNA transcriptome, as the process requires tissue dissociation and cell isolation. Spatial transcriptomics is a pivotal advancement in medical biotechnology, facilitating the identification of molecules such as RNA in their original spatial context within tissue sections at the single-cell level. This capability offers a substantial advantage over traditional single-cell sequencing techniques. Spatial transcriptomics offers valuable insights into a wide range of biomedical fields, including neurology, embryology, cancer research, immunology, and histology. This review highlights single-cell sequencing approaches, recent technological developments, associated challenges, various techniques for expression data analysis, and their applications in disciplines such as cancer research, microbiology, neuroscience, reproductive biology, and immunology. It highlights the critical role of single-cell sequencing tools in characterizing the dynamic nature of individual cells.",
           "url": "https://doi.org/10.3389/abp.2025.13922"
-        },
-        {
-          "id": "MED:40307555",
-          "title": "Single-cell transcriptomics reveal how root tissues adapt to soil stress.",
-          "method": "",
-          "authors": "Zhu M, Hsu CW, Peralta Ogorek LL, Taylor IW, La Cavera S, Oliveira DM, Verma L, Mehra P, Mijar M, Sadanandom A, Perez-Cota F, Boerjan W, Nolan TM, Bennett MJ, Benfey PN, Pandey BK.",
-          "journal": "Nature",
-          "year": "2025",
-          "date": "2025-04-30",
-          "doi": "10.1038/s41586-025-08941-z",
-          "cited": 89,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12176638?pdf=render",
-          "keywords": [
-            "Plant Roots",
-            "Soil",
-            "Single-Cell Analysis",
-            "Transcriptome",
-            "Oryza"
-          ],
-          "tasks": [
-            "spatial"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Land plants thrive in soils showing vastly different properties and environmental stresses 1 . Root systems can adapt to contrasting soil conditions and stresses, yet how their responses are programmed at the individual cell scale remains unclear. Using single-cell RNA sequencing and spatial transcriptomic approaches, we showed major expression changes in outer root cell types when comparing the single-cell transcriptomes of rice roots grown in gel versus soil conditions. These tissue-specific transcriptional responses are related to nutrient homeostasis, cell wall integrity and defence in response to heterogeneous soil versus homogeneous gel growth conditions. We also demonstrate how the model soil stress, termed compaction, triggers expression changes in cell wall remodelling and barrier formation in outer and inner root tissues, regulated by abscisic acid released from phloem cells. Our study reveals how root tissues communicate and adapt to contrasting soil conditions at single-cell resolution.",
-          "url": "https://doi.org/10.1038/s41586-025-08941-z"
         },
         {
           "id": "MED:39833687",
@@ -6711,39 +6740,6 @@
           "url": "https://doi.org/10.1038/s41590-025-02267-8"
         },
         {
-          "id": "MED:40855431",
-          "title": "Single-cell multi-omics in cancer immunotherapy: from tumor heterogeneity to personalized precision treatment.",
-          "method": "",
-          "authors": "Le J, Dian Y, Zhao D, Guo Z, Luo Z, Chen X, Zeng F, Deng G.",
-          "journal": "Molecular cancer",
-          "year": "2025",
-          "date": "2025-08-25",
-          "doi": "10.1186/s12943-025-02426-3",
-          "cited": 70,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12376342?pdf=render",
-          "keywords": [
-            "Immunotherapy",
-            "Personalized Therapy",
-            "Tumor Heterogeneity",
-            "Single-cell Sequencing",
-            "Neoplasms",
-            "Immunotherapy",
-            "Genomics",
-            "Single-Cell Analysis",
-            "Precision Medicine"
-          ],
-          "tasks": [
-            "spatial"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cancer immunotherapy has revolutionized clinical oncology; however, the inherent complexity and heterogeneity of cancer present substantial challenges to achieving broad therapeutic efficacy. Tumor heterogeneity manifests not only among different patients but also within individual tumors, further complicating personalized treatment approaches. Single-cell sequencing technologies encompassing genomics, transcriptomics, epigenomics, proteomics, and spatial omics have significantly enhanced our ability to dissect tumor heterogeneity at single-cell resolution with multi-layered depth. These approaches have illuminated tumor biology, immune escape mechanisms, treatment resistance, and patient-specific immune response mechanisms, thereby substantially advancing precision oncology strategies. This review systematically examines recent advances in single-cell multi-omics technologies across various cancer research areas, emphasizing their transformative impacts on understanding tumor heterogeneity, immunotherapy, minimal residual disease monitoring, and neoantigen discovery. Additionally, we discuss current technical and analytical limitations and unresolved questions associated with single-cell technologies. We anticipate single-cell multi-omics technologies will become central to precision oncology, facilitating truly personalized therapeutic interventions.",
-          "url": "https://doi.org/10.1186/s12943-025-02426-3"
-        },
-        {
           "id": "MED:40931012",
           "title": "Integrated single-cell atlas of human atherosclerotic plaques.",
           "method": "",
@@ -6907,7 +6903,7 @@
           "year": "2024",
           "date": "2023-05-08",
           "doi": "10.1038/s41587-023-01773-0",
-          "cited": 2837,
+          "cited": 2934,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC10869269?pdf=render",
           "keywords": [
@@ -8132,6 +8128,35 @@
           "url": "https://doi.org/10.1093/bioadv/vbaf060"
         },
         {
+          "id": "MED:40372465",
+          "title": "DeepAllo: allosteric site prediction using protein language model (pLM) with multitask learning.",
+          "method": "DeepAllo",
+          "authors": "Khokhar M, Keskin O, Gursoy A.",
+          "journal": "Bioinformatics (Oxford, England)",
+          "year": "2025",
+          "date": "2025-06-01",
+          "doi": "10.1093/bioinformatics/btaf294",
+          "cited": 22,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12145174?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Computational Biology",
+            "Allosteric Site",
+            "Software",
+            "Machine Learning"
+          ],
+          "tasks": [
+            "language-model"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Motivation Allostery, the process by which binding at one site perturbs a distant site, is being rendered as a key focus in the field of drug development with its substantial impact on protein function. The identification of allosteric pockets (sites) is a challenging task and several techniques have been developed, including Machine Learning to predict allosteric pockets that utilize both static and pocket features. Results Our work, DeepAllo, is the first study that combines fine-tuned protein language model (pLM) with FPocket features and shows an increase in prediction performance of allosteric sites over previous studies. The pLM model was fine-tuned on AlloSteric Database (ASD) in Multitask Learning setting and was further used as a feature extractor to train XGBoost and AutoML models. The best model predicts allosteric pockets with 89.66% F1 score and 90.5% of allosteric pockets in the top 3 positions, outperforming previous results. A case study has been performed on proteins with known allosteric pockets, which shows the proof of our approach. Moreover, an effort was made to explain the pLM by visualizing its attention mechanism among allosteric and non-allosteric residues. Availability and implementation The source code is available on GitHub (https://github.com/MoaazK/deepallo) and archived on Zenodo (DOI: 10.5281/zenodo.15255379). The trained model is hosted on Hugging Face (DOI: 10.57967/hf/5198). The dataset used for training and evaluation is archived on Zenodo (DOI: 10.5281/zenodo.15255437).",
+          "url": "https://doi.org/10.1093/bioinformatics/btaf294"
+        },
+        {
           "id": "MED:40233800",
           "title": "Emerging frontiers in protein structure prediction following the AlphaFold revolution.",
           "method": "",
@@ -8198,35 +8223,6 @@
           ],
           "abstract": "Viruses are genetic parasites of cellular life. Tolerance to genetic change, high mutation rates, adaptations to hosts, and immune escape have driven extensive sequence divergence of viral genes, hampering phylogenetic inference and functional annotation. Protein structure, however, is more conserved, allowing searches for distant homologs and revealing otherwise obscured evolutionary histories. Viruses are underrepresented in current protein structure databases, but this can be addressed by recent advances in machine learning. Using AlphaFold2-ColabFold and ESMFold, we predicted structures for >85,000 proteins from >4400 viruses, expanding viral coverage 30 times compared to experimental structures. Using this data, we map form and function across the human and animal virosphere and examine the evolutionary history of viral class-I fusion glycoproteins, revealing the potential origins of coronavirus spike glycoprotein. Our database, Viro3D ( https://viro3d.cvr.gla.ac.uk/ ), will allow the virology community to fully benefit from the structure prediction revolution, facilitating fundamental molecular virology and structure-informed design of therapies and vaccines.",
           "url": "https://doi.org/10.1038/s44320-025-00147-9"
-        },
-        {
-          "id": "MED:40372465",
-          "title": "DeepAllo: allosteric site prediction using protein language model (pLM) with multitask learning.",
-          "method": "DeepAllo",
-          "authors": "Khokhar M, Keskin O, Gursoy A.",
-          "journal": "Bioinformatics (Oxford, England)",
-          "year": "2025",
-          "date": "2025-06-01",
-          "doi": "10.1093/bioinformatics/btaf294",
-          "cited": 19,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12145174?pdf=render",
-          "keywords": [
-            "Proteins",
-            "Computational Biology",
-            "Allosteric Site",
-            "Software",
-            "Machine Learning"
-          ],
-          "tasks": [
-            "language-model"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Motivation Allostery, the process by which binding at one site perturbs a distant site, is being rendered as a key focus in the field of drug development with its substantial impact on protein function. The identification of allosteric pockets (sites) is a challenging task and several techniques have been developed, including Machine Learning to predict allosteric pockets that utilize both static and pocket features. Results Our work, DeepAllo, is the first study that combines fine-tuned protein language model (pLM) with FPocket features and shows an increase in prediction performance of allosteric sites over previous studies. The pLM model was fine-tuned on AlloSteric Database (ASD) in Multitask Learning setting and was further used as a feature extractor to train XGBoost and AutoML models. The best model predicts allosteric pockets with 89.66% F1 score and 90.5% of allosteric pockets in the top 3 positions, outperforming previous results. A case study has been performed on proteins with known allosteric pockets, which shows the proof of our approach. Moreover, an effort was made to explain the pLM by visualizing its attention mechanism among allosteric and non-allosteric residues. Availability and implementation The source code is available on GitHub (https://github.com/MoaazK/deepallo) and archived on Zenodo (DOI: 10.5281/zenodo.15255379). The trained model is hosted on Hugging Face (DOI: 10.57967/hf/5198). The dataset used for training and evaluation is archived on Zenodo (DOI: 10.5281/zenodo.15255437).",
-          "url": "https://doi.org/10.1093/bioinformatics/btaf294"
         },
         {
           "id": "MED:40077608",
@@ -8765,7 +8761,7 @@
           "year": "2013",
           "date": "2012-11-29",
           "doi": "10.1093/nar/gks1094",
-          "cited": 3488,
+          "cited": 3536,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC3531103?pdf=render",
           "keywords": [
@@ -9000,7 +8996,7 @@
           "year": "2023",
           "date": "2023-01-01",
           "doi": "10.1093/bioinformatics/btac757",
-          "cited": 1359,
+          "cited": 1425,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC9805564?pdf=render",
           "keywords": [
@@ -9249,7 +9245,7 @@
           "year": "2003",
           "date": "2003-01-06",
           "doi": "10.1186/gb-2003-4-1-r7",
-          "cited": 616,
+          "cited": 619,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC151291?pdf=render",
           "keywords": [
@@ -10680,6 +10676,33 @@
           "url": "https://doi.org/10.1038/s41573-021-00195-4"
         },
         {
+          "id": "MED:22035460",
+          "title": "Molecular dynamics simulations and drug discovery.",
+          "method": "",
+          "authors": "Durrant JD, McCammon JA.",
+          "journal": "BMC biology",
+          "year": "2011",
+          "date": "2011-10-28",
+          "doi": "10.1186/1741-7007-9-71",
+          "cited": 871,
+          "license": "cc by",
+          "pdf": "https://bmcbiol.biomedcentral.com/counter/pdf/10.1186/1741-7007-9-71",
+          "keywords": [
+            "Drug Discovery",
+            "Molecular Dynamics Simulation"
+          ],
+          "tasks": [
+            "generation",
+            "affinity"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "This review discusses the many roles atomistic computer simulations of macromolecular (for example, protein) receptors and their associated small-molecule ligands can play in drug discovery, including the identification of cryptic or allosteric binding sites, the enhancement of traditional virtual-screening methodologies, and the direct prediction of small-molecule binding energies. The limitations of current simulation methodologies, including the high computational costs and approximations of molecular forces required, are also discussed. With constant improvements in both computer power and algorithm design, the future of computer-aided drug design is promising; molecular dynamics simulations are likely to play an increasingly important role.",
+          "url": "https://doi.org/10.1186/1741-7007-9-71"
+        },
+        {
           "id": "MED:28959952",
           "title": "Deubiquitylating enzymes and drug discovery: emerging opportunities.",
           "method": "",
@@ -10701,33 +10724,6 @@
           ],
           "abstract": "More than a decade after a Nobel Prize was awarded for the discovery of the ubiquitin-proteasome system and clinical approval of proteasome and ubiquitin E3 ligase inhibitors, first-generation deubiquitylating enzyme (DUB) inhibitors are now approaching clinical trials. However, although our knowledge of the physiological and pathophysiological roles of DUBs has evolved tremendously, the clinical development of selective DUB inhibitors has been challenging. In this Review, we discuss these issues and highlight recent advances in our understanding of DUB enzymology and biology as well as technological improvements that have contributed to the current interest in DUBs as therapeutic targets in diseases ranging from oncology to neurodegeneration.",
           "url": "https://doi.org/10.1038/nrd.2017.152"
-        },
-        {
-          "id": "MED:22035460",
-          "title": "Molecular dynamics simulations and drug discovery.",
-          "method": "",
-          "authors": "Durrant JD, McCammon JA.",
-          "journal": "BMC biology",
-          "year": "2011",
-          "date": "2011-10-28",
-          "doi": "10.1186/1741-7007-9-71",
-          "cited": 856,
-          "license": "cc by",
-          "pdf": "https://bmcbiol.biomedcentral.com/counter/pdf/10.1186/1741-7007-9-71",
-          "keywords": [
-            "Drug Discovery",
-            "Molecular Dynamics Simulation"
-          ],
-          "tasks": [
-            "generation",
-            "affinity"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "This review discusses the many roles atomistic computer simulations of macromolecular (for example, protein) receptors and their associated small-molecule ligands can play in drug discovery, including the identification of cryptic or allosteric binding sites, the enhancement of traditional virtual-screening methodologies, and the direct prediction of small-molecule binding energies. The limitations of current simulation methodologies, including the high computational costs and approximations of molecular forces required, are also discussed. With constant improvements in both computer power and algorithm design, the future of computer-aided drug design is promising; molecular dynamics simulations are likely to play an increasingly important role.",
-          "url": "https://doi.org/10.1186/1741-7007-9-71"
         },
         {
           "id": "MED:29392184",
@@ -10936,7 +10932,7 @@
           "year": "2001",
           "date": "2001-03-01",
           "doi": "10.1289/ehp.01109s169",
-          "cited": 668,
+          "cited": 675,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC1240543?pdf=render",
           "keywords": [
@@ -11064,6 +11060,40 @@
           "url": "https://doi.org/10.1016/j.lfs.2020.117592"
         },
         {
+          "id": "MED:28520521",
+          "title": "Three-Dimensional Cell Cultures in Drug Discovery and Development.",
+          "method": "",
+          "authors": "Fang Y, Eglen RM.",
+          "journal": "SLAS discovery : advancing life sciences R & D",
+          "year": "2017",
+          "date": "2017-06-01",
+          "doi": "10.1177/1087057117696795",
+          "cited": 619,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC5448717?pdf=render",
+          "keywords": [
+            "Safety",
+            "Toxicity",
+            "Screening",
+            "Disease models",
+            "efficacy",
+            "Organoids",
+            "3D Cell Culture",
+            "Organs-on-chips",
+            "Multicellular Spheroid",
+            "3D Bioprinting"
+          ],
+          "tasks": [
+            "property"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "The past decades have witnessed significant efforts toward the development of three-dimensional (3D) cell cultures as systems that better mimic in vivo physiology. Today, 3D cell cultures are emerging, not only as a new tool in early drug discovery but also as potential therapeutics to treat disease. In this review, we assess leading 3D cell culture technologies and their impact on drug discovery, including spheroids, organoids, scaffolds, hydrogels, organs-on-chips, and 3D bioprinting. We also discuss the implementation of these technologies in compound identification, screening, and development, ranging from disease modeling to assessment of efficacy and safety profiles.",
+          "url": "https://doi.org/10.1177/1087057117696795"
+        },
+        {
           "id": "MED:37592012",
           "title": "Molecular docking as a tool for the discovery of molecular targets of nutraceuticals in diseases management.",
           "method": "",
@@ -11090,40 +11120,6 @@
           ],
           "abstract": "Molecular docking is a computational technique that predicts the binding affinity of ligands to receptor proteins. Although it has potential uses in nutraceutical research, it has developed into a formidable tool for drug development. Bioactive substances called nutraceuticals are present in food sources and can be used in the management of diseases. Finding their molecular targets can help in the creation of disease-specific new therapies. The purpose of this review was to explore molecular docking's application to the study of dietary supplements and disease management. First, an overview of the fundamentals of molecular docking and the various software tools available for docking was presented. The limitations and difficulties of using molecular docking in nutraceutical research are also covered, including the reliability of scoring functions and the requirement for experimental validation. Additionally, there was a focus on the identification of molecular targets for nutraceuticals in numerous disease models, including those for sickle cell disease, cancer, cardiovascular, gut, reproductive, and neurodegenerative disorders. We further highlighted biochemistry pathways and models from recent studies that have revealed molecular mechanisms to pinpoint new nutraceuticals' effects on disease pathogenesis. It is convincingly true that molecular docking is a useful tool for identifying the molecular targets of nutraceuticals in the management of diseases. It may offer information about how nutraceuticals work and support the creation of new therapeutics. Therefore, molecular docking has a bright future in nutraceutical research and has a lot of potentials to lead to the creation of brand-new medicines for the treatment of disease.",
           "url": "https://doi.org/10.1038/s41598-023-40160-2"
-        },
-        {
-          "id": "MED:28520521",
-          "title": "Three-Dimensional Cell Cultures in Drug Discovery and Development.",
-          "method": "",
-          "authors": "Fang Y, Eglen RM.",
-          "journal": "SLAS discovery : advancing life sciences R & D",
-          "year": "2017",
-          "date": "2017-06-01",
-          "doi": "10.1177/1087057117696795",
-          "cited": 604,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC5448717?pdf=render",
-          "keywords": [
-            "Safety",
-            "Toxicity",
-            "Screening",
-            "Disease models",
-            "efficacy",
-            "Organoids",
-            "3D Cell Culture",
-            "Organs-on-chips",
-            "Multicellular Spheroid",
-            "3D Bioprinting"
-          ],
-          "tasks": [
-            "property"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "The past decades have witnessed significant efforts toward the development of three-dimensional (3D) cell cultures as systems that better mimic in vivo physiology. Today, 3D cell cultures are emerging, not only as a new tool in early drug discovery but also as potential therapeutics to treat disease. In this review, we assess leading 3D cell culture technologies and their impact on drug discovery, including spheroids, organoids, scaffolds, hydrogels, organs-on-chips, and 3D bioprinting. We also discuss the implementation of these technologies in compound identification, screening, and development, ranging from disease modeling to assessment of efficacy and safety profiles.",
-          "url": "https://doi.org/10.1177/1087057117696795"
         },
         {
           "id": "MED:36180795",
@@ -11950,39 +11946,6 @@
           "url": "https://doi.org/10.1186/s13020-025-01075-4"
         },
         {
-          "id": "MED:39284102",
-          "title": "Next-Gen Therapeutics: Pioneering Drug Discovery with iPSCs, Genomics, AI, and Clinical Trials in a Dish.",
-          "method": "Next-Gen Therapeutics",
-          "authors": "Yildirim Z, Swanson K, Wu X, Zou J, Wu J.",
-          "journal": "Annual review of pharmacology and toxicology",
-          "year": "2025",
-          "date": "2024-12-17",
-          "doi": "10.1146/annurev-pharmtox-022724-095035",
-          "cited": 31,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12011342?pdf=render",
-          "keywords": [
-            "Cardiotoxicity",
-            "drug discovery",
-            "Ipsc",
-            "Clinical Trials In A Dish",
-            "Genomics",
-            "Artificial Intelligence",
-            "Drug Discovery",
-            "Induced Pluripotent Stem Cells"
-          ],
-          "tasks": [
-            "generation",
-            "property"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "In the high-stakes arena of drug discovery, the journey from bench to bedside is hindered by a daunting 92% failure rate, primarily due to unpredicted toxicities and inadequate therapeutic efficacy in clinical trials. The FDA Modernization Act 2.0 heralds a transformative approach, advocating for the integration of alternative methods to conventional animal testing, including cell-based assays that employ human induced pluripotent stem cell (iPSC)-derived organoids, and organ-on-a-chip technologies, in conjunction with sophisticated artificial intelligence (AI) methodologies. Our review explores the innovative capacity of iPSC-derived clinical trial in a dish models designed for cardiovascular disease research. We also highlight how integrating iPSC technology with AI can accelerate the identification of viable therapeutic candidates, streamline drug screening, and pave the way toward more personalized medicine. Through this, we provide a comprehensive overview of the current landscape and future implications of iPSC and AI applications being navigated by the research community and pharmaceutical industry.",
-          "url": "https://doi.org/10.1146/annurev-pharmtox-022724-095035"
-        },
-        {
           "id": "MED:40562874",
           "title": "Maturation of human cardiac organoids enables complex disease modeling and drug discovery.",
           "method": "",
@@ -12039,6 +12002,38 @@
           ],
           "abstract": "Human diseases are characterized by intricate cellular dynamics. Single-cell transcriptomics provides critical insights, yet a persistent gap remains in computational tools for detailed disease progression analysis and targeted in silico drug interventions. Here we introduce UNAGI, a deep generative neural network tailored to analyse time-series single-cell transcriptomic data. This tool captures the complex cellular dynamics underlying disease progression, enhancing drug perturbation modelling and screening. When applied to a dataset from patients with idiopathic pulmonary fibrosis, UNAGI learns disease-informed cell embeddings that sharpen our understanding of disease progression, leading to the identification of potential therapeutic drug candidates. Validation using proteomics reveals the accuracy of UNAGI's cellular dynamics analysis, and the use of the fibrotic cocktail-treated human precision-cut lung slices confirms UNAGI's predictions that nifedipine, an antihypertensive drug, may have anti-fibrotic effects on human tissues. UNAGI's versatility extends to other diseases, including COVID, demonstrating adaptability and confirming its broader applicability in decoding complex cellular dynamics beyond idiopathic pulmonary fibrosis, amplifying its use in the quest for therapeutic solutions across diverse pathological landscapes.",
           "url": "https://doi.org/10.1038/s41551-025-01423-7"
+        },
+        {
+          "id": "MED:41497349",
+          "title": "Drug Repurposing as an Effective Drug Discovery Strategy: A Critical Review.",
+          "method": "",
+          "authors": "Al Khzem AH, Wali SM.",
+          "journal": "Drug design, development and therapy",
+          "year": "2025",
+          "date": "2025-12-31",
+          "doi": "10.2147/dddt.s576701",
+          "cited": 29,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC12766319?pdf=render",
+          "keywords": [
+            "Strategies",
+            "drug discovery",
+            "Clinical Applications",
+            "Drug Repurposing",
+            "Pharmaceutical Chemistry",
+            "Drug Discovery",
+            "Drug Repositioning"
+          ],
+          "tasks": [
+            "generation",
+            "docking"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Drug repurposing, or repositioning, has emerged as a pivotal strategy in pharmaceutical research, offering a promising approach to uncover new therapeutic uses for existing drugs. While traditional de novo drug discovery typically requires 10-17 years and investments exceeding $2 billion with only 11% of Phase I candidates reaching approval, drug repurposing can reduce development timelines to 3-12 years at substantially lower costs, with approval rates reaching approximately 30% for de-risked compounds. The current review evaluates recent approaches, benefits, challenges and successful examples of drug repurposing. Relevant literature related to the advantages and obstacles associated with drug repurposing were reviewed. Additionally, the review demonstrates computational and data-driven methods, as well as traditional and novel examples of repurposed drugs across different therapeutic fields. Drug repurposing offers a faster and cost-effective approach to new therapies, particularly for critical conditions, such as rare diseases, neurodegenerative disorders and cancer. These advantages overcome the shortcomings of traditional drug development. Successful examples include the repurposing of dimethyl fumarate, chloroquine and daptomycin, which addressed a range of medical indications beyond the original drug uses. Collectively, these findings demonstrate that drug repurposing provides a viable solution for accelerating the process of drug discovery and addressing urgent medical needs. The integration of advanced computational methods and enhancing collaborative research projects would allow further expansion of treatment options and supporting timely solutions for critical and rare medical conditions.",
+          "url": "https://doi.org/10.2147/dddt.s576701"
         }
       ]
     },
@@ -12081,7 +12076,7 @@
           "year": "2012",
           "date": "2012-05-08",
           "doi": "10.1186/1471-2105-13-86",
-          "cited": 2851,
+          "cited": 2921,
           "license": "cc by",
           "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-13-86",
           "keywords": [
@@ -12217,7 +12212,7 @@
           "year": "2022",
           "date": "2022-01-01",
           "doi": "10.1093/nar/gkab1113",
-          "cited": 1872,
+          "cited": 1893,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC8728201?pdf=render",
           "keywords": [
@@ -13241,6 +13236,29 @@
           "url": "https://doi.org/10.1158/0008-5472.can-24-2054"
         },
         {
+          "id": "MED:40032852",
+          "title": "Enhancer reprogramming: critical roles in cancer and promising therapeutic strategies.",
+          "method": "Enhancer reprogramming",
+          "authors": "Yang J, Zhou F, Luo X, Fang Y, Wang X, Liu X, Xiao R, Jiang D, Tang Y, Yang G, You L, Zhao Y.",
+          "journal": "Cell death discovery",
+          "year": "2025",
+          "date": "2025-03-03",
+          "doi": "10.1038/s41420-025-02366-3",
+          "cited": 42,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11876437?pdf=render",
+          "keywords": [],
+          "tasks": [
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Transcriptional dysregulation is a hallmark of cancer initiation and progression, driven by genetic and epigenetic alterations. Enhancer reprogramming has emerged as a pivotal driver of carcinogenesis, with cancer cells often relying on aberrant transcriptional programs. The advent of high-throughput sequencing technologies has provided critical insights into enhancer reprogramming events and their role in malignancy. While targeting enhancers presents a promising therapeutic strategy, significant challenges remain. These include the off-target effects of enhancer-targeting technologies, the complexity and redundancy of enhancer networks, and the dynamic nature of enhancer reprogramming, which may contribute to therapeutic resistance. This review comprehensively encapsulates the structural attributes of enhancers, delineates the mechanisms underlying their dysregulation in malignant transformation, and evaluates the therapeutic opportunities and limitations associated with targeting enhancers in cancer.",
+          "url": "https://doi.org/10.1038/s41420-025-02366-3"
+        },
+        {
           "id": "MED:40659845",
           "title": "Response of spatially defined microglia states with distinct chromatin accessibility in a mouse model of Alzheimer's disease.",
           "method": "",
@@ -13345,29 +13363,6 @@
           ],
           "abstract": "Accurate prediction of DNA methylation remains a challenge. Identifying DNA methylation is important for understanding its functions and elucidating its role in gene regulation mechanisms. In this study, we propose Methyl-GP, a general predictor that accurately predicts three types of DNA methylation from DNA sequences. We found that the conservation of sequence patterns among different species contributes to enhancing the generalizability of the model. By fine-tuning a language model on a dataset comprising multiple species with similar sequence patterns and employing a fusion module to integrate embeddings into a high-quality comprehensive representation, Methyl-GP demonstrates satisfactory predictive performance in methylation identification. Experiments on 17 benchmark datasets for three types of DNA methylation (4mC, 5hmC, and 6mA) demonstrate the superiority of Methyl-GP over existing predictors. Furthermore, by utilizing the attention mechanism, we have visualized the sequence patterns learned by the model, which may help us to gain a deeper understanding of methylation patterns across various species.",
           "url": "https://doi.org/10.1093/nar/gkaf223"
-        },
-        {
-          "id": "MED:40032852",
-          "title": "Enhancer reprogramming: critical roles in cancer and promising therapeutic strategies.",
-          "method": "Enhancer reprogramming",
-          "authors": "Yang J, Zhou F, Luo X, Fang Y, Wang X, Liu X, Xiao R, Jiang D, Tang Y, Yang G, You L, Zhao Y.",
-          "journal": "Cell death discovery",
-          "year": "2025",
-          "date": "2025-03-03",
-          "doi": "10.1038/s41420-025-02366-3",
-          "cited": 38,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11876437?pdf=render",
-          "keywords": [],
-          "tasks": [
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Transcriptional dysregulation is a hallmark of cancer initiation and progression, driven by genetic and epigenetic alterations. Enhancer reprogramming has emerged as a pivotal driver of carcinogenesis, with cancer cells often relying on aberrant transcriptional programs. The advent of high-throughput sequencing technologies has provided critical insights into enhancer reprogramming events and their role in malignancy. While targeting enhancers presents a promising therapeutic strategy, significant challenges remain. These include the off-target effects of enhancer-targeting technologies, the complexity and redundancy of enhancer networks, and the dynamic nature of enhancer reprogramming, which may contribute to therapeutic resistance. This review comprehensively encapsulates the structural attributes of enhancers, delineates the mechanisms underlying their dysregulation in malignant transformation, and evaluates the therapeutic opportunities and limitations associated with targeting enhancers in cancer.",
-          "url": "https://doi.org/10.1038/s41420-025-02366-3"
         },
         {
           "id": "MED:40360814",
@@ -15166,8 +15161,8 @@
             "Alternative splicing",
             "Cuproptosis",
             "Gastric Cancer Peritoneal Metastasis",
-            "Antisense Oligonucleotide Drugs",
             "Patient‐derived Organoids‐based Xenograft",
+            "Antisense Oligonucleotide Drugs",
             "Peritoneal Neoplasms",
             "Stomach Neoplasms",
             "Copper",
@@ -15579,7 +15574,7 @@
           "year": "2014",
           "date": "2013-12-11",
           "doi": "10.1038/nature12820",
-          "cited": 7692,
+          "cited": 7740,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC3957428?pdf=render",
           "keywords": [
@@ -16358,6 +16353,39 @@
           "url": "https://doi.org/10.1093/bioinformatics/btaf147"
         },
         {
+          "id": "MED:40507435",
+          "title": "A Review of the Influence of Prebiotics, Probiotics, Synbiotics, and Postbiotics on the Human Gut Microbiome and Intestinal Integrity.",
+          "method": "",
+          "authors": "Smolinska S, Popescu FD, Zemelka-Wiacek M.",
+          "journal": "Journal of clinical medicine",
+          "year": "2025",
+          "date": "2025-05-23",
+          "doi": "10.3390/jcm14113673",
+          "cited": 131,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12156228?pdf=render",
+          "keywords": [
+            "Probiotics",
+            "Microbiota",
+            "Synbiotics",
+            "Prebiotics",
+            "Intestinal Integrity",
+            "Gut Microbiome",
+            "Epithelial Barrier",
+            "Postbiotics"
+          ],
+          "tasks": [
+            "profiling",
+            "resistance"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Objective This review aims to comprehensively evaluate the current evidence on the role of prebiotics, probiotics, synbiotics, and postbiotics-collectively referred to as \"biotics\"-in modulating the human gut microbiota and enhancing intestinal epithelial integrity. Findings Biotics exert their beneficial effects through several mechanisms, including by promoting the growth of beneficial microbes, producing short-chain fatty acids (SCFAs), strengthening the gut barrier, and regulating immune responses. Prebiotics selectively stimulate beneficial bacteria, probiotics introduce live microorganisms with therapeutic functions, synbiotics combine the strengths of both, and postbiotics offer non-viable microbial components and metabolites that mimic probiotic benefits with enhanced safety profiles. Each type of biotic demonstrates unique and complementary effects across a range of conditions, such as inflammatory bowel disease, irritable bowel syndrome, obesity, constipation, and antibiotic-associated diarrhea. Implications As disruptions in the gut microbiota and intestinal barrier are increasingly linked to chronic and immune-mediated diseases, leveraging biotics offers promising avenues for personalized nutrition, preventive healthcare, and adjunct therapies. The integration of biotics into clinical and dietary strategies may significantly contribute to improving gastrointestinal and systemic health.",
+          "url": "https://doi.org/10.3390/jcm14113673"
+        },
+        {
           "id": "MED:39762435",
           "title": "Gut microbiome signatures of vegan, vegetarian and omnivore diets and associated health outcomes across 21,561 individuals.",
           "method": "",
@@ -16474,39 +16502,6 @@
           "url": "https://doi.org/10.1172/jci186423"
         },
         {
-          "id": "MED:40507435",
-          "title": "A Review of the Influence of Prebiotics, Probiotics, Synbiotics, and Postbiotics on the Human Gut Microbiome and Intestinal Integrity.",
-          "method": "",
-          "authors": "Smolinska S, Popescu FD, Zemelka-Wiacek M.",
-          "journal": "Journal of clinical medicine",
-          "year": "2025",
-          "date": "2025-05-23",
-          "doi": "10.3390/jcm14113673",
-          "cited": 101,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12156228?pdf=render",
-          "keywords": [
-            "Probiotics",
-            "Microbiota",
-            "Synbiotics",
-            "Prebiotics",
-            "Intestinal Integrity",
-            "Gut Microbiome",
-            "Epithelial Barrier",
-            "Postbiotics"
-          ],
-          "tasks": [
-            "profiling",
-            "resistance"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Objective This review aims to comprehensively evaluate the current evidence on the role of prebiotics, probiotics, synbiotics, and postbiotics-collectively referred to as \"biotics\"-in modulating the human gut microbiota and enhancing intestinal epithelial integrity. Findings Biotics exert their beneficial effects through several mechanisms, including by promoting the growth of beneficial microbes, producing short-chain fatty acids (SCFAs), strengthening the gut barrier, and regulating immune responses. Prebiotics selectively stimulate beneficial bacteria, probiotics introduce live microorganisms with therapeutic functions, synbiotics combine the strengths of both, and postbiotics offer non-viable microbial components and metabolites that mimic probiotic benefits with enhanced safety profiles. Each type of biotic demonstrates unique and complementary effects across a range of conditions, such as inflammatory bowel disease, irritable bowel syndrome, obesity, constipation, and antibiotic-associated diarrhea. Implications As disruptions in the gut microbiota and intestinal barrier are increasingly linked to chronic and immune-mediated diseases, leveraging biotics offers promising avenues for personalized nutrition, preventive healthcare, and adjunct therapies. The integration of biotics into clinical and dietary strategies may significantly contribute to improving gastrointestinal and systemic health.",
-          "url": "https://doi.org/10.3390/jcm14113673"
-        },
-        {
           "id": "MED:40104586",
           "title": "Understanding dysbiosis and resilience in the human gut microbiome: biomarkers, interventions, and challenges.",
           "method": "",
@@ -16597,6 +16592,32 @@
           "url": "https://doi.org/10.3390/microorganisms13020257"
         },
         {
+          "id": "MED:39880958",
+          "title": "Expanding the human gut microbiome atlas of Africa.",
+          "method": "",
+          "authors": "Maghini DG, Oduaran OH, Olubayo LAI, Cook JA, Smyth N, Mathema T, Belger CW, Agongo G, Boua PR, Choma SSR, Gómez-Olivé FX, Kisiangani I, Mashaba GR, Micklesfield L, Mohamed SF, Nonterah EA, Norris S, Sorgho H, Tollman S, Wafawanaka F, Tluway F, Ramsay M, Wirbel J, AWI-Gen 2 Collaborative Centre, Bhatt AS, Hazelhurst S.",
+          "journal": "Nature",
+          "year": "2025",
+          "date": "2025-01-29",
+          "doi": "10.1038/s41586-024-08485-8",
+          "cited": 82,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11839480?pdf=render",
+          "keywords": [
+            "Gastrointestinal Microbiome"
+          ],
+          "tasks": [
+            "binning",
+            "resistance"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Population studies provide insights into the interplay between the gut microbiome and geographical, lifestyle, genetic and environmental factors. However, low- and middle-income countries, in which approximately 84% of the world's population lives 1 , are not equitably represented in large-scale gut microbiome research 2-4 . Here we present the AWI-Gen 2 Microbiome Project, a cross-sectional gut microbiome study sampling 1,801 women from Burkina Faso, Ghana, Kenya and South Africa. By engaging with communities that range from rural and horticultural to post-industrial and urban informal settlements, we capture a far greater breadth of the world's population diversity. Using shotgun metagenomic sequencing, we identify taxa with geographic and lifestyle associations, including Treponema and Cryptobacteroides species loss and Bifidobacterium species gain in urban populations. We uncover 1,005 bacterial metagenome-assembled genomes, and we identify antibiotic susceptibility as a factor that might drive Treponema succinifaciens absence in urban populations. Finally, we find an HIV infection signature defined by several taxa not previously associated with HIV, including Dysosmobacter welbionis and Enterocloster sp. This study represents the largest population-representative survey of gut metagenomes of African individuals so far, and paired with extensive clinical biomarkers and demographic data, provides extensive opportunity for microbiome-related discovery.",
+          "url": "https://doi.org/10.1038/s41586-024-08485-8"
+        },
+        {
           "id": "MED:39794474",
           "title": "Ecological dynamics of Enterobacteriaceae in the human gut microbiome across global populations.",
           "method": "",
@@ -16623,32 +16644,6 @@
           ],
           "abstract": "Gut bacteria from the Enterobacteriaceae family are a major cause of opportunistic infections worldwide. Given their prevalence among healthy human gut microbiomes, interspecies interactions may play a role in modulating infection resistance. Here we uncover global ecological patterns linked to Enterobacteriaceae colonization and abundance by leveraging a large-scale dataset of 12,238 public human gut metagenomes spanning 45 countries. Machine learning analyses identified a robust gut microbiome signature associated with Enterobacteriaceae colonization status, consistent across health states and geographic locations. We classified 172 gut microbial species as co-colonizers and 135 as co-excluders, revealing a genus-wide signal of colonization resistance within Faecalibacterium and strain-specific co-colonization patterns of the underexplored Faecalimonas phoceensis. Co-exclusion is linked to functions involved in short-chain fatty acid production, iron metabolism and quorum sensing, while co-colonization is linked to greater functional diversity and metabolic resemblance to Enterobacteriaceae. Our work underscores the critical role of the intestinal environment in the colonization success of gut-associated opportunistic pathogens with implications for developing non-antibiotic therapeutic strategies.",
           "url": "https://doi.org/10.1038/s41564-024-01912-6"
-        },
-        {
-          "id": "MED:39880958",
-          "title": "Expanding the human gut microbiome atlas of Africa.",
-          "method": "",
-          "authors": "Maghini DG, Oduaran OH, Olubayo LAI, Cook JA, Smyth N, Mathema T, Belger CW, Agongo G, Boua PR, Choma SSR, Gómez-Olivé FX, Kisiangani I, Mashaba GR, Micklesfield L, Mohamed SF, Nonterah EA, Norris S, Sorgho H, Tollman S, Wafawanaka F, Tluway F, Ramsay M, Wirbel J, AWI-Gen 2 Collaborative Centre, Bhatt AS, Hazelhurst S.",
-          "journal": "Nature",
-          "year": "2025",
-          "date": "2025-01-29",
-          "doi": "10.1038/s41586-024-08485-8",
-          "cited": 77,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11839480?pdf=render",
-          "keywords": [
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "binning",
-            "resistance"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Population studies provide insights into the interplay between the gut microbiome and geographical, lifestyle, genetic and environmental factors. However, low- and middle-income countries, in which approximately 84% of the world's population lives 1 , are not equitably represented in large-scale gut microbiome research 2-4 . Here we present the AWI-Gen 2 Microbiome Project, a cross-sectional gut microbiome study sampling 1,801 women from Burkina Faso, Ghana, Kenya and South Africa. By engaging with communities that range from rural and horticultural to post-industrial and urban informal settlements, we capture a far greater breadth of the world's population diversity. Using shotgun metagenomic sequencing, we identify taxa with geographic and lifestyle associations, including Treponema and Cryptobacteroides species loss and Bifidobacterium species gain in urban populations. We uncover 1,005 bacterial metagenome-assembled genomes, and we identify antibiotic susceptibility as a factor that might drive Treponema succinifaciens absence in urban populations. Finally, we find an HIV infection signature defined by several taxa not previously associated with HIV, including Dysosmobacter welbionis and Enterocloster sp. This study represents the largest population-representative survey of gut metagenomes of African individuals so far, and paired with extensive clinical biomarkers and demographic data, provides extensive opportunity for microbiome-related discovery.",
-          "url": "https://doi.org/10.1038/s41586-024-08485-8"
         },
         {
           "id": "MED:39895632",
@@ -17554,6 +17549,35 @@
           "url": "https://doi.org/10.1093/bioinformatics/btad557"
         },
         {
+          "id": "MED:31921297",
+          "title": "Benchmark and Parameter Sensitivity Analysis of Single-Cell RNA Sequencing Clustering Methods.",
+          "method": "",
+          "authors": "Krzak M, Raykov Y, Boukouvalas A, Cutillo L, Angelini C.",
+          "journal": "Frontiers in genetics",
+          "year": "2019",
+          "date": "2019-12-11",
+          "doi": "10.3389/fgene.2019.01253",
+          "cited": 61,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC6918801?pdf=render",
+          "keywords": [
+            "Parameter sensitivity analysis",
+            "Clustering Methods",
+            "Benchmark",
+            "High-dimensional Data Analysis",
+            "Single-cell Rna-seq"
+          ],
+          "tasks": [
+            "benchmark"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Single-cell RNA-seq (scRNAseq) is a powerful tool to study heterogeneity of cells. Recently, several clustering based methods have been proposed to identify distinct cell populations. These methods are based on different statistical models and usually require to perform several additional steps, such as preprocessing or dimension reduction, before applying the clustering algorithm. Individual steps are often controlled by method-specific parameters, permitting the method to be used in different modes on the same datasets, depending on the user choices. The large number of possibilities that these methods provide can intimidate non-expert users, since the available choices are not always clearly documented. In addition, to date, no large studies have invistigated the role and the impact that these choices can have in different experimental contexts. This work aims to provide new insights into the advantages and drawbacks of scRNAseq clustering methods and describe the ranges of possibilities that are offered to users. In particular, we provide an extensive evaluation of several methods with respect to different modes of usage and parameter settings by applying them to real and simulated datasets that vary in terms of dimensionality, number of cell populations or levels of noise. Remarkably, the results presented here show that great variability in the performance of the models is strongly attributed to the choice of the user-specific parameter settings. We describe several tendencies in the performance attributed to their modes of usage and different types of datasets, and identify which methods are strongly affected by data dimensionality in terms of computational time. Finally, we highlight some open challenges in scRNAseq data clustering, such as those related to the identification of the number of clusters.",
+          "url": "https://doi.org/10.3389/fgene.2019.01253"
+        },
+        {
           "id": "MED:18583363",
           "title": "A protein-DNA docking benchmark.",
           "method": "",
@@ -17577,35 +17601,6 @@
           ],
           "abstract": "We present a protein-DNA docking benchmark containing 47 unbound-unbound test cases of which 13 are classified as easy, 22 as intermediate and 12 as difficult cases. The latter shows considerable structural rearrangement upon complex formation. DNA-specific modifications such as flipped out bases and base modifications are included. The benchmark covers all major groups of DNA-binding proteins according to the classification of Luscombe et al., except for the zipper-type group. The variety in test cases make this non-redundant benchmark a useful tool for comparison and development of protein-DNA docking methods. The benchmark is freely available as download from the internet.",
           "url": "https://doi.org/10.1093/nar/gkn386"
-        },
-        {
-          "id": "MED:31921297",
-          "title": "Benchmark and Parameter Sensitivity Analysis of Single-Cell RNA Sequencing Clustering Methods.",
-          "method": "",
-          "authors": "Krzak M, Raykov Y, Boukouvalas A, Cutillo L, Angelini C.",
-          "journal": "Frontiers in genetics",
-          "year": "2019",
-          "date": "2019-12-11",
-          "doi": "10.3389/fgene.2019.01253",
-          "cited": 57,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC6918801?pdf=render",
-          "keywords": [
-            "Parameter sensitivity analysis",
-            "Clustering Methods",
-            "Benchmark",
-            "High-dimensional Data Analysis",
-            "Single-cell Rna-seq"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Single-cell RNA-seq (scRNAseq) is a powerful tool to study heterogeneity of cells. Recently, several clustering based methods have been proposed to identify distinct cell populations. These methods are based on different statistical models and usually require to perform several additional steps, such as preprocessing or dimension reduction, before applying the clustering algorithm. Individual steps are often controlled by method-specific parameters, permitting the method to be used in different modes on the same datasets, depending on the user choices. The large number of possibilities that these methods provide can intimidate non-expert users, since the available choices are not always clearly documented. In addition, to date, no large studies have invistigated the role and the impact that these choices can have in different experimental contexts. This work aims to provide new insights into the advantages and drawbacks of scRNAseq clustering methods and describe the ranges of possibilities that are offered to users. In particular, we provide an extensive evaluation of several methods with respect to different modes of usage and parameter settings by applying them to real and simulated datasets that vary in terms of dimensionality, number of cell populations or levels of noise. Remarkably, the results presented here show that great variability in the performance of the models is strongly attributed to the choice of the user-specific parameter settings. We describe several tendencies in the performance attributed to their modes of usage and different types of datasets, and identify which methods are strongly affected by data dimensionality in terms of computational time. Finally, we highlight some open challenges in scRNAseq data clustering, such as those related to the identification of the number of clusters.",
-          "url": "https://doi.org/10.3389/fgene.2019.01253"
         },
         {
           "id": "MED:34365906",
@@ -18858,36 +18853,6 @@
           ],
           "abstract": "Biomedical information extraction (BIE) is fundamental for transforming unstructured biomedical text into structured, computable knowledge, yet the effectiveness of large language models (LLMs) remains limited by dataset heterogeneity and lack of unified benchmarks. We present InfoFlowEX, a unified framework for generalizable biomedical knowledge extraction with LLMs. InfoFlowEX incorporates an automated data integration pipeline using ontology-guided alignment to construct BIE-Corpus, a large-scale multi-domain benchmark unifying 40 public datasets for named entity recognition and relation extraction. We further introduce a task-conditioned schema instruction tuning strategy encoding 28 biomedical entity and relation types into a schema codebase, enabling LLMs to align heterogeneous annotations and generalize across settings. Finally, we evaluated InfoFlowEX in diverse applications, including evidence retrieval for question-answering, clinical diagnosis from electronic health records, and knowledge graph expansion. Results demonstrate that InfoFlowEX equips LLMs with robust adaptability, achieving consistent gains over baselines with minimal task-specific customization, highlighting InfoFlowEX for real-world biomedical applications.",
           "url": "https://doi.org/10.1016/j.xcrm.2026.102975"
-        },
-        {
-          "id": "MED:39767019",
-          "title": "Triboelectric Separation for Protein Enrichment of Wheat Flour Compared with Gluten-Starch Mixtures as a Benchmark.",
-          "method": "",
-          "authors": "Ozcelik M, Foerst P.",
-          "journal": "Foods (Basel, Switzerland)",
-          "year": "2024",
-          "date": "2024-12-17",
-          "doi": "10.3390/foods13244075",
-          "cited": 0,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11675462?pdf=render",
-          "keywords": [
-            "Plant protein",
-            "Agglomeration",
-            "Jet Milling",
-            "Electrostatic Separation",
-            "Protein Shift",
-            "Particle Tribocharging"
-          ],
-          "tasks": [
-            "benchmark"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Triboelectric separation, a solvent-free method, was investigated as a tool for protein enrichment in wheat flour. Gluten-starch model mixtures, flour, and reground flour fractions were evaluated for their separation characteristics (selectivity and efficiency). Mass yield, protein content, particle size distribution, and SEM analysis were used to assess performance. Selectivity and efficiency increased with gluten concentration, peaking at 63% for the 50% gluten mixture, but declined at higher concentrations. The 15% gluten benchmark demonstrated effective protein separation, with protein enrichment occurring in the ground electrode fraction and a corresponding depletion in the positive electrode fraction. In contrast, flour and reground flour fractions exhibited reduced separation efficiency, showing protein depletion in both electrode fractions due to agglomeration. The benchmark achieved the highest separation efficiency (47%), followed by reground flour (41%) and flour (7%). Finer particles in reground flour enhanced chargeability and GE deposition, while larger agglomerates in flour reduced efficiency, leading to material accumulation in the cups. Pre-milling helped detach protein and starch to some extent but also triggered re-agglomeration. Larger particles were influenced more by gravitational forces. These findings highlight the complexity of wheat flour fractionation and the need to optimize particle size and charge distribution to improve protein enrichment through triboelectric separation.",
-          "url": "https://doi.org/10.3390/foods13244075"
         }
       ]
     }
