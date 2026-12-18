@@ -90,6 +90,7 @@ for (const p of pages) {
   const d = (html.match(/<meta name="description" content="([^"]*)">/) || [])[1];
   ok(title && title.length > 5, `${p} has a title`);
   ok(d && d.length >= 50, `${p} has a description of 50+ characters (${d?.length})`);
+  if (p === "/") ok(/<h1>Versioned bioinformatics databases and datasets<\/h1>/.test(html), "the home heading is in the HTML");
   if (p !== "/") ok(c === BASE + p, `${p} canonical is ${c}`);
   if (p !== "/") (titles.get(title) || titles.set(title, []).get(title)).push(p);
   canon.add(c);
@@ -112,10 +113,13 @@ say("every page has its own title, description and canonical address");
 // 3. sitemap
 const sm = fs.readFileSync(path.join(SITE, "sitemap.xml"), "utf8");
 const locs = [...sm.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1].replace(/&amp;/g, "&"));
+const textLocs = fs.readFileSync(path.join(SITE, "sitemap.txt"), "utf8").trimEnd().split("\n");
+ok(JSON.stringify(textLocs) === JSON.stringify(locs), "the text sitemap lists the same canonical URLs as the XML sitemap");
 ok(locs.length > 2000, `sitemap has ${locs.length} addresses`);
 const missing = locs.filter((l) => !l.startsWith(BASE + "/") || !exists(l.slice(BASE.length)));
 ok(missing.length === 0, `sitemap addresses without a page: ${missing.slice(0, 5).join(", ")}`);
 ok(!locs.some((l) => l.includes("/saved/") || l.includes("404")), "the sitemap leaves out saved items and 404");
+ok(!sm.includes("<lastmod>"), "the sitemap has no build-wide modification date");
 ok(fs.readFileSync(path.join(SITE, "robots.txt"), "utf8").includes(`Sitemap: ${BASE}/sitemap.xml`), "robots.txt names the sitemap");
 say(`sitemap: ${locs.length} addresses, all with a page`);
 ok(fs.existsSync(path.join(SITE, "404.html")) && /noindex/.test(fs.readFileSync(path.join(SITE, "404.html"), "utf8")), "404.html exists and is not indexed");

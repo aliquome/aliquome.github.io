@@ -2,11 +2,12 @@
 import { view, esc, num, safe, replaceHash, showLoading } from "../core/dom.js";
 import { S, need, needTables } from "../core/store.js";
 import { fieldOf, baseVar, taskLabel } from "../core/catalog.js";
+import { toPath } from "../domain/paths.js";
 import { approvedView, rankRows, towardBest } from "../domain/ranking.js";
 import { stripHead, stripCell } from "../ui/strip.js";
 import { benchIdx, paperName, buildBenchIndex, modelHref, paperHref, datasetHref, entryHref, placeText, summarize } from "../domain/bench-index.js";
 import { gel } from "../ui/gel.js";
-import { boardTable } from "../ui/cards.js";
+import { boardTable, resultDirectory } from "../ui/cards.js";
 import { mountSuggest } from "../features/suggest.js";
 
 // The repository that takes proposals: a <meta name="atlas-repo"> override,
@@ -62,6 +63,7 @@ export function pageBenchIndex(boards, tables, field, preset, dataset) {
       <tbody id="brows"></tbody>
     </table></div>
     <div class="more-row"><button class="btn" type="button" id="bmore" hidden>Show more tables</button></div>
+    <div id="bdirectory"></div>
   </section></div>`;
   let active = field, task = "", ds = dataset, shown = 40;
   const q = document.getElementById("bq");
@@ -90,6 +92,8 @@ export function pageBenchIndex(boards, tables, field, preset, dataset) {
         <td>${top.length ? top.map((x) => `<a href="${modelHref(x.r.model)}">${esc(x.r.model)}</a> <span class="mono hint">${esc(x.r.values[v.metric])}</span>`).join("<br>") : "—"}</td></tr>`;
     }).join("") || `<tr><td colspan="5" class="note">No table matches this filter.</td></tr>`;
     document.getElementById("bmore").hidden = list.length <= shown;
+    const remaining = list.slice(shown).map((t) => [`${t.task} on ${t.dataset}`, toPath(["benchmarks", t.id])]);
+    document.getElementById("bdirectory").innerHTML = resultDirectory(remaining.sort(([x], [y]) => x.localeCompare(y)), "tables");
   };
   q.addEventListener("input", () => { shown = 40; draw(); });
   document.getElementById("btask").addEventListener("change", (e) => { task = e.target.value; shown = 40; draw(); });
@@ -121,7 +125,7 @@ export function pageBenchList(kind, tables, preset) {
   items.forEach((it) => it.fields.forEach((f) => (counts[f] = (counts[f] || 0) + 1)));
   const label = kind === "models" ? "models" : "papers";
   view.innerHTML = `<div class="page"><section class="section">
-    <h1>Benchmarks</h1>
+    <h1>${kind === "models" ? "Models" : "Papers with results"}</h1>
     <p class="lede">${kind === "models" ? "Every model in the results tables. Open one to see each ranking it appears in and its result on every metric." : "Every paper behind a published result. Open one to see the rankings its models reach on every metric."}</p>
     ${benchTabs(kind, idx, tables.length)}
     ${gel({ id: "lgel", active: "", counts, unit: label, search: { id: "lq", placeholder: kind === "models" ? "Filter models" : "Filter papers by title or model", value: preset } })}
@@ -136,6 +140,7 @@ export function pageBenchList(kind, tables, preset) {
       <tbody id="lrows"></tbody>
     </table></div>
     <div class="more-row"><button class="btn" type="button" id="lmore" hidden>Show more ${label}</button></div>
+    <div id="ldirectory"></div>
   </section></div>`;
   let active = "", shown = 50;
   const q = document.getElementById("lq");
@@ -157,6 +162,8 @@ export function pageBenchList(kind, tables, preset) {
       <td>${it.fields.map((f) => `<span class="tag field" style="--dot:${baseVar(fieldOf(f))}">${esc(fieldOf(f).label)}</span>`).join(" ")}</td></tr>`).join("")
       || `<tr><td colspan="7" class="note">Nothing matches this filter.</td></tr>`;
     document.getElementById("lmore").hidden = list.length <= shown;
+    const remaining = list.slice(shown).map((it) => [it.name, toPath(href(it.name))]);
+    document.getElementById("ldirectory").innerHTML = resultDirectory(remaining.sort(([x], [y]) => x.localeCompare(y)), label);
   };
   q.addEventListener("input", () => { shown = 50; draw(); });
   document.getElementById("lsort").addEventListener("change", () => { shown = 50; draw(); });

@@ -10,7 +10,7 @@ import { armArt } from "../ui/art.js";
 import { palette } from "../core/search.js";
 import { pageHome } from "../pages/home.js";
 import { pageSources, pageSource } from "../pages/sources.js";
-import { pageDatasets } from "../pages/datasets.js";
+import { pageDataset, pageDatasets } from "../pages/datasets.js";
 import { pageLatest, pagePapers } from "../pages/papers.js";
 import { pageBenchmarks } from "../pages/benchmarks.js";
 import { pageStatus } from "../pages/status.js";
@@ -35,7 +35,8 @@ export function route() {
   routeKey = page;
   const nav = { source: "sources", latest: "papers" }[page] || page;
   document.querySelectorAll(".nav a").forEach((x) => (x.dataset.nav === nav ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current")));
-  const pages = { home: pageHome, latest: () => pageLatest(a, b), saved: pageSaved, sources: () => pageSources(a), source: () => pageSource(a), datasets: () => pageDatasets(a, b),
+  const pages = { home: pageHome, latest: () => pageLatest(a, b), saved: pageSaved, sources: () => pageSources(a), source: () => pageSource(a),
+    datasets: () => /^\/datasets\/[^/]+\/?$/.test(location.pathname.replace(/index\.html$/, "")) ? pageDataset(b) : pageDatasets(a, b),
     papers: () => pagePapers(a), benchmarks: () => pageBenchmarks(a, b), status: pageStatus, about: pageAbout };
   const render = pages[page] || (() => notFound("That page does not exist."));
   const go = () => { render(); armArt(); syncHead(); window.scrollTo({ top: 0, behavior: "instant" }); };

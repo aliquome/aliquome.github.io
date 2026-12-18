@@ -1,6 +1,7 @@
 // Rows and cards for sources, datasets, papers and board tables.
 import { esc, num, safe, copy } from "../core/dom.js";
 import { fieldOf, baseVar, paperIndex, dsName, dsHref, uniqueByName, taskLabel } from "../core/catalog.js";
+import { toPath } from "../domain/paths.js";
 import { prettyDate, cut, shortCite } from "../domain/format.js";
 import { inferType } from "../domain/links.js";
 import { benchIdx, modelHref } from "../domain/bench-index.js";
@@ -70,14 +71,14 @@ document.addEventListener("click", (e) => {
   more.textContent = opened ? "Show less" : "Read the full abstract";
 });
 
-export function datasetRow(d) {
+export function datasetRow(d, heading = d.name) {
   const links = [...(safe(d.repo) ? [{ label: "Repository", url: d.repo }] : []), ...d.links.filter((l) => safe(l.url))];
   const facts = [d.versions && `Versions: ${d.versions}`, d.license && `Licence: ${d.license}`, d.paper_count && `Used by ${d.paper_count} papers`]
     .filter(Boolean).join(". ");
   return `<article class="row">
     <span class="row-art">${art(d.name, d.field)}</span>
     <div class="row-main">
-      <h3>${esc(d.name)}</h3>
+      ${heading ? `<h3><a href="${esc(toPath(["datasets", d.field, d.name]))}">${esc(heading)}</a></h3>` : ""}
       ${d.description ? `<p>${esc(d.description)}</p>` : ""}
       ${facts ? `<p class="hint">${esc(facts)}</p>` : ""}
       ${d.access ? `<p class="mono hint">${esc(d.access)}</p>` : ""}
@@ -89,6 +90,14 @@ export function datasetRow(d) {
     </div>
     <div class="row-side"><span class="stars">${d.stars != null ? `★ ${num(d.stars)}` : ""}</span>${saveBtn("ds", d.id)}</div>
   </article>`;
+}
+
+export function resultDirectory(entries, label) {
+  if (!entries.length) return "";
+  return `<details class="result-directory">
+    <summary>Browse remaining ${esc(label)} by name</summary>
+    <ul class="static-columns">${entries.map(([name, href]) => `<li><a href="${esc(href)}">${esc(name)}</a></li>`).join("")}</ul>
+  </details>`;
 }
 
 export function boardTable(b, rows, full = true) {

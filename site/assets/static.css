@@ -18,6 +18,9 @@
 .static-columns { columns: 16rem; column-gap: var(--space-lg); padding: 0; margin: 0; list-style: none; }
 .static-columns li { break-inside: avoid; padding-block: 2px; }
 .static-columns a { color: var(--color-ink); }
+.result-directory summary { cursor: pointer; }
+.result-directory .static-columns { margin-top: var(--space-sm); }
+.result-directory li { overflow-wrap: anywhere; }
 .static-code { min-width: 0; }
 .static-page .url-line code { overflow-wrap: anywhere; }
 .static-code pre { margin: 0; padding: var(--space-sm) var(--space-md); background: var(--color-paper-2); border-radius: var(--radius-control); overflow-x: auto; font-size: var(--text-sm); }

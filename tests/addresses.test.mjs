@@ -56,7 +56,7 @@ const internal = () => p.evaluate(() => [...new Set([...document.querySelectorAl
 // 1. every kind of page, loaded directly
 const direct = [
   ["/", null], ["/db/", "Databases"], ["/db/?field=proteins", null], ["/db/gnomad/", "gnomAD"], ["/datasets/", null], ["/datasets/?field=chemistry", null],
-  ["/datasets/tape/", null], ["/papers/", null], ["/papers/top/", null], ["/benchmarks/", "Benchmarks"], ["/benchmarks/?field=chemistry", "Benchmarks"],
+  ["/datasets/tape/", "TAPE"], ["/papers/", null], ["/papers/top/", null], ["/benchmarks/", "Benchmarks"], ["/benchmarks/?field=chemistry", "Benchmarks"],
   ["/benchmarks/molecular-property-prediction-bbbp/", "Molecular Property Prediction"], ["/benchmarks/proteingym-zero-shot-substitutions/", null],
   ["/models/", null], ["/models/chembfn/", "ChemBFN"], ["/benchmarks/papers/", null], ["/status/", null], ["/about/", null], ["/saved/", null],
 ];
@@ -76,6 +76,14 @@ for (const [url, want] of direct) {
   const hashes = await routeLinks();
   ok(hashes.length === 0, `${url}: no #route links left (${hashes.slice(0, 3).join(" ")})`);
   if (url === "/db/gnomad/") ok(title === "gnomAD: all releases and download links | Aliquome", `the page landed on keeps its search title`);
+  if (["/datasets/", "/models/", "/benchmarks/", "/benchmarks/papers/"].includes(url)) {
+    const rawHtml = await res.text();
+    const detailLinks = [...rawHtml.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)]
+      .map((m) => m[1])
+      .filter((href) => href.startsWith(url === "/benchmarks/papers/" ? "/benchmarks/paper/" : url) && href !== url);
+    const rendered = new Set(await internal());
+    ok(detailLinks.length > 50 && detailLinks.every((href) => rendered.has(href)), `${url} keeps its detail links after rendering`);
+  }
   (await internal()).forEach((h) => allLinks.add(h));
 }
 
@@ -104,6 +112,17 @@ await p.goBack(); await ready();
 ok((await here()) === "/db/", `Back returns to /db/ (${await here()})`);
 await p.goForward(); await ready();
 ok((await here()) === firstDb, `Forward returns to ${firstDb}`);
+await p.goBack(); await ready();
+await p.click('.nav a[data-nav="datasets"]'); await ready();
+const firstDataset = await p.$eval('#rows h3 a', (a) => ({ url: a.getAttribute("href"), name: a.textContent }));
+const initialRows = (await p.$$("#rows article")).length;
+await p.click("#dsmore");
+ok((await p.$$("#rows article")).length > initialRows, "Show more datasets still loads more cards");
+await p.click(`#rows h3 a[href="${firstDataset.url}"]`); await ready();
+ok(await here() === firstDataset.url && await h1() === firstDataset.name && await p.evaluate(() => window.__same) === 1,
+  "a dataset name opens its detail page without reloading");
+await p.goBack(); await ready();
+ok(await here() === "/datasets/", "Back returns to the dataset list");
 await p.goBack(); await ready();
 // a field filter writes its address, and the address restores it
 const fieldBtn = await p.$('#view button[data-field]:not([data-field=""])');
