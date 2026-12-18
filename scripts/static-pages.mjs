@@ -1,6 +1,6 @@
 // Writes a page on disk for every address of the site (see site/assets/domain/
 // paths.js): one per database, dataset, benchmark table, model, paper and
-// dataset profile, the section pages, 404.html, sitemap.xml and robots.txt.
+// dataset profile, the section pages, 404.html, sitemaps and robots.txt.
 // Each page is site/index.html with its own title, description, canonical
 // address, structured data and content, so that search engines read every item
 // without running the site's JavaScript; in a browser the site then takes over.
@@ -17,7 +17,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE_DIR = path.resolve(process.argv[2] || path.join(ROOT, "site"));
 const BASE = "https://aliquome.github.io/";
 // everything this script writes, removed first so a build leaves no stale page
-const OUTPUT = ["db", "datasets", "benchmarks", "models", "papers", "status", "about", "saved", "404.html", "sitemap.xml", "robots.txt"];
+const OUTPUT = ["db", "datasets", "benchmarks", "models", "papers", "status", "about", "saved", "404.html", "sitemap.xml", "sitemap.txt", "robots.txt"];
 
 const read = (p) => JSON.parse(fs.readFileSync(path.join(SITE_DIR, p), "utf8"));
 const TEMPLATE = fs.readFileSync(path.join(SITE_DIR, "index.html"), "utf8").replace(/\r\n/g, "\n");
@@ -288,12 +288,13 @@ for (const p of pages) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, p.html);
 }
-const urls = ["/", ...pages.filter((p) => p.index).map((p) => p.url)];
+const urls = ["/", ...pages.filter((p) => p.index).map((p) => p.url)].map((url) => new URL(url, BASE).href);
 fs.writeFileSync(path.join(SITE_DIR, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${esc(BASE + u.slice(1))}</loc><lastmod>${today}</lastmod></url>`).join("\n")}
+${urls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join("\n")}
 </urlset>
 `);
+fs.writeFileSync(path.join(SITE_DIR, "sitemap.txt"), `${urls.join("\n")}\n`);
 // the list of results-table files, so the site asks only for files that exist
 const tableFiles = fs.readdirSync(path.join(SITE_DIR, "data/benchmarks")).filter((f) => /^pwc-.+\.json$/.test(f)).sort().map((f) => f.replace(/\.json$/, ""));
 fs.writeFileSync(path.join(SITE_DIR, "data/benchmarks/index.json"), `${JSON.stringify({ files: tableFiles })}\n`);

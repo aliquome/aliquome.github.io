@@ -25,8 +25,8 @@ export async function pageHome() {
   <section class="section hero">
     <canvas class="cells" id="cells" aria-hidden="true"></canvas>
     <div class="hero-copy">
-      <h1>Every release, one link away</h1>
-      <p class="lede">Exact versions of ${S.sources.length} databases, ready to paste into your code.</p>
+      <h1>Versioned bioinformatics databases and datasets</h1>
+      <p class="lede">Find exact releases of ${S.sources.length} databases with download links and code, public datasets, and published benchmark results.</p>
       <button class="search hero-search" type="button" data-open-search>
         <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 12l4.5 4.5" stroke="currentColor" stroke-width="1.6"/></svg>
         <span>Search a database, a release, a dataset or a paper</span>

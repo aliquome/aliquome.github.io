@@ -104,7 +104,7 @@ export function pageSource(id) {
   </section>
 
   ${related.length ? `<section class="section"><div class="section-head"><h2>Datasets in ${esc(f.label.toLowerCase())}</h2><a href="#datasets/${esc(s.field)}">All datasets in this field</a></div>
-     <div class="rows">${related.map(datasetRow).join("")}</div></section>` : ""}
+     <div class="rows">${related.map((d) => datasetRow(d)).join("")}</div></section>` : ""}
   <section class="section"><div class="chips"><a class="chip" style="--dot:${baseVar(f)}" href="#papers/${esc(s.field)}">Papers in ${esc(f.label)}</a></div></section>
   </div>`;
   const filterReleases = () => {
