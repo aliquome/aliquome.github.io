@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:32:40Z",
+  "generated_at": "2026-12-19T09:26:02Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -146,7 +146,7 @@
           "year": "2016",
           "date": "2016-06-24",
           "doi": "10.1093/nar/gkw569",
-          "cited": 6216,
+          "cited": 6357,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC5001611?pdf=render",
           "keywords": [
@@ -1333,6 +1333,36 @@
           "url": "https://doi.org/10.1093/pcp/pcaf159"
         },
         {
+          "id": "MED:40707445",
+          "title": "A draft UAE-based Arab pangenome reference.",
+          "method": "",
+          "authors": "Nassir N, Almarri MA, Kumail M, Mohamed N, Balan B, Hanif S, AlObathani M, Jamalalail B, Elsokary H, Kondaramage D, Shiyas S, Kosaji N, Satsangi D, Abdelmotagali MHS, Abou Tayoun A, Ahmed OZS, Youssef DF, Suwaidi HA, Albanna A, S Du Plessis S, Khansaheb HH, Alsheikh-Ali A, Uddin M.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-07-24",
+          "doi": "10.1038/s41467-025-61645-w",
+          "cited": 28,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12290100?pdf=render",
+          "keywords": [
+            "Genome, Human",
+            "Arabs"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome",
+            "long-read"
+          ],
+          "datasets": [
+            "db:grch38"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Pangenomes provide a robust and comprehensive portrayal of genetic diversity in humans, but Arab populations remain underrepresented. We present a preliminary UAE-based Arab Pangenome Reference (UPR) utilizing 53 individuals of diverse Arab ethnicities residing in the United Arab Emirates. We assembled nuclear and mitochondrial pangenomes using 35.27X high-fidelity long reads, 54.22X ultralong reads and 65.46X Hi-C reads. This approach yielded contiguous haplotype-phased de novo assemblies of exceptional quality, with an average N50 of 124.28 Mb. We discovered 111.96 million base pairs of previously uncharacterized euchromatic sequences absent from existing human pangenomes, the T2T-CHM13 and GRCh38 reference human genomes, and other public datasets. Moreover, we identified 8.94 million population-specific small variants and 235,195 structural variants within the Arab pangenome, not present in linear and pangenome references and public datasets. We detected 883 gene duplications, including the TATA-binding protein gene TAF11L5, which was uniquely duplicated across all Arab populations and that included 15.06% of genes associated with recessive diseases. By exploring the mitochondrial pangenome, we identified 1,436 bp of previously unreported sequences. Our study provides a valuable resource for future genetic research and genomic medicine initiatives in Arab population and other population with similar genetic backgrounds.",
+          "url": "https://doi.org/10.1038/s41467-025-61645-w"
+        },
+        {
           "id": "MED:39436044",
           "title": "PneumoBrowse 2: an integrated visual platform for curated genome annotation and multiomics data analysis of Streptococcus pneumoniae.",
           "method": "PneumoBrowse 2",
@@ -1660,36 +1690,6 @@
           ],
           "abstract": "Wild plants can contribute valuable genes to their domesticated relatives 1 . Fertility barriers and a lack of genomic resources have hindered the effective use of crop-wild introgressions. Decades of research into barley's closest wild relative, Hordeum bulbosum, a grass native to the Mediterranean basin and Western Asia, have yet to manifest themselves in the release of a cultivar bearing alien genes 2 . Here we construct a pangenome of bulbous barley comprising 10 phased genome sequence assemblies amounting to 32 distinct haplotypes. Autotetraploid cytotypes, among which the donors of resistance-conferring introgressions are found, arose at least twice, and are connected among each other and to diploid forms through gene flow. The differential amplification of transposable elements after barley and H. bulbosum diverged from each other is responsible for genome size differences between them. We illustrate the translational value of our resource by mapping non-host resistance to a viral pathogen to a structurally diverse multigene cluster that has been implicated in diverse immune responses in wheat and barley.",
           "url": "https://doi.org/10.1038/s41586-025-09270-x"
-        },
-        {
-          "id": "MED:40210437",
-          "title": "Lake Malawi cichlid pangenome graph reveals extensive structural variation driven by transposable elements.",
-          "method": "",
-          "authors": "Quah FX, Almeida MV, Blumer M, Yuan CU, Fischer B, See K, Jackson B, Zatha R, Rusuwa B, Turner GF, Santos ME, Svardal H, Hemberg M, Durbin R, Miska E.",
-          "journal": "Genome research",
-          "year": "2025",
-          "date": "2025-05-02",
-          "doi": "10.1101/gr.279674.124",
-          "cited": 20,
-          "license": "cc by-nc",
-          "pdf": "http://genome.cshlp.org/content/early/2025/04/02/gr.279674.124.full.pdf",
-          "keywords": [
-            "Cichlids",
-            "DNA Transposable Elements",
-            "Genome",
-            "Genomic Structural Variation"
-          ],
-          "tasks": [
-            "assembly",
-            "pangenome",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Pangenome methods have the potential to uncover hitherto undiscovered sequences missing from established reference genomes, making them useful to study evolutionary and speciation processes in diverse organisms. The cichlid fishes of the East African Rift Lakes represent one of nature's most phenotypically diverse vertebrate radiations, but single-nucleotide polymorphism (SNP)-based studies have revealed little sequence difference, with 0.1%-0.25% pairwise divergence between Lake Malawi species. These were based on aligning short reads to a single linear reference genome and ignored the contribution of larger-scale structural variants (SVs). We constructed a pangenome graph that integrates six new and two existing long-read genome assemblies of Lake Malawi haplochromine cichlids. This graph intuitively represents complex and nested variation between the genomes and reveals that the SV landscape is dominated by large insertions, many exclusive to individual assemblies. The graph incorporates a substantial amount of extra sequence across seven species, the total size of which is 33.1% longer than that of a single cichlid genome. Approximately 4.73% to 9.86% of the assembly lengths are estimated as interspecies structural variation between cichlids, suggesting substantial genomic diversity underappreciated in SNP studies. Although coding regions remain highly conserved, our analysis uncovers a significant proportion of SV sequences as transposable element (TE) insertions, especially DNA, LINE, and LTR TEs. These findings underscore that the cichlid genome is shaped both by small-nucleotide mutations and large, TE-derived sequence alterations, both of which merit study to understand their interplay in cichlid evolution.",
-          "url": "https://doi.org/10.1101/gr.279674.124"
         }
       ]
     },
@@ -2053,7 +2053,7 @@
           "year": "2017",
           "date": "2016-11-29",
           "doi": "10.1093/nar/gkw1133",
-          "cited": 1833,
+          "cited": 1851,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC5210590?pdf=render",
           "keywords": [
@@ -2209,7 +2209,7 @@
           "year": "2009",
           "date": "2009-05-10",
           "doi": "10.1038/ng.381",
-          "cited": 1368,
+          "cited": 1370,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC2889014?pdf=render",
           "keywords": [
@@ -2490,7 +2490,7 @@
           "year": "2026",
           "date": "2026-01-28",
           "doi": "10.1038/s41586-025-10014-0",
-          "cited": 422,
+          "cited": 482,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12851941?pdf=render",
           "keywords": [
@@ -2660,6 +2660,40 @@
           "url": "https://doi.org/10.1186/s13059-025-03575-w"
         },
         {
+          "id": "MED:39796227",
+          "title": "Advances in Whole Genome Sequencing: Methods, Tools, and Applications in Population Genomics.",
+          "method": "",
+          "authors": "Lu Y, Li M, Gao Z, Ma H, Chong Y, Hong J, Wu J, Wu D, Xi D, Deng W.",
+          "journal": "International journal of molecular sciences",
+          "year": "2025",
+          "date": "2025-01-04",
+          "doi": "10.3390/ijms26010372",
+          "cited": 52,
+          "license": "cc by",
+          "pdf": "https://www.mdpi.com/1422-0067/26/1/372/pdf?version=1735973984",
+          "keywords": [
+            "Application",
+            "Methods",
+            "loci",
+            "Population Genomics",
+            "Whole Genome Sequencing",
+            "Genetics, Population",
+            "Genomics",
+            "Genome, Human",
+            "Metagenomics",
+            "Whole Genome Sequencing"
+          ],
+          "tasks": [
+            "ancestry"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "With the rapid advancement of high-throughput sequencing technologies, whole genome sequencing (WGS) has emerged as a crucial tool for studying genetic variation and population structure. Utilizing population genomics tools to analyze resequencing data allows for the effective integration of selection signals with population history, precise estimation of effective population size, historical population trends, and structural insights, along with the identification of specific genetic loci and variations. This paper reviews current whole genome sequencing technologies, detailing primary research methods, relevant software, and their advantages and limitations within population genomics. The goal is to examine the application and progress of resequencing technologies in this field and to consider future developments, including deep learning models and machine learning algorithms, which promise to enhance analytical methodologies and drive further advancements in population genomics.",
+          "url": "https://doi.org/10.3390/ijms26010372"
+        },
+        {
           "id": "MED:40789919",
           "title": "Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize.",
           "method": "",
@@ -2802,38 +2836,31 @@
           "url": "https://doi.org/10.1038/s41588-025-02291-2"
         },
         {
-          "id": "MED:39796227",
-          "title": "Advances in Whole Genome Sequencing: Methods, Tools, and Applications in Population Genomics.",
+          "id": "MED:40664769",
+          "title": "Germline genetic variation impacts clonal hematopoiesis landscape and progression to malignancy.",
           "method": "",
-          "authors": "Lu Y, Li M, Gao Z, Ma H, Chong Y, Hong J, Wu J, Wu D, Xi D, Deng W.",
-          "journal": "International journal of molecular sciences",
+          "authors": "Liu J, Tran D, Xue L, Wiley BJ, Vlasschaert C, Watson CJ, MacGregor HAJ, Zong X, Chan ICC, Das I, Uddin MM, Niroula A, Griffin G, Griffin G, Ebert BL, Mack T, Pershad Y, Sharber B, Berger M, Zehir A, Ptashkin R, Levine RL, Papaemmanuil E, Joseph V, Gao T, Kemel Y, Mandelker D, Stopsack KH, Pharoah PDP, Mukherjee S, Ding L, Cao Y, Walter MJ, Blundell JR, Chatterjee N, Offit K, Godley LA, Link DC, Stadler ZK, Bick AG, Natarajan P, Bolton KL.",
+          "journal": "Nature genetics",
           "year": "2025",
-          "date": "2025-01-04",
-          "doi": "10.3390/ijms26010372",
+          "date": "2025-07-15",
+          "doi": "10.1038/s41588-025-02250-x",
           "cited": 37,
-          "license": "cc by",
-          "pdf": "https://www.mdpi.com/1422-0067/26/1/372/pdf?version=1735973984",
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12339400?pdf=render",
           "keywords": [
-            "Application",
-            "Methods",
-            "loci",
-            "Population Genomics",
-            "Whole Genome Sequencing",
-            "Genetics, Population",
-            "Genomics",
-            "Genome, Human",
-            "Metagenomics",
-            "Whole Genome Sequencing"
+            "Neoplasms",
+            "Hematologic Neoplasms",
+            "Germ-Line Mutation",
+            "Genetic Variation",
+            "Clonal Hematopoiesis"
           ],
-          "tasks": [
-            "ancestry"
-          ],
+          "tasks": [],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "With the rapid advancement of high-throughput sequencing technologies, whole genome sequencing (WGS) has emerged as a crucial tool for studying genetic variation and population structure. Utilizing population genomics tools to analyze resequencing data allows for the effective integration of selection signals with population history, precise estimation of effective population size, historical population trends, and structural insights, along with the identification of specific genetic loci and variations. This paper reviews current whole genome sequencing technologies, detailing primary research methods, relevant software, and their advantages and limitations within population genomics. The goal is to examine the application and progress of resequencing technologies in this field and to consider future developments, including deep learning models and machine learning algorithms, which promise to enhance analytical methodologies and drive further advancements in population genomics.",
-          "url": "https://doi.org/10.3390/ijms26010372"
+          "abstract": "With age, clonal expansions occur pervasively across normal tissues yet only in rare instances lead to cancer, despite being driven by well-established cancer drivers. Characterization of the factors that influence clonal progression is needed to inform interventional approaches. Germline genetic variation influences cancer risk and shapes tumor mutational profile, but its influence on the mutational landscape of normal tissues is not well known. Here we studied the impact of germline genetic variation on clonal hematopoiesis (CH) in 731,835 individuals. We identified 22 new CH-predisposition genes, most of which predispose to CH driven by specific mutational events. CH-predisposition genes contribute to unique somatic landscapes, reflecting the influence of germline genetic backdrop on gene-specific CH fitness. Correspondingly, somatic-germline interactions influence the risk of CH progression to hematologic malignancies. These results demonstrate that germline genetic variation influences somatic evolution in the blood, findings that likely extend to other tissues.",
+          "url": "https://doi.org/10.1038/s41588-025-02250-x"
         },
         {
           "id": "MED:40436827",
@@ -2892,33 +2919,6 @@
           ],
           "abstract": "Despite massive sequencing efforts, understanding the difference between human pathogenic and benign variants remains a challenge. Computational variant effect predictors (VEPs) have emerged as essential tools for assessing the impact of genetic variants, although their performance varies. Initially, sequence-based methods dominated the field, but recent advances, particularly in protein structure prediction technologies like AlphaFold, have led to an increased utilization of structural information by VEPs aimed at scoring human missense variants. This review highlights the progress in integrating structural information into VEPs, showcasing novel models such as AlphaMissense, PrimateAI-3D, and CPT-1 that demonstrate improved variant evaluation. Structural data offers more interpretability, especially for non-loss-of-function variants, and provides insights into complex variant interactions in vivo. As the field advances, utilizing biomolecular complex structures will be pivotal for future VEP development, with recent breakthroughs in protein-ligand and protein-nucleic acid complex prediction offering new avenues.",
           "url": "https://doi.org/10.1016/j.sbi.2025.103023"
-        },
-        {
-          "id": "MED:40664769",
-          "title": "Germline genetic variation impacts clonal hematopoiesis landscape and progression to malignancy.",
-          "method": "",
-          "authors": "Liu J, Tran D, Xue L, Wiley BJ, Vlasschaert C, Watson CJ, MacGregor HAJ, Zong X, Chan ICC, Das I, Uddin MM, Niroula A, Griffin G, Griffin G, Ebert BL, Mack T, Pershad Y, Sharber B, Berger M, Zehir A, Ptashkin R, Levine RL, Papaemmanuil E, Joseph V, Gao T, Kemel Y, Mandelker D, Stopsack KH, Pharoah PDP, Mukherjee S, Ding L, Cao Y, Walter MJ, Blundell JR, Chatterjee N, Offit K, Godley LA, Link DC, Stadler ZK, Bick AG, Natarajan P, Bolton KL.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-07-15",
-          "doi": "10.1038/s41588-025-02250-x",
-          "cited": 34,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12339400?pdf=render",
-          "keywords": [
-            "Neoplasms",
-            "Hematologic Neoplasms",
-            "Germ-Line Mutation",
-            "Genetic Variation",
-            "Clonal Hematopoiesis"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "With age, clonal expansions occur pervasively across normal tissues yet only in rare instances lead to cancer, despite being driven by well-established cancer drivers. Characterization of the factors that influence clonal progression is needed to inform interventional approaches. Germline genetic variation influences cancer risk and shapes tumor mutational profile, but its influence on the mutational landscape of normal tissues is not well known. Here we studied the impact of germline genetic variation on clonal hematopoiesis (CH) in 731,835 individuals. We identified 22 new CH-predisposition genes, most of which predispose to CH driven by specific mutational events. CH-predisposition genes contribute to unique somatic landscapes, reflecting the influence of germline genetic backdrop on gene-specific CH fitness. Correspondingly, somatic-germline interactions influence the risk of CH progression to hematologic malignancies. These results demonstrate that germline genetic variation influences somatic evolution in the blood, findings that likely extend to other tissues.",
-          "url": "https://doi.org/10.1038/s41588-025-02250-x"
         },
         {
           "id": "MED:41173866",
@@ -4654,6 +4654,41 @@
           "url": "https://doi.org/10.3390/cancers17030480"
         },
         {
+          "id": "MED:39748426",
+          "title": "Pan-cancer drivers of metastasis.",
+          "method": "",
+          "authors": "Lusby R, Demirdizen E, Inayatullah M, Kundu P, Maiques O, Zhang Z, Terp MG, Sanz-Moreno V, Tiwari VK.",
+          "journal": "Molecular cancer",
+          "year": "2025",
+          "date": "2025-01-02",
+          "doi": "10.1186/s12943-024-02182-w",
+          "cited": 29,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11697158?pdf=render",
+          "keywords": [
+            "Cancer",
+            "Gene regulation",
+            "Transcription factors",
+            "Metastasis",
+            "Single-cell Heterogeneity",
+            "Neoplasms",
+            "Neoplasm Metastasis",
+            "Gene Expression Regulation, Neoplastic",
+            "Sp1 Transcription Factor",
+            "Gene Regulatory Networks"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Metastasis remains a leading cause of cancer-related mortality, irrespective of the primary tumour origin. However, the core gene regulatory program governing distinct stages of metastasis across cancers remains poorly understood. We investigate this through single-cell transcriptome analysis encompassing over two hundred patients with metastatic and non-metastatic tumours across six cancer types. Our analysis revealed a prognostic core gene signature that provides insights into the intricate cellular dynamics and gene regulatory networks driving metastasis progression at the pan-cancer and single-cell level. Notably, the dissection of transcription factor networks active across different stages of metastasis, combined with functional perturbation, identified SP1 and KLF5 as key regulators, acting as drivers and suppressors of metastasis, respectively, at critical steps of this transition across multiple cancer types. Through in vivo and in vitro loss of function of SP1 in cancer cells, we revealed its role in driving cancer cell survival, invasive growth, and metastatic colonisation. Furthermore, tumour cells and the microenvironment increasingly engage in communication through WNT signalling as metastasis progresses, driven by SP1. Further validating these observations, a drug repurposing analysis identified distinct FDA-approved drugs with anti-metastasis properties, including inhibitors of WNT signalling across various cancers.",
+          "url": "https://doi.org/10.1186/s12943-024-02182-w"
+        },
+        {
           "id": "MED:39822175",
           "title": "Spatial and Temporal Tumor Heterogeneity in Gastric Cancer: Discordance of Predictive Biomarkers.",
           "method": "",
@@ -4710,41 +4745,6 @@
           ],
           "abstract": "Background In recent years, large language models (LLMs) have shown promise in various domains, notably in biomedical sciences. However, their real-world application is often limited by issues like erroneous outputs and hallucinatory responses. Results We developed the knowledge graph-based thought (KGT) framework, an innovative solution that integrates LLMs with knowledge graphs (KGs) to improve their initial responses by utilizing verifiable information from KGs, thus significantly reducing factual errors in reasoning. The KGT framework demonstrates strong adaptability and performs well across various open-source LLMs. Notably, KGT can facilitate the discovery of new uses for existing drugs through potential drug-cancer associations and can assist in predicting resistance by analyzing relevant biomarkers and genetic mechanisms. To evaluate the knowledge graph question answering task within biomedicine, we utilize a pan-cancer knowledge graph to develop a pan-cancer question answering benchmark, named pan-cancer question answering. Conclusions The KGT framework substantially improves the accuracy and utility of LLMs in the biomedical field. This study serves as a proof of concept, demonstrating its exceptional performance in biomedical question answering.",
           "url": "https://doi.org/10.1093/gigascience/giae082"
-        },
-        {
-          "id": "MED:39748426",
-          "title": "Pan-cancer drivers of metastasis.",
-          "method": "",
-          "authors": "Lusby R, Demirdizen E, Inayatullah M, Kundu P, Maiques O, Zhang Z, Terp MG, Sanz-Moreno V, Tiwari VK.",
-          "journal": "Molecular cancer",
-          "year": "2025",
-          "date": "2025-01-02",
-          "doi": "10.1186/s12943-024-02182-w",
-          "cited": 27,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11697158?pdf=render",
-          "keywords": [
-            "Cancer",
-            "Gene regulation",
-            "Transcription factors",
-            "Metastasis",
-            "Single-cell Heterogeneity",
-            "Neoplasms",
-            "Neoplasm Metastasis",
-            "Gene Expression Regulation, Neoplastic",
-            "Sp1 Transcription Factor",
-            "Gene Regulatory Networks"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Metastasis remains a leading cause of cancer-related mortality, irrespective of the primary tumour origin. However, the core gene regulatory program governing distinct stages of metastasis across cancers remains poorly understood. We investigate this through single-cell transcriptome analysis encompassing over two hundred patients with metastatic and non-metastatic tumours across six cancer types. Our analysis revealed a prognostic core gene signature that provides insights into the intricate cellular dynamics and gene regulatory networks driving metastasis progression at the pan-cancer and single-cell level. Notably, the dissection of transcription factor networks active across different stages of metastasis, combined with functional perturbation, identified SP1 and KLF5 as key regulators, acting as drivers and suppressors of metastasis, respectively, at critical steps of this transition across multiple cancer types. Through in vivo and in vitro loss of function of SP1 in cancer cells, we revealed its role in driving cancer cell survival, invasive growth, and metastatic colonisation. Furthermore, tumour cells and the microenvironment increasingly engage in communication through WNT signalling as metastasis progresses, driven by SP1. Further validating these observations, a drug repurposing analysis identified distinct FDA-approved drugs with anti-metastasis properties, including inhibitors of WNT signalling across various cancers.",
-          "url": "https://doi.org/10.1186/s12943-024-02182-w"
         },
         {
           "id": "MED:40120098",
@@ -5040,6 +5040,41 @@
           "url": "https://doi.org/10.1007/s00262-025-03980-x"
         },
         {
+          "id": "MED:41958668",
+          "title": "Multidimensional tumor heterogeneity and its role in therapeutic resistance.",
+          "method": "",
+          "authors": "Mubin N, Alnukhali M, Ahmad N, Driscoll JJ, Ahmad A.",
+          "journal": "Frontiers in immunology",
+          "year": "2026",
+          "date": "2026-03-25",
+          "doi": "10.3389/fimmu.2026.1794130",
+          "cited": 21,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13057294?pdf=render",
+          "keywords": [
+            "Cancer Stem Cells",
+            "Tumor Microenvironment",
+            "Clonal Evolution",
+            "Tumor Heterogeneity",
+            "Myeloid Cell Plasticity",
+            "Therapeutic Resistance",
+            "Liquid Biopsy",
+            "Spatial Transcriptomics",
+            "Neoplasms",
+            "Drug Resistance, Neoplasm"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "drug-response"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Tumor heterogeneity is a fundamental driver of therapeutic resistance across solid malignancies, arising from genetic, epigenetic, phenotypic, spatial, temporal, and microenvironmental diversity. In tumors developing at mucosal barrier sites, these heterogeneous features are further shaped by the unique immunological context of mucosal tissues, where immune tolerance, chronic inflammation, and continuous antigen exposure create permissive environments for immune escape and adaptive resistance. Accumulating evidence indicates that myeloid cell plasticity, including functional diversification of granulocytes, macrophages, monocytes, and dendritic cells, represents a critical interface between tumor-intrinsic heterogeneity and mucosal immune regulation. These myeloid populations contribute to spatially organized immunosuppressive niches, altered antigen processing and presentation, and therapy-induced immune remodeling, collectively influencing responses to chemotherapy, targeted therapy, and immunotherapy. Advances in single-cell sequencing, spatial transcriptomics, multiplex imaging, and liquid biopsy technologies, coupled with artificial intelligence-enabled analytics, have enabled high-resolution mapping of heterogeneous tumor immune landscapes and revealed convergent resistance mechanisms driven by clonal selection, phenotypic plasticity, microenvironmental buffering, and myeloid-mediated immune suppression. In this review, we synthesize mechanistic and clinical evidence across major cancer types, including colorectal and lung cancers as archetypal mucosal tumors, along with broader examples from breast cancer, melanoma, and immunotherapy-treated malignancies. We highlight how heterogeneous cellular states and immune niches influence clinical outcomes. Finally, we discuss emerging translational strategies to overcome resistance, including rational combination regimens, epigenetic and metabolic targeting, adaptive therapy, myeloid reprogramming approaches, and real-time biomarker monitoring. These approaches aim to restore effective anti-tumor immunity while accounting for the unique constraints of mucosal barrier tissue.",
+          "url": "https://doi.org/10.3389/fimmu.2026.1794130"
+        },
+        {
           "id": "MED:40897851",
           "title": "Machine learning analysis reveals tumor heterogeneity and stromal-immune niches in breast cancer.",
           "method": "",
@@ -5094,42 +5129,6 @@
           ],
           "abstract": "Small cell neuroendocrine cervical carcinoma (SCNECC) is an aggressive gynecological malignancy with poor prognosis. The precision therapeutic strategies for SCNECC are severely limited by the complex tumor microenvironment. Here, we mapped the single-cell landscape of a total of six samples from matched SCNECC cancerous foci and normal adjacent cervical tissues. Through analysis of 68,455 high-quality cells, malignant epithelial cells were identified with increased neuroendocrine differentiation and reduced keratinization. Within four epithelial cell clusters, the key transcription factors ASCL1, NEUROD1, POU2F3, and YAP1 defined molecular subtypes. Transitional trajectory among subtypes characterized two distinct carcinogenesis pathways in SCNECC. The P-type SCNECC showed potentially enhanced immune infiltration over other subtypes. Intercellular communication analysis identified several immune checkpoints and differentially expressed signaling pathways among subtypes. Through western blotting, the TC-YIK cell line was identified as an N-type SCNECC cell with high expression of SLFN11 and mTOR. Based on immunohistochemical staining of malignant subtyping markers, a cohort of 66 SCNECC patients from our hospital were divided into five subtypes. We further combined YAP1 expression with other clinicopathological factors (Cox p < 0.05) to establish a prognostic nomogram. Overall, these findings provide clues for tumorigenesis, precision treatments and prognostic prediction in SCNECC.",
           "url": "https://doi.org/10.1038/s42003-025-07605-y"
-        },
-        {
-          "id": "MED:39749323",
-          "title": "Spatial transcriptomics in breast cancer: providing insight into tumor heterogeneity and promoting individualized therapy.",
-          "method": "",
-          "authors": "An J, Lu Y, Chen Y, Chen Y, Zhou Z, Chen J, Peng C, Huang R, Peng F.",
-          "journal": "Frontiers in immunology",
-          "year": "2024",
-          "date": "2024-12-19",
-          "doi": "10.3389/fimmu.2024.1499301",
-          "cited": 21,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11693744?pdf=render",
-          "keywords": [
-            "Heterogeneity",
-            "Breast cancer",
-            "Tumor Microenvironment",
-            "Spatial Transcriptomics",
-            "Individualized Precise Treatment",
-            "Breast Neoplasms",
-            "Gene Expression Profiling",
-            "Tumor Microenvironment",
-            "Transcriptome",
-            "Precision Medicine"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "subtyping",
-            "drug-response"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "A comprehensive understanding of tumor heterogeneity, tumor microenvironment and the mechanisms of drug resistance is fundamental to advancing breast cancer research. While single-cell RNA sequencing has resolved the issue of \"temporal dynamic expression\" of genes at the single-cell level, the lack of spatial information still prevents us from gaining a comprehensive understanding of breast cancer. The introduction and application of spatial transcriptomics addresses this limitation. As the annual technical method of 2020, spatial transcriptomics preserves the spatial location of tissues and resolves RNA-seq data to help localize and differentiate the active expression of functional genes within a specific tissue region, enabling the study of spatial location attributes of gene locations and cellular tissue environments. In the context of breast cancer, spatial transcriptomics can assist in the identification of novel breast cancer subtypes and spatially discriminative features that show promise for individualized precise treatment. This article summarized the key technical approaches, recent advances in spatial transcriptomics and its applications in breast cancer, and discusses the limitations of current spatial transcriptomics methods and the prospects for future development, with a view to advancing the application of this technology in clinical practice.",
-          "url": "https://doi.org/10.3389/fimmu.2024.1499301"
         }
       ]
     },
@@ -5634,7 +5633,7 @@
           "year": "2015",
           "date": "2015-12-30",
           "doi": "10.12688/f1000research.7563.2",
-          "cited": 3443,
+          "cited": 3927,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4712774?pdf=render",
           "keywords": [
@@ -6740,65 +6739,66 @@
           "url": "https://doi.org/10.1038/s41590-025-02267-8"
         },
         {
-          "id": "MED:40931012",
-          "title": "Integrated single-cell atlas of human atherosclerotic plaques.",
+          "id": "MED:39636224",
+          "title": "Human Pancreatic Cancer Single-Cell Atlas Reveals Association of CXCL10+ Fibroblasts and Basal Subtype Tumor Cells.",
           "method": "",
-          "authors": "Traeuble K, Munz M, Pauli J, Sachs N, Vafadarnejad E, Carrillo-Roa T, Maegdefessel L, Kastner P, Heinig M.",
-          "journal": "Nature communications",
+          "authors": "Loveless IM, Kemp SB, Hartway KM, Mitchell JT, Wu Y, Zwernik SD, Salas-Escabillas DJ, Brender S, George M, Makinwa Y, Stockdale T, Gartrelle K, Reddy RG, Long DW, Wombwell A, Clark JM, Levin AM, Kwon D, Huang L, Francescone R, Vendramini-Costa DB, Stanger BZ, Alessio A, Waters AM, Cui Y, Fertig EJ, Kagohara LT, Theisen B, Crawford HC, Steele NG.",
+          "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
           "year": "2025",
-          "date": "2025-09-10",
-          "doi": "10.1038/s41467-025-63202-x",
-          "cited": 69,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12423310?pdf=render",
-          "keywords": [
-            "Atherosclerosis",
-            "Plaque, Atherosclerotic",
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "cell-annotation",
-            "integration",
-            "clustering"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Atherosclerosis, a major cause of cardiovascular diseases, is characterized by the buildup of lipids and chronic inflammation in the arteries, leading to plaque formation and potential rupture. Despite recent advances in single-cell transcriptomics (scRNA-seq), the underlying immune mechanisms and transformations in structural cells driving plaque progression remain incompletely defined. Existing datasets often lack comprehensive coverage and consistent annotations, limiting the utility of downstream analyses. Here, we present an integrated single-cell atlas of human atherosclerotic plaques, covering roughly 250k high-quality annotated cells. We achieve robust cell type annotations validated by expert consensus and surface protein measurements. Using this atlas, we introduce distinct markers for plaque neutrophils, identify a proangiogenic endothelial cell cluster enriched in advanced lesions, and specialized macrophage subsets. We also establish that fibromyocytes are exclusive to vascular tissue. This comprehensive atlas enables accurate automatic cell type annotation of new datasets, improves experimental design by guiding sample size and detection power, and supports the deconvolution of bulk RNA-seq data. An interactive WebUI makes these resources widely accessible.",
-          "url": "https://doi.org/10.1038/s41467-025-63202-x"
-        },
-        {
-          "id": "MED:40903571",
-          "title": "Single-cell transcriptomic and genomic changes in the ageing human brain.",
-          "method": "",
-          "authors": "Jeffries AM, Yu T, Ziegenfuss JS, Tolles AK, Baer CE, Sotelo CB, Kim Y, Weng Z, Lodato MA.",
-          "journal": "Nature",
-          "year": "2025",
-          "date": "2025-09-03",
-          "doi": "10.1038/s41586-025-09435-8",
-          "cited": 67,
+          "date": "2025-02-01",
+          "doi": "10.1158/1078-0432.ccr-24-2183",
+          "cited": 71,
           "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12527935?pdf=render",
+          "pdf": "https://europepmc.org/articles/PMC11831110?pdf=render",
           "keywords": [
-            "Brain",
-            "Prefrontal Cortex",
-            "Genomics",
-            "Aging",
-            "Genome, Human",
+            "Fibroblasts",
+            "Carcinoma, Pancreatic Ductal",
+            "Pancreatic Neoplasms",
+            "Chemokine CXCL10",
             "Single-Cell Analysis",
-            "Transcriptome"
+            "Biomarkers, Tumor",
+            "Cancer-Associated Fibroblasts"
           ],
           "tasks": [
-            "clustering",
+            "integration",
             "spatial"
           ],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "Over time, cells in the brain and in the body accumulate damage, which contributes to the ageing process 1 . In the human brain, the prefrontal cortex undergoes age-related changes that can affect cognitive functioning later in life 2 . Here, using single-nucleus RNA sequencing (snRNA-seq), single-cell whole-genome sequencing (scWGS) and spatial transcriptomics, we identify gene-expression and genomic changes in the human prefrontal cortex across lifespan, from infancy to centenarian. snRNA-seq identified infant-specific cell clusters enriched for the expression of neurodevelopmental genes, as well as an age-associated common downregulation of cell-essential homeostatic genes that function in ribosomes, transport and metabolism across cell types. Conversely, the expression of neuron-specific genes generally remains stable throughout life. These findings were validated with spatial transcriptomics. scWGS identified two age-associated mutational signatures that correlate with gene transcription and gene repression, respectively, and revealed gene length- and expression-level-dependent rates of somatic mutation in neurons that correlate with the transcriptomic landscape of the aged human brain. Our results provide insight into crucial aspects of human brain development and ageing, and shed light on transcriptomic and genomic dynamics.",
-          "url": "https://doi.org/10.1038/s41586-025-09435-8"
+          "abstract": "Purpose Pancreatic ductal adenocarcinoma (PDAC) patients with tumors enriched for the basal-like molecular subtype exhibit enhanced resistance to standard-of-care treatments and have significantly worse overall survival compared with patients with classic subtype-enriched tumors. It is important to develop genomic resources, enabling identification of novel putative targets in a statistically rigorous manner. Experimental design We compiled a single-cell RNA sequencing (scRNA-seq) atlas of the human pancreas with 229 patient samples aggregated from publicly available raw data. We mapped cell type-specific scRNA-seq gene signatures in bulk RNA-seq (n = 744) and spatial transcriptomics (ST; n = 22) and performed validation using multiplex immunostaining. Results Analysis of tumor cells from our scRNA-seq atlas revealed nine distinct populations, two of which aligned with the basal subtype, correlating with worse overall survival in bulk RNA-seq. Deconvolution identified one of the basal populations to be the predominant tumor subtype in nondissociated ST tissues and in vitro tumor cell and patient-derived organoid lines. We discovered a novel enrichment and spatial association of CXCL10+ cancer-associated fibroblasts with basal tumor cells. We identified that besides immune cells, ductal cells also express CXCR3, the receptor for CXCL10, suggesting a relationship between these cell types in the PDAC tumor microenvironment. Conclusions We show that our scRNA-seq atlas (700,000 cells), integrated with ST data, has increased statistical power and is a powerful resource, allowing for expansion of current subtyping paradigms in PDAC. We uncovered a novel signaling niche marked by CXCL10+ cancer-associated fibroblasts and basal tumor cells that could be explored for future targeted therapies.",
+          "url": "https://doi.org/10.1158/1078-0432.ccr-24-2183"
+        },
+        {
+          "id": "MED:40258830",
+          "title": "Stereopy: modeling comparative and spatiotemporal cellular heterogeneity via multi-sample spatial transcriptomics.",
+          "method": "Stereopy",
+          "authors": "Fang S, Xu M, Cao L, Liu X, Bezulj M, Tan L, Yuan Z, Li Y, Xia T, Guo L, Kovacevic V, Hui J, Guo L, Liu C, Cheng M, Lin L, Wen Z, Josic B, Milicevic N, Qiu P, Lu Q, Li Y, Wang L, Hu L, Zhang C, Kang Q, Chen F, Deng Z, Li J, Li M, Li S, Zhao Y, Fan G, Zhang Y, Chen A, Li Y, Xu X.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-04-21",
+          "doi": "10.1038/s41467-025-58079-9",
+          "cited": 70,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12012134?pdf=render",
+          "keywords": [
+            "Gene Expression Profiling",
+            "Computational Biology",
+            "Software",
+            "Transcriptome"
+          ],
+          "tasks": [
+            "integration",
+            "spatial",
+            "foundation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Understanding complex biological systems requires tracing cellular dynamic changes across conditions, time, and space. However, integrating multi-sample data in a unified way to explore cellular heterogeneity remains challenging. Here, we present Stereopy, a flexible framework for modeling and dissecting comparative and spatiotemporal patterns in multi-sample spatial transcriptomics with interactive data visualization. To optimize this framework, we devise a universal container, a scope controller, and an integrative transformer tailored for multi-sample multimodal data storage, management, and processing. Stereopy showcases three representative applications: investigating specific cell communities and genes responsible for pathological changes, detecting spatiotemporal gene patterns by considering spatial and temporal features, and inferring three-dimensional niche-based cell-gene interaction network that bridges intercellular communications and intracellular regulations. Stereopy serves as both a comprehensive bioinformatics toolbox and an extensible framework that empowers researchers with enhanced data interpretation abilities and new perspectives for mining multi-sample spatial transcriptomics data.",
+          "url": "https://doi.org/10.1038/s41467-025-58079-9"
         }
       ]
     },
@@ -6816,7 +6816,7 @@
           "year": "2021",
           "date": "2021-07-15",
           "doi": "10.1038/s41586-021-03819-2",
-          "cited": 37989,
+          "cited": 39095,
           "license": "cc by",
           "pdf": "https://www.nature.com/articles/s41586-021-03819-2.pdf",
           "keywords": [
@@ -8432,6 +8432,37 @@
           "url": "https://doi.org/10.1038/s41467-025-59105-6"
         },
         {
+          "id": "MED:39996138",
+          "title": "AI-based quality assessment methods for protein structure models from cryo-EM.",
+          "method": "",
+          "authors": "Zhu H, Terashi G, Farheen F, Nakamura T, Kihara D.",
+          "journal": "Current research in structural biology",
+          "year": "2025",
+          "date": "2025-02-02",
+          "doi": "10.1016/j.crstbi.2025.100164",
+          "cited": 13,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11848767?pdf=render",
+          "keywords": [
+            "Structure modeling",
+            "Cryo-electron microscopy",
+            "Model validation",
+            "Structural Biology",
+            "Cryo-em",
+            "Deep Learning",
+            "Model Quality Assessment"
+          ],
+          "tasks": [
+            "complexes"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cryogenic electron microscopy (cryo-EM) has revolutionized structural biology, with an increasing number of structures being determined by cryo-EM each year, many at higher resolutions. However, challenges remain in accurately interpreting cryo-EM maps. Inaccuracies can arise in regions of locally low resolution, where manual model building is more prone to errors. Validation scores for structure models have been developed to assess both the compatibility between map density and the structure, as well as the geometric and stereochemical properties of protein models. Recent advancements have introduced artificial intelligence (AI) into this field. These emerging AI-driven tools offer unique capabilities in the validation and refinement of cryo-EM-derived protein atomic models, potentially leading to more accurate protein structures and deeper insights into complex biological systems.",
+          "url": "https://doi.org/10.1016/j.crstbi.2025.100164"
+        },
+        {
           "id": "MED:41556605",
           "title": "Evaluating zero-shot prediction of monomeric protein design success by AlphaFold, ESMFold, and ProteinMPNN.",
           "method": "",
@@ -8521,34 +8552,6 @@
           ],
           "abstract": "The extraordinary diversity of protein sequences and structures gives rise to a vast protein functional universe with extensive biotechnological potential. Nevertheless, this universe remains largely unexplored, constrained by the limitations of natural evolution and conventional protein engineering. Substantial evidence further indicates that the known natural fold space is approaching saturation, with novel folds rarely emerging. AI-driven de novo protein design is overcoming these constraints by enabling the computational creation of proteins with customized folds and functions. This review systematically surveys the rapidly advancing field of AI-based de novo protein design, reviewing current methodologies and examining how cutting-edge computational frameworks accelerate discovery through three complementary vectors: (1) exploring novel folds and topologies; (2) designing functional sites de novo; (3) exploring sequence-structure-function landscapes. We highlight key applications across therapeutic, catalytic, and synthetic biology and discuss the persistent challenges. By fusing recent progress and the existing limitations, this review outlines how AI is not only accelerating the exploration of the protein functional universe but also fundamentally expanding the possibilities within protein engineering, paving the way for bespoke biomolecules with tailored functionalities.",
           "url": "https://doi.org/10.3390/biology14091268"
-        },
-        {
-          "id": "MED:40662798",
-          "title": "Locality-aware pooling enhances protein language model performance across varied applications.",
-          "method": "",
-          "authors": "Hoang M, Singh M.",
-          "journal": "Bioinformatics (Oxford, England)",
-          "year": "2025",
-          "date": "2025-07-01",
-          "doi": "10.1093/bioinformatics/btaf178",
-          "cited": 12,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12261463?pdf=render",
-          "keywords": [
-            "Proteins",
-            "Sequence Analysis, Protein",
-            "Computational Biology",
-            "Natural Language Processing"
-          ],
-          "tasks": [
-            "language-model"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Motivation Protein language models (PLMs) are amongst the most exciting recent advances for characterizing protein sequences, and have enabled a diverse set of applications, including structure determination, functional property prediction, and mutation impact assessment, all from single protein sequences alone. State-of-the-art PLMs leverage transformer architectures originally developed for natural language processing, and are pre-trained on large protein databases to generate contextualized representations of individual amino acids. To harness the power of these PLMs to predict protein-level properties, these per-residue embeddings are typically \"pooled\" to fixed-size vectors that are further utilized in downstream prediction networks. Common pooling strategies include Cls-Pooling and Avg-Pooling, but neither of these approaches can capture the local substructures and long-range interactions observed in proteins. Results We propose the use of attention pooling, which can naturally capture these important features of proteins. To make the expensive attention operator (quadratic in the length of the input protein) feasible in practice, we introduce bag-of-mer pooling, or BoM-Pooling, a locality-aware hierarchical pooling technique that combines windowed average pooling with attention pooling. We empirically demonstrate that both full attention pooling and BoM-Pooling outperform previous pooling strategies on three important, diverse tasks: (i) predicting the activities of two proteins as they are varied; (ii) detecting remote homologs; and (iii) predicting signaling protein interactions with peptides. Overall, our work highlights the advantages of biologically inspired pooling techniques in protein sequence modeling and is a step toward more effective adaptations of language models in biological settings. Availability and implementation https://github.com/Singh-Lab/bom-pooling.",
-          "url": "https://doi.org/10.1093/bioinformatics/btaf178"
         }
       ]
     },
@@ -9264,6 +9267,31 @@
           "url": "https://doi.org/10.1186/gb-2003-4-1-r7"
         },
         {
+          "id": "MED:15941488",
+          "title": "PAGE: parametric analysis of gene set enrichment.",
+          "method": "PAGE",
+          "authors": "Kim SY, Volsky DJ.",
+          "journal": "BMC bioinformatics",
+          "year": "2005",
+          "date": "2005-06-08",
+          "doi": "10.1186/1471-2105-6-144",
+          "cited": 582,
+          "license": "cc by",
+          "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-6-144",
+          "keywords": [
+            "Models, Statistical"
+          ],
+          "tasks": [
+            "enrichment"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background Gene set enrichment analysis (GSEA) is a microarray data analysis method that uses predefined gene sets and ranks of genes to identify significant biological changes in microarray data sets. GSEA is especially useful when gene expression changes in a given microarray data set is minimal or moderate. Results We developed a modified gene set enrichment analysis method based on a parametric statistical analysis model. Compared with GSEA, the parametric analysis of gene set enrichment (PAGE) detected a larger number of significantly altered gene sets and their p-values were lower than the corresponding p-values calculated by GSEA. Because PAGE uses normal distribution for statistical inference, it requires less computation than GSEA, which needs repeated computation of the permutated data set. PAGE was able to detect significantly changed gene sets from microarray data irrespective of different Affymetrix probe level analysis methods or different microarray platforms. Comparison of two aged muscle microarray data sets at gene set level using PAGE revealed common biological themes better than comparison at individual gene level. Conclusion PAGE was statistically more sensitive and required much less computational effort than GSEA, it could identify significantly changed biological themes from microarray data irrespective of analysis methods or microarray platforms, and it was useful in comparison of multiple microarray data sets. We offer PAGE as a useful microarray analysis method.",
+          "url": "https://doi.org/10.1186/1471-2105-6-144"
+        },
+        {
           "id": "MED:18948289",
           "title": "FlyBase: enhancing Drosophila Gene Ontology annotations.",
           "method": "FlyBase",
@@ -9290,31 +9318,6 @@
           ],
           "abstract": "FlyBase (http://flybase.org) is a database of Drosophila genetic and genomic information. Gene Ontology (GO) terms are used to describe three attributes of wild-type gene products: their molecular function, the biological processes in which they play a role, and their subcellular location. This article describes recent changes to the FlyBase GO annotation strategy that are improving the quality of the GO annotation data. Many of these changes stem from our participation in the GO Reference Genome Annotation Project--a multi-database collaboration producing comprehensive GO annotation sets for 12 diverse species.",
           "url": "https://doi.org/10.1093/nar/gkn788"
-        },
-        {
-          "id": "MED:15941488",
-          "title": "PAGE: parametric analysis of gene set enrichment.",
-          "method": "PAGE",
-          "authors": "Kim SY, Volsky DJ.",
-          "journal": "BMC bioinformatics",
-          "year": "2005",
-          "date": "2005-06-08",
-          "doi": "10.1186/1471-2105-6-144",
-          "cited": 578,
-          "license": "cc by",
-          "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/1471-2105-6-144",
-          "keywords": [
-            "Models, Statistical"
-          ],
-          "tasks": [
-            "enrichment"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background Gene set enrichment analysis (GSEA) is a microarray data analysis method that uses predefined gene sets and ranks of genes to identify significant biological changes in microarray data sets. GSEA is especially useful when gene expression changes in a given microarray data set is minimal or moderate. Results We developed a modified gene set enrichment analysis method based on a parametric statistical analysis model. Compared with GSEA, the parametric analysis of gene set enrichment (PAGE) detected a larger number of significantly altered gene sets and their p-values were lower than the corresponding p-values calculated by GSEA. Because PAGE uses normal distribution for statistical inference, it requires less computation than GSEA, which needs repeated computation of the permutated data set. PAGE was able to detect significantly changed gene sets from microarray data irrespective of different Affymetrix probe level analysis methods or different microarray platforms. Comparison of two aged muscle microarray data sets at gene set level using PAGE revealed common biological themes better than comparison at individual gene level. Conclusion PAGE was statistically more sensitive and required much less computational effort than GSEA, it could identify significantly changed biological themes from microarray data irrespective of analysis methods or microarray platforms, and it was useful in comparison of multiple microarray data sets. We offer PAGE as a useful microarray analysis method.",
-          "url": "https://doi.org/10.1186/1471-2105-6-144"
         },
         {
           "id": "MED:25378336",
@@ -9491,32 +9494,6 @@
           ],
           "abstract": "Background In recent years, large language models (LLMs) have shown promise in various domains, notably in biomedical sciences. However, their real-world application is often limited by issues like erroneous outputs and hallucinatory responses. Results We developed the knowledge graph-based thought (KGT) framework, an innovative solution that integrates LLMs with knowledge graphs (KGs) to improve their initial responses by utilizing verifiable information from KGs, thus significantly reducing factual errors in reasoning. The KGT framework demonstrates strong adaptability and performs well across various open-source LLMs. Notably, KGT can facilitate the discovery of new uses for existing drugs through potential drug-cancer associations and can assist in predicting resistance by analyzing relevant biomarkers and genetic mechanisms. To evaluate the knowledge graph question answering task within biomedicine, we utilize a pan-cancer knowledge graph to develop a pan-cancer question answering benchmark, named pan-cancer question answering. Conclusions The KGT framework substantially improves the accuracy and utility of LLMs in the biomedical field. This study serves as a proof of concept, demonstrating its exceptional performance in biomedical question answering.",
           "url": "https://doi.org/10.1093/gigascience/giae082"
-        },
-        {
-          "id": "MED:39695169",
-          "title": "Petagraph: A large-scale unifying knowledge graph framework for integrating biomolecular and biomedical data.",
-          "method": "Petagraph",
-          "authors": "Stear BJ, Mohseni Ahooyi T, Simmons JA, Kollar C, Hartman L, Beigel K, Lahiri A, Vasisht S, Callahan TJ, Nemarich CM, Silverstein JC, Taylor DM.",
-          "journal": "Scientific data",
-          "year": "2024",
-          "date": "2024-12-18",
-          "doi": "10.1038/s41597-024-04070-w",
-          "cited": 26,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11655564?pdf=render",
-          "keywords": [
-            "Genomics"
-          ],
-          "tasks": [
-            "knowledge-graph",
-            "ontology"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Over the past decade, there has been substantial growth in both the quantity and complexity of available biomedical data. In order to more efficiently harness this extensive data and alleviate challenges associated with integration of multi-omics data, we developed Petagraph, a biomedical knowledge graph that encompasses over 32 million nodes and 118 million relationships. Petagraph leverages more than 180 ontologies and standards in the Unified Biomedical Knowledge Graph (UBKG) to embed millions of quantitative genomics data points. Petagraph provides a cohesive data environment that enables users to efficiently analyze, annotate, and discern relationships within and across complex multi-omics datasets supported by UBKG's annotation scaffold. We demonstrate how queries on Petagraph can generate meaningful results across various research contexts and use cases.",
-          "url": "https://doi.org/10.1038/s41597-024-04070-w"
         },
         {
           "id": "MED:40700523",
@@ -9868,31 +9845,6 @@
           "url": "https://doi.org/10.3389/frai.2025.1527010"
         },
         {
-          "id": "MED:39693438",
-          "title": "Deep representation learning of protein-protein interaction networks for enhanced pattern discovery.",
-          "method": "",
-          "authors": "Yan R, Islam MT, Xing L.",
-          "journal": "Science advances",
-          "year": "2024",
-          "date": "2024-12-18",
-          "doi": "10.1126/sciadv.adq4324",
-          "cited": 14,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11654695?pdf=render",
-          "keywords": [
-            "Protein Interaction Mapping",
-            "Protein Interaction Maps",
-            "Deep Learning"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Protein-protein interaction (PPI) networks, where nodes represent proteins and edges depict myriad interactions among them, are fundamental to understanding the dynamics within biological systems. Despite their pivotal role in modern biology, reliably discerning patterns from these intertwined networks remains a substantial challenge. The essence of the challenge lies in holistically characterizing the relationships of each node with others in the network and effectively using this information for accurate pattern discovery. In this work, we introduce a self-supervised network embedding framework termed discriminative network embedding (DNE). Unlike conventional methods that primarily focus on direct or limited-order node proximity, DNE characterizes a node both locally and globally by harnessing the contrast between representations from neighboring and distant nodes. Our experimental results demonstrate DNE's superior performance over existing techniques across various critical network analyses, including PPI inference and the identification of protein functional modules. DNE emerges as a robust strategy for node representation in PPI networks, offering promising avenues for diverse biomedical applications.",
-          "url": "https://doi.org/10.1126/sciadv.adq4324"
-        },
-        {
           "id": "MED:40592888",
           "title": "Construction, Deployment, and Usage of the Human Reference Atlas Knowledge Graph.",
           "method": "",
@@ -10033,45 +9985,6 @@
           ],
           "abstract": "Uncovering key genes that drive diseases and cancers is crucial for advancing understanding and developing targeted therapies. Traditional differential expression analysis often relies on arbitrary cutoffs, missing critical genes with subtle expression changes. Some methods incorporate protein-protein interactions (PPIs) but depend on prior disease knowledge. To address these challenges, we developed DiCE (Differential Centrality-Ensemble analysis), a novel approach that combines differential expression with network centrality analysis, independent of prior disease annotations. DiCE identifies candidate genes, refines them with an information gain filter, and reconstructs a condition-specific weighted PPI network. Using centrality measures, DiCE ranks genes based on expression shifts and network influence. Validated on prostate cancer datasets, DiCE identified genes overrepresented in key pathways and cancer fitness genes, significantly correlating with disease-free survival (DFS), despite DFS not being used in selection. DiCE offers a comprehensive, unbiased approach to identifying disease-associated genes, advancing biomarker discovery and therapeutic development.",
           "url": "https://doi.org/10.1093/nar/gkaf609"
-        },
-        {
-          "id": "MED:39693482",
-          "title": "An Automatic and End-to-End System for Rare Disease Knowledge Graph Construction Based on Ontology-Enhanced Large Language Models: Development Study.",
-          "method": "",
-          "authors": "Cao L, Sun J, Cross A.",
-          "journal": "JMIR medical informatics",
-          "year": "2024",
-          "date": "2024-12-18",
-          "doi": "10.2196/60665",
-          "cited": 10,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11683654?pdf=render",
-          "keywords": [
-            "Artificial intelligence",
-            "Ontologies",
-            "Machine Learning",
-            "Natural Language Processing",
-            "Data Extraction",
-            "Text Mining",
-            "Rare Disease",
-            "Clinical Informatics",
-            "Llm",
-            "Knowledge Graphs",
-            "Large Language Models",
-            "Rare Diseases",
-            "Data Mining",
-            "Biological Ontologies"
-          ],
-          "tasks": [
-            "knowledge-graph",
-            "ontology"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background Rare diseases affect millions worldwide but sometimes face limited research focus individually due to low prevalence. Many rare diseases do not have specific International Classification of Diseases, Ninth Edition (ICD-9) and Tenth Edition (ICD-10), codes and therefore cannot be reliably extracted from granular fields like \"Diagnosis\" and \"Problem List\" entries, which complicates tasks that require identification of patients with these conditions, including clinical trial recruitment and research efforts. Recent advancements in large language models (LLMs) have shown promise in automating the extraction of medical information, offering the potential to improve medical research, diagnosis, and management. However, most LLMs lack professional medical knowledge, especially concerning specific rare diseases, and cannot effectively manage rare disease data in its various ontological forms, making it unsuitable for these tasks. Objective Our aim is to create an end-to-end system called automated rare disease mining (AutoRD), which automates the extraction of rare disease-related information from medical text, focusing on entities and their relations to other medical concepts, such as signs and symptoms. AutoRD integrates up-to-date ontologies with other structured knowledge and demonstrates superior performance in rare disease extraction tasks. We conducted various experiments to evaluate AutoRD's performance, aiming to surpass common LLMs and traditional methods. Methods AutoRD is a pipeline system that involves data preprocessing, entity extraction, relation extraction, entity calibration, and knowledge graph construction. We implemented this system using GPT-4 and medical knowledge graphs developed from the open-source Human Phenotype and Orphanet ontologies, using techniques such as chain-of-thought reasoning and prompt engineering. We quantitatively evaluated our system's performance in entity extraction, relation extraction, and knowledge graph construction. The experiment used the well-curated dataset RareDis2023, which contains medical literature focused on rare disease entities and their relations, making it an ideal dataset for training and testing our methodology. Results On the RareDis2023 dataset, AutoRD achieved an overall entity extraction F1-score of 56.1% and a relation extraction F1-score of 38.6%, marking a 14.4% improvement over the baseline LLM. Notably, the F1-score for rare disease entity extraction reached 83.5%, indicating high precision and recall in identifying rare disease mentions. These results demonstrate the effectiveness of integrating LLMs with medical ontologies in extracting complex rare disease information. Conclusions AutoRD is an automated end-to-end system for extracting rare disease information from text to build knowledge graphs, addressing critical limitations of existing LLMs by improving identification of these diseases and connecting them to related clinical features. This work underscores the significant potential of LLMs in transforming health care, particularly in the rare disease domain. By leveraging ontology-enhanced LLMs, AutoRD constructs a robust medical knowledge base that incorporates up-to-date rare disease information, facilitating improved identification of patients and resulting in more inclusive research and trial candidacy efforts.",
-          "url": "https://doi.org/10.2196/60665"
         },
         {
           "id": "MED:42004487",
@@ -10315,6 +10228,102 @@
           ],
           "abstract": "In bioinformatics, pathway analyses are used to interpret biological data by mapping measured molecules with known pathways to discover their functional processes and relationships. Pathway analysis has become an essential tool for interpreting large-scale omics data, translating complex gene sets into actionable experimental insights. However, issues inherent to pathway databases and misinterpretations of pathway relevance often result in \"pathway fails,\" where findings, though statistically significant, lack biological applicability. For example, the Tumor Necrosis Factor (TNF) pathway was originally annotated based on its association with observed tumor necrosis, while it is multifunctional across diverse physiological processes in the body. This review broadly evaluates pathway analysis interpretation, including embedding-based, semantic similarity-based, and network-based approaches to clarify their ideal use-case scenarios. Each method for interpretation is assessed for its strengths, such as high-quality visualizations and ease of use, as well as its limitations, including data redundancy and database compatibility challenges. Despite advancements in the field, the principle of \"garbage in, garbage out\" (GIGO) shows that input quality and method choice are critical for reliable and biologically meaningful results. Methodological standardization, scalability improvements, and integration with diverse data sources remain areas for further development. By providing critical guidance with contextual examples such as TNF, we aim to help researchers align their objectives with the appropriate method. Advancing pathway analysis interpretation will further enhance the utility of pathway analysis, ultimately propelling progress in systems biology and personalized medicine.",
           "url": "https://doi.org/10.3390/biotech14030058"
+        },
+        {
+          "id": "MED:40701246",
+          "title": "Proximity labeling techniques for protein-protein interaction mapping in plants.",
+          "method": "",
+          "authors": "Özmen B, Blaschek L, Ogden M, San Segundo M, Persson S, Zheng S.",
+          "journal": "The Journal of biological chemistry",
+          "year": "2025",
+          "date": "2025-07-21",
+          "doi": "10.1016/j.jbc.2025.110501",
+          "cited": 7,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12359232?pdf=render",
+          "keywords": [
+            "Plants",
+            "Cellulose",
+            "Tor Complex",
+            "Protein-protein Interactions (Ppis)",
+            "Proximity Labeling (Pl)",
+            "Plants",
+            "Plant Proteins",
+            "Staining and Labeling",
+            "Protein Interaction Mapping"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Protein-protein interactions (PPIs) are fundamental to understanding cellular processes, serving as the cornerstone of biological signaling, structural organization, and metabolic regulation. However, capturing PPIs in living organisms remains a significant challenge, particularly in complex and compartmentalized cellular environments. Research in this area has been greatly accelerated by the invention of proximity labeling (PL) techniques. By employing engineered enzymes capable of tagging proteins and other molecules in vivo, PL allows real-time mapping of biomolecular interactions within native environments. In plants, the implementation of PL presents unique challenges but has nonetheless emerged as a powerful tool. Here, we summarize the mechanisms, strengths, and weaknesses of different enzyme-based PL methods. We also highlight key considerations to optimize PL experiments in plants and propose targets for development to further improve their efficiency and flexibility.",
+          "url": "https://doi.org/10.1016/j.jbc.2025.110501"
+        },
+        {
+          "id": "MED:40229336",
+          "title": "Digital twin system for manufacturing processes based on a multi-layer knowledge graph model.",
+          "method": "",
+          "authors": "Su C, Tang X, Jiang Q, Han Y, Wang T, Jiang D.",
+          "journal": "Scientific reports",
+          "year": "2025",
+          "date": "2025-04-14",
+          "doi": "10.1038/s41598-024-85053-0",
+          "cited": 7,
+          "license": "cc by",
+          "pdf": "https://www.nature.com/articles/s41598-024-85053-0.pdf",
+          "keywords": [
+            "Data integration",
+            "Decision Support",
+            "Knowledge Graph",
+            "Digital Twin",
+            "Intelligent Manufacturing",
+            "Manufacturing Process Management"
+          ],
+          "tasks": [
+            "knowledge-graph"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Digital twin technology in the manufacturing process faces challenges like integrating diverse data sources and managing real-time data flow. To address this, we propose a novel three-layer knowledge graph architecture to enhance digital twin modeling for manufacturing processes. This architecture consists of a concept layer that structures key information into a knowledge network, a model layer that aligns digital and physical parameters, and a decision layer that leverages model and real-time data for decision support. Validated in aero-engine blade production, this system integrates multi-source data, enhances predictive analysis and anomaly detection, and supports process control and quality management. Over a 5-month validation period, the maximum contour error precision of the blades improved from 0.073 mm to 0.062 mm, and the product qualification rate increased from 81.3% to 85.2%. This demonstrates the system's robust capability for advancing digital twin utilization in manufacturing, highlighting its potential for future improvements.",
+          "url": "https://doi.org/10.1038/s41598-024-85053-0"
+        },
+        {
+          "id": "MED:40181279",
+          "title": "Unlocking the genetic code: a comprehensive Genome-Wide association study and gene set enrichment analysis of cell-mediated immunity in chickens.",
+          "method": "Unlocking the genetic code",
+          "authors": "Kianpoor S, Ehsani A, Torshizi RV, Masoudi AA, Bakhtiarizadeh MR.",
+          "journal": "BMC genomics",
+          "year": "2025",
+          "date": "2025-04-03",
+          "doi": "10.1186/s12864-025-11538-5",
+          "cited": 7,
+          "license": "cc by-nc-nd",
+          "pdf": "https://bmcgenomics.biomedcentral.com/counter/pdf/10.1186/s12864-025-11538-5",
+          "keywords": [
+            "Immune responses",
+            "Gwas",
+            "protein-protein interactions",
+            "Gsea",
+            "Colocalization Analysis",
+            "Chickens",
+            "Immunity, Cellular",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "enrichment"
+          ],
+          "datasets": [
+            "db:kegg",
+            "db:reactome"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background The poultry immune system is essential for protecting against infectious diseases and maintaining health and productivity. Cell-mediated immune responses (CMIs) protect organisms against intracellular pathogens. This study aimed to enrich the findings of genome-wide association studies (GWAS) by including several systematic gene set enrichment analyses (GSEA) related to cell-mediated immune responses in chickens. Methods To investigate the function of the cellular immune system, phenotypic data were collected based on the differences in skin thickness before and after impregnation with dinitrochlorobenzene (DNCB) solution. Additionally, 312 hybrid birds of the F2 generation of Arian broiler chickens and Urmia native chickens were genotyped using the Illumina 60k SNP BeadChip. A general linear model (GLM) with an FDR Results GWAS revealed 147 SNPs associated with the CMI trait, which were related to 1363 genes. These genes were significantly enriched in eight KEGG pathways, 22 Reactome pathways, and 18 biological processes. PPI network analysis led to the identification of 26 hub genes. The three hub genes PSMA3, PSMC2 and PSMB4 were enriched in almost all pathways related to cellular immunity, including the proteasome, interleukin-1 signaling, and programmed cell death pathways, which makes them important candidates involved in CMI. In addition, the MAP3K8, NLRC5, UBB, CASP6, DAPK2, TNFRSF6B, TNFSF15, and PIK3CD genes were identified as key genes in several functional pathways. A total of 10 SNPs were found in interferon-gamma QTLs, and two SNPs were found in the cell-mediated immune response QTL region, leading to the identification of 12 cellular immune response-related genes that were reported as important candidates in previous studies. Conclusion The post-GWAS analysis in this study led to the identification of key genes that regulate the biological processes of cellular immunity in chickens. Therefore, selecting birds that excel in expressing such genes can improve immunity in chickens.",
+          "url": "https://doi.org/10.1186/s12864-025-11538-5"
         }
       ]
     },
@@ -10532,6 +10541,32 @@
           "url": "https://doi.org/10.3390/molecules200713384"
         },
         {
+          "id": "MED:37933841",
+          "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods.",
+          "method": "",
+          "authors": "Zdrazil B, Felix E, Hunter F, Manners EJ, Blackshaw J, Corbett S, de Veij M, Ioannidis H, Lopez DM, Mosquera JF, Magarinos MP, Bosc N, Arcila R, Kizilören T, Gaulton A, Bento AP, Adasme MF, Monecke P, Landrum GA, Leach AR.",
+          "journal": "Nucleic acids research",
+          "year": "2024",
+          "date": "2024-01-01",
+          "doi": "10.1093/nar/gkad1004",
+          "cited": 1325,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC10767899?pdf=render",
+          "keywords": [
+            "Drug Discovery"
+          ],
+          "tasks": [],
+          "datasets": [
+            "db:chembl",
+            "ds:chembl"
+          ],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "ChEMBL (https://www.ebi.ac.uk/chembl/) is a manually curated, high-quality, large-scale, open, FAIR and Global Core Biodata Resource of bioactive molecules with drug-like properties, previously described in the 2012, 2014, 2017 and 2019 Nucleic Acids Research Database Issues. Since its introduction in 2009, ChEMBL's content has changed dramatically in size and diversity of data types. Through incorporation of multiple new datasets from depositors since the 2019 update, ChEMBL now contains slightly more bioactivity data from deposited data vs data extracted from literature. In collaboration with the EUbOPEN consortium, chemical probe data is now regularly deposited into ChEMBL. Release 27 made curated data available for compounds screened for potential anti-SARS-CoV-2 activity from several large-scale drug repurposing screens. In addition, new patent bioactivity data have been added to the latest ChEMBL releases, and various new features have been incorporated, including a Natural Product likeness score, updated flags for Natural Products, a new flag for Chemical Probes, and the initial annotation of the action type for ∼270 000 bioactivity measurements.",
+          "url": "https://doi.org/10.1093/nar/gkad1004"
+        },
+        {
           "id": "MED:26868298",
           "title": "Coronaviruses - drug discovery and therapeutic options.",
           "method": "",
@@ -10582,32 +10617,6 @@
           ],
           "abstract": "Drug development is a lengthy and costly process that proceeds through several stages from target identification to lead discovery and optimization, preclinical validation and clinical trials culminating in approval for clinical use. An important step in this process is high-throughput screening (HTS) of small compound libraries for lead identification. Currently, the majority of cell-based HTS is being carried out on cultured cells propagated in two-dimensions (2D) on plastic surfaces optimized for tissue culture. At the same time, compelling evidence suggests that cells cultured in these non-physiological conditions are not representative of cells residing in the complex microenvironment of a tissue. This discrepancy is thought to be a significant contributor to the high failure rate in drug discovery, where only a low percentage of drugs investigated ever make it through the gamut of testing and approval to the market. Thus, three-dimensional (3D) cell culture technologies that more closely resemble in vivo cell environments are now being pursued with intensity as they are expected to accommodate better precision in drug discovery. Here we will review common approaches to 3D culture, discuss the significance of 3D cultures in drug resistance and drug repositioning and address some of the challenges of applying 3D cell cultures to high-throughput drug discovery.",
           "url": "https://doi.org/10.3389/fphar.2018.00006"
-        },
-        {
-          "id": "MED:37933841",
-          "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods.",
-          "method": "",
-          "authors": "Zdrazil B, Felix E, Hunter F, Manners EJ, Blackshaw J, Corbett S, de Veij M, Ioannidis H, Lopez DM, Mosquera JF, Magarinos MP, Bosc N, Arcila R, Kizilören T, Gaulton A, Bento AP, Adasme MF, Monecke P, Landrum GA, Leach AR.",
-          "journal": "Nucleic acids research",
-          "year": "2024",
-          "date": "2024-01-01",
-          "doi": "10.1093/nar/gkad1004",
-          "cited": 1127,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC10767899?pdf=render",
-          "keywords": [
-            "Drug Discovery"
-          ],
-          "tasks": [],
-          "datasets": [
-            "db:chembl",
-            "ds:chembl"
-          ],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "ChEMBL (https://www.ebi.ac.uk/chembl/) is a manually curated, high-quality, large-scale, open, FAIR and Global Core Biodata Resource of bioactive molecules with drug-like properties, previously described in the 2012, 2014, 2017 and 2019 Nucleic Acids Research Database Issues. Since its introduction in 2009, ChEMBL's content has changed dramatically in size and diversity of data types. Through incorporation of multiple new datasets from depositors since the 2019 update, ChEMBL now contains slightly more bioactivity data from deposited data vs data extracted from literature. In collaboration with the EUbOPEN consortium, chemical probe data is now regularly deposited into ChEMBL. Release 27 made curated data available for compounds screened for potential anti-SARS-CoV-2 activity from several large-scale drug repurposing screens. In addition, new patent bioactivity data have been added to the latest ChEMBL releases, and various new features have been incorporated, including a Natural Product likeness score, updated flags for Natural Products, a new flag for Chemical Probes, and the initial annotation of the action type for ∼270 000 bioactivity measurements.",
-          "url": "https://doi.org/10.1093/nar/gkad1004"
         },
         {
           "id": "MED:30423097",
@@ -11579,6 +11588,32 @@
           "url": "https://doi.org/10.3389/fphar.2024.1497668"
         },
         {
+          "id": "MED:40465835",
+          "title": "Target Engagement Assays in Early Drug Discovery.",
+          "method": "",
+          "authors": "St John-Campbell S, Bhalay G.",
+          "journal": "Journal of medicinal chemistry",
+          "year": "2025",
+          "date": "2025-06-04",
+          "doi": "10.1021/acs.jmedchem.4c03115",
+          "cited": 44,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12207595?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Drug Discovery"
+          ],
+          "tasks": [
+            "affinity"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "In target-based drug discovery, quantification of target engagement is required to build structure-activity relationships and develop a potent clinical candidate. Target engagement data also provides evidence of a drug's mechanism of action (MoA) which although is not required for approval, can increase the chance of a successful clinical outcome. Consequently, a plethora of assays has been developed to provide information about target engagement on isolated proteins and in cells. These techniques monitor changes in stability, structure, optical properties or mass difference between proteins and their complexes with ligands. They also provide characterization of the compound with thermodynamic, kinetic and structural binding parameters. The diversity of approaches reflects the challenges faced when drugging different protein classes, with each method having advantages, trade-offs and target specificity.",
+          "url": "https://doi.org/10.1021/acs.jmedchem.4c03115"
+        },
+        {
           "id": "MED:41143208",
           "title": "Resolving data bias improves generalization in binding affinity prediction.",
           "method": "",
@@ -11609,6 +11644,37 @@
           ],
           "abstract": "The field of computational drug design requires accurate scoring functions to predict binding affinities for protein-ligand interactions. However, train-test data leakage between the PDBbind database and the Comparative Assessment of Scoring Function benchmark datasets has severely inflated the performance metrics of currently available deep-learning-based binding affinity prediction models, leading to overestimation of their generalization capabilities. Here we address this issue by proposing PDBbind CleanSplit, a training dataset curated by a new structure-based filtering algorithm that eliminates train-test data leakage as well as redundancies within the training set. Retraining current top-performing models on CleanSplit caused their benchmark performance to drop substantially, indicating that the performance of existing models is largely driven by data leakage. By contrast, our graph neural network model maintains high benchmark performance when trained on CleanSplit. Leveraging a sparse graph modelling of protein-ligand interactions and transfer learning from language models, our model is able to generalize to strictly independent test datasets.",
           "url": "https://doi.org/10.1038/s42256-025-01124-5"
+        },
+        {
+          "id": "MED:40573185",
+          "title": "The Potential of Artificial Intelligence in Pharmaceutical Innovation: From Drug Discovery to Clinical Trials.",
+          "method": "",
+          "authors": "Malheiro V, Santos B, Figueiras A, Mascarenhas-Melo F.",
+          "journal": "Pharmaceuticals (Basel, Switzerland)",
+          "year": "2025",
+          "date": "2025-05-25",
+          "doi": "10.3390/ph18060788",
+          "cited": 41,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12195710?pdf=render",
+          "keywords": [
+            "Artificial intelligence",
+            "Clinical Trials",
+            "Drug Discovery And Development",
+            "Regulatory Issues",
+            "Drug Repurposing",
+            "Machine And Deep Learning"
+          ],
+          "tasks": [
+            "property",
+            "docking"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Artificial intelligence (AI) is a subfield of computer science focused on developing systems that can execute tasks traditionally associated with human intelligence. AI systems work through algorithms based on rules or instructions that enable the machine to make decisions. With the advancement of science, more sophisticated AI techniques, such as machine learning and deep learning, have been developed, allowing machines to learn from large amounts of data and improve their performance over time. The pharmaceutical industry has greatly benefited from the development of this technology. AI has revolutionized drug discovery and development by enabling rapid and effective analysis of vast volumes of biological and chemical data during the identification of new therapeutic compounds. The algorithms developed can predict the efficacy, toxicity, and possible adverse effects of new drugs, optimize the steps involved in clinical trials, reduce associated time and costs, and facilitate the implementation of innovative drugs in the market, making it easier to develop precise therapies tailored to the individual genetic profile of patients. Despite significant advancements, there are still gaps in the application of AI, particularly due to the lack of comprehensive regulation. The constant evolution of this technology requires ongoing and in-depth legislative oversight to ensure its use remains safe, ethical, and free from bias. This review explores the role of AI in drug development, assessing its potential to enhance formulation, accelerate discovery, and repurpose existing medications. It highlights AI's impact across all stages, from initial research to clinical trials, emphasizing its ability to optimize processes, drive innovation, and improve therapeutic outcomes.",
+          "url": "https://doi.org/10.3390/ph18060788"
         },
         {
           "id": "MED:40017606",
@@ -11742,6 +11808,32 @@
           ],
           "abstract": "Toxicity, defined as the potential harm a substance can cause to living organisms, requires the implementation of stringent regulatory standards to ensure public safety. These standards involve comprehensive testing frameworks, including hazard identification, dose-response evaluation, exposure assessment, and risk characterization. In drug discovery and development, these processes are often complex, time-consuming, and also resource-intensive. Toxicity-related failures in the later stages of drug development can lead to substantial financial losses, underscoring the need for reliable toxicity prediction during the early discovery phases. The advent of computational approaches has accelerated a shift toward in silico modeling, virtual screening, and, notably, artificial intelligence (AI) to identify potential toxicities earlier in the pipeline. Ongoing advances in databases, algorithms, and computational power have further expanded AI's role in pharmaceutical research. Today, AI models are capable of predicting wide range of toxicity endpoints, such as hepatotoxicity, cardiotoxicity, nephrotoxicity, neurotoxicity, and genotoxicity, based on diverse molecular representations ranging from traditional descriptors to graph-based methods. This review provides an in-depth examination of AI-driven toxicity prediction, emphasizing its transformative impact on drug discovery and its growing importance in improving safety assessments.",
           "url": "https://doi.org/10.3389/fchem.2025.1632046"
+        },
+        {
+          "id": "MED:40542107",
+          "title": "A deep generative model for deciphering cellular dynamics and in silico drug discovery in complex diseases.",
+          "method": "",
+          "authors": "Zheng Y, Schupp JC, Adams T, Clair G, Justet A, Ahangari F, Yan X, Hansen P, Carlon M, Cortesi E, Vermant M, Vos R, De Sadeleer LJ, Rosas IO, Pineda R, Sembrat J, Königshoff M, McDonough JE, Vanaudenaerde BM, Wuyts WA, Kaminski N, Ding J.",
+          "journal": "Nature biomedical engineering",
+          "year": "2025",
+          "date": "2025-06-20",
+          "doi": "10.1038/s41551-025-01423-7",
+          "cited": 33,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12705450?pdf=render",
+          "keywords": [
+            "Idiopathic Pulmonary Fibrosis",
+            "Drug Discovery"
+          ],
+          "tasks": [
+            "generation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Human diseases are characterized by intricate cellular dynamics. Single-cell transcriptomics provides critical insights, yet a persistent gap remains in computational tools for detailed disease progression analysis and targeted in silico drug interventions. Here we introduce UNAGI, a deep generative neural network tailored to analyse time-series single-cell transcriptomic data. This tool captures the complex cellular dynamics underlying disease progression, enhancing drug perturbation modelling and screening. When applied to a dataset from patients with idiopathic pulmonary fibrosis, UNAGI learns disease-informed cell embeddings that sharpen our understanding of disease progression, leading to the identification of potential therapeutic drug candidates. Validation using proteomics reveals the accuracy of UNAGI's cellular dynamics analysis, and the use of the fibrotic cocktail-treated human precision-cut lung slices confirms UNAGI's predictions that nifedipine, an antihypertensive drug, may have anti-fibrotic effects on human tissues. UNAGI's versatility extends to other diseases, including COVID, demonstrating adaptability and confirming its broader applicability in decoding complex cellular dynamics beyond idiopathic pulmonary fibrosis, amplifying its use in the quest for therapeutic solutions across diverse pathological landscapes.",
+          "url": "https://doi.org/10.1038/s41551-025-01423-7"
         },
         {
           "id": "MED:38905496",
@@ -11944,96 +12036,6 @@
           ],
           "abstract": "In the past, the drug research and development has predominantly followed a \"single target, single disease\" model. However, clinical data show that single-target drugs are difficult to interfere with the complete disease network, are prone to develop drug resistance and low safety in clinical use. The proposal of multi-target drug therapy (also known as \"cocktail therapy\") provides a new approach for drug discovery, which can affect the disease and reduce adverse reactions by regulating multiple targets. Natural products are an important source for multi-target innovative drug development, and more than half of approved small molecule drugs are related to natural products. However, there are many challenges in the development process of natural products, such as active drug screening, target identification and preclinical dosage optimization. Therefore, how to develop multi-target drugs with good drug resistance from natural products has always been a challenge. This article summarizes the applications and shortcomings of related technologies such as natural product bioactivity screening, clarify the mode of action of the drug (direct/indirect target), and preclinical dose optimization. Moreover, in response to the challenges faced by natural products in the development process and the trend of interdisciplinary and multi-technology integration, and a multi-target drug development strategy of \"active substances - drug action mode - drug optimization\" is proposed to solve the key challenges in the development of natural products from multiple dimensions and levels.",
           "url": "https://doi.org/10.1186/s13020-025-01075-4"
-        },
-        {
-          "id": "MED:40562874",
-          "title": "Maturation of human cardiac organoids enables complex disease modeling and drug discovery.",
-          "method": "",
-          "authors": "Pocock MW, Reid JD, Robinson HR, Charitakis N, Krycer JR, Foster SR, Fitzsimmons RL, Lor M, Devilée LAC, Batho CAP, Tuano N, Howden SE, Vlahos K, Watt KI, Piers AT, Bibby K, McNamara JW, Sutton R, Iaprintsev V, Mathew J, Voges HK, Fortuna PRJ, Bass-Stringer S, Vivien C, Rae J, Parton RG, Firulli AB, Lisowski L, Huckstep H, Humphrey SJ, Lal S, Konstantinov IE, Weintraub RG, Elliott DA, Ramialison M, Porrello ER, Mills RJ, Hudson JE.",
-          "journal": "Nature cardiovascular research",
-          "year": "2025",
-          "date": "2025-06-25",
-          "doi": "10.1038/s44161-025-00669-3",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12259470?pdf=render",
-          "keywords": [
-            "Organoids",
-            "Myocytes, Cardiac",
-            "Pluripotent Stem Cells",
-            "Cardiomyopathies",
-            "Cardiovascular Agents",
-            "Cell Differentiation",
-            "Drug Discovery",
-            "Induced Pluripotent Stem Cells"
-          ],
-          "tasks": [
-            "generation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Maturation of human pluripotent stem (hPS) cell-derived cardiomyocytes is critical for their use as a model system. Here we mimic human heart maturation pathways in the setting of hPS cell-derived cardiac organoids (hCOs). Specifically, transient activation of 5' AMP-activated protein kinase and estrogen-related receptor enhanced cardiomyocyte maturation, inducing expression of mature sarcomeric and oxidative phosphorylation proteins, and increasing metabolic capacity. hCOs generated using the directed maturation protocol (DM-hCOs) recapitulate cardiac drug responses and, when derived from calsequestrin 2 (CASQ2) and ryanodine receptor 2 (RYR2) mutant hPS cells exhibit a pro-arrhythmia phenotype. These DM-hCOs also comprise multiple cell types, which we characterize and benchmark to the human heart. Modeling of cardiomyopathy caused by a desmoplakin (DSP) mutation resulted in fibrosis and cardiac dysfunction and led to identifying the bromodomain and extra-terminal inhibitor INCB054329 as a drug mitigating the desmoplakin-related functional defect. These findings establish DM-hCOs as a versatile platform for applications in cardiac biology, disease and drug screening.",
-          "url": "https://doi.org/10.1038/s44161-025-00669-3"
-        },
-        {
-          "id": "MED:40542107",
-          "title": "A deep generative model for deciphering cellular dynamics and in silico drug discovery in complex diseases.",
-          "method": "",
-          "authors": "Zheng Y, Schupp JC, Adams T, Clair G, Justet A, Ahangari F, Yan X, Hansen P, Carlon M, Cortesi E, Vermant M, Vos R, De Sadeleer LJ, Rosas IO, Pineda R, Sembrat J, Königshoff M, McDonough JE, Vanaudenaerde BM, Wuyts WA, Kaminski N, Ding J.",
-          "journal": "Nature biomedical engineering",
-          "year": "2025",
-          "date": "2025-06-20",
-          "doi": "10.1038/s41551-025-01423-7",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12705450?pdf=render",
-          "keywords": [
-            "Idiopathic Pulmonary Fibrosis",
-            "Drug Discovery"
-          ],
-          "tasks": [
-            "generation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Human diseases are characterized by intricate cellular dynamics. Single-cell transcriptomics provides critical insights, yet a persistent gap remains in computational tools for detailed disease progression analysis and targeted in silico drug interventions. Here we introduce UNAGI, a deep generative neural network tailored to analyse time-series single-cell transcriptomic data. This tool captures the complex cellular dynamics underlying disease progression, enhancing drug perturbation modelling and screening. When applied to a dataset from patients with idiopathic pulmonary fibrosis, UNAGI learns disease-informed cell embeddings that sharpen our understanding of disease progression, leading to the identification of potential therapeutic drug candidates. Validation using proteomics reveals the accuracy of UNAGI's cellular dynamics analysis, and the use of the fibrotic cocktail-treated human precision-cut lung slices confirms UNAGI's predictions that nifedipine, an antihypertensive drug, may have anti-fibrotic effects on human tissues. UNAGI's versatility extends to other diseases, including COVID, demonstrating adaptability and confirming its broader applicability in decoding complex cellular dynamics beyond idiopathic pulmonary fibrosis, amplifying its use in the quest for therapeutic solutions across diverse pathological landscapes.",
-          "url": "https://doi.org/10.1038/s41551-025-01423-7"
-        },
-        {
-          "id": "MED:41497349",
-          "title": "Drug Repurposing as an Effective Drug Discovery Strategy: A Critical Review.",
-          "method": "",
-          "authors": "Al Khzem AH, Wali SM.",
-          "journal": "Drug design, development and therapy",
-          "year": "2025",
-          "date": "2025-12-31",
-          "doi": "10.2147/dddt.s576701",
-          "cited": 29,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC12766319?pdf=render",
-          "keywords": [
-            "Strategies",
-            "drug discovery",
-            "Clinical Applications",
-            "Drug Repurposing",
-            "Pharmaceutical Chemistry",
-            "Drug Discovery",
-            "Drug Repositioning"
-          ],
-          "tasks": [
-            "generation",
-            "docking"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Drug repurposing, or repositioning, has emerged as a pivotal strategy in pharmaceutical research, offering a promising approach to uncover new therapeutic uses for existing drugs. While traditional de novo drug discovery typically requires 10-17 years and investments exceeding $2 billion with only 11% of Phase I candidates reaching approval, drug repurposing can reduce development timelines to 3-12 years at substantially lower costs, with approval rates reaching approximately 30% for de-risked compounds. The current review evaluates recent approaches, benefits, challenges and successful examples of drug repurposing. Relevant literature related to the advantages and obstacles associated with drug repurposing were reviewed. Additionally, the review demonstrates computational and data-driven methods, as well as traditional and novel examples of repurposed drugs across different therapeutic fields. Drug repurposing offers a faster and cost-effective approach to new therapies, particularly for critical conditions, such as rare diseases, neurodegenerative disorders and cancer. These advantages overcome the shortcomings of traditional drug development. Successful examples include the repurposing of dimethyl fumarate, chloroquine and daptomycin, which addressed a range of medical indications beyond the original drug uses. Collectively, these findings demonstrate that drug repurposing provides a viable solution for accelerating the process of drug discovery and addressing urgent medical needs. The integration of advanced computational methods and enhancing collaborative research projects would allow further expansion of treatment options and supporting timely solutions for critical and rare medical conditions.",
-          "url": "https://doi.org/10.2147/dddt.s576701"
         }
       ]
     },
@@ -12301,7 +12303,7 @@
           "year": "2015",
           "date": "2015-04-06",
           "doi": "10.1038/nbt.3199",
-          "cited": 1505,
+          "cited": 1538,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC4430400?pdf=render",
           "keywords": [
@@ -12975,7 +12977,7 @@
           "year": "2025",
           "date": "2025-01-01",
           "doi": "10.1093/nar/gkae940",
-          "cited": 76,
+          "cited": 77,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC11701537?pdf=render",
           "keywords": [
@@ -13116,6 +13118,33 @@
           "url": "https://doi.org/10.1038/s41514-025-00217-0"
         },
         {
+          "id": "MED:40858609",
+          "title": "Programmable epigenome editing by transient delivery of CRISPR epigenome editor ribonucleoproteins.",
+          "method": "",
+          "authors": "Xu D, Besselink S, Ramadoss GN, Dierks PH, Lubin JP, Pattali RK, Brim JI, Christenson AE, Colias PJ, Ornelas IJ, Nguyen CD, Chasins SE, Conklin BR, Nuñez JK.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-08-26",
+          "doi": "10.1038/s41467-025-63167-x",
+          "cited": 55,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12381050?pdf=render",
+          "keywords": [
+            "Ribonucleoproteins",
+            "Epigenesis, Genetic",
+            "CRISPR-Cas Systems",
+            "Gene Editing",
+            "Epigenome"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Programmable epigenome editors modify gene expression in mammalian cells by altering the local chromatin environment at target loci without inducing DNA breaks. However, the large size of CRISPR-based epigenome editors poses a challenge to their broad use in biomedical research and as future therapies. Here, we present Robust ENveloped Delivery of Epigenome-editor Ribonucleoproteins (RENDER) for transiently delivering programmable epigenetic repressors (CRISPRi, DNMT3A-3L-dCas9, CRISPRoff) and activator (TET1-dCas9) as ribonucleoprotein complexes into human cells to modulate gene expression. After rational engineering, we show that RENDER induces durable epigenetic silencing of endogenous genes across various human cell types, including primary T cells. Additionally, we apply RENDER to epigenetically repress endogenous genes in human stem cell-derived neurons, including the reduction of the neurodegenerative disease associated V337M-mutated Tau protein. Together, our RENDER platform advances the delivery of CRISPR-based epigenome editors into human cells, broadening the use of epigenome editing in fundamental research and therapeutic applications.",
+          "url": "https://doi.org/10.1038/s41467-025-63167-x"
+        },
+        {
           "id": "MED:40789919",
           "title": "Genetic variation at transcription factor binding sites largely explains phenotypic heritability in maize.",
           "method": "",
@@ -13171,36 +13200,6 @@
           ],
           "abstract": "Liver fibrosis is a critical liver disease that can progress to more severe manifestations, such as cirrhosis, yet no effective targeted therapies are available. Here, we identify that ATF4, a master transcription factor in ER stress response, promotes liver fibrosis by facilitating a stress response-independent epigenetic program in hepatic stellate cells (HSCs). Unlike its canonical role in regulating UPR genes during ER stress, ATF4 activates epithelial-mesenchymal transition (EMT) gene transcription under fibrogenic conditions. HSC-specific depletion of ATF4 suppresses liver fibrosis in vivo. Mechanistically, TGFβ resets ATF4 to orchestrate a unique enhancer program for the transcriptional activation of pro-fibrotic EMT genes. Analysis of human data confirms a strong correlation between HSC ATF4 expression and liver fibrosis progression. Importantly, a small molecule inhibitor targeting ATF4 translation effectively mitigates liver fibrosis. Together, our findings identify a mechanism promoting liver fibrosis and reveal new opportunities for treating this otherwise non-targetable disease.",
           "url": "https://doi.org/10.1038/s41467-024-55738-1"
-        },
-        {
-          "id": "MED:39695228",
-          "title": "Nucleosome fibre topology guides transcription factor binding to enhancers.",
-          "method": "",
-          "authors": "O'Dwyer MR, Azagury M, Furlong K, Alsheikh A, Hall-Ponsele E, Pinto H, Fyodorov DV, Jaber M, Papachristoforou E, Benchetrit H, Ashmore J, Makedonski K, Rahamim M, Hanzevacki M, Yassen H, Skoda S, Levy A, Pollard SM, Skoultchi AI, Buganim Y, Soufi A.",
-          "journal": "Nature",
-          "year": "2025",
-          "date": "2024-12-18",
-          "doi": "10.1038/s41586-024-08333-9",
-          "cited": 47,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11798873?pdf=render",
-          "keywords": [
-            "Nucleosomes",
-            "Transcription Factors",
-            "Enhancer Elements, Genetic"
-          ],
-          "tasks": [
-            "accessibility",
-            "tf-binding",
-            "3d-genome",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cellular identity requires the concerted action of multiple transcription factors (TFs) bound together to enhancers of cell-type-specific genes. Despite TFs recognizing specific DNA motifs within accessible chromatin, this information is insufficient to explain how TFs select enhancers 1 . Here we compared four different TF combinations that induce different cell states, analysing TF genome occupancy, chromatin accessibility, nucleosome positioning and 3D genome organization at the nucleosome resolution. We show that motif recognition on mononucleosomes can decipher only the individual binding of TFs. When bound together, TFs act cooperatively or competitively to target nucleosome arrays with defined 3D organization, displaying motifs in particular patterns. In one combination, motif directionality funnels TF combinatorial binding along chromatin loops, before infiltrating laterally to adjacent enhancers. In other combinations, TFs assemble on motif-dense and highly interconnected loop junctions, and subsequently translocate to nearby lineage-specific sites. We propose a guided-search model in which motif grammar on nucleosome fibres acts as signpost elements, directing TF combinatorial binding to enhancers.",
-          "url": "https://doi.org/10.1038/s41586-024-08333-9"
         },
         {
           "id": "MED:40080526",
@@ -13546,43 +13545,6 @@
           "url": "https://doi.org/10.1038/s41392-025-02170-6"
         },
         {
-          "id": "MED:39696436",
-          "title": "Epigenome-wide association studies identify novel DNA methylation sites associated with PTSD: a meta-analysis of 23 military and civilian cohorts.",
-          "method": "",
-          "authors": "Katrinli S, Wani AH, Maihofer AX, Ratanatharathorn A, Daskalakis NP, Montalvo-Ortiz J, Núñez-Ríos DL, Zannas AS, Zhao X, Aiello AE, Ashley-Koch AE, Avetyan D, Baker DG, Beckham JC, Boks MP, Brick LA, Bromet E, Champagne FA, Chen CY, Dalvie S, Dennis MF, Fatumo S, Fortier C, Galea S, Garrett ME, Geuze E, Grant G, Hauser MA, Hayes JP, Hemmings SMJ, Huber BR, Jajoo A, Jansen S, Kessler RC, Kimbrel NA, King AP, Kleinman JE, Koen N, Koenen KC, Kuan PF, Liberzon I, Linnstaedt SD, Lori A, Luft BJ, Luykx JJ, Marx CE, McLean SA, Mehta D, Milberg W, Miller MW, Mufford MS, Musanabaganwa C, Mutabaruka J, Mutesa L, Nemeroff CB, Nugent NR, Orcutt HK, Qin XJ, Rauch SAM, Ressler KJ, Risbrough VB, Rutembesa E, Rutten BPF, Seedat S, Stein DJ, Stein MB, Toikumo S, Ursano RJ, Uwineza A, Verfaellie MH, Vermetten E, Vinkers CH, Ware EB, Wildman DE, Wolf EJ, Young RM, Zhao Y, van den Heuvel LL, PGC-PTSD Epigenetics Workgroup, PsychENCODE PTSD Brainomics Project, Traumatic Stress Brain Research Group, Uddin M, Nievergelt CM, Smith AK, Logue MW.",
-          "journal": "Genome medicine",
-          "year": "2024",
-          "date": "2024-12-18",
-          "doi": "10.1186/s13073-024-01417-1",
-          "cited": 34,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11658418?pdf=render",
-          "keywords": [
-            "DNA methylation",
-            "Trauma",
-            "Gene Expression",
-            "Ptsd",
-            "Gwas",
-            "Postmortem Brain",
-            "Stress Disorders, Post-Traumatic",
-            "DNA Methylation",
-            "Epigenesis, Genetic",
-            "CpG Islands",
-            "Military Personnel",
-            "Genome-Wide Association Study",
-            "Epigenome"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background The occurrence of post-traumatic stress disorder (PTSD) following a traumatic event is associated with biological differences that can represent the susceptibility to PTSD, the impact of trauma, or the sequelae of PTSD itself. These effects include differences in DNA methylation (DNAm), an important form of epigenetic gene regulation, at multiple CpG loci across the genome. Moreover, these effects can be shared or specific to both central and peripheral tissues. Here, we aim to identify blood DNAm differences associated with PTSD and characterize the underlying biological mechanisms by examining the extent to which they mirror associations across multiple brain regions. Methods As the Psychiatric Genomics Consortium (PGC) PTSD Epigenetics Workgroup, we conducted the largest cross-sectional meta-analysis of epigenome-wide association studies (EWASs) of PTSD to date, involving 5077 participants (2156 PTSD cases and 2921 trauma-exposed controls) from 23 civilian and military studies. PTSD diagnosis assessments were harmonized following the standardized guidelines established by the PGC-PTSD Workgroup. DNAm was assayed from blood using Illumina HumanMethylation450 or MethylationEPIC (850 K) BeadChips. Within each cohort, DNA methylation was regressed on PTSD, sex (if applicable), age, blood cell proportions, and ancestry. An inverse variance-weighted meta-analysis was performed. We conducted replication analyses in tissue from multiple brain regions, neuronal nuclei, and a cellular model of prolonged stress. Results We identified 11 CpG sites associated with PTSD in the overall meta-analysis (1.44e - 09 Conclusions This study identifies 11 PTSD-associated CpGs and leverages data from postmortem brain samples, GWAS, and genome-wide expression data to interpret the biology underlying these associations and prioritize genes whose regulation differs in those with PTSD.",
-          "url": "https://doi.org/10.1186/s13073-024-01417-1"
-        },
-        {
           "id": "MED:40155623",
           "title": "The DNA methylation landscape of primary triple-negative breast cancer.",
           "method": "",
@@ -13762,6 +13724,34 @@
           ],
           "abstract": "In animal genomes, regulatory DNA elements called enhancers govern precise spatiotemporal gene expression patterns in specific cell types. However, the spatial organization of enhancers within the nucleus to regulate target genes remains poorly understood. Here we report single-cell Micro-C (scMicro-C), a micrococcal nuclease-based three-dimensional (3D) genome mapping technique with an improved spatial resolution of 5 kb, and identified a specialized 3D enhancer structure termed 'promoter-enhancer stripes (PESs)', connecting a gene's promoter to multiple enhancers. PES are formed by cohesin-mediated loop extrusion, which potentially brings multiple enhancers to the promoter. Further, we observed the prevalence of multi-enhancer hubs on genes with PES within single-cell 3D genome structures, wherein multiple enhancers form a spatial cluster in association with the gene promoter. Through its improved resolution, scMicro-C elucidates how enhancers are spatially coordinated to control genes.",
           "url": "https://doi.org/10.1038/s41588-025-02247-6"
+        },
+        {
+          "id": "MED:40481322",
+          "title": "crossNN is an explainable framework for cross-platform DNA methylation-based classification of tumors.",
+          "method": "",
+          "authors": "Yuan D, Jugas R, Pokorna P, Sterba J, Slaby O, Schmid S, Siewert C, Osberg B, Capper D, Halldorsson S, Vik-Mo EO, Zeiner PS, Weber KJ, Harter PN, Thomas C, Albers A, Rechsteiner M, Reimann R, Appelt A, Schüller U, Jabareen N, Mackowiak S, Ishaque N, Eils R, Lukassen S, Euskirchen P.",
+          "journal": "Nature cancer",
+          "year": "2025",
+          "date": "2025-06-06",
+          "doi": "10.1038/s43018-025-00976-5",
+          "cited": 30,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12296554?pdf=render",
+          "keywords": [
+            "Neoplasms",
+            "Brain Neoplasms",
+            "DNA Methylation",
+            "Neural Networks, Computer"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "DNA methylation-based classification of (brain) tumors has emerged as a powerful and indispensable diagnostic technique. Initial implementations used methylation microarrays for data generation, while most current classifiers rely on a fixed methylation feature space. This makes them incompatible with other platforms, especially different flavors of DNA sequencing. Here, we describe crossNN, a neural network-based machine learning framework that can accurately classify tumors using sparse methylomes obtained on different platforms and with different epigenome coverage and sequencing depth. It outperforms other deep and conventional machine learning models regarding accuracy and computational requirements while still being explainable. We use crossNN to train a pan-cancer classifier that can discriminate more than 170 tumor types across all organ sites. Validation in more than 5,000 tumors profiled on different platforms, including nanopore and targeted bisulfite sequencing, demonstrates its robustness and scalability with 99.1% and 97.8% precision for the brain tumor and pan-cancer models, respectively.",
+          "url": "https://doi.org/10.1038/s43018-025-00976-5"
         }
       ]
     },
@@ -15218,6 +15208,34 @@
           "url": "https://doi.org/10.1186/s12967-024-05963-5"
         },
         {
+          "id": "MED:40503682",
+          "title": "The mutation rate of SARS-CoV-2 is highly variable between sites and is influenced by sequence context, genomic region, and RNA structure.",
+          "method": "",
+          "authors": "Haddox HK, Angehrn G, Sesta L, Jennings-Shaffer C, Temple SD, Galloway JG, Hinrichs AS, DeWitt WS, Bloom JD, Iv FAM, Neher RA.",
+          "journal": "Nucleic acids research",
+          "year": "2025",
+          "date": "2025-06-01",
+          "doi": "10.1093/nar/gkaf503",
+          "cited": 23,
+          "license": "cc by",
+          "pdf": "https://academic.oup.com/nar/article-pdf/53/11/gkaf503/63476466/gkaf503.pdf",
+          "keywords": [
+            "RNA, Viral",
+            "Genome, Viral",
+            "Mutation Rate",
+            "SARS-CoV-2"
+          ],
+          "tasks": [
+            "rna-structure"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "RNA viruses like SARS-CoV-2 have high mutation rates, which contribute to their rapid evolution. Mutation rates depend on mutation type and can vary between sites in a virus's genome. Understanding this variation can shed light on the mutational processes at play, and is crucial for quantitative modeling of viral evolution. Using millions of SARS-CoV-2 full-genome sequences, we estimate rates of synonymous mutations for each mutation type and examine how much these rates vary between sites. We find a surprisingly high level of variability. A substantial fraction of this variability can be explained by local sequence context, genomic region, and RNA secondary structure. We estimate fitness effects of each mutation based on the number of times it actually occurs versus the number of times it is expected to occur based on a model of the above features. We identify small regions of the genome where synonymous or noncoding mutations occur much less often than expected, indicative of strong purifying selection on the RNA sequence independent of protein sequence. Overall, this work expands our basic understanding of SARS-CoV-2's evolution by characterizing the virus's mutation process at the level of individual sites and uncovering several striking mutational patterns that arise from unknown mechanisms.",
+          "url": "https://doi.org/10.1093/nar/gkaf503"
+        },
+        {
           "id": "MED:41131153",
           "title": "RNA structure modulates Cas13 activity and enables mismatch detection.",
           "method": "",
@@ -15478,34 +15496,6 @@
           ],
           "abstract": "RNA modifications play a crucial role in various cellular functions. Here, we present ModiDeC, a deep-learning-based classifier able to identify and distinguish multiple RNA modifications (N6-methyladenosine, inosine, pseudouridine, 2'-O-methylguanosine, and N1-methyladenosine) using direct RNA sequencing. Alongside ModiDeC, we provide an extensive database of in vitro-transcribed and synthetic sequences generated with both the new RNA004 chemistry and the old RNA002 kit. We show that RNA modifications can be accurately recognized and distinguished across different sequence motifs using synthetic data as well as in HEK293T cells and human blood samples. ModiDeC comes with a graphical user interface and an Epi2ME pipeline that allows easy customization and adaptation to specific research questions, such as learning and classifying additional RNA modifications and further sequence motifs. The reproducibility across samples, together with the low rate of false positives, underscores the potential of ModiDeC as a powerful tool for advancing the analysis of the epitranscriptome and RNA modification.",
           "url": "https://doi.org/10.1093/nar/gkaf673"
-        },
-        {
-          "id": "MED:40503682",
-          "title": "The mutation rate of SARS-CoV-2 is highly variable between sites and is influenced by sequence context, genomic region, and RNA structure.",
-          "method": "",
-          "authors": "Haddox HK, Angehrn G, Sesta L, Jennings-Shaffer C, Temple SD, Galloway JG, Hinrichs AS, DeWitt WS, Bloom JD, Iv FAM, Neher RA.",
-          "journal": "Nucleic acids research",
-          "year": "2025",
-          "date": "2025-06-01",
-          "doi": "10.1093/nar/gkaf503",
-          "cited": 20,
-          "license": "cc by",
-          "pdf": "https://academic.oup.com/nar/article-pdf/53/11/gkaf503/63476466/gkaf503.pdf",
-          "keywords": [
-            "RNA, Viral",
-            "Genome, Viral",
-            "Mutation Rate",
-            "SARS-CoV-2"
-          ],
-          "tasks": [
-            "rna-structure"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "RNA viruses like SARS-CoV-2 have high mutation rates, which contribute to their rapid evolution. Mutation rates depend on mutation type and can vary between sites in a virus's genome. Understanding this variation can shed light on the mutational processes at play, and is crucial for quantitative modeling of viral evolution. Using millions of SARS-CoV-2 full-genome sequences, we estimate rates of synonymous mutations for each mutation type and examine how much these rates vary between sites. We find a surprisingly high level of variability. A substantial fraction of this variability can be explained by local sequence context, genomic region, and RNA secondary structure. We estimate fitness effects of each mutation based on the number of times it actually occurs versus the number of times it is expected to occur based on a model of the above features. We identify small regions of the genome where synonymous or noncoding mutations occur much less often than expected, indicative of strong purifying selection on the RNA sequence independent of protein sequence. Overall, this work expands our basic understanding of SARS-CoV-2's evolution by characterizing the virus's mutation process at the level of individual sites and uncovering several striking mutational patterns that arise from unknown mechanisms.",
-          "url": "https://doi.org/10.1093/nar/gkaf503"
         }
       ]
     },
@@ -16060,6 +16050,31 @@
           "url": "https://doi.org/10.1136/gutjnl-2021-326789"
         },
         {
+          "id": "MED:29051531",
+          "title": "Gut microbiome alterations in Alzheimer's disease.",
+          "method": "",
+          "authors": "Vogt NM, Kerby RL, Dill-McFarland KA, Harding SJ, Merluzzi AP, Johnson SC, Carlsson CM, Asthana S, Zetterberg H, Blennow K, Bendlin BB, Rey FE.",
+          "journal": "Scientific reports",
+          "year": "2017",
+          "date": "2017-10-19",
+          "doi": "10.1038/s41598-017-13601-y",
+          "cited": 1785,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC5648830?pdf=render",
+          "keywords": [
+            "Gastrointestinal Microbiome"
+          ],
+          "tasks": [
+            "profiling"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Alzheimer's disease (AD) is the most common form of dementia. However, the etiopathogenesis of this devastating disease is not fully understood. Recent studies in rodents suggest that alterations in the gut microbiome may contribute to amyloid deposition, yet the microbial communities associated with AD have not been characterized in humans. Towards this end, we characterized the bacterial taxonomic composition of fecal samples from participants with and without a diagnosis of dementia due to AD. Our analyses revealed that the gut microbiome of AD participants has decreased microbial diversity and is compositionally distinct from control age- and sex-matched individuals. We identified phylum- through genus-wide differences in bacterial abundance including decreased Firmicutes, increased Bacteroidetes, and decreased Bifidobacterium in the microbiome of AD participants. Furthermore, we observed correlations between levels of differentially abundant genera and cerebrospinal fluid (CSF) biomarkers of AD. These findings add AD to the growing list of diseases associated with gut microbial alterations, as well as suggest that gut bacterial communities may be a target for therapeutic intervention.",
+          "url": "https://doi.org/10.1038/s41598-017-13601-y"
+        },
+        {
           "id": "MED:19018661",
           "title": "The pervasive effects of an antibiotic on the human gut microbiota, as revealed by deep 16S rRNA sequencing.",
           "method": "",
@@ -16068,7 +16083,7 @@
           "year": "2008",
           "date": "2008-11-01",
           "doi": "10.1371/journal.pbio.0060280",
-          "cited": 1756,
+          "cited": 1766,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC2586385?pdf=render",
           "keywords": [
@@ -16086,31 +16101,6 @@
           ],
           "abstract": "The human intestinal microbiota is essential to the health of the host and plays a role in nutrition, development, metabolism, pathogen resistance, and regulation of immune responses. Antibiotics may disrupt these coevolved interactions, leading to acute or chronic disease in some individuals. Our understanding of antibiotic-associated disturbance of the microbiota has been limited by the poor sensitivity, inadequate resolution, and significant cost of current research methods. The use of pyrosequencing technology to generate large numbers of 16S rDNA sequence tags circumvents these limitations and has been shown to reveal previously unexplored aspects of the \"rare biosphere.\" We investigated the distal gut bacterial communities of three healthy humans before and after treatment with ciprofloxacin, obtaining more than 7,000 full-length rRNA sequences and over 900,000 pyrosequencing reads from two hypervariable regions of the rRNA gene. A companion paper in PLoS Genetics (see Huse et al., doi: 10.1371/journal.pgen.1000255) shows that the taxonomic information obtained with these methods is concordant. Pyrosequencing of the V6 and V3 variable regions identified 3,300-5,700 taxa that collectively accounted for over 99% of the variable region sequence tags that could be obtained from these samples. Ciprofloxacin treatment influenced the abundance of about a third of the bacterial taxa in the gut, decreasing the taxonomic richness, diversity, and evenness of the community. However, the magnitude of this effect varied among individuals, and some taxa showed interindividual variation in the response to ciprofloxacin. While differences of community composition between individuals were the largest source of variability between samples, we found that two unrelated individuals shared a surprising degree of community similarity. In all three individuals, the taxonomic composition of the community closely resembled its pretreatment state by 4 weeks after the end of treatment, but several taxa failed to recover within 6 months. These pervasive effects of ciprofloxacin on community composition contrast with the reports by participants of normal intestinal function and with prior assumptions of only modest effects of ciprofloxacin on the intestinal microbiota. These observations support the hypothesis of functional redundancy in the human gut microbiota. The rapid return to the pretreatment community composition is indicative of factors promoting community resilience, the nature of which deserves future investigation.",
           "url": "https://doi.org/10.1371/journal.pbio.0060280"
-        },
-        {
-          "id": "MED:29051531",
-          "title": "Gut microbiome alterations in Alzheimer's disease.",
-          "method": "",
-          "authors": "Vogt NM, Kerby RL, Dill-McFarland KA, Harding SJ, Merluzzi AP, Johnson SC, Carlsson CM, Asthana S, Zetterberg H, Blennow K, Bendlin BB, Rey FE.",
-          "journal": "Scientific reports",
-          "year": "2017",
-          "date": "2017-10-19",
-          "doi": "10.1038/s41598-017-13601-y",
-          "cited": 1746,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC5648830?pdf=render",
-          "keywords": [
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "profiling"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Alzheimer's disease (AD) is the most common form of dementia. However, the etiopathogenesis of this devastating disease is not fully understood. Recent studies in rodents suggest that alterations in the gut microbiome may contribute to amyloid deposition, yet the microbial communities associated with AD have not been characterized in humans. Towards this end, we characterized the bacterial taxonomic composition of fecal samples from participants with and without a diagnosis of dementia due to AD. Our analyses revealed that the gut microbiome of AD participants has decreased microbial diversity and is compositionally distinct from control age- and sex-matched individuals. We identified phylum- through genus-wide differences in bacterial abundance including decreased Firmicutes, increased Bacteroidetes, and decreased Bifidobacterium in the microbiome of AD participants. Furthermore, we observed correlations between levels of differentially abundant genera and cerebrospinal fluid (CSF) biomarkers of AD. These findings add AD to the growing list of diseases associated with gut microbial alterations, as well as suggest that gut bacterial communities may be a target for therapeutic intervention.",
-          "url": "https://doi.org/10.1038/s41598-017-13601-y"
         },
         {
           "id": "MED:31695033",
