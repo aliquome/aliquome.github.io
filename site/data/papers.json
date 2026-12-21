@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:26:02Z",
+  "generated_at": "2026-12-21T10:53:53Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -94,7 +94,7 @@
           "year": "2010",
           "date": "2010-01-15",
           "doi": "10.1093/bioinformatics/btp698",
-          "cited": 10252,
+          "cited": 10442,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC2828108?pdf=render",
           "keywords": [
@@ -689,7 +689,7 @@
           "year": "2020",
           "date": "2020-03-01",
           "doi": "10.1093/gigascience/giaa021",
-          "cited": 588,
+          "cited": 591,
           "license": "cc by",
           "pdf": "https://academic.oup.com/gigascience/article-pdf/9/3/giaa021/32932931/giaa021.pdf",
           "keywords": [
@@ -2357,6 +2357,30 @@
           "url": "https://doi.org/10.1038/ng.2742"
         },
         {
+          "id": "MED:28067908",
+          "title": "Genome-wide association study implicates immune activation of multiple integrin genes in inflammatory bowel disease.",
+          "method": "",
+          "authors": "de Lange KM, Moutsianas L, Lee JC, Lamb CA, Luo Y, Kennedy NA, Jostins L, Rice DL, Gutierrez-Achury J, Ji SG, Heap G, Nimmo ER, Edwards C, Henderson P, Mowat C, Sanderson J, Satsangi J, Simmons A, Wilson DC, Tremelling M, Hart A, Mathew CG, Newman WG, Parkes M, Lees CW, Uhlig H, Hawkey C, Prescott NJ, Ahmad T, Mansfield JC, Anderson CA, Barrett JC.",
+          "journal": "Nature genetics",
+          "year": "2017",
+          "date": "2017-01-09",
+          "doi": "10.1038/ng.3760",
+          "cited": 1194,
+          "license": "",
+          "pdf": "https://www.repository.cam.ac.uk/handle/1810/262817?show=full",
+          "keywords": [],
+          "tasks": [
+            "variant-effect",
+            "gwas"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Genetic association studies have identified 215 risk loci for inflammatory bowel disease, thereby uncovering fundamental aspects of its molecular biology. We performed a genome-wide association study of 25,305 individuals and conducted a meta-analysis with published summary statistics, yielding a total sample size of 59,957 subjects. We identified 25 new susceptibility loci, 3 of which contain integrin genes that encode proteins in pathways that have been identified as important therapeutic targets in inflammatory bowel disease. The associated variants are correlated with expression changes in response to immune stimulus at two of these genes (ITGA4 and ITGB8) and at previously implicated loci (ITGAL and ICAM1). In all four cases, the expression-increasing allele also increases disease risk. We also identified likely causal missense variants in a gene implicated in primary immune deficiency, PLCG2, and a negative regulator of inflammation, SLAMF8. Our results demonstrate that new associations at common variants continue to identify genes relevant to therapeutic target identification and prioritization.",
+          "url": "https://doi.org/10.1038/ng.3760"
+        },
+        {
           "id": "MED:19212322",
           "title": "Population genomics of domestic and wild yeasts.",
           "method": "",
@@ -2380,30 +2404,6 @@
           ],
           "abstract": "Since the completion of the genome sequence of Saccharomyces cerevisiae in 1996 (refs 1, 2), there has been a large increase in complete genome sequences, accompanied by great advances in our understanding of genome evolution. Although little is known about the natural and life histories of yeasts in the wild, there are an increasing number of studies looking at ecological and geographic distributions, population structure and sexual versus asexual reproduction. Less well understood at the whole genome level are the evolutionary processes acting within populations and species that lead to adaptation to different environments, phenotypic differences and reproductive isolation. Here we present one- to fourfold or more coverage of the genome sequences of over seventy isolates of the baker's yeast S. cerevisiae and its closest relative, Saccharomyces paradoxus. We examine variation in gene content, single nucleotide polymorphisms, nucleotide insertions and deletions, copy numbers and transposable elements. We find that phenotypic variation broadly correlates with global genome-wide phylogenetic relationships. S. paradoxus populations are well delineated along geographic boundaries, whereas the variation among worldwide S. cerevisiae isolates shows less differentiation and is comparable to a single S. paradoxus population. Rather than one or two domestication events leading to the extant baker's yeasts, the population structure of S. cerevisiae consists of a few well-defined, geographically isolated lineages and many different mosaics of these lineages, supporting the idea that human influence provided the opportunity for cross-breeding and production of new combinations of pre-existing variations.",
           "url": "https://doi.org/10.1038/nature07743"
-        },
-        {
-          "id": "MED:28067908",
-          "title": "Genome-wide association study implicates immune activation of multiple integrin genes in inflammatory bowel disease.",
-          "method": "",
-          "authors": "de Lange KM, Moutsianas L, Lee JC, Lamb CA, Luo Y, Kennedy NA, Jostins L, Rice DL, Gutierrez-Achury J, Ji SG, Heap G, Nimmo ER, Edwards C, Henderson P, Mowat C, Sanderson J, Satsangi J, Simmons A, Wilson DC, Tremelling M, Hart A, Mathew CG, Newman WG, Parkes M, Lees CW, Uhlig H, Hawkey C, Prescott NJ, Ahmad T, Mansfield JC, Anderson CA, Barrett JC.",
-          "journal": "Nature genetics",
-          "year": "2017",
-          "date": "2017-01-09",
-          "doi": "10.1038/ng.3760",
-          "cited": 1173,
-          "license": "",
-          "pdf": "https://www.repository.cam.ac.uk/handle/1810/262817?show=full",
-          "keywords": [],
-          "tasks": [
-            "variant-effect",
-            "gwas"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Genetic association studies have identified 215 risk loci for inflammatory bowel disease, thereby uncovering fundamental aspects of its molecular biology. We performed a genome-wide association study of 25,305 individuals and conducted a meta-analysis with published summary statistics, yielding a total sample size of 59,957 subjects. We identified 25 new susceptibility loci, 3 of which contain integrin genes that encode proteins in pathways that have been identified as important therapeutic targets in inflammatory bowel disease. The associated variants are correlated with expression changes in response to immune stimulus at two of these genes (ITGA4 and ITGB8) and at previously implicated loci (ITGAL and ICAM1). In all four cases, the expression-increasing allele also increases disease risk. We also identified likely causal missense variants in a gene implicated in primary immune deficiency, PLCG2, and a negative regulator of inflammation, SLAMF8. Our results demonstrate that new associations at common variants continue to identify genes relevant to therapeutic target identification and prioritization.",
-          "url": "https://doi.org/10.1038/ng.3760"
         },
         {
           "id": "MED:30239722",
@@ -3293,41 +3293,6 @@
           "url": "https://doi.org/10.1093/molbev/msaf024"
         },
         {
-          "id": "MED:39766904",
-          "title": "Genome-Wide Association Analysis of Growth Traits in Hu Sheep.",
-          "method": "",
-          "authors": "Li T, Xing F, Zhang N, Chen J, Zhang Y, Yang H, Peng S, Ma R, Liu Q, Gan S, Wang H.",
-          "journal": "Genes",
-          "year": "2024",
-          "date": "2024-12-20",
-          "doi": "10.3390/genes15121637",
-          "cited": 21,
-          "license": "cc by",
-          "pdf": "https://www.mdpi.com/2073-4425/15/12/1637/pdf?version=1734943322",
-          "keywords": [
-            "Growth",
-            "Hu sheep",
-            "Gwas",
-            "Candidate Genes",
-            "Ovine 40k Snp Chip",
-            "Birth Weight",
-            "Polymorphism, Single Nucleotide",
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "variant-calling",
-            "gwas"
-          ],
-          "datasets": [
-            "db:kegg"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "(1) Background: The Hu sheep is a renowned breed characterized by high reproduction, year-round estrus, and resistance to high humidity and temperature conditions. However, the breed exhibits lower growth rates and meat yields, which necessitate improvements through selective breeding. The integration of molecular markers in sheep breeding programs has the potential to enhance growth performance, reduce breeding cycles, and increase meat production. Currently, the applications of SNP chips for genotyping in conjunction with genome-wide association studies (GWAS) have become a prevalent approach for identifying candidate genes associated with economically significant traits in livestock. (2) Methods: To pinpoint candidate genes influencing growth traits in Hu sheep, we recorded the birth weight, weaning weight, and weights at 3, 4, 5, 6, and 7 months for a total of 567 Hu sheep, and genotyping was performed using the Ovine 40K SNP chip. (3) Results: Through GWAS analysis and KEGG pathway enrichment, we identified three candidate genes associated with birth weight ( CAMK2B , CACNA2D1 , and CACNA1C ). Additionally, we found two candidate genes linked to weaning weight ( FGF9 and BMPR1B ), with CACNA2D1 also serving as a shared gene between birth weight and weaning weight traits. Furthermore, we identified eight candidate genes related to monthly weight ( FIGF , WT1 , KCNIP4 , JAK2 , WWP1 , PLCL1 , GPRIN3 , and CCSER1 ). (4) Conclusion: Our findings revealed a total of 13 candidate genetic markers that can be utilized for molecular marker-assisted selection, aiming to improve meat production in sheep breeding programs.",
-          "url": "https://doi.org/10.3390/genes15121637"
-        },
-        {
           "id": "MED:40670076",
           "title": "Genetic variation in recalcitrant repetitive regions of the Drosophila melanogaster genome.",
           "method": "",
@@ -3352,6 +3317,36 @@
           ],
           "abstract": "Many essential functions of organisms are encoded in highly repetitive genomic regions, including histones involved in DNA packaging, centromeres that are core components of chromosome segregation, ribosomal RNA comprising the protein translation machinery, telomeres that ensure chromosome integrity, piRNA clusters encoding host defenses against selfish elements, and virtually the entire Y Chromosome. These regions, formed by highly similar tandem arrays, pose significant challenges for experimental and computational studies, impeding sequence-level descriptions essential for understanding genetic variation. Here, we report the assembly and variation analysis of such repetitive regions in Drosophila melanogaster , offering significant improvements to the existing community reference assembly. Our work successfully recovers previously elusive segments, including complete reconstructions of the histone locus and the pericentric heterochromatin of the X Chromosome, spanning the Stellate locus to the distal flank of the rDNA cluster. To infer structural changes in these regions where alignments are often not practicable, we introduce landmark anchors based on unique variants that are putatively orthologous. These regions display considerable structural variation between different D. melanogaster strains, exhibiting differences in copy number and organization of homologous repeat units between haplotypes. In the histone cluster, although we observe minimal genetic exchange indicative of meiotic crossing over, the variation patterns suggest mechanisms such as unequal sister chromatid exchange. We also examine the prevalence and scale of concerted evolution in the histone and Stellate clusters and discuss the mechanisms underlying these observed patterns.",
           "url": "https://doi.org/10.1101/gr.280728.125"
+        },
+        {
+          "id": "MED:40065166",
+          "title": "Family-based genome-wide association study designs for increased power and robustness.",
+          "method": "",
+          "authors": "Guan J, Tan T, Nehzati SM, Bennett M, Turley P, Benjamin DJ, Young AS.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-03-10",
+          "doi": "10.1038/s41588-025-02118-0",
+          "cited": 19,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11985344?pdf=render",
+          "keywords": [
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "variant-calling",
+            "gwas",
+            "ancestry",
+            "polygenic"
+          ],
+          "datasets": [
+            "db:ukbiobank"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Family-based genome-wide association studies (FGWASs) use random, within-family genetic variation to remove confounding from estimates of direct genetic effects (DGEs). Here we introduce a 'unified estimator' that includes individuals without genotyped relatives, unifying standard and FGWAS while increasing power for DGE estimation. We also introduce a 'robust estimator' that is not biased in structured and/or admixed populations. In an analysis of 19 phenotypes in the UK Biobank, the unified estimator in the White British subsample and the robust estimator (applied without ancestry restrictions) increased the effective sample size for DGEs by 46.9% to 106.5% and 10.3% to 21.0%, respectively, compared to using genetic differences between siblings. Polygenic predictors derived from the unified estimator demonstrated superior out-of-sample prediction ability compared to other family-based methods. We implemented the methods in the software package snipar in an efficient linear mixed model that accounts for sample relatedness and sibling shared environment.",
+          "url": "https://doi.org/10.1038/s41588-025-02118-0"
         }
       ]
     },
@@ -4879,6 +4874,41 @@
           "url": "https://doi.org/10.3390/cancers17061027"
         },
         {
+          "id": "MED:39998698",
+          "title": "Microsatellite instability-high status as a pan-cancer biomarker for immunotherapy efficacy.",
+          "method": "",
+          "authors": "Landre T, Des Guetz G.",
+          "journal": "Cancer immunology, immunotherapy : CII",
+          "year": "2025",
+          "date": "2025-02-25",
+          "doi": "10.1007/s00262-025-03980-x",
+          "cited": 25,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11861458?pdf=render",
+          "keywords": [
+            "Meta-analysis",
+            "Randomized Trials",
+            "Overall Survival",
+            "Microsatellite Instability-high",
+            "Immune Checkpoint Inhibitors",
+            "Neoplasms",
+            "Immunotherapy",
+            "Microsatellite Instability",
+            "Biomarkers, Tumor",
+            "Immune Checkpoint Inhibitors"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background Microsatellite instability-high (MSI-H) cancers are linked to exceptional benefit from immune checkpoint inhibitors (ICIs), but studies on their efficacy across various MSI-H cancer types are limited. Methods Randomized clinical trials (RCTs) comparing ICIs to chemotherapy in advanced MSI-H/dMMR cancers were systematically reviewed. Eligible studies included 13 RCTs with 1633 MSI-H patients across colorectal, gastric, and endometrial cancers. Data were analyzed using hazard ratios for progression-free survival (PFS) and overall survival (OS), with subgroup analyses by tumor type. Statistical heterogeneity was assessed using Cochrane's Q and I 2 . Results Immunotherapy significantly improved PFS and OS in MSI-H patients, with an HR for OS of 0.35 (95% CI 0.27-0.46; p Conclusions This meta-analysis establishes MSI-H as a predictive biomarker for ICIs, supporting its role in therapy selection and underscoring the need for MSI-H/dMMR-focused clinical trials.",
+          "url": "https://doi.org/10.1007/s00262-025-03980-x"
+        },
+        {
           "id": "MED:40517231",
           "title": "Artificial Intelligence in cancer epigenomics: a review on advances in pan-cancer detection and precision medicine.",
           "method": "",
@@ -5003,41 +5033,6 @@
           ],
           "abstract": "Accurate cancer prognosis is essential for personalized clinical management, guiding treatment strategies and predicting patient survival. Conventional methods, which depend on the subjective evaluation of histopathological features, exhibit significant inter-observer variability and limited predictive power. To overcome these limitations, we developed cross-attention transformer-based multimodal fusion network (CATfusion), a deep learning framework that integrates multimodal histology-genomic data for comprehensive cancer survival prediction. By employing self-supervised learning strategy with TabAE for feature extraction and utilizing cross-attention mechanisms to fuse diverse data types, including mRNA-seq, miRNA-seq, copy number variation, DNA methylation variation, mutation data, and histopathological images. By successfully integrating this multi-tiered patient information, CATfusion has become an advanced survival prediction model to utilize the most diverse data types across various cancer types. CATfusion's architecture, which includes a bidirectional multimodal attention mechanism and self-attention block, is adept at synchronizing the learning and integration of representations from various modalities. CATfusion achieves superior predictive performance over traditional and unimodal models, as demonstrated by enhanced C-index and survival area under the curve scores. The model's high accuracy in stratifying patients into distinct risk groups is a boon for personalized medicine, enabling tailored treatment plans. Moreover, CATfusion's interpretability, enabled by attention-based visualization, offers insights into the biological underpinnings of cancer prognosis, underscoring its potential as a transformative tool in oncology.",
           "url": "https://doi.org/10.1093/bib/bbaf121"
-        },
-        {
-          "id": "MED:39998698",
-          "title": "Microsatellite instability-high status as a pan-cancer biomarker for immunotherapy efficacy.",
-          "method": "",
-          "authors": "Landre T, Des Guetz G.",
-          "journal": "Cancer immunology, immunotherapy : CII",
-          "year": "2025",
-          "date": "2025-02-25",
-          "doi": "10.1007/s00262-025-03980-x",
-          "cited": 22,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11861458?pdf=render",
-          "keywords": [
-            "Meta-analysis",
-            "Randomized Trials",
-            "Overall Survival",
-            "Microsatellite Instability-high",
-            "Immune Checkpoint Inhibitors",
-            "Neoplasms",
-            "Immunotherapy",
-            "Microsatellite Instability",
-            "Biomarkers, Tumor",
-            "Immune Checkpoint Inhibitors"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Background Microsatellite instability-high (MSI-H) cancers are linked to exceptional benefit from immune checkpoint inhibitors (ICIs), but studies on their efficacy across various MSI-H cancer types are limited. Methods Randomized clinical trials (RCTs) comparing ICIs to chemotherapy in advanced MSI-H/dMMR cancers were systematically reviewed. Eligible studies included 13 RCTs with 1633 MSI-H patients across colorectal, gastric, and endometrial cancers. Data were analyzed using hazard ratios for progression-free survival (PFS) and overall survival (OS), with subgroup analyses by tumor type. Statistical heterogeneity was assessed using Cochrane's Q and I 2 . Results Immunotherapy significantly improved PFS and OS in MSI-H patients, with an HR for OS of 0.35 (95% CI 0.27-0.46; p Conclusions This meta-analysis establishes MSI-H as a predictive biomarker for ICIs, supporting its role in therapy selection and underscoring the need for MSI-H/dMMR-focused clinical trials.",
-          "url": "https://doi.org/10.1007/s00262-025-03980-x"
         },
         {
           "id": "MED:41958668",
@@ -6053,7 +6048,7 @@
           "year": "2025",
           "date": "2025-01-16",
           "doi": "10.1038/s41592-024-02559-1",
-          "cited": 142,
+          "cited": 152,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC11903296?pdf=render",
           "keywords": [
@@ -6421,6 +6416,41 @@
           "url": "https://doi.org/10.1038/s41586-025-08941-z"
         },
         {
+          "id": "MED:39833687",
+          "title": "A practical guide for choosing an optimal spatial transcriptomics technology from seven major commercially available options.",
+          "method": "",
+          "authors": "Lim HJ, Wang Y, Buzdin A, Li X.",
+          "journal": "BMC genomics",
+          "year": "2025",
+          "date": "2025-01-20",
+          "doi": "10.1186/s12864-025-11235-3",
+          "cited": 96,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11744898?pdf=render",
+          "keywords": [
+            "Rna Sequencing",
+            "Spatial Transcriptomics",
+            "10X Visium Hd",
+            "Stereoseq",
+            "Geomx Dsp",
+            "Merscope",
+            "Xenium",
+            "Cosmx Smi",
+            "10X Visium",
+            "Gene Expression Profiling",
+            "Transcriptome"
+          ],
+          "tasks": [
+            "spatial"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Spatial transcriptomics technology enables the mapping of gene expression within tissues, allowing researchers to visualize the spatial distribution of RNA molecules and gain insights into cellular organization, interactions, and functions in their native environments. A variety of spatial technologies are now commercially available, each offering distinct technical parameters such as cellular resolution, detection sensitivity, gene coverage, and throughput. This wide range of options can make it challenges or create confusion for researchers to select the most appropriate platform for their specific research objectives. In this paper, we will analyze and compare seven major commercially available spatial platforms to guide researchers in choosing the most suitable option for their needs.",
+          "url": "https://doi.org/10.1186/s12864-025-11235-3"
+        },
+        {
           "id": "MED:40855431",
           "title": "Single-cell multi-omics in cancer immunotherapy: from tumor heterogeneity to personalized precision treatment.",
           "method": "",
@@ -6520,41 +6550,6 @@
           ],
           "abstract": "In recent years, significant advancements in biochemistry, materials science, engineering, and computer-aided testing have driven the development of high-throughput tools for profiling genetic information. Single-cell RNA sequencing (scRNA-seq) technologies have established themselves as key tools for dissecting genetic sequences at the level of single cells. These technologies reveal cellular diversity and allow for the exploration of cell states and transformations with exceptional resolution. Unlike bulk sequencing, which provides population-averaged data, scRNA-seq can detect cell subtypes or gene expression variations that would otherwise be overlooked. However, a key limitation of scRNA-seq is its inability to preserve spatial information about the RNA transcriptome, as the process requires tissue dissociation and cell isolation. Spatial transcriptomics is a pivotal advancement in medical biotechnology, facilitating the identification of molecules such as RNA in their original spatial context within tissue sections at the single-cell level. This capability offers a substantial advantage over traditional single-cell sequencing techniques. Spatial transcriptomics offers valuable insights into a wide range of biomedical fields, including neurology, embryology, cancer research, immunology, and histology. This review highlights single-cell sequencing approaches, recent technological developments, associated challenges, various techniques for expression data analysis, and their applications in disciplines such as cancer research, microbiology, neuroscience, reproductive biology, and immunology. It highlights the critical role of single-cell sequencing tools in characterizing the dynamic nature of individual cells.",
           "url": "https://doi.org/10.3389/abp.2025.13922"
-        },
-        {
-          "id": "MED:39833687",
-          "title": "A practical guide for choosing an optimal spatial transcriptomics technology from seven major commercially available options.",
-          "method": "",
-          "authors": "Lim HJ, Wang Y, Buzdin A, Li X.",
-          "journal": "BMC genomics",
-          "year": "2025",
-          "date": "2025-01-20",
-          "doi": "10.1186/s12864-025-11235-3",
-          "cited": 89,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11744898?pdf=render",
-          "keywords": [
-            "Rna Sequencing",
-            "Spatial Transcriptomics",
-            "Geomx Dsp",
-            "10X Visium",
-            "Cosmx Smi",
-            "Xenium",
-            "Stereoseq",
-            "10X Visium Hd",
-            "Merscope",
-            "Gene Expression Profiling",
-            "Transcriptome"
-          ],
-          "tasks": [
-            "spatial"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Spatial transcriptomics technology enables the mapping of gene expression within tissues, allowing researchers to visualize the spatial distribution of RNA molecules and gain insights into cellular organization, interactions, and functions in their native environments. A variety of spatial technologies are now commercially available, each offering distinct technical parameters such as cellular resolution, detection sensitivity, gene coverage, and throughput. This wide range of options can make it challenges or create confusion for researchers to select the most appropriate platform for their specific research objectives. In this paper, we will analyze and compare seven major commercially available spatial platforms to guide researchers in choosing the most suitable option for their needs.",
-          "url": "https://doi.org/10.1186/s12864-025-11235-3"
         },
         {
           "id": "MED:39757146",
@@ -10106,33 +10101,6 @@
           "url": "https://doi.org/10.3389/fphar.2025.1535596"
         },
         {
-          "id": "MED:39707457",
-          "title": "Interface-aware molecular generative framework for protein-protein interaction modulators.",
-          "method": "",
-          "authors": "Wang J, Mao J, Li C, Xiang H, Wang X, Wang S, Wang Z, Chen Y, Li Y, No KT, Song T, Zeng X.",
-          "journal": "Journal of cheminformatics",
-          "year": "2024",
-          "date": "2024-12-20",
-          "doi": "10.1186/s13321-024-00930-0",
-          "cited": 9,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11662471?pdf=render",
-          "keywords": [
-            "Gat",
-            "Protein–protein Interaction Modulators",
-            "Geometric Deep Learning",
-            "Molecular Generative Model",
-            "Conditional Wgan"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Protein-protein interactions (PPIs) play a crucial role in numerous biochemical and biological processes. Although several structure-based molecular generative models have been developed, PPI interfaces and compounds targeting PPIs exhibit distinct physicochemical properties compared to traditional binding pockets and small-molecule drugs. As a result, generating compounds that effectively target PPIs, particularly by considering PPI complexes or interface hotspot residues, remains a significant challenge. In this work, we constructed a comprehensive dataset of PPI interfaces with active and inactive compound pairs. Based on this, we propose a novel molecular generative framework tailored to PPI interfaces, named GENiPPI. Our evaluation demonstrates that GENiPPI captures the implicit relationships between the PPI interfaces and the active molecules, and can generate novel compounds that target these interfaces. Moreover, GENiPPI can generate structurally diverse novel compounds with limited PPI interface modulators. To the best of our knowledge, this is the first exploration of a structure-based molecular generative model focused on PPI interfaces, which could facilitate the design of PPI modulators. The PPI interface-based molecular generative model enriches the existing landscape of structure-based (pocket/interface) molecular generative model. SCIENTIFIC CONTRIBUTION: This study introduces GENiPPI, a protein-protein interaction (PPI) interface-aware molecular generative framework. The framework first employs Graph Attention Networks to capture atomic-level interaction features at the protein complex interface. Subsequently, Convolutional Neural Networks extract compound representations in voxel and electron density spaces. These features are integrated into a Conditional Wasserstein Generative Adversarial Network, which trains the model to generate compound representations targeting PPI interfaces. GENiPPI effectively captures the relationship between PPI interfaces and active/inactive compounds. Furthermore, in fewshot molecular generation, GENiPPI successfully generates compounds comparable to known disruptors. GENiPPI provides an efficient tool for structure-based design of PPI modulators.",
-          "url": "https://doi.org/10.1186/s13321-024-00930-0"
-        },
-        {
           "id": "MED:40632605",
           "title": "ProtGO: universal protein function prediction utilizing multi-modal gene ontology knowledge.",
           "method": "ProtGO",
@@ -10324,6 +10292,38 @@
           ],
           "abstract": "Background The poultry immune system is essential for protecting against infectious diseases and maintaining health and productivity. Cell-mediated immune responses (CMIs) protect organisms against intracellular pathogens. This study aimed to enrich the findings of genome-wide association studies (GWAS) by including several systematic gene set enrichment analyses (GSEA) related to cell-mediated immune responses in chickens. Methods To investigate the function of the cellular immune system, phenotypic data were collected based on the differences in skin thickness before and after impregnation with dinitrochlorobenzene (DNCB) solution. Additionally, 312 hybrid birds of the F2 generation of Arian broiler chickens and Urmia native chickens were genotyped using the Illumina 60k SNP BeadChip. A general linear model (GLM) with an FDR Results GWAS revealed 147 SNPs associated with the CMI trait, which were related to 1363 genes. These genes were significantly enriched in eight KEGG pathways, 22 Reactome pathways, and 18 biological processes. PPI network analysis led to the identification of 26 hub genes. The three hub genes PSMA3, PSMC2 and PSMB4 were enriched in almost all pathways related to cellular immunity, including the proteasome, interleukin-1 signaling, and programmed cell death pathways, which makes them important candidates involved in CMI. In addition, the MAP3K8, NLRC5, UBB, CASP6, DAPK2, TNFRSF6B, TNFSF15, and PIK3CD genes were identified as key genes in several functional pathways. A total of 10 SNPs were found in interferon-gamma QTLs, and two SNPs were found in the cell-mediated immune response QTL region, leading to the identification of 12 cellular immune response-related genes that were reported as important candidates in previous studies. Conclusion The post-GWAS analysis in this study led to the identification of key genes that regulate the biological processes of cellular immunity in chickens. Therefore, selecting birds that excel in expressing such genes can improve immunity in chickens.",
           "url": "https://doi.org/10.1186/s12864-025-11538-5"
+        },
+        {
+          "id": "MED:40174476",
+          "title": "Design of anti-depressant phosphodiester amino acidic Keap1-Nrf2 protein-protein interaction inhibitors.",
+          "method": "",
+          "authors": "Sun Y, Wang J, Ding W, Qin Q, Wang R, Yu R, Yan J, Hou R, Liu G, Cai X, Qu Z, Zhang W, Yu J, Xing C, Zhuang C.",
+          "journal": "Redox biology",
+          "year": "2025",
+          "date": "2025-03-26",
+          "doi": "10.1016/j.redox.2025.103620",
+          "cited": 7,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11999321?pdf=render",
+          "keywords": [
+            "Inhibitor",
+            "Protein-protein interaction",
+            "NRF2",
+            "Keap1",
+            "Phosphodiester",
+            "Anti-depressant",
+            "Antidepressive Agents",
+            "NF-E2-Related Factor 2",
+            "Kelch-Like ECH-Associated Protein 1",
+            "Major Depressive Disorder"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Inhibiting the protein-protein interaction (PPI) between Keap1 and Nrf2 is theoretically an effective and safe strategy for activation of Nrf2 pathway to treat major depressive disorder (MDD). In this study, through bioinformatic analysis of the brain tissues and peripheral blood of MDD patients and depressive mice, we confirmed the involvement of oxidative stress, inflammation, and the Keap1-Nrf2 pathway in depression. Subsequently, we developed a series of phosphodiester amino acidic diaminonaphthalene compounds as Keap1-Nrf2 PPI inhibitors for the first time. Screening using the LPS-stimulated SH-SY5Y and BV2 cell models identified compound 4-95 showing the best anti-oxidative stress and anti-inflammatory efficacy. The ability of 4-95 to penetrate the blood-brain-barrier was significantly enhanced. In a chronic unpredictable mild stress mouse model, treatment with 4-95 effectively ameliorated anxiety and depression behavior and restored serum neurotransmitter levels by promoting the Nrf2 nuclear translocation. Consequently, oxidative stress was reduced, and the expression of synaptic plasticity biomarkers, such as postsynaptic density protein 95 (PSD95) and synapsin 1 (SYN1) were significantly increased, suggesting the recovery of neuronal function. Collectively, our findings demonstrate that the Keap1-Nrf2 PPI inhibitor holds great promise as a preclinical candidate for the treatment of depression.",
+          "url": "https://doi.org/10.1016/j.redox.2025.103620"
         }
       ]
     },
@@ -12491,6 +12491,32 @@
           "url": "https://doi.org/10.1093/nar/gkaa1106"
         },
         {
+          "id": "MED:23925113",
+          "title": "Charting a dynamic DNA methylation landscape of the human genome.",
+          "method": "",
+          "authors": "Ziller MJ, Gu H, Müller F, Donaghey J, Tsai LT, Kohlbacher O, De Jager PL, Rosen ED, Bennett DA, Bernstein BE, Gnirke A, Meissner A.",
+          "journal": "Nature",
+          "year": "2013",
+          "date": "2013-08-07",
+          "doi": "10.1038/nature12433",
+          "cited": 1108,
+          "license": "",
+          "pdf": "https://europepmc.org/articles/PMC3821869?pdf=render",
+          "keywords": [
+            "DNA Methylation"
+          ],
+          "tasks": [
+            "methylation",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "DNA methylation is a defining feature of mammalian cellular identity and is essential for normal development. Most cell types, except germ cells and pre-implantation embryos, display relatively stable DNA methylation patterns, with 70-80% of all CpGs being methylated. Despite recent advances, we still have a limited understanding of when, where and how many CpGs participate in genomic regulation. Here we report the in-depth analysis of 42 whole-genome bisulphite sequencing data sets across 30 diverse human cell and tissue types. We observe dynamic regulation for only 21.8% of autosomal CpGs within a normal developmental context, most of which are distal to transcription start sites. These dynamic CpGs co-localize with gene regulatory elements, particularly enhancers and transcription-factor-binding sites, which allow identification of key lineage-specific regulators. In addition, differentially methylated regions (DMRs) often contain single nucleotide polymorphisms associated with cell-type-related diseases as determined by genome-wide association studies. The results also highlight the general inefficiency of whole-genome bisulphite sequencing, as 70-80% of the sequencing reads across these data sets provided little or no relevant information about CpG methylation. To demonstrate further the utility of our DMR set, we use it to classify unknown samples and identify representative signature regions that recapitulate major DNA methylation dynamics. In summary, although in theory every CpG can change its methylation state, our results suggest that only a fraction does so as part of coordinated regulatory programs. Therefore, our selected DMRs can serve as a starting point to guide new, more effective reduced representation approaches to capture the most informative fraction of CpGs, as well as further pinpoint putative regulatory elements.",
+          "url": "https://doi.org/10.1038/nature12433"
+        },
+        {
           "id": "MED:20453866",
           "title": "Direct detection of DNA methylation during single-molecule, real-time sequencing.",
           "method": "",
@@ -12514,32 +12540,6 @@
           ],
           "abstract": "We describe the direct detection of DNA methylation, without bisulfite conversion, through single-molecule, real-time (SMRT) sequencing. In SMRT sequencing, DNA polymerases catalyze the incorporation of fluorescently labeled nucleotides into complementary nucleic acid strands. The arrival times and durations of the resulting fluorescence pulses yield information about polymerase kinetics and allow direct detection of modified nucleotides in the DNA template, including N6-methyladenine, 5-methylcytosine and 5-hydroxymethylcytosine. Measurement of polymerase kinetics is an intrinsic part of SMRT sequencing and does not adversely affect determination of primary DNA sequence. The various modifications affect polymerase kinetics differently, allowing discrimination between them. We used these kinetic signatures to identify adenine methylation in genomic samples and found that, in combination with circular consensus sequencing, they can enable single-molecule identification of epigenetic modifications with base-pair resolution. This method is amenable to long read lengths and will likely enable mapping of methylation patterns in even highly repetitive genomic regions.",
           "url": "https://doi.org/10.1038/nmeth.1459"
-        },
-        {
-          "id": "MED:23925113",
-          "title": "Charting a dynamic DNA methylation landscape of the human genome.",
-          "method": "",
-          "authors": "Ziller MJ, Gu H, Müller F, Donaghey J, Tsai LT, Kohlbacher O, De Jager PL, Rosen ED, Bennett DA, Bernstein BE, Gnirke A, Meissner A.",
-          "journal": "Nature",
-          "year": "2013",
-          "date": "2013-08-07",
-          "doi": "10.1038/nature12433",
-          "cited": 1078,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC3821869?pdf=render",
-          "keywords": [
-            "DNA Methylation"
-          ],
-          "tasks": [
-            "methylation",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "DNA methylation is a defining feature of mammalian cellular identity and is essential for normal development. Most cell types, except germ cells and pre-implantation embryos, display relatively stable DNA methylation patterns, with 70-80% of all CpGs being methylated. Despite recent advances, we still have a limited understanding of when, where and how many CpGs participate in genomic regulation. Here we report the in-depth analysis of 42 whole-genome bisulphite sequencing data sets across 30 diverse human cell and tissue types. We observe dynamic regulation for only 21.8% of autosomal CpGs within a normal developmental context, most of which are distal to transcription start sites. These dynamic CpGs co-localize with gene regulatory elements, particularly enhancers and transcription-factor-binding sites, which allow identification of key lineage-specific regulators. In addition, differentially methylated regions (DMRs) often contain single nucleotide polymorphisms associated with cell-type-related diseases as determined by genome-wide association studies. The results also highlight the general inefficiency of whole-genome bisulphite sequencing, as 70-80% of the sequencing reads across these data sets provided little or no relevant information about CpG methylation. To demonstrate further the utility of our DMR set, we use it to classify unknown samples and identify representative signature regions that recapitulate major DNA methylation dynamics. In summary, although in theory every CpG can change its methylation state, our results suggest that only a fraction does so as part of coordinated regulatory programs. Therefore, our selected DMRs can serve as a starting point to guide new, more effective reduced representation approaches to capture the most informative fraction of CpGs, as well as further pinpoint putative regulatory elements.",
-          "url": "https://doi.org/10.1038/nature12433"
         },
         {
           "id": "MED:29140473",
@@ -13023,6 +13023,39 @@
           "url": "https://doi.org/10.1038/s41586-026-10781-4"
         },
         {
+          "id": "MED:39819375",
+          "title": "How do lifestyle and environmental factors influence the sperm epigenome? Effects on sperm fertilising ability, embryo development, and offspring health.",
+          "method": "",
+          "authors": "Akhatova A, Jones C, Coward K, Yeste M.",
+          "journal": "Clinical epigenetics",
+          "year": "2025",
+          "date": "2025-01-16",
+          "doi": "10.1186/s13148-025-01815-1",
+          "cited": 66,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11740528?pdf=render",
+          "keywords": [
+            "Sperm",
+            "Environmental factors",
+            "Epigenetics",
+            "Lifestyle",
+            "Offspring Health",
+            "Spermatozoa",
+            "Life Style",
+            "Embryonic Development",
+            "Epigenome"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Recent studies support the influence of paternal lifestyle and diet before conception on the health of the offspring via epigenetic inheritance through sperm DNA methylation, histone modification, and small non-coding RNA (sncRNA) expression and regulation. Smoking may induce DNA hypermethylation in genes related to anti-oxidation and insulin resistance. Paternal diet and obesity are associated with greater risks of metabolic dysfunction in offspring via epigenetic alterations in the sperm. Metabolic changes, such as high blood glucose levels and increased body weight, are commonly observed in the offspring of fathers subjected to chronic stress, in addition to an enhanced risk of depressive-like behaviour and increased sensitivity to stress in both the F0 and F1 generations. DNA methylation is correlated with alterations in sperm quality and the ability to fertilise oocytes, possibly via a differentially regulated MAKP81IP3 signalling pathway. Paternal exposure to toxic endocrine-disrupting chemicals (EDCs) is also linked to the transgenerational transmission of increased predisposition to disease, infertility, testicular disorders, obesity, and polycystic ovarian syndrome (PCOS) in females through epigenetic changes during gametogenesis. As the success of assisted reproductive technology (ART) is also affected by paternal diet, BMI, and alcohol consumption, its outcomes could be improved by modifying factors that are dependent on male lifestyle choices and environmental factors. This review discusses the importance of epigenetic signatures in sperm-including DNA methylation, histone retention, and sncRNA-for sperm functionality, early embryo development, and offspring health. We also discuss the mechanisms by which paternal lifestyle and environmental factors (obesity, smoking, EDCs, and stress) may impact the sperm epigenome.",
+          "url": "https://doi.org/10.1186/s13148-025-01815-1"
+        },
+        {
           "id": "MED:40102876",
           "title": "Lactate accumulation induces H4K12la to activate super-enhancer-driven RAD23A expression and promote niraparib resistance in ovarian cancer.",
           "method": "",
@@ -13060,39 +13093,6 @@
           ],
           "abstract": "Ovarian cancer is a gynecological malignancy with the highest recurrence and mortality rates. Although niraparib can effectively affect its progression, the challenge of drug resistance remains. Herein, niraparib-resistant ovarian cancer cell lines were constructed to identify the abnormally activated enhancers and associated target genes via RNA in situ conformation sequencing. Notably, the target gene RAD23A was markedly upregulated in niraparib-resistant cells, and inhibiting RAD23A restored their sensitivity. Additionally, abnormal activation of glycolysis in niraparib-resistant cells induced lactate accumulation, which promoted the lactylation of histone H4K12 lysine residues. Correlation analysis showed that key glycolysis enzymes such as pyruvate kinase M and lactate dehydrogenase A were significantly positively correlated with RAD23A expression in ovarian cancer. Additionally, H4K12la activated the super-enhancer (SE) of niraparib and RAD23A expression via MYC transcription factor, thereby enhancing the DNA damage repair ability and promoting the drug resistance of ovarian cancer cells. Overall, the findings of this study indicate that lactic acid accumulation leads to lactylation of histone H4K12la, thereby upregulating SE-mediated abnormal RAD23A expression and promoting niraparib resistance in ovarian cancer cells, suggesting RAD23A as a potential therapeutic target for niraparib-resistant ovarian cancer.",
           "url": "https://doi.org/10.1186/s12943-025-02295-w"
-        },
-        {
-          "id": "MED:39819375",
-          "title": "How do lifestyle and environmental factors influence the sperm epigenome? Effects on sperm fertilising ability, embryo development, and offspring health.",
-          "method": "",
-          "authors": "Akhatova A, Jones C, Coward K, Yeste M.",
-          "journal": "Clinical epigenetics",
-          "year": "2025",
-          "date": "2025-01-16",
-          "doi": "10.1186/s13148-025-01815-1",
-          "cited": 61,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11740528?pdf=render",
-          "keywords": [
-            "Sperm",
-            "Environmental factors",
-            "Epigenetics",
-            "Lifestyle",
-            "Offspring Health",
-            "Spermatozoa",
-            "Life Style",
-            "Embryonic Development",
-            "Epigenome"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Recent studies support the influence of paternal lifestyle and diet before conception on the health of the offspring via epigenetic inheritance through sperm DNA methylation, histone modification, and small non-coding RNA (sncRNA) expression and regulation. Smoking may induce DNA hypermethylation in genes related to anti-oxidation and insulin resistance. Paternal diet and obesity are associated with greater risks of metabolic dysfunction in offspring via epigenetic alterations in the sperm. Metabolic changes, such as high blood glucose levels and increased body weight, are commonly observed in the offspring of fathers subjected to chronic stress, in addition to an enhanced risk of depressive-like behaviour and increased sensitivity to stress in both the F0 and F1 generations. DNA methylation is correlated with alterations in sperm quality and the ability to fertilise oocytes, possibly via a differentially regulated MAKP81IP3 signalling pathway. Paternal exposure to toxic endocrine-disrupting chemicals (EDCs) is also linked to the transgenerational transmission of increased predisposition to disease, infertility, testicular disorders, obesity, and polycystic ovarian syndrome (PCOS) in females through epigenetic changes during gametogenesis. As the success of assisted reproductive technology (ART) is also affected by paternal diet, BMI, and alcohol consumption, its outcomes could be improved by modifying factors that are dependent on male lifestyle choices and environmental factors. This review discusses the importance of epigenetic signatures in sperm-including DNA methylation, histone retention, and sncRNA-for sperm functionality, early embryo development, and offspring health. We also discuss the mechanisms by which paternal lifestyle and environmental factors (obesity, smoking, EDCs, and stress) may impact the sperm epigenome.",
-          "url": "https://doi.org/10.1186/s13148-025-01815-1"
         },
         {
           "id": "MED:40221397",
@@ -14835,36 +14835,6 @@
           "url": "https://doi.org/10.7150/thno.104713"
         },
         {
-          "id": "MED:39867482",
-          "title": "Reducing off-target expression of mRNA therapeutics and vaccines in the liver with microRNA binding sites.",
-          "method": "",
-          "authors": "Parrett BJ, Yamaoka S, Barry MA.",
-          "journal": "Molecular therapy. Methods & clinical development",
-          "year": "2025",
-          "date": "2024-12-19",
-          "doi": "10.1016/j.omtm.2024.101402",
-          "cited": 37,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11758401?pdf=render",
-          "keywords": [
-            "mRNA",
-            "Vaccine",
-            "MicroRNA",
-            "Mir-122",
-            "Lipid Nanoparticle",
-            "De-targeting"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Lipid nanoparticles (LNPs) are often liver tropic, presenting challenges for LNP-delivered mRNA therapeutics intended for other tissues, as off-target expression in the liver may increase side effects and modulate immune responses. To avoid off-target expression in the liver, miR-122 binding sites have been used by others in viral and non-viral therapeutics. Here, we use a luciferase reporter system to compare different copy numbers and insertion locations of miR-122 binding sequences to restrict liver expression. We inserted one to five miR-122 binding sites into the 5' or 3' untranslated regions (UTRs) of luciferase mRNAs and tested them in LNPs in vitro and in vivo via systemic intravenous and local intramuscular injections in mice. Our results showed no significant differences in de-targeting efficacy between mRNAs harboring one or multiple miR-122 binding sites or between those with 5' or 3' UTR placements. To test the impact of miR-122 binding sites on antibody response to a mRNA vaccine, Ebola virus matrix protein VP40 mRNAs were modified with or without miR-122 binding sites and injected in mice intramuscularly. This work reinforces the utility of miR-122 binding sites while providing a comparison of these sites to aid the future development of LNP-mRNA therapies for non-hepatic tissues.",
-          "url": "https://doi.org/10.1016/j.omtm.2024.101402"
-        },
-        {
           "id": "MED:40427384",
           "title": "Targeting Redox Signaling Through Exosomal MicroRNA: Insights into Tumor Microenvironment and Precision Oncology.",
           "method": "",
@@ -15171,43 +15141,6 @@
           "url": "https://doi.org/10.1002/advs.202415983"
         },
         {
-          "id": "MED:39707465",
-          "title": "Unraveling the interplay of CD8 + T cells and microRNA signaling in cancer: implications for immune dysfunction and therapeutic approaches.",
-          "method": "",
-          "authors": "Zabeti Touchaei A, Vahidi S.",
-          "journal": "Journal of translational medicine",
-          "year": "2024",
-          "date": "2024-12-20",
-          "doi": "10.1186/s12967-024-05963-5",
-          "cited": 24,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11662517?pdf=render",
-          "keywords": [
-            "Cancer",
-            "Cytokines",
-            "Drug therapy",
-            "Radiotherapy",
-            "Extracellular Vesicles",
-            "Micrornas (Mirnas)",
-            "Tumor Microenvironment (Tme)",
-            "Cd8 + t-cells",
-            "CD8-Positive T-Lymphocytes",
-            "Neoplasms",
-            "MicroRNAs",
-            "Signal Transduction",
-            "Tumor Microenvironment"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "MicroRNAs (miRNAs) emerge as critical regulators of CD8 + T cell function within the complex tumor microenvironment (TME). This review explores the multifaceted interplay between miRNAs and CD8 + T cells across various cancers. We discuss how specific miRNAs influence CD8 + T cell activation, recruitment, infiltration, and effector function. Dysregulation of these miRNAs can contribute to CD8 + T cell exhaustion and immune evasion, hindering anti-tumor immunity. Conversely, manipulating miRNA expression holds promise for enhancing CD8 + T cell activity and improving cancer immunotherapy outcomes. We delve into the role of miRNAs in CD8 + T-cell function across different cancer types, including gliomas, gastric and colon cancer, oral squamous cell carcinoma, thyroid carcinoma, lymphomas, melanoma, breast cancer, renal cell carcinoma, ovarian cancer, uterine corpus endometrial cancer, bladder cancer, acute myeloid leukemia, chronic myelogenous leukemia, and osteosarcoma. Additionally, we explore how extracellular vesicles and cytokines modulate CD8 + T-cell function through complex interactions with miRNAs. Finally, we discuss the potential impact of radiotherapy and specific drugs on miRNA expression and CD8 + T-cell activity within the TME. This review highlights the immense potential of targeting miRNAs to manipulate CD8 + T-cell activity for the development of novel and improved cancer immunotherapies.",
-          "url": "https://doi.org/10.1186/s12967-024-05963-5"
-        },
-        {
           "id": "MED:40503682",
           "title": "The mutation rate of SARS-CoV-2 is highly variable between sites and is influenced by sequence context, genomic region, and RNA structure.",
           "method": "",
@@ -15496,6 +15429,69 @@
           ],
           "abstract": "RNA modifications play a crucial role in various cellular functions. Here, we present ModiDeC, a deep-learning-based classifier able to identify and distinguish multiple RNA modifications (N6-methyladenosine, inosine, pseudouridine, 2'-O-methylguanosine, and N1-methyladenosine) using direct RNA sequencing. Alongside ModiDeC, we provide an extensive database of in vitro-transcribed and synthetic sequences generated with both the new RNA004 chemistry and the old RNA002 kit. We show that RNA modifications can be accurately recognized and distinguished across different sequence motifs using synthetic data as well as in HEK293T cells and human blood samples. ModiDeC comes with a graphical user interface and an Epi2ME pipeline that allows easy customization and adaptation to specific research questions, such as learning and classifying additional RNA modifications and further sequence motifs. The reproducibility across samples, together with the low rate of false positives, underscores the potential of ModiDeC as a powerful tool for advancing the analysis of the epitranscriptome and RNA modification.",
           "url": "https://doi.org/10.1093/nar/gkaf673"
+        },
+        {
+          "id": "MED:39921484",
+          "title": "hnRNPC Functions with HuR to Regulate Alternative Splicing in an m6A-Dependent Manner and is Essential for Meiosis.",
+          "method": "",
+          "authors": "Xiong X, Feng S, Ma X, Liu K, Gui Y, Chen B, Fan X, Wang F, Wang X, Yuan S.",
+          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+          "year": "2025",
+          "date": "2025-02-08",
+          "doi": "10.1002/advs.202412196",
+          "cited": 20,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11967818?pdf=render",
+          "keywords": [
+            "Germ cells",
+            "Meiosis",
+            "Hur",
+            "Hnrnpc",
+            "M6a Modification",
+            "Heterogeneous-Nuclear Ribonucleoprotein Group C",
+            "Adenosine",
+            "Meiosis",
+            "Alternative Splicing",
+            "ELAV-Like Protein 1"
+          ],
+          "tasks": [
+            "modification",
+            "splicing"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "N6-methyladenosine (m6A) and its reader proteins are involved in pre-mRNA processing and play a variety of roles in numerous biological processes. However, much remains to be understood about the regulation of m6A and the function of its specific readers during meiotic processes. Here, this study shows that the potential m6A reader protein hnRNPC is essential for both male and female meiosis in mice. Germ cell-specific knockout of Hnrnpc causes meiotic arrest at pachynema in male mice. Specifically, hnRNPC-deficient males show abnormal meiosis initiation and defective meiotic progression, ultimately leading to meiotic arrest at the pachytene stage. Interestingly, hnRNPC-null females show similar meiotic defects to males. Mechanistically, this study discovers that in male germ cells, hnRNPC works with HuR to directly bind and modulate alternative splicing of meiotic-related genes (e.g., Sycp1, Brca1, and Smc5) in an m6A-dependent manner during spermatogenesis. Collectively, these findings reveal hnRNPC as a critical factor for meiosis and contribute to a mechanistic understanding of the hnRNPC-HuR interaction in alternative splicing of mRNAs during germ cell development.",
+          "url": "https://doi.org/10.1002/advs.202412196"
+        },
+        {
+          "id": "MED:39814719",
+          "title": "Training data diversity enhances the basecalling of novel RNA modification-induced nanopore sequencing readouts.",
+          "method": "",
+          "authors": "Wang Z, Liu Z, Fang Y, Zhang HH, Sun X, Hao N, Que J, Ding H.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-01-15",
+          "doi": "10.1038/s41467-025-55974-z",
+          "cited": 20,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11735843?pdf=render",
+          "keywords": [
+            "RNA",
+            "Sequence Analysis, RNA",
+            "Computational Biology",
+            "Nanopore Sequencing"
+          ],
+          "tasks": [
+            "modification"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Accurately basecalling sequence backbones in the presence of nucleotide modifications remains a substantial challenge in nanopore sequencing bioinformatics. It has been extensively demonstrated that state-of-the-art basecallers are less compatible with modification-induced sequencing signals. A precise basecalling, on the other hand, serves as the prerequisite for virtually all the downstream analyses. Here, we report that basecallers exposed to diverse training modifications gain the generalizability to analyze novel modifications. With synthesized oligos as the model system, we precisely basecall various out-of-sample RNA modifications. From the representation learning perspective, we attribute this generalizability to basecaller representation space expanded by diverse training modifications. Taken together, we conclude increasing the training data diversity as a paradigm for building modification-tolerant nanopore sequencing basecallers.",
+          "url": "https://doi.org/10.1038/s41467-025-55974-z"
         }
       ]
     },
@@ -17185,11 +17181,11 @@
             "Biogeochemical Cycles",
             "Environmental Sustainability",
             "Genome-resolved Metagenomics",
+            "Metagenome-assembled Genomes (Mags)",
+            "Microbial Metabolic Pathways",
             "Assembly And Binning Algorithms",
             "Hybrid Sequencing Technologies",
-            "Quality Assessment Of Mags",
-            "Metagenome-assembled Genomes (Mags)",
-            "Microbial Metabolic Pathways"
+            "Quality Assessment Of Mags"
           ],
           "tasks": [
             "profiling",
@@ -17248,7 +17244,7 @@
           "year": "2019",
           "date": "2019-02-01",
           "doi": "10.1093/bioinformatics/bty635",
-          "cited": 321,
+          "cited": 356,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC6361233?pdf=render",
           "keywords": [
@@ -18556,12 +18552,12 @@
             "Benchmarking",
             "Single-cell Rna-seq",
             "Ssgsea",
-            "Pseudobulk",
-            "Rank-window Truncation",
             "Gsva",
             "Aucell",
-            "Ucell",
+            "Pseudobulk",
             "Pathway Activity Scoring",
+            "Ucell",
+            "Rank-window Truncation",
             "Sequence Analysis, RNA",
             "Computational Biology",
             "Signal Transduction",
