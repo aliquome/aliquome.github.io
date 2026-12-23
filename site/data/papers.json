@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:53:53Z",
+  "generated_at": "2026-12-23T10:24:37Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -223,6 +223,42 @@
           "url": "https://doi.org/10.1093/nar/gkm321"
         },
         {
+          "id": "MED:37464285",
+          "title": "MitoHiFi: a python pipeline for mitochondrial genome assembly from PacBio high fidelity reads.",
+          "method": "MitoHiFi",
+          "authors": "Uliano-Silva M, Ferreira JGRN, Krasheninnikova K, Darwin Tree of Life Consortium, Formenti G, Abueg L, Torrance J, Myers EW, Durbin R, Blaxter M, McCarthy SA.",
+          "journal": "BMC bioinformatics",
+          "year": "2023",
+          "date": "2023-07-18",
+          "doi": "10.1186/s12859-023-05385-y",
+          "cited": 2811,
+          "license": "cc by",
+          "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-023-05385-y",
+          "keywords": [
+            "Singularity",
+            "heteroplasmy",
+            "Python",
+            "Mitogenome",
+            "Docker",
+            "Long Reads",
+            "Dtol",
+            "Mitohifi",
+            "Hifi",
+            "Genome, Mitochondrial"
+          ],
+          "tasks": [
+            "assembly",
+            "annotation",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background PacBio high fidelity (HiFi) sequencing reads are both long (15-20 kb) and highly accurate (> Q20). Because of these properties, they have revolutionised genome assembly leading to more accurate and contiguous genomes. In eukaryotes the mitochondrial genome is sequenced alongside the nuclear genome often at very high coverage. A dedicated tool for mitochondrial genome assembly using HiFi reads is still missing. Results MitoHiFi was developed within the Darwin Tree of Life Project to assemble mitochondrial genomes from the HiFi reads generated for target species. The input for MitoHiFi is either the raw reads or the assembled contigs, and the tool outputs a mitochondrial genome sequence fasta file along with annotation of protein and RNA genes. Variants arising from heteroplasmy are assembled independently, and nuclear insertions of mitochondrial sequences are identified and not used in organellar genome assembly. MitoHiFi has been used to assemble 374 mitochondrial genomes (368 Metazoa and 6 Fungi species) for the Darwin Tree of Life Project, the Vertebrate Genomes Project and the Aquatic Symbiosis Genome Project. Inspection of 60 mitochondrial genomes assembled with MitoHiFi for species that already have reference sequences in public databases showed the widespread presence of previously unreported repeats. Conclusions MitoHiFi is able to assemble mitochondrial genomes from a wide phylogenetic range of taxa from Pacbio HiFi data. MitoHiFi is written in python and is freely available on GitHub ( https://github.com/marcelauliano/MitoHiFi ). MitoHiFi is available with its dependencies as a Docker container on GitHub (ghcr.io/marcelauliano/mitohifi:master).",
+          "url": "https://doi.org/10.1186/s12859-023-05385-y"
+        },
+        {
           "id": "MED:28100585",
           "title": "Fast and accurate de novo genome assembly from long uncorrected reads.",
           "method": "",
@@ -247,42 +283,6 @@
           ],
           "abstract": "The assembly of long reads from Pacific Biosciences and Oxford Nanopore Technologies typically requires resource-intensive error-correction and consensus-generation steps to obtain high-quality assemblies. We show that the error-correction step can be omitted and that high-quality consensus sequences can be generated efficiently with a SIMD-accelerated, partial-order alignment-based, stand-alone consensus module called Racon. Based on tests with PacBio and Oxford Nanopore data sets, we show that Racon coupled with miniasm enables consensus genomes with similar or better quality than state-of-the-art methods while being an order of magnitude faster.",
           "url": "https://doi.org/10.1101/gr.214270.116"
-        },
-        {
-          "id": "MED:37464285",
-          "title": "MitoHiFi: a python pipeline for mitochondrial genome assembly from PacBio high fidelity reads.",
-          "method": "MitoHiFi",
-          "authors": "Uliano-Silva M, Ferreira JGRN, Krasheninnikova K, Darwin Tree of Life Consortium, Formenti G, Abueg L, Torrance J, Myers EW, Durbin R, Blaxter M, McCarthy SA.",
-          "journal": "BMC bioinformatics",
-          "year": "2023",
-          "date": "2023-07-18",
-          "doi": "10.1186/s12859-023-05385-y",
-          "cited": 2726,
-          "license": "cc by",
-          "pdf": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-023-05385-y",
-          "keywords": [
-            "Singularity",
-            "heteroplasmy",
-            "Python",
-            "Mitogenome",
-            "Docker",
-            "Long Reads",
-            "Mitohifi",
-            "Hifi",
-            "Dtol",
-            "Genome, Mitochondrial"
-          ],
-          "tasks": [
-            "assembly",
-            "annotation",
-            "long-read"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background PacBio high fidelity (HiFi) sequencing reads are both long (15-20 kb) and highly accurate (> Q20). Because of these properties, they have revolutionised genome assembly leading to more accurate and contiguous genomes. In eukaryotes the mitochondrial genome is sequenced alongside the nuclear genome often at very high coverage. A dedicated tool for mitochondrial genome assembly using HiFi reads is still missing. Results MitoHiFi was developed within the Darwin Tree of Life Project to assemble mitochondrial genomes from the HiFi reads generated for target species. The input for MitoHiFi is either the raw reads or the assembled contigs, and the tool outputs a mitochondrial genome sequence fasta file along with annotation of protein and RNA genes. Variants arising from heteroplasmy are assembled independently, and nuclear insertions of mitochondrial sequences are identified and not used in organellar genome assembly. MitoHiFi has been used to assemble 374 mitochondrial genomes (368 Metazoa and 6 Fungi species) for the Darwin Tree of Life Project, the Vertebrate Genomes Project and the Aquatic Symbiosis Genome Project. Inspection of 60 mitochondrial genomes assembled with MitoHiFi for species that already have reference sequences in public databases showed the widespread presence of previously unreported repeats. Conclusions MitoHiFi is able to assemble mitochondrial genomes from a wide phylogenetic range of taxa from Pacbio HiFi data. MitoHiFi is written in python and is freely available on GitHub ( https://github.com/marcelauliano/MitoHiFi ). MitoHiFi is available with its dependencies as a Docker container on GitHub (ghcr.io/marcelauliano/mitohifi:master).",
-          "url": "https://doi.org/10.1186/s12859-023-05385-y"
         },
         {
           "id": "MED:33575650",
@@ -342,7 +342,7 @@
           "year": "2005",
           "date": "2005-10-07",
           "doi": "10.1093/nar/gki866",
-          "cited": 1558,
+          "cited": 1570,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC1251668?pdf=render",
           "keywords": [
@@ -523,6 +523,32 @@
           "url": "https://doi.org/10.1093/nar/gkr1079"
         },
         {
+          "id": "MED:38866550",
+          "title": "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA.",
+          "method": "BRAKER3",
+          "authors": "Gabriel L, Brůna T, Hoff KJ, Ebel M, Lomsadze A, Borodovsky M, Stanke M.",
+          "journal": "Genome research",
+          "year": "2024",
+          "date": "2024-06-25",
+          "doi": "10.1101/gr.278090.123",
+          "cited": 863,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC11216308?pdf=render",
+          "keywords": [
+            "Software",
+            "Molecular Sequence Annotation"
+          ],
+          "tasks": [
+            "annotation"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Gene prediction has remained an active area of bioinformatics research for a long time. Still, gene prediction in large eukaryotic genomes presents a challenge that must be addressed by new algorithms. The amount and significance of the evidence available from transcriptomes and proteomes vary across genomes, between genes, and even along a single gene. User-friendly and accurate annotation pipelines that can cope with such data heterogeneity are needed. The previously developed annotation pipelines BRAKER1 and BRAKER2 use RNA-seq or protein data, respectively, but not both. A further significant performance improvement integrating all three data types was made by the recently released GeneMark-ETP. We here present the BRAKER3 pipeline that builds on GeneMark-ETP and AUGUSTUS, and further improves accuracy using the TSEBRA combiner. BRAKER3 annotates protein-coding genes in eukaryotic genomes using both short-read RNA-seq and a large protein database, along with statistical models learned iteratively and specifically for the target genome. We benchmarked the new pipeline on genomes of 11 species under an assumed level of relatedness of the target species proteome to available proteomes. BRAKER3 outperforms BRAKER1 and BRAKER2. The average transcript-level F1-score is increased by about 20 percentage points on average, whereas the difference is most pronounced for species with large and complex genomes. BRAKER3 also outperforms other existing tools, MAKER2, Funannotate, and FINDER. The code of BRAKER3 is available on GitHub and as a ready-to-run Docker container for execution with Docker or Singularity. Overall, BRAKER3 is an accurate, easy-to-use tool for eukaryotic genome annotation.",
+          "url": "https://doi.org/10.1101/gr.278090.123"
+        },
+        {
           "id": "MED:19393038",
           "title": "A whole-genome assembly of the domestic cow, Bos taurus.",
           "method": "",
@@ -544,32 +570,6 @@
           ],
           "abstract": "Background The genome of the domestic cow, Bos taurus, was sequenced using a mixture of hierarchical and whole-genome shotgun sequencing methods. Results We have assembled the 35 million sequence reads and applied a variety of assembly improvement techniques, creating an assembly of 2.86 billion base pairs that has multiple improvements over previous assemblies: it is more complete, covering more of the genome; thousands of gaps have been closed; many erroneous inversions, deletions, and translocations have been corrected; and thousands of single-nucleotide errors have been corrected. Our evaluation using independent metrics demonstrates that the resulting assembly is substantially more accurate and complete than alternative versions. Conclusions By using independent mapping data and conserved synteny between the cow and human genomes, we were able to construct an assembly with excellent large-scale contiguity in which a large majority (approximately 91%) of the genome has been placed onto the 30 B. taurus chromosomes. We constructed a new cow-human synteny map that expands upon previous maps. We also identified for the first time a portion of the B. taurus Y chromosome.",
           "url": "https://doi.org/10.1186/gb-2009-10-4-r42"
-        },
-        {
-          "id": "MED:38866550",
-          "title": "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA.",
-          "method": "BRAKER3",
-          "authors": "Gabriel L, Brůna T, Hoff KJ, Ebel M, Lomsadze A, Borodovsky M, Stanke M.",
-          "journal": "Genome research",
-          "year": "2024",
-          "date": "2024-06-25",
-          "doi": "10.1101/gr.278090.123",
-          "cited": 843,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11216308?pdf=render",
-          "keywords": [
-            "Software",
-            "Molecular Sequence Annotation"
-          ],
-          "tasks": [
-            "annotation"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Gene prediction has remained an active area of bioinformatics research for a long time. Still, gene prediction in large eukaryotic genomes presents a challenge that must be addressed by new algorithms. The amount and significance of the evidence available from transcriptomes and proteomes vary across genomes, between genes, and even along a single gene. User-friendly and accurate annotation pipelines that can cope with such data heterogeneity are needed. The previously developed annotation pipelines BRAKER1 and BRAKER2 use RNA-seq or protein data, respectively, but not both. A further significant performance improvement integrating all three data types was made by the recently released GeneMark-ETP. We here present the BRAKER3 pipeline that builds on GeneMark-ETP and AUGUSTUS, and further improves accuracy using the TSEBRA combiner. BRAKER3 annotates protein-coding genes in eukaryotic genomes using both short-read RNA-seq and a large protein database, along with statistical models learned iteratively and specifically for the target genome. We benchmarked the new pipeline on genomes of 11 species under an assumed level of relatedness of the target species proteome to available proteomes. BRAKER3 outperforms BRAKER1 and BRAKER2. The average transcript-level F1-score is increased by about 20 percentage points on average, whereas the difference is most pronounced for species with large and complex genomes. BRAKER3 also outperforms other existing tools, MAKER2, Funannotate, and FINDER. The code of BRAKER3 is available on GitHub and as a ready-to-run Docker container for execution with Docker or Singularity. Overall, BRAKER3 is an accurate, easy-to-use tool for eukaryotic genome annotation.",
-          "url": "https://doi.org/10.1101/gr.278090.123"
         },
         {
           "id": "MED:30864657",
@@ -1734,7 +1734,7 @@
           "year": "2016",
           "date": "2016-08-01",
           "doi": "10.1038/nature19057",
-          "cited": 8728,
+          "cited": 8742,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC5018207?pdf=render",
           "keywords": [],
@@ -2235,7 +2235,7 @@
           "year": "2019",
           "date": "2019-05-01",
           "doi": "10.1038/s41588-019-0397-8",
-          "cited": 1356,
+          "cited": 1360,
           "license": "",
           "pdf": "https://europepmc.org/articles/PMC6956732?pdf=render",
           "keywords": [
@@ -2604,7 +2604,7 @@
           "year": "2026",
           "date": "2026-02-03",
           "doi": "10.1038/s41588-025-02485-8",
-          "cited": 66,
+          "cited": 68,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12900644?pdf=render",
           "keywords": [
@@ -2721,6 +2721,33 @@
           "url": "https://doi.org/10.1038/s41588-025-02246-7"
         },
         {
+          "id": "MED:40399555",
+          "title": "Genome-wide association study of long COVID.",
+          "method": "",
+          "authors": "Lammi V, Nakanishi T, Jones SE, Andrews SJ, Karjalainen J, Cortés B, O'Brien HE, Ochoa-Guzman A, Fulton-Howard BE, Broberg M, Haapaniemi HH, Kanai M, Pirinen M, Schmidt A, Mitchell RE, Mousas A, Mangino M, Huerta-Chagoya A, Sinnott-Armstrong N, Cirulli ET, Vaudel M, Kwong ASF, Maiti AK, Marttila MM, Posner DC, Rodriguez AA, Batini C, Minnai F, Dearman AR, Warmerdam CAR, Sequeros CB, Winkler TW, Jordan DM, Rešcenko R, Miano L, Lane JM, Chung RK, Guillen-Guio B, Leavy OC, Carvajal-Silva L, Aguilar-Valdés K, Frangione E, Guare L, Vergasova E, Marouli E, Striano P, Zainulabid UA, Kumar A, Ahmad HF, Edahiro R, Azekawa S, Long COVID Host Genetics Initiative, FinnGen, VA Million Veteran Program, MexGen-COVID Initiative, DBDS Genomic Consortium, GEN-COVID Multicenter Study, PHOSP-COVID Collaborative Group, GENCOV Study, Estonian Biobank Research Team, Luoh SW, Erikstrup C, Pedersen OBV, Lerner-Ellis J, Colombo A, Grzymski JJ, Ishii M, Okada Y, Beckmann ND, Kumari M, Wagner R, Heid IM, John C, Short PJ, Magnus P, Ansone L, Valenti LVC, Lee SA, Wain LV, Verdugo RA, Banasik K, Geller F, Franke LH, Rakitko A, Duncan EL, Renieri A, Tsilidis KK, de Cid R, Niavarani A, Abner E, Tusié-Luna T, Verma SS, Smith GD, Smith GD, Timpson NJ, Madduri RK, Cho K, Daly MJ, Ganna A, Schulte EC, Richards JB, Ludwig KU, Marks-Hultström M, Zeberg H, Ollila HM.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-05-21",
+          "doi": "10.1038/s41588-025-02100-w",
+          "cited": 43,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12165857?pdf=render",
+          "keywords": [
+            "Forkhead Transcription Factors",
+            "Genome-Wide Association Study",
+            "COVID-19"
+          ],
+          "tasks": [
+            "gwas"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Infections can lead to persistent symptoms and diseases such as shingles after varicella zoster or rheumatic fever after streptococcal infections. Similarly, severe acute respiratory syndrome coronavirus 2 (SARS‑CoV‑2) infection can result in long coronavirus disease (COVID), typically manifesting as fatigue, pulmonary symptoms and cognitive dysfunction. The biological mechanisms behind long COVID remain unclear. We performed a genome-wide association study for long COVID including up to 6,450 long COVID cases and 1,093,995 population controls from 24 studies across 16 countries. We discovered an association of FOXP4 with long COVID, independent of its previously identified association with severe COVID-19. The signal was replicated in 9,500 long COVID cases and 798,835 population controls. Given the transcription factor FOXP4's role in lung physiology and pathology, our findings highlight the importance of lung function in the pathophysiology of long COVID.",
+          "url": "https://doi.org/10.1038/s41588-025-02100-w"
+        },
+        {
           "id": "MED:40113603",
           "title": "Critical assessment of missense variant effect predictors on disease-relevant variant data.",
           "method": "",
@@ -2748,33 +2775,6 @@
           ],
           "abstract": "Regular, systematic, and independent assessments of computational tools that are used to predict the pathogenicity of missense variants are necessary to evaluate their clinical and research utility and guide future improvements. The Critical Assessment of Genome Interpretation (CAGI) conducts the ongoing Annotate-All-Missense (Missense Marathon) challenge, in which missense variant effect predictors (also called variant impact predictors) are evaluated on missense variants added to disease-relevant databases following the prediction submission deadline. Here we assess predictors submitted to the CAGI 6 Annotate-All-Missense challenge, predictors commonly used in clinical genetics, and recently developed deep learning methods. We examine performance across a range of settings relevant for clinical and research applications, focusing on different subsets of the evaluation data as well as high-specificity and high-sensitivity regimes. Our evaluations reveal notable advances in current methods relative to older, well-cited tools in the field. While meta-predictors tend to outperform their constituent individual predictors, several newer individual predictors perform comparably to commonly used meta-predictors. Predictor performance varies between high-specificity and high-sensitivity regimes, highlighting that different methods may be optimal for different use cases. We also characterize two potential sources of bias. Predictors that incorporate allele frequency as a predictive feature tend to have reduced performance when distinguishing pathogenic variants from very rare benign variants, and predictors trained on pathogenicity labels from curated variant databases often inherit gene-level label imbalances. Our findings help illuminate the clinical and research utility of modern missense variant effect predictors and identify potential areas for future development.",
           "url": "https://doi.org/10.1007/s00439-025-02732-2"
-        },
-        {
-          "id": "MED:40399555",
-          "title": "Genome-wide association study of long COVID.",
-          "method": "",
-          "authors": "Lammi V, Nakanishi T, Jones SE, Andrews SJ, Karjalainen J, Cortés B, O'Brien HE, Ochoa-Guzman A, Fulton-Howard BE, Broberg M, Haapaniemi HH, Kanai M, Pirinen M, Schmidt A, Mitchell RE, Mousas A, Mangino M, Huerta-Chagoya A, Sinnott-Armstrong N, Cirulli ET, Vaudel M, Kwong ASF, Maiti AK, Marttila MM, Posner DC, Rodriguez AA, Batini C, Minnai F, Dearman AR, Warmerdam CAR, Sequeros CB, Winkler TW, Jordan DM, Rešcenko R, Miano L, Lane JM, Chung RK, Guillen-Guio B, Leavy OC, Carvajal-Silva L, Aguilar-Valdés K, Frangione E, Guare L, Vergasova E, Marouli E, Striano P, Zainulabid UA, Kumar A, Ahmad HF, Edahiro R, Azekawa S, Long COVID Host Genetics Initiative, FinnGen, VA Million Veteran Program, MexGen-COVID Initiative, DBDS Genomic Consortium, GEN-COVID Multicenter Study, PHOSP-COVID Collaborative Group, GENCOV Study, Estonian Biobank Research Team, Luoh SW, Erikstrup C, Pedersen OBV, Lerner-Ellis J, Colombo A, Grzymski JJ, Ishii M, Okada Y, Beckmann ND, Kumari M, Wagner R, Heid IM, John C, Short PJ, Magnus P, Ansone L, Valenti LVC, Lee SA, Wain LV, Verdugo RA, Banasik K, Geller F, Franke LH, Rakitko A, Duncan EL, Renieri A, Tsilidis KK, de Cid R, Niavarani A, Abner E, Tusié-Luna T, Verma SS, Smith GD, Smith GD, Timpson NJ, Madduri RK, Cho K, Daly MJ, Ganna A, Schulte EC, Richards JB, Ludwig KU, Marks-Hultström M, Zeberg H, Ollila HM.",
-          "journal": "Nature genetics",
-          "year": "2025",
-          "date": "2025-05-21",
-          "doi": "10.1038/s41588-025-02100-w",
-          "cited": 41,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12165857?pdf=render",
-          "keywords": [
-            "Forkhead Transcription Factors",
-            "Genome-Wide Association Study",
-            "COVID-19"
-          ],
-          "tasks": [
-            "gwas"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Infections can lead to persistent symptoms and diseases such as shingles after varicella zoster or rheumatic fever after streptococcal infections. Similarly, severe acute respiratory syndrome coronavirus 2 (SARS‑CoV‑2) infection can result in long coronavirus disease (COVID), typically manifesting as fatigue, pulmonary symptoms and cognitive dysfunction. The biological mechanisms behind long COVID remain unclear. We performed a genome-wide association study for long COVID including up to 6,450 long COVID cases and 1,093,995 population controls from 24 studies across 16 countries. We discovered an association of FOXP4 with long COVID, independent of its previously identified association with severe COVID-19. The signal was replicated in 9,500 long COVID cases and 798,835 population controls. Given the transcription factor FOXP4's role in lung physiology and pathology, our findings highlight the importance of lung function in the pathophysiology of long COVID.",
-          "url": "https://doi.org/10.1038/s41588-025-02100-w"
         },
         {
           "id": "MED:42237039",
@@ -4621,6 +4621,35 @@
           "url": "https://doi.org/10.1016/j.esmoop.2025.104535"
         },
         {
+          "id": "MED:40021663",
+          "title": "Pan-cancer multi-omic model of LINE-1 activity reveals locus heterogeneity of retrotransposition efficiency.",
+          "method": "",
+          "authors": "Solovyov A, Behr JM, Hoyos D, Banks E, Drong AW, Thornlow B, Zhong JZ, Garcia-Rivera E, McKerrow W, Chu C, Arisdakessian C, Zaller DM, Kamihara J, Diao L, Fromer M, Greenbaum BD.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-02-28",
+          "doi": "10.1038/s41467-025-57271-1",
+          "cited": 29,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11871128?pdf=render",
+          "keywords": [
+            "Neoplasms",
+            "Long Interspersed Nucleotide Elements"
+          ],
+          "tasks": [
+            "somatic",
+            "heterogeneity"
+          ],
+          "datasets": [
+            "db:gdc"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Somatic mobilization of LINE-1 (L1) has been implicated in cancer etiology. We analyzed a recent TCGA data release comprised of nearly 5000 pan-cancer paired tumor-normal whole-genome sequencing (WGS) samples and ~9000 tumor RNA samples. We developed TotalReCall an improved algorithm and pipeline for detection of L1 retrotransposition (RT), finding high correlation between L1 expression and \"RT burden\" per sample. Furthermore, we mathematically model the dual regulatory roles of p53, where mutations in TP53 disrupt regulation of both L1 expression and retrotransposition. We found those with Li-Fraumeni Syndrome (LFS) heritable TP53 pathogenic and likely pathogenic variants bear similarly high L1 activity compared to matched cancers from patients without LFS, suggesting this population be considered in attempts to target L1 therapeutically. Due to improved sensitivity, we detect over 10 genes beyond TP53 whose mutations correlate with L1, including ATRX, suggesting other, potentially targetable, mechanisms underlying L1 regulation in cancer remain to be discovered.",
+          "url": "https://doi.org/10.1038/s41467-025-57271-1"
+        },
+        {
           "id": "MED:39941847",
           "title": "Evaluating Tumour Mutational Burden as a Key Biomarker in Personalized Cancer Immunotherapy: A Pan-Cancer Systematic Review.",
           "method": "",
@@ -4909,6 +4938,39 @@
           "url": "https://doi.org/10.1007/s00262-025-03980-x"
         },
         {
+          "id": "MED:40930746",
+          "title": "Tandem CAR-T cells targeting mesothelin and MUC16 overcome tumor heterogeneity by targeting one antigen at a time.",
+          "method": "",
+          "authors": "Salas-Benito D, Birocchi F, Park S, Ho CE, Armstrong A, Parker AL, Bouffard AA, Frank JA, Kim E, Kienka T, Graham K, Kelly C, Goncalves S, Leick MB, Escobar G, Rueda B, Berger TR, Maus MV.",
+          "journal": "Journal for immunotherapy of cancer",
+          "year": "2025",
+          "date": "2025-09-09",
+          "doi": "10.1136/jitc-2025-012822",
+          "cited": 24,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC12421626?pdf=render",
+          "keywords": [
+            "Ovarian cancer",
+            "Gastrointestinal Cancer",
+            "Chimeric Antigen Receptor - Car",
+            "T-Lymphocytes",
+            "Membrane Proteins",
+            "CA-125 Antigen",
+            "Receptors, Chimeric Antigen",
+            "Mesothelin"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "drug-response"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Background Tumor heterogeneity and antigen escape are mechanisms of resistance to chimeric antigen receptor (CAR)-T cell therapy, especially in solid tumors. Targeting multiple antigens with a unique CAR construct could be a strategy for a better tumor control than monospecific CAR-T cells on heterogeneous models. To overcome tumor heterogeneity, we targeted mesothelin (meso) and Mucin 16 (MUC16), two antigens commonly expressed in solid tumors, using a tandem CAR design. Methods We designed a series of tandem CAR constructs based on various anti-meso (SS1) and anti-MUC16 ectodomain (MUC16ecto) (4H11) single-chain variable fragment (scFv) arrangements and G4S linker lengths. Then we determined the best tandem CAR design based on binding of soluble antigens, steric hindrance, avidity and functionality against cell lines expressing one or both antigens in vitro. Finally, we compared the tandem CAR to monospecific CAR-T cells in mixed tumor models in vitro (two-dimensional and three-dimensional models) and in vivo. Results We show that the scFv arrangement and linker length impacted antigen binding and CAR expression in T cells. Tandem CAR configuration (TanCAR1) (with SS1 scFv located distally and one G4S repeat as the linker between scFvs) had the best binding and activation profile in vitro and outperformed SS1 and 4H11 monospecific CAR-T cells in mixed tumor models in vitro and in vivo, showing an antigen-driven killing of tumor cells based on antigen density. Moreover, acoustic force microscopy, using tumor cells with different levels of antigen expression, revealed that TanCAR1-T cells likely bind to one antigen at a time rather than simultaneously. Conclusions This is the first time using a tandem CAR design targeting meso and MUC16, and demonstrating a benefit on tumor control over monospecific CAR-T cells. Tandem CAR-T cells targeting meso and MUC16ecto could be employed as a strategy to overcome tumor cell heterogeneity in ovarian and pancreatic tumors, and may help to design therapeutic approaches relying on its one-antigen-at-a-time binding properties and on its antigen-driven killing of tumor cells based on antigen density.",
+          "url": "https://doi.org/10.1136/jitc-2025-012822"
+        },
+        {
           "id": "MED:40517231",
           "title": "Artificial Intelligence in cancer epigenomics: a review on advances in pan-cancer detection and precision medicine.",
           "method": "",
@@ -4948,35 +5010,6 @@
           ],
           "abstract": "DNA methylation is a fundamental epigenetic modification that regulates gene expression and maintains genomic stability. Consequently, DNA methylation remains a key biomarker in cancer research, playing a vital role in diagnosis, prognosis, and tailored treatment strategies. Aberrant methylation patterns enable early cancer detection and therapeutic stratification; however, their complex patterns necessitates advanced analytical tools. Recent advances in artificial intelligence (AI) and machine learning (ML), including deep learning networks and graph-based models, have revolutionized cancer epigenomics by enabling rapid, high-resolution analysis of DNA methylation profiles. Moreover, these technologies are accelerating the development of Multi-Cancer Early Detection (MCED) tests, such as GRAIL's Galleri and CancerSEEK, which improve diagnostic accuracy across diverse cancer types. In this review, we explore the synergy between AI and DNA methylation profiling to advance precision oncology. We first examine the role of DNA methylation as a biomarker in cancer, followed by an overview of DNA profiling technologies. We then assess how AI-driven approaches transform clinical practice by enabling early detection and accurate classification. Despite their promise, challenges remain, including limited sensitivity for early-stage cancers, the black-box nature of many AI algorithms, and the need for validation across diverse populations to ensure equitable implementation. Future directions include integrating multi-omics data, developing explainable AI frameworks, and addressing ethical concerns, such as data privacy and algorithmic bias. By overcoming these gaps, AI-powered epigenetic diagnostics can enable earlier detection, more effective treatments, and improved patient outcomes, globally. In summary, this review synthesizes current advancements in the field and envisions a future where AI and epigenomics converge to redefine cancer diagnostics and therapy.",
           "url": "https://doi.org/10.1186/s13072-025-00595-5"
-        },
-        {
-          "id": "MED:40021663",
-          "title": "Pan-cancer multi-omic model of LINE-1 activity reveals locus heterogeneity of retrotransposition efficiency.",
-          "method": "",
-          "authors": "Solovyov A, Behr JM, Hoyos D, Banks E, Drong AW, Thornlow B, Zhong JZ, Garcia-Rivera E, McKerrow W, Chu C, Arisdakessian C, Zaller DM, Kamihara J, Diao L, Fromer M, Greenbaum BD.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-02-28",
-          "doi": "10.1038/s41467-025-57271-1",
-          "cited": 23,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11871128?pdf=render",
-          "keywords": [
-            "Neoplasms",
-            "Long Interspersed Nucleotide Elements"
-          ],
-          "tasks": [
-            "somatic",
-            "heterogeneity"
-          ],
-          "datasets": [
-            "db:gdc"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Somatic mobilization of LINE-1 (L1) has been implicated in cancer etiology. We analyzed a recent TCGA data release comprised of nearly 5000 pan-cancer paired tumor-normal whole-genome sequencing (WGS) samples and ~9000 tumor RNA samples. We developed TotalReCall an improved algorithm and pipeline for detection of L1 retrotransposition (RT), finding high correlation between L1 expression and \"RT burden\" per sample. Furthermore, we mathematically model the dual regulatory roles of p53, where mutations in TP53 disrupt regulation of both L1 expression and retrotransposition. We found those with Li-Fraumeni Syndrome (LFS) heritable TP53 pathogenic and likely pathogenic variants bear similarly high L1 activity compared to matched cancers from patients without LFS, suggesting this population be considered in attempts to target L1 therapeutically. Due to improved sensitivity, we detect over 10 genes beyond TP53 whose mutations correlate with L1, including ATRX, suggesting other, potentially targetable, mechanisms underlying L1 regulation in cancer remain to be discovered.",
-          "url": "https://doi.org/10.1038/s41467-025-57271-1"
         },
         {
           "id": "MED:40533444",
@@ -5094,36 +5127,6 @@
           ],
           "abstract": "Breast cancer is a leading cause of cancer-related mortality, with tumor heterogeneity and drug resistance posing significant challenges to treatment. We integrated single-cell RNA sequencing, spatial transcriptomics, and bulk RNA-seq deconvolution to analyze BRCA samples. Our analysis identified 15 major cell clusters, including neoplastic epithelial, immune, stromal, and endothelial populations. Notably, low-grade tumors showed enriched subtypes, such as CXCR4+ fibroblasts, IGKC+ myeloid cells, and CLU+ endothelial cells, with distinct spatial localization and immune-modulatory functions. These subtypes were paradoxically linked to reduced immunotherapy responsiveness, despite their association with favorable clinical features. High-grade tumors exhibited reprogrammed intercellular communication, with expanded MDK and Galectin signaling. Bulk RNA-seq deconvolution further supported the prognostic significance of low-grade-enriched subtypes. Our findings highlight the heterogeneity of the tumor microenvironment and provide new insights into immune evasion and therapeutic resistance in breast cancer.",
           "url": "https://doi.org/10.1038/s41746-025-01967-7"
-        },
-        {
-          "id": "MED:39910262",
-          "title": "Single-cell RNA sequencing reveals tumor heterogeneity in small cell neuroendocrine cervical carcinoma.",
-          "method": "",
-          "authors": "Xiang X, Tao X, Hua K, Jiang H, Ding J.",
-          "journal": "Communications biology",
-          "year": "2025",
-          "date": "2025-02-05",
-          "doi": "10.1038/s42003-025-07605-y",
-          "cited": 21,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11799506?pdf=render",
-          "keywords": [
-            "Carcinoma, Neuroendocrine",
-            "Carcinoma, Small Cell",
-            "Uterine Cervical Neoplasms",
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "subtyping",
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Small cell neuroendocrine cervical carcinoma (SCNECC) is an aggressive gynecological malignancy with poor prognosis. The precision therapeutic strategies for SCNECC are severely limited by the complex tumor microenvironment. Here, we mapped the single-cell landscape of a total of six samples from matched SCNECC cancerous foci and normal adjacent cervical tissues. Through analysis of 68,455 high-quality cells, malignant epithelial cells were identified with increased neuroendocrine differentiation and reduced keratinization. Within four epithelial cell clusters, the key transcription factors ASCL1, NEUROD1, POU2F3, and YAP1 defined molecular subtypes. Transitional trajectory among subtypes characterized two distinct carcinogenesis pathways in SCNECC. The P-type SCNECC showed potentially enhanced immune infiltration over other subtypes. Intercellular communication analysis identified several immune checkpoints and differentially expressed signaling pathways among subtypes. Through western blotting, the TC-YIK cell line was identified as an N-type SCNECC cell with high expression of SLFN11 and mTOR. Based on immunohistochemical staining of malignant subtyping markers, a cohort of 66 SCNECC patients from our hospital were divided into five subtypes. We further combined YAP1 expression with other clinicopathological factors (Cox p < 0.05) to establish a prognostic nomogram. Overall, these findings provide clues for tumorigenesis, precision treatments and prognostic prediction in SCNECC.",
-          "url": "https://doi.org/10.1038/s42003-025-07605-y"
         }
       ]
     },
@@ -5857,6 +5860,31 @@
           "url": "https://doi.org/10.1093/bioinformatics/btw777"
         },
         {
+          "id": "MED:31597160",
+          "title": "Resolving the fibrotic niche of human liver cirrhosis at single-cell level.",
+          "method": "",
+          "authors": "Ramachandran P, Dobie R, Wilson-Kanamori JR, Dora EF, Henderson BEP, Luu NT, Portman JR, Matchett KP, Brice M, Marwick JA, Taylor RS, Efremova M, Vento-Tormo R, Carragher NO, Kendall TJ, Fallowfield JA, Harrison EM, Mole DJ, Wigmore SJ, Newsome PN, Weston CJ, Iredale JP, Tacke F, Pollard JW, Ponting CP, Marioni JC, Teichmann SA, Henderson NC.",
+          "journal": "Nature",
+          "year": "2019",
+          "date": "2019-10-09",
+          "doi": "10.1038/s41586-019-1631-3",
+          "cited": 1753,
+          "license": "",
+          "pdf": "https://europepmc.org/articles/PMC6876711?pdf=render",
+          "keywords": [
+            "Single-Cell Analysis"
+          ],
+          "tasks": [
+            "trajectory"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Liver cirrhosis is a major cause of death worldwide and is characterized by extensive fibrosis. There are currently no effective antifibrotic therapies available. To obtain a better understanding of the cellular and molecular mechanisms involved in disease pathogenesis and enable the discovery of therapeutic targets, here we profile the transcriptomes of more than 100,000 single human cells, yielding molecular definitions for non-parenchymal cell types that are found in healthy and cirrhotic human liver. We identify a scar-associated TREM2 + CD9 + subpopulation of macrophages, which expands in liver fibrosis, differentiates from circulating monocytes and is pro-fibrogenic. We also define ACKR1 + and PLVAP + endothelial cells that expand in cirrhosis, are topographically restricted to the fibrotic niche and enhance the transmigration of leucocytes. Multi-lineage modelling of ligand and receptor interactions between the scar-associated macrophages, endothelial cells and PDGFRα + collagen-producing mesenchymal cells reveals intra-scar activity of several pro-fibrogenic pathways including TNFRSF12A, PDGFR and NOTCH signalling. Our work dissects unanticipated aspects of the cellular and molecular basis of human organ fibrosis at a single-cell level, and provides a conceptual framework for the discovery of rational therapeutic targets in liver cirrhosis.",
+          "url": "https://doi.org/10.1038/s41586-019-1631-3"
+        },
+        {
           "id": "MED:28114287",
           "title": "Single-cell mRNA quantification and differential analysis with Census.",
           "method": "Census",
@@ -5876,31 +5904,6 @@
           ],
           "abstract": "Single-cell gene expression studies promise to reveal rare cell types and cryptic states, but the high variability of single-cell RNA-seq measurements frustrates efforts to assay transcriptional differences between cells. We introduce the Census algorithm to convert relative RNA-seq expression levels into relative transcript counts without the need for experimental spike-in controls. Analyzing changes in relative transcript counts led to dramatic improvements in accuracy compared to normalized read counts and enabled new statistical tests for identifying developmentally regulated genes. Census counts can be analyzed with widely used regression techniques to reveal changes in cell-fate-dependent gene expression, splicing patterns and allelic imbalances. We reanalyzed single-cell data from several developmental and disease studies, and demonstrate that Census enabled robust analysis at multiple layers of gene regulation. Census is freely available through our updated single-cell analysis toolkit, Monocle 2.",
           "url": "https://doi.org/10.1038/nmeth.4150"
-        },
-        {
-          "id": "MED:31597160",
-          "title": "Resolving the fibrotic niche of human liver cirrhosis at single-cell level.",
-          "method": "",
-          "authors": "Ramachandran P, Dobie R, Wilson-Kanamori JR, Dora EF, Henderson BEP, Luu NT, Portman JR, Matchett KP, Brice M, Marwick JA, Taylor RS, Efremova M, Vento-Tormo R, Carragher NO, Kendall TJ, Fallowfield JA, Harrison EM, Mole DJ, Wigmore SJ, Newsome PN, Weston CJ, Iredale JP, Tacke F, Pollard JW, Ponting CP, Marioni JC, Teichmann SA, Henderson NC.",
-          "journal": "Nature",
-          "year": "2019",
-          "date": "2019-10-09",
-          "doi": "10.1038/s41586-019-1631-3",
-          "cited": 1707,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC6876711?pdf=render",
-          "keywords": [
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "trajectory"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Liver cirrhosis is a major cause of death worldwide and is characterized by extensive fibrosis. There are currently no effective antifibrotic therapies available. To obtain a better understanding of the cellular and molecular mechanisms involved in disease pathogenesis and enable the discovery of therapeutic targets, here we profile the transcriptomes of more than 100,000 single human cells, yielding molecular definitions for non-parenchymal cell types that are found in healthy and cirrhotic human liver. We identify a scar-associated TREM2 + CD9 + subpopulation of macrophages, which expands in liver fibrosis, differentiates from circulating monocytes and is pro-fibrogenic. We also define ACKR1 + and PLVAP + endothelial cells that expand in cirrhosis, are topographically restricted to the fibrotic niche and enhance the transmigration of leucocytes. Multi-lineage modelling of ligand and receptor interactions between the scar-associated macrophages, endothelial cells and PDGFRα + collagen-producing mesenchymal cells reveals intra-scar activity of several pro-fibrogenic pathways including TNFRSF12A, PDGFR and NOTCH signalling. Our work dissects unanticipated aspects of the cellular and molecular basis of human organ fibrosis at a single-cell level, and provides a conceptual framework for the discovery of rational therapeutic targets in liver cirrhosis.",
-          "url": "https://doi.org/10.1038/s41586-019-1631-3"
         },
         {
           "id": "MED:39607691",
@@ -6068,6 +6071,41 @@
           "url": "https://doi.org/10.1038/s41592-024-02559-1"
         },
         {
+          "id": "MED:40081369",
+          "title": "Simultaneous CRISPR screening and spatial transcriptomics reveal intracellular, intercellular, and functional transcriptional circuits.",
+          "method": "",
+          "authors": "Binan L, Jiang A, Danquah SA, Valakh V, Simonton B, Bezney J, Manguso RT, Yates KB, Nehme R, Cleary B, Farhi SL.",
+          "journal": "Cell",
+          "year": "2025",
+          "date": "2025-03-12",
+          "doi": "10.1016/j.cell.2025.02.012",
+          "cited": 142,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12135205?pdf=render",
+          "keywords": [
+            "Multimodal Screening",
+            "Pooled Crispr Screen",
+            "Pooled Optical Profiling",
+            "Single-cell Perturbations",
+            "Spatial Transcriptomics",
+            "Gene Regulatory Networks",
+            "Transcriptome",
+            "CRISPR-Cas Systems",
+            "Clustered Regularly Interspaced Short Palindromic Repeats"
+          ],
+          "tasks": [
+            "clustering",
+            "spatial",
+            "perturbation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Pooled optical screens have enabled the study of cellular interactions, morphology, or dynamics at massive scale, but they have not yet leveraged the power of highly plexed single-cell resolved transcriptomic readouts to inform molecular pathways. Here, we present a combination of imaging spatial transcriptomics with parallel optical detection of in situ amplified guide RNAs (Perturb-FISH). Perturb-FISH recovers intracellular effects that are consistent with single-cell RNA-sequencing-based readouts of perturbation effects (Perturb-seq) in a screen of lipopolysaccharide response in cultured monocytes, and it uncovers intercellular and density-dependent regulation of the innate immune response. Similarly, in three-dimensional xenograft models, Perturb-FISH identifies tumor-immune interactions altered by genetic knockout. When paired with a functional readout in a separate screen of autism spectrum disorder risk genes in human-induced pluripotent stem cell (hIPSC) astrocytes, Perturb-FISH shows common calcium activity phenotypes and their associated genetic interactions and dysregulated molecular pathways. Perturb-FISH is thus a general method for studying the genetic and molecular associations of spatial and functional biology at single-cell resolution.",
+          "url": "https://doi.org/10.1016/j.cell.2025.02.012"
+        },
+        {
           "id": "MED:39747812",
           "title": "Spatial transcriptomics of healthy and fibrotic human liver at single-cell resolution.",
           "method": "",
@@ -6124,41 +6162,6 @@
           ],
           "abstract": "Single-cell proteomics (SCP) promises to revolutionize biomedicine by providing an unparalleled view of the proteome in individual cells. Here, we present a high-sensitivity SCP workflow named Chip-Tip, identifying >5,000 proteins in individual HeLa cells. It also facilitated direct detection of post-translational modifications in single cells, making the need for specific post-translational modification-enrichment unnecessary. Our study demonstrates the feasibility of processing up to 120 label-free SCP samples per day. An optimized tissue dissociation buffer enabled effective single-cell disaggregation of drug-treated cancer cell spheroids, refining overall SCP analysis. Analyzing nondirected human-induced pluripotent stem cell differentiation, we consistently quantified stem cell markers OCT4 and SOX2 in human-induced pluripotent stem cells and lineage markers such as GATA4 (endoderm), HAND1 (mesoderm) and MAP2 (ectoderm) in different embryoid body cells. Our workflow sets a benchmark in SCP for sensitivity and throughput, with broad applications in basic biology and biomedicine for identification of cell type-specific markers and therapeutic targets.",
           "url": "https://doi.org/10.1038/s41592-024-02558-2"
-        },
-        {
-          "id": "MED:40081369",
-          "title": "Simultaneous CRISPR screening and spatial transcriptomics reveal intracellular, intercellular, and functional transcriptional circuits.",
-          "method": "",
-          "authors": "Binan L, Jiang A, Danquah SA, Valakh V, Simonton B, Bezney J, Manguso RT, Yates KB, Nehme R, Cleary B, Farhi SL.",
-          "journal": "Cell",
-          "year": "2025",
-          "date": "2025-03-12",
-          "doi": "10.1016/j.cell.2025.02.012",
-          "cited": 126,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12135205?pdf=render",
-          "keywords": [
-            "Multimodal Screening",
-            "Pooled Crispr Screen",
-            "Spatial Transcriptomics",
-            "Pooled Optical Profiling",
-            "Single-cell Perturbations",
-            "Gene Regulatory Networks",
-            "Transcriptome",
-            "CRISPR-Cas Systems",
-            "Clustered Regularly Interspaced Short Palindromic Repeats"
-          ],
-          "tasks": [
-            "clustering",
-            "spatial",
-            "perturbation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Pooled optical screens have enabled the study of cellular interactions, morphology, or dynamics at massive scale, but they have not yet leveraged the power of highly plexed single-cell resolved transcriptomic readouts to inform molecular pathways. Here, we present a combination of imaging spatial transcriptomics with parallel optical detection of in situ amplified guide RNAs (Perturb-FISH). Perturb-FISH recovers intracellular effects that are consistent with single-cell RNA-sequencing-based readouts of perturbation effects (Perturb-seq) in a screen of lipopolysaccharide response in cultured monocytes, and it uncovers intercellular and density-dependent regulation of the innate immune response. Similarly, in three-dimensional xenograft models, Perturb-FISH identifies tumor-immune interactions altered by genetic knockout. When paired with a functional readout in a separate screen of autism spectrum disorder risk genes in human-induced pluripotent stem cell (hIPSC) astrocytes, Perturb-FISH shows common calcium activity phenotypes and their associated genetic interactions and dysregulated molecular pathways. Perturb-FISH is thus a general method for studying the genetic and molecular associations of spatial and functional biology at single-cell resolution.",
-          "url": "https://doi.org/10.1016/j.cell.2025.02.012"
         },
         {
           "id": "MED:41107232",
@@ -6679,6 +6682,48 @@
           "url": "https://doi.org/10.1016/j.cell.2025.06.031"
         },
         {
+          "id": "MED:40627366",
+          "title": "SeuratExtend: streamlining single-cell RNA-seq analysis through an integrated and intuitive framework.",
+          "method": "SeuratExtend",
+          "authors": "Hua Y, Weng L, Zhao F, Rambow F.",
+          "journal": "GigaScience",
+          "year": "2025",
+          "date": "2025-01-01",
+          "doi": "10.1093/gigascience/giaf076",
+          "cited": 74,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12236070?pdf=render",
+          "keywords": [
+            "Bioinformatics",
+            "Visualization",
+            "Education",
+            "Pathway analysis",
+            "R Package",
+            "Single-cell Rna-seq",
+            "Seurat Framework",
+            "Multitool Integration",
+            "Sequence Analysis, RNA",
+            "Computational Biology",
+            "Software",
+            "Single-Cell Analysis",
+            "RNA-Seq"
+          ],
+          "tasks": [
+            "integration",
+            "clustering",
+            "trajectory"
+          ],
+          "datasets": [
+            "db:go",
+            "db:reactome"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Single-cell RNA sequencing (scRNA-seq) has revolutionized the study of cellular heterogeneity, but the rapid expansion of analytical tools has proven to be both a blessing and a curse, presenting researchers with significant challenges. Here, we present SeuratExtend, a comprehensive R package built upon the widely adopted Seurat framework, which streamlines scRNA-seq data analysis by strategically integrating essential tools and databases. SeuratExtend offers a user-friendly and intuitive interface for performing a wide range of analyses, including functional enrichment, trajectory inference, gene regulatory network reconstruction, and denoising. The package integrates multiple databases, such as Gene Ontology and Reactome, and incorporates popular Python tools like scVelo, Palantir, and SCENIC through a unified R interface. We illustrate SeuratExtend's capabilities through case studies investigating tumor-associated high-endothelial venules and autoinflammatory diseases, as well as showcase its novel applications in pathway-level analysis and cluster annotation. SeuratExtend enhances data visualization with optimized plotting functions and carefully curated color schemes, ensuring both aesthetic appeal and scientific rigor. The package's effectiveness has been demonstrated through successful workshops and training programs, establishing its value in both research and educational contexts. SeuratExtend empowers researchers to harness the full potential of scRNA-seq data, making complex analyses accessible to a wider audience. The package, along with comprehensive documentation, tutorials, and educational resources, is freely available at GitHub, providing a valuable resource for the single-cell genomics community.",
+          "url": "https://doi.org/10.1093/gigascience/giaf076"
+        },
+        {
           "id": "MED:40312419",
           "title": "Single-cell transcriptomic analysis reveals gut microbiota-immunotherapy synergy through modulating tumor microenvironment.",
           "method": "",
@@ -6764,36 +6809,6 @@
           ],
           "abstract": "Purpose Pancreatic ductal adenocarcinoma (PDAC) patients with tumors enriched for the basal-like molecular subtype exhibit enhanced resistance to standard-of-care treatments and have significantly worse overall survival compared with patients with classic subtype-enriched tumors. It is important to develop genomic resources, enabling identification of novel putative targets in a statistically rigorous manner. Experimental design We compiled a single-cell RNA sequencing (scRNA-seq) atlas of the human pancreas with 229 patient samples aggregated from publicly available raw data. We mapped cell type-specific scRNA-seq gene signatures in bulk RNA-seq (n = 744) and spatial transcriptomics (ST; n = 22) and performed validation using multiplex immunostaining. Results Analysis of tumor cells from our scRNA-seq atlas revealed nine distinct populations, two of which aligned with the basal subtype, correlating with worse overall survival in bulk RNA-seq. Deconvolution identified one of the basal populations to be the predominant tumor subtype in nondissociated ST tissues and in vitro tumor cell and patient-derived organoid lines. We discovered a novel enrichment and spatial association of CXCL10+ cancer-associated fibroblasts with basal tumor cells. We identified that besides immune cells, ductal cells also express CXCR3, the receptor for CXCL10, suggesting a relationship between these cell types in the PDAC tumor microenvironment. Conclusions We show that our scRNA-seq atlas (700,000 cells), integrated with ST data, has increased statistical power and is a powerful resource, allowing for expansion of current subtyping paradigms in PDAC. We uncovered a novel signaling niche marked by CXCL10+ cancer-associated fibroblasts and basal tumor cells that could be explored for future targeted therapies.",
           "url": "https://doi.org/10.1158/1078-0432.ccr-24-2183"
-        },
-        {
-          "id": "MED:40258830",
-          "title": "Stereopy: modeling comparative and spatiotemporal cellular heterogeneity via multi-sample spatial transcriptomics.",
-          "method": "Stereopy",
-          "authors": "Fang S, Xu M, Cao L, Liu X, Bezulj M, Tan L, Yuan Z, Li Y, Xia T, Guo L, Kovacevic V, Hui J, Guo L, Liu C, Cheng M, Lin L, Wen Z, Josic B, Milicevic N, Qiu P, Lu Q, Li Y, Wang L, Hu L, Zhang C, Kang Q, Chen F, Deng Z, Li J, Li M, Li S, Zhao Y, Fan G, Zhang Y, Chen A, Li Y, Xu X.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-04-21",
-          "doi": "10.1038/s41467-025-58079-9",
-          "cited": 70,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12012134?pdf=render",
-          "keywords": [
-            "Gene Expression Profiling",
-            "Computational Biology",
-            "Software",
-            "Transcriptome"
-          ],
-          "tasks": [
-            "integration",
-            "spatial",
-            "foundation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Understanding complex biological systems requires tracing cellular dynamic changes across conditions, time, and space. However, integrating multi-sample data in a unified way to explore cellular heterogeneity remains challenging. Here, we present Stereopy, a flexible framework for modeling and dissecting comparative and spatiotemporal patterns in multi-sample spatial transcriptomics with interactive data visualization. To optimize this framework, we devise a universal container, a scope controller, and an integrative transformer tailored for multi-sample multimodal data storage, management, and processing. Stereopy showcases three representative applications: investigating specific cell communities and genes responsible for pathological changes, detecting spatiotemporal gene patterns by considering spatial and temporal features, and inferring three-dimensional niche-based cell-gene interaction network that bridges intercellular communications and intracellular regulations. Stereopy serves as both a comprehensive bioinformatics toolbox and an extensible framework that empowers researchers with enhanced data interpretation abilities and new perspectives for mining multi-sample spatial transcriptomics data.",
-          "url": "https://doi.org/10.1038/s41467-025-58079-9"
         }
       ]
     },
@@ -6898,7 +6913,7 @@
           "year": "2024",
           "date": "2023-05-08",
           "doi": "10.1038/s41587-023-01773-0",
-          "cited": 2934,
+          "cited": 2985,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC10869269?pdf=render",
           "keywords": [
@@ -7890,6 +7905,35 @@
           "url": "https://doi.org/10.3389/fbioe.2025.1506508"
         },
         {
+          "id": "MED:40360496",
+          "title": "A protein language model for exploring viral fitness landscapes.",
+          "method": "",
+          "authors": "Ito J, Strange A, Liu W, Joas G, Lytras S, Genotype to Phenotype Japan (G2P-Japan) Consortium, Sato K.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-05-13",
+          "doi": "10.1038/s41467-025-59422-w",
+          "cited": 44,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12075601?pdf=render",
+          "keywords": [
+            "Genetic Fitness",
+            "Spike Glycoprotein, Coronavirus",
+            "COVID-19",
+            "SARS-CoV-2"
+          ],
+          "tasks": [
+            "fitness",
+            "language-model"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Successively emerging SARS-CoV-2 variants lead to repeated epidemic surges through escalated fitness (i.e., relative effective reproduction number between variants). Modeling the genotype-fitness relationship enables us to pinpoint the mutations boosting viral fitness and flag high-risk variants immediately after their detection. Here, we present CoVFit, a protein language model adapted from ESM-2, designed to predict variant fitness based solely on spike protein sequences. CoVFit was trained on genotype-fitness data derived from viral genome surveillance and functional mutation assays related to immune evasion. CoVFit successively ranked the fitness of unknown future variants harboring nearly 15 mutations with informative accuracy. CoVFit identified 959 fitness elevation events throughout SARS-CoV-2 evolution until late 2023. Furthermore, we show that CoVFit is applicable for predicting viral evolution through single amino acid mutations. Our study gives insight into the SARS-CoV-2 fitness landscape and provides a tool for efficiently identifying SARS-CoV-2 variants with higher epidemic risk.",
+          "url": "https://doi.org/10.1038/s41467-025-59422-w"
+        },
+        {
           "id": "MED:40828027",
           "title": "Sparse autoencoders uncover biologically interpretable features in protein language model representations.",
           "method": "",
@@ -7921,35 +7965,6 @@
           ],
           "abstract": "Foundation models in biology-particularly protein language models (PLMs)-have enabled ground-breaking predictions in protein structure, function, and beyond. However, the \"black-box\" nature of these representations limits transparency and explainability, posing challenges for human-AI collaboration and leaving open questions about their human-interpretable features. Here, we leverage sparse autoencoders (SAEs) and a variant, transcoders, from natural language processing to extract, in a completely unsupervised fashion, interpretable sparse features present in both protein-level and amino acid (AA)-level representations from ESM2, a popular PLM. Unlike other approaches such as training probes for features, the extraction of features by the SAE is performed without any supervision. We find that many sparse features extracted from SAEs trained on protein-level representations are tightly associated with Gene Ontology (GO) terms across all levels of the GO hierarchy. We also use Anthropic's Claude to automate the interpretation of sparse features for both protein-level and AA-level representations and find that many of these features correspond to specific protein families and functions such as the NAD Kinase, IUNH, and the PTH family, as well as proteins involved in methyltransferase activity and in olfactory and gustatory sensory perception. We show that sparse features are more interpretable than ESM2 neurons across all our trained SAEs and transcoders. These findings demonstrate that SAEs offer a promising unsupervised approach for disentangling biologically relevant information present in PLM representations, thus aiding interpretability. This work opens the door to safety, trust, and explainability of PLMs and their applications, and paves the way to extracting meaningful biological insights across increasingly powerful models in the life sciences.",
           "url": "https://doi.org/10.1073/pnas.2506316122"
-        },
-        {
-          "id": "MED:40360496",
-          "title": "A protein language model for exploring viral fitness landscapes.",
-          "method": "",
-          "authors": "Ito J, Strange A, Liu W, Joas G, Lytras S, Genotype to Phenotype Japan (G2P-Japan) Consortium, Sato K.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-05-13",
-          "doi": "10.1038/s41467-025-59422-w",
-          "cited": 40,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12075601?pdf=render",
-          "keywords": [
-            "Genetic Fitness",
-            "Spike Glycoprotein, Coronavirus",
-            "COVID-19",
-            "SARS-CoV-2"
-          ],
-          "tasks": [
-            "fitness",
-            "language-model"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Successively emerging SARS-CoV-2 variants lead to repeated epidemic surges through escalated fitness (i.e., relative effective reproduction number between variants). Modeling the genotype-fitness relationship enables us to pinpoint the mutations boosting viral fitness and flag high-risk variants immediately after their detection. Here, we present CoVFit, a protein language model adapted from ESM-2, designed to predict variant fitness based solely on spike protein sequences. CoVFit was trained on genotype-fitness data derived from viral genome surveillance and functional mutation assays related to immune evasion. CoVFit successively ranked the fitness of unknown future variants harboring nearly 15 mutations with informative accuracy. CoVFit identified 959 fitness elevation events throughout SARS-CoV-2 evolution until late 2023. Furthermore, we show that CoVFit is applicable for predicting viral evolution through single amino acid mutations. Our study gives insight into the SARS-CoV-2 fitness landscape and provides a tool for efficiently identifying SARS-CoV-2 variants with higher epidemic risk.",
-          "url": "https://doi.org/10.1038/s41467-025-59422-w"
         },
         {
           "id": "MED:40248099",
@@ -9923,6 +9938,38 @@
           "url": "https://doi.org/10.1002/anie.202508121"
         },
         {
+          "id": "MED:40496216",
+          "title": "Systematic Review of Proteomics in Age-Related Macular Degeneration and Pathway Analysis of Significant Protein Changes.",
+          "method": "",
+          "authors": "Sideri O, Correa V, Ziakas N, Tsinopoulos I, Miller JW, Vavvas DG.",
+          "journal": "Ophthalmology science",
+          "year": "2025",
+          "date": "2025-04-11",
+          "doi": "10.1016/j.xops.2025.100793",
+          "cited": 11,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12150076?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Proteomics",
+            "Aptamers",
+            "Biomarkers",
+            "Age-related macular degeneration"
+          ],
+          "tasks": [
+            "enrichment"
+          ],
+          "datasets": [
+            "db:string",
+            "ds:pwc-string"
+          ],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Topic Proteomics in age-related macular degeneration (AMD) research. Clinical relevance AMD is the leading cause of blindness in industrialized countries, with a poorly understood pathogenesis. Proteomics can identify significantly altered proteins in AMD patients, aiding in understanding the disease's pathophysiology and potentially improving diagnosis or treatment strategies. Methods A systematic review of proteomic studies in AMD was conducted. Proteins significantly altered in dry and wet AMD and those tested as biomarkers were presented according to sample type (aqueous humor, plasma, urine, vitreous, retinal pigment epithelium/choroid, and tear film) and type of assay (mass spectrometry or aptamers) used in the individual studies. Proteins that exhibited at least a 2× fold change (FC) were further analyzed through functional enrichment analysis and protein-protein interaction networks (STRING database). Results Twenty-two studies (case-control and cohorts) with a total of 6932 participants were included. The included studies showed significant heterogeneity, and most of them lacked sufficient power. Results suggested that various proteins and pathways are implicated in AMD, and there were differences when comparing results from the individual studies and unbiased results. Although many proteins differed significantly between AMD and control groups, most exhibited less than a 2-FC. Functional analysis of proteins with ≥|2|-FCs (identified by unbiased proteomics in multiple biofluids) highlighted lipid metabolism and protease regulation pathways as central to both dry and wet AMD. Complement and coagulation cascades, chaperones, and glycolysis pathways were significant in wet AMD, whereas matrix remodeling pathways were enriched mostly in dry AMD. Conclusion Combining proteomics from various studies could reveal new protein-protein interaction networks and associated functional pathways that may suggest novel potential therapeutic targets for AMD. However, there is a scarcity of data available for early AMD from ocular biofluids, and it should be the aim of future proteomics studies. Financial disclosures Proprietary or commercial disclosure may be found in the Footnotes and Disclosures at the end of this article.",
+          "url": "https://doi.org/10.1016/j.xops.2025.100793"
+        },
+        {
           "id": "MED:39827292",
           "title": "A novel approach for target deconvolution from phenotype-based screening using knowledge graph.",
           "method": "",
@@ -10292,38 +10339,6 @@
           ],
           "abstract": "Background The poultry immune system is essential for protecting against infectious diseases and maintaining health and productivity. Cell-mediated immune responses (CMIs) protect organisms against intracellular pathogens. This study aimed to enrich the findings of genome-wide association studies (GWAS) by including several systematic gene set enrichment analyses (GSEA) related to cell-mediated immune responses in chickens. Methods To investigate the function of the cellular immune system, phenotypic data were collected based on the differences in skin thickness before and after impregnation with dinitrochlorobenzene (DNCB) solution. Additionally, 312 hybrid birds of the F2 generation of Arian broiler chickens and Urmia native chickens were genotyped using the Illumina 60k SNP BeadChip. A general linear model (GLM) with an FDR Results GWAS revealed 147 SNPs associated with the CMI trait, which were related to 1363 genes. These genes were significantly enriched in eight KEGG pathways, 22 Reactome pathways, and 18 biological processes. PPI network analysis led to the identification of 26 hub genes. The three hub genes PSMA3, PSMC2 and PSMB4 were enriched in almost all pathways related to cellular immunity, including the proteasome, interleukin-1 signaling, and programmed cell death pathways, which makes them important candidates involved in CMI. In addition, the MAP3K8, NLRC5, UBB, CASP6, DAPK2, TNFRSF6B, TNFSF15, and PIK3CD genes were identified as key genes in several functional pathways. A total of 10 SNPs were found in interferon-gamma QTLs, and two SNPs were found in the cell-mediated immune response QTL region, leading to the identification of 12 cellular immune response-related genes that were reported as important candidates in previous studies. Conclusion The post-GWAS analysis in this study led to the identification of key genes that regulate the biological processes of cellular immunity in chickens. Therefore, selecting birds that excel in expressing such genes can improve immunity in chickens.",
           "url": "https://doi.org/10.1186/s12864-025-11538-5"
-        },
-        {
-          "id": "MED:40174476",
-          "title": "Design of anti-depressant phosphodiester amino acidic Keap1-Nrf2 protein-protein interaction inhibitors.",
-          "method": "",
-          "authors": "Sun Y, Wang J, Ding W, Qin Q, Wang R, Yu R, Yan J, Hou R, Liu G, Cai X, Qu Z, Zhang W, Yu J, Xing C, Zhuang C.",
-          "journal": "Redox biology",
-          "year": "2025",
-          "date": "2025-03-26",
-          "doi": "10.1016/j.redox.2025.103620",
-          "cited": 7,
-          "license": "cc by-nc",
-          "pdf": "https://europepmc.org/articles/PMC11999321?pdf=render",
-          "keywords": [
-            "Inhibitor",
-            "Protein-protein interaction",
-            "NRF2",
-            "Keap1",
-            "Phosphodiester",
-            "Anti-depressant",
-            "Antidepressive Agents",
-            "NF-E2-Related Factor 2",
-            "Kelch-Like ECH-Associated Protein 1",
-            "Major Depressive Disorder"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Inhibiting the protein-protein interaction (PPI) between Keap1 and Nrf2 is theoretically an effective and safe strategy for activation of Nrf2 pathway to treat major depressive disorder (MDD). In this study, through bioinformatic analysis of the brain tissues and peripheral blood of MDD patients and depressive mice, we confirmed the involvement of oxidative stress, inflammation, and the Keap1-Nrf2 pathway in depression. Subsequently, we developed a series of phosphodiester amino acidic diaminonaphthalene compounds as Keap1-Nrf2 PPI inhibitors for the first time. Screening using the LPS-stimulated SH-SY5Y and BV2 cell models identified compound 4-95 showing the best anti-oxidative stress and anti-inflammatory efficacy. The ability of 4-95 to penetrate the blood-brain-barrier was significantly enhanced. In a chronic unpredictable mild stress mouse model, treatment with 4-95 effectively ameliorated anxiety and depression behavior and restored serum neurotransmitter levels by promoting the Nrf2 nuclear translocation. Consequently, oxidative stress was reduced, and the expression of synaptic plasticity biomarkers, such as postsynaptic density protein 95 (PSD95) and synapsin 1 (SYN1) were significantly increased, suggesting the recovery of neuronal function. Collectively, our findings demonstrate that the Keap1-Nrf2 PPI inhibitor holds great promise as a preclinical candidate for the treatment of depression.",
-          "url": "https://doi.org/10.1016/j.redox.2025.103620"
         }
       ]
     },
@@ -13573,6 +13588,33 @@
           "url": "https://doi.org/10.1038/s41467-025-58158-x"
         },
         {
+          "id": "MED:40931149",
+          "title": "DNA methylation cooperates with genomic alterations during non-small cell lung cancer evolution.",
+          "method": "",
+          "authors": "Gimeno-Valiente F, Castignani C, Larose Cadieux E, Mensah NE, Liu X, Chen K, Chervova O, Karasaki T, Weeden CE, Richard C, Lai S, Martínez-Ruiz C, Lim EL, Frankell AM, Watkins TBK, Stavrou G, Usaite I, Lu WT, Marinelli D, Saghafinia S, Wilson GA, Dhami P, Vaikkinen H, Steif J, Veeriah S, Hynds RE, Hirst M, Hiley C, Feber A, Deniz Ö, Jamal-Hanjani M, McGranahan N, TRACERx Consortium, Beck S, Demeulemeester J, Tanić M, Swanton C, Van Loo P, Kanu N.",
+          "journal": "Nature genetics",
+          "year": "2025",
+          "date": "2025-09-10",
+          "doi": "10.1038/s41588-025-02307-x",
+          "cited": 31,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12425823?pdf=render",
+          "keywords": [
+            "Carcinoma, Non-Small-Cell Lung",
+            "Lung Neoplasms",
+            "DNA Methylation"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Aberrant DNA methylation has been described in nearly all human cancers, yet its interplay with genomic alterations during tumor evolution is poorly understood. To explore this, we performed reduced representation bisulfite sequencing on 217 tumor and matched normal regions from 59 patients with non-small cell lung cancer from the TRACERx study to deconvolve tumor methylation. We developed two metrics for integrative evolutionary analysis with DNA and RNA sequencing data. Intratumoral methylation distance quantifies intratumor DNA methylation heterogeneity. M R /M N classifies genes based on the rate of hypermethylation at regulatory (M R ) versus nonregulatory (M N ) CpGs to identify driver genes exhibiting recurrent functional hypermethylation. We identified DNA methylation-linked dosage compensation of essential genes co-amplified with neighboring oncogenes. We propose two complementary mechanisms that converge for copy number alteration-affected chromatin to undergo the epigenetic equivalent of an allosteric activity transition. Hypermethylated driver genes under positive selection may open avenues for therapeutic stratification of patients.",
+          "url": "https://doi.org/10.1038/s41588-025-02307-x"
+        },
+        {
           "id": "MED:40269936",
           "title": "DNA methylation in breast cancer: early detection and biomarker discovery through current and emerging approaches.",
           "method": "",
@@ -13724,34 +13766,6 @@
           ],
           "abstract": "In animal genomes, regulatory DNA elements called enhancers govern precise spatiotemporal gene expression patterns in specific cell types. However, the spatial organization of enhancers within the nucleus to regulate target genes remains poorly understood. Here we report single-cell Micro-C (scMicro-C), a micrococcal nuclease-based three-dimensional (3D) genome mapping technique with an improved spatial resolution of 5 kb, and identified a specialized 3D enhancer structure termed 'promoter-enhancer stripes (PESs)', connecting a gene's promoter to multiple enhancers. PES are formed by cohesin-mediated loop extrusion, which potentially brings multiple enhancers to the promoter. Further, we observed the prevalence of multi-enhancer hubs on genes with PES within single-cell 3D genome structures, wherein multiple enhancers form a spatial cluster in association with the gene promoter. Through its improved resolution, scMicro-C elucidates how enhancers are spatially coordinated to control genes.",
           "url": "https://doi.org/10.1038/s41588-025-02247-6"
-        },
-        {
-          "id": "MED:40481322",
-          "title": "crossNN is an explainable framework for cross-platform DNA methylation-based classification of tumors.",
-          "method": "",
-          "authors": "Yuan D, Jugas R, Pokorna P, Sterba J, Slaby O, Schmid S, Siewert C, Osberg B, Capper D, Halldorsson S, Vik-Mo EO, Zeiner PS, Weber KJ, Harter PN, Thomas C, Albers A, Rechsteiner M, Reimann R, Appelt A, Schüller U, Jabareen N, Mackowiak S, Ishaque N, Eils R, Lukassen S, Euskirchen P.",
-          "journal": "Nature cancer",
-          "year": "2025",
-          "date": "2025-06-06",
-          "doi": "10.1038/s43018-025-00976-5",
-          "cited": 30,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12296554?pdf=render",
-          "keywords": [
-            "Neoplasms",
-            "Brain Neoplasms",
-            "DNA Methylation",
-            "Neural Networks, Computer"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "DNA methylation-based classification of (brain) tumors has emerged as a powerful and indispensable diagnostic technique. Initial implementations used methylation microarrays for data generation, while most current classifiers rely on a fixed methylation feature space. This makes them incompatible with other platforms, especially different flavors of DNA sequencing. Here, we describe crossNN, a neural network-based machine learning framework that can accurately classify tumors using sparse methylomes obtained on different platforms and with different epigenome coverage and sequencing depth. It outperforms other deep and conventional machine learning models regarding accuracy and computational requirements while still being explainable. We use crossNN to train a pan-cancer classifier that can discriminate more than 170 tumor types across all organ sites. Validation in more than 5,000 tumors profiled on different platforms, including nanopore and targeted bisulfite sequencing, demonstrates its robustness and scalability with 99.1% and 97.8% precision for the brain tumor and pan-cancer models, respectively.",
-          "url": "https://doi.org/10.1038/s43018-025-00976-5"
         }
       ]
     },
@@ -14966,6 +14980,34 @@
           "url": "https://doi.org/10.1002/advs.202505921"
         },
         {
+          "id": "MED:40480978",
+          "title": "Translation suppresses exogenous target RNA-mediated microRNA decay.",
+          "method": "",
+          "authors": "Li T, Li L, Hiers NM, Sheng P, Wang Y, Traugot CM, Effinger-Morris JF, Akaphan P, Liu Y, Bian J, Fujii K, Xie M.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-06-06",
+          "doi": "10.1038/s41467-025-60374-4",
+          "cited": 28,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12144122?pdf=render",
+          "keywords": [
+            "MicroRNAs",
+            "RNA, Messenger",
+            "Protein Biosynthesis",
+            "RNA Stability"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "MicroRNAs (miRNAs) interact with the target mRNAs to induce translational repression and mRNA degradation. Interestingly, miRNAs themselves can turnover rapidly when binding to a target RNA with extensive complementarity, a phenomenon called target-directed miRNA degradation (TDMD). To date, all validated TDMD \"triggers\" can induce miRNA degradation reside in non-coding regions of the RNA. We found that TDMD triggers placed in the 3' untranslated region (UTR) of a reporter degraded miRNAs more effectively than those in the coding sequence (CDS). Inhibiting translation of the reporter enhanced miRNA degradation by the CDS trigger, indicating that ribosome-free CDS triggers are more accessible to miRNAs. By small RNA sequencing, we explored mammalian miRNAs sensitive to global translation status. Yet, no endogenous CDS trigger could be confidently assigned to these miRNAs. Our work revealed the intricate relationship between translation and TDMD, and explains the paucity of effective TDMD triggers in the CDS.",
+          "url": "https://doi.org/10.1038/s41467-025-60374-4"
+        },
+        {
           "id": "MED:40379606",
           "title": "Alternative splicing across the C. elegans nervous system.",
           "method": "",
@@ -15017,34 +15059,6 @@
           ],
           "abstract": "Gliomas represent a heterogeneous group of uniformly fatal brain tumors. Low and high-grade gliomas have diverse molecular signatures. Despite successful advances in understanding glioma, several genetic, epigenetic, and post-transcriptional alterations leave various targeted therapies ineffective, leading to a poor prognosis for high-grade glioma. Recent advances have revealed the implication of dysregulated alternative splicing (AS) events in glioma development. AS is a process that produces, from a single genomic sequence, several mature messenger RNAs. Splicing of pre-messenger RNAs concerns at least 95% of transcripts and constitutes an important mechanism in gene expression regulation. Dysregulation of this process, through variations in spliceosome components, aberrant splicing factors and RNA-binding protein activity, disproportionate regulation of non-coding RNAs, and abnormal mRNA methylation, can contribute to the disruption of AS. Such disruptions are usually associated with the development of several cancers, including glioma. Consequently, AS constitutes a key regulatory mechanism that could serve as a target for future therapies. In this review, we explore how AS events, spliceosome components, and their regulatory mechanisms play a critical role in glioma development, highlighting their potential as targets for innovative therapeutic strategies against this challenging cancer.",
           "url": "https://doi.org/10.1038/s41420-025-02323-0"
-        },
-        {
-          "id": "MED:40480978",
-          "title": "Translation suppresses exogenous target RNA-mediated microRNA decay.",
-          "method": "",
-          "authors": "Li T, Li L, Hiers NM, Sheng P, Wang Y, Traugot CM, Effinger-Morris JF, Akaphan P, Liu Y, Bian J, Fujii K, Xie M.",
-          "journal": "Nature communications",
-          "year": "2025",
-          "date": "2025-06-06",
-          "doi": "10.1038/s41467-025-60374-4",
-          "cited": 25,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12144122?pdf=render",
-          "keywords": [
-            "MicroRNAs",
-            "RNA, Messenger",
-            "Protein Biosynthesis",
-            "RNA Stability"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "MicroRNAs (miRNAs) interact with the target mRNAs to induce translational repression and mRNA degradation. Interestingly, miRNAs themselves can turnover rapidly when binding to a target RNA with extensive complementarity, a phenomenon called target-directed miRNA degradation (TDMD). To date, all validated TDMD \"triggers\" can induce miRNA degradation reside in non-coding regions of the RNA. We found that TDMD triggers placed in the 3' untranslated region (UTR) of a reporter degraded miRNAs more effectively than those in the coding sequence (CDS). Inhibiting translation of the reporter enhanced miRNA degradation by the CDS trigger, indicating that ribosome-free CDS triggers are more accessible to miRNAs. By small RNA sequencing, we explored mammalian miRNAs sensitive to global translation status. Yet, no endogenous CDS trigger could be confidently assigned to these miRNAs. Our work revealed the intricate relationship between translation and TDMD, and explains the paucity of effective TDMD triggers in the CDS.",
-          "url": "https://doi.org/10.1038/s41467-025-60374-4"
         },
         {
           "id": "MED:39911053",
@@ -16187,7 +16201,7 @@
           "year": "2016",
           "date": "2016-04-13",
           "doi": "10.1038/ncomms11257",
-          "cited": 1651,
+          "cited": 1675,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4833860?pdf=render",
           "keywords": [
@@ -16255,6 +16269,32 @@
           "url": "https://doi.org/10.1038/s41587-020-00774-7"
         },
         {
+          "id": "MED:32605663",
+          "title": "Microbiome definition re-visited: old concepts and new challenges.",
+          "method": "Microbiome definition re-visited",
+          "authors": "Berg G, Rybakova D, Fischer D, Cernava T, Vergès MC, Charles T, Chen X, Cocolin L, Eversole K, Corral GH, Kazou M, Kinkel L, Lange L, Lima N, Loy A, Macklin JA, Maguin E, Mauchline T, McClure R, Mitter B, Ryan M, Sarand I, Smidt H, Schelkle B, Roume H, Kiran GS, Selvin J, Souza RSC, van Overbeek L, Singh BK, Wagner M, Walsh A, Sessitsch A, Schloter M.",
+          "journal": "Microbiome",
+          "year": "2020",
+          "date": "2020-06-30",
+          "doi": "10.1186/s40168-020-00875-0",
+          "cited": 1473,
+          "license": "cc by",
+          "pdf": "https://microbiomejournal.biomedcentral.com/track/pdf/10.1186/s40168-020-00875-0",
+          "keywords": [
+            "Terminology as Topic",
+            "Microbiota"
+          ],
+          "tasks": [
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "The field of microbiome research has evolved rapidly over the past few decades and has become a topic of great scientific and public interest. As a result of this rapid growth in interest covering different fields, we are lacking a clear commonly agreed definition of the term \"microbiome.\" Moreover, a consensus on best practices in microbiome research is missing. Recently, a panel of international experts discussed the current gaps in the frame of the European-funded MicrobiomeSupport project. The meeting brought together about 40 leaders from diverse microbiome areas, while more than a hundred experts from all over the world took part in an online survey accompanying the workshop. This article excerpts the outcomes of the workshop and the corresponding online survey embedded in a short historical introduction and future outlook. We propose a definition of microbiome based on the compact, clear, and comprehensive description of the term provided by Whipps et al. in 1988, amended with a set of novel recommendations considering the latest technological developments and research findings. We clearly separate the terms microbiome and microbiota and provide a comprehensive discussion considering the composition of microbiota, the heterogeneity and dynamics of microbiomes in time and space, the stability and resilience of microbial networks, the definition of core microbiomes, and functionally relevant keystone species as well as co-evolutionary principles of microbe-host and inter-species interactions within the microbiome. These broad definitions together with the suggested unifying concepts will help to improve standardization of microbiome studies in the future, and could be the starting point for an integrated assessment of data resulting in a more rapid transfer of knowledge from basic science into practice. Furthermore, microbiome standards are important for solving new challenges associated with anthropogenic-driven changes in the field of planetary health, for which the understanding of microbiomes might play a key role. Video Abstract.",
+          "url": "https://doi.org/10.1186/s40168-020-00875-0"
+        },
+        {
           "id": "MED:22194782",
           "title": "Reducing the effects of PCR amplification and sequencing artifacts on 16S rRNA-based studies.",
           "method": "",
@@ -16279,36 +16319,6 @@
           ],
           "abstract": "The advent of next generation sequencing has coincided with a growth in interest in using these approaches to better understand the role of the structure and function of the microbial communities in human, animal, and environmental health. Yet, use of next generation sequencing to perform 16S rRNA gene sequence surveys has resulted in considerable controversy surrounding the effects of sequencing errors on downstream analyses. We analyzed 2.7×10(6) reads distributed among 90 identical mock community samples, which were collections of genomic DNA from 21 different species with known 16S rRNA gene sequences; we observed an average error rate of 0.0060. To improve this error rate, we evaluated numerous methods of identifying bad sequence reads, identifying regions within reads of poor quality, and correcting base calls and were able to reduce the overall error rate to 0.0002. Implementation of the PyroNoise algorithm provided the best combination of error rate, sequence length, and number of sequences. Perhaps more problematic than sequencing errors was the presence of chimeras generated during PCR. Because we knew the true sequences within the mock community and the chimeras they could form, we identified 8% of the raw sequence reads as chimeric. After quality filtering the raw sequences and using the Uchime chimera detection program, the overall chimera rate decreased to 1%. The chimeras that could not be detected were largely responsible for the identification of spurious operational taxonomic units (OTUs) and genus-level phylotypes. The number of spurious OTUs and phylotypes increased with sequencing effort indicating that comparison of communities should be made using an equal number of sequences. Finally, we applied our improved quality-filtering pipeline to several benchmarking studies and observed that even with our stringent data curation pipeline, biases in the data generation pipeline and batch effects were observed that could potentially confound the interpretation of microbial community data.",
           "url": "https://doi.org/10.1371/journal.pone.0027310"
-        },
-        {
-          "id": "MED:27822518",
-          "title": "Improved Bacterial 16S rRNA Gene (V4 and V4-5) and Fungal Internal Transcribed Spacer Marker Gene Primers for Microbial Community Surveys.",
-          "method": "",
-          "authors": "Walters W, Hyde ER, Berg-Lyons D, Ackermann G, Humphrey G, Parada A, Gilbert JA, Jansson JK, Caporaso JG, Fuhrman JA, Apprill A, Knight R.",
-          "journal": "mSystems",
-          "year": "2016",
-          "date": "2015-12-22",
-          "doi": "10.1128/msystems.00009-15",
-          "cited": 1452,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC5069754?pdf=render",
-          "keywords": [
-            "Primers",
-            "ITS",
-            "16S",
-            "Marker genes",
-            "Microbial ecology"
-          ],
-          "tasks": [
-            "profiling",
-            "amplicon"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Designing primers for PCR-based taxonomic surveys that amplify a broad range of phylotypes in varied community samples is a difficult challenge, and the comparability of data sets amplified with varied primers requires attention. Here, we examined the performance of modified 16S rRNA gene and internal transcribed spacer (ITS) primers for archaea/bacteria and fungi, respectively, with nonaquatic samples. We moved primer bar codes to the 5' end, allowing for a range of different 3' primer pairings, such as the 515f/926r primer pair, which amplifies variable regions 4 and 5 of the 16S rRNA gene. We additionally demonstrated that modifications to the 515f/806r (variable region 4) 16S primer pair, which improves detection of Thaumarchaeota and clade SAR11 in marine samples, do not degrade performance on taxa already amplified effectively by the original primer set. Alterations to the fungal ITS primers did result in differential but overall improved performance compared to the original primers. In both cases, the improved primers should be widely adopted for amplicon studies. IMPORTANCE We continue to uncover a wealth of information connecting microbes in important ways to human and environmental ecology. As our scientific knowledge and technical abilities improve, the tools used for microbiome surveys can be modified to improve the accuracy of our techniques, ensuring that we can continue to identify groundbreaking connections between microbes and the ecosystems they populate, from ice caps to the human body. It is important to confirm that modifications to these tools do not cause new, detrimental biases that would inhibit the field rather than continue to move it forward. We therefore demonstrated that two recently modified primer pairs that target taxonomically discriminatory regions of bacterial and fungal genomic DNA do not introduce new biases when used on a variety of sample types, from soil to human skin. This confirms the utility of these primers for maintaining currently recommended microbiome research techniques as the state of the art.",
-          "url": "https://doi.org/10.1128/msystems.00009-15"
         },
         {
           "id": "MED:40193404",
@@ -17164,40 +17174,30 @@
           "url": "https://doi.org/10.1002/imt2.70001"
         },
         {
-          "id": "MED:40431158",
-          "title": "Metagenome-Assembled Genomes (MAGs): Advances, Challenges, and Ecological Insights.",
-          "method": "Metagenome-Assembled Genomes (MAGs)",
-          "authors": "Mirete S, Sánchez-Costa M, Díaz-Rullo J, González de Figueras C, Martínez-Rodríguez P, González-Pastor JE.",
-          "journal": "Microorganisms",
+          "id": "MED:39979287",
+          "title": "Ketogenic diet suppresses colorectal cancer through the gut microbiome long chain fatty acid stearate.",
+          "method": "",
+          "authors": "Tsenkova M, Brauer M, Pozdeev VI, Kasakin M, Busi SB, Schmoetten M, Cheung D, Meyers M, Rodriguez F, Gaigneaux A, Koncina E, Gilson C, Schlicker L, Herebian D, Schmitz M, de Nies L, Mayatepek E, Haan S, de Beaufort C, Cramer T, Meiser J, Linster CL, Wilmes P, Letellier E.",
+          "journal": "Nature communications",
           "year": "2025",
-          "date": "2025-04-25",
-          "doi": "10.3390/microorganisms13050985",
-          "cited": 51,
+          "date": "2025-02-20",
+          "doi": "10.1038/s41467-025-56678-0",
+          "cited": 52,
           "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12114606?pdf=render",
+          "pdf": "https://europepmc.org/articles/PMC11842570?pdf=render",
           "keywords": [
-            "Microbial ecology",
-            "taxonomic classification",
-            "Biogeochemical Cycles",
-            "Environmental Sustainability",
-            "Genome-resolved Metagenomics",
-            "Metagenome-assembled Genomes (Mags)",
-            "Microbial Metabolic Pathways",
-            "Assembly And Binning Algorithms",
-            "Hybrid Sequencing Technologies",
-            "Quality Assessment Of Mags"
+            "Colorectal Neoplasms",
+            "Stearic Acids",
+            "Gastrointestinal Microbiome",
+            "Diet, Ketogenic"
           ],
-          "tasks": [
-            "profiling",
-            "binning",
-            "functional"
-          ],
+          "tasks": [],
           "datasets": [],
           "lists": [
             "recent"
           ],
-          "abstract": "Metagenome-assembled genomes (MAGs) have revolutionized microbial ecology by enabling the genome-resolved study of uncultured microorganisms directly from environmental samples. By leveraging high-throughput sequencing, advanced assembly algorithms, and genome binning techniques, researchers can reconstruct microbial genomes without the need for cultivation. These methodological advances have expanded the known microbial diversity, revealing novel taxa and metabolic pathways involved in key biogeochemical cycles, including carbon, nitrogen, and sulfur transformations. MAG-based studies have identified microbial lineages form Archaea and Bacteria responsible for methane oxidation, carbon sequestration in marine sediments, ammonia oxidation, and sulfur metabolism, highlighting their critical roles in ecosystem stability. From a sustainability perspective, MAGs provide essential insights for climate change mitigation, sustainable agriculture, and bioremediation. The ability to characterize microbial communities in diverse environments, including soil, aquatic ecosystems, and extreme habitats, enhances biodiversity conservation and supports the development of microbial-based environmental management strategies. Despite these advancements, challenges such as assembly biases, incomplete metabolic reconstructions, and taxonomic uncertainties persist. Continued improvements in sequencing technologies, hybrid assembly approaches, and multi-omics integration will further refine MAG-based analyses. As methodologies advance, MAGs will remain a cornerstone for understanding microbial contributions to global biogeochemical processes and developing sustainable interventions for environmental resilience.",
-          "url": "https://doi.org/10.3390/microorganisms13050985"
+          "abstract": "Colorectal cancer (CRC) patients have been shown to possess an altered gut microbiome. Diet is a well-established modulator of the microbiome, and thus, dietary interventions might have a beneficial effect on CRC. An attenuating effect of the ketogenic diet (KD) on CRC cell growth has been previously observed, however the role of the gut microbiome in driving this effect remains unknown. Here, we describe a reduced colonic tumor burden upon KD consumption in a CRC mouse model with a humanized microbiome. Importantly, we demonstrate a causal relationship through microbiome transplantation into germ-free mice, whereby alterations in the gut microbiota were maintained in the absence of continued selective pressure from the KD. Specifically, we identify a shift toward bacterial species that produce stearic acid in ketogenic conditions, whereas consumers were depleted, resulting in elevated levels of free stearate in the gut lumen. This microbial product demonstrates tumor-suppressing properties by inducing apoptosis in cancer cells and decreasing colonic Th17 immune cell populations. Taken together, the beneficial effects of the KD are mediated through alterations in the gut microbiome, including, among others, increased stearic acid production, which in turn significantly reduces intestinal tumor growth.",
+          "url": "https://doi.org/10.1038/s41467-025-56678-0"
         }
       ]
     },
@@ -17477,7 +17477,7 @@
           "year": "2026",
           "date": "2026-08-01",
           "doi": "10.1016/j.cell.2026.06.016",
-          "cited": 67,
+          "cited": 69,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC13456413?pdf=render",
           "keywords": [
