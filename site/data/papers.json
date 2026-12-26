@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:51:52Z",
+  "generated_at": "2026-12-26T10:20:14Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -2718,6 +2718,35 @@
           "url": "https://doi.org/10.1038/s41588-025-02246-7"
         },
         {
+          "id": "MED:42237039",
+          "title": "Consensus meta-analysis of genome-wide association studies for Alzheimer's disease and related dementias.",
+          "method": "",
+          "authors": "EADB, EADI, Bonn, ADGC, CHARGE, FinnGen, GERAD, GR@ACE/DEGESCO, PGC-ALZ.",
+          "journal": "Nature genetics",
+          "year": "2026",
+          "date": "2026-06-03",
+          "doi": "10.1038/s41588-026-02583-1",
+          "cited": 44,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13263136?pdf=render",
+          "keywords": [
+            "Dementia",
+            "Alzheimer Disease",
+            "Genome-Wide Association Study"
+          ],
+          "tasks": [
+            "gwas",
+            "ancestry",
+            "polygenic"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "To better characterize the genetic architecture underlying Alzheimer's disease (AD) and related dementias (ADRD), we performed a meta-analysis of European-ancestry genome-wide association studies in 128,681 cases or proxy cases of ADRD and 849,833 (proxy) controls. We identified 91 genetic loci associated with ADRD risk, of which 16 are new and 56 are specifically detected in clinically diagnosed AD cases. We also provide a list of 18 loci (15 new) requiring further external validation. A polygenic score combining the effects of ADRD loci other than APOE was primarily associated with AD rather than non-AD pathology. Individuals in the tenth decile of the score exhibited a twofold increased risk of presenting with Braak neurofibrillary tangles stage of >4 and moderate-to-severe neuritic amyloid plaque pathology at death compared to individuals in the median score group. In conclusion, our study validated a large number of loci associated with the risk of clinically diagnosed AD, while further investigations are required to confirm the impact of the other loci on AD clinical diagnosis and of each locus on AD pathology.",
+          "url": "https://doi.org/10.1038/s41588-026-02583-1"
+        },
+        {
           "id": "MED:40399555",
           "title": "Genome-wide association study of long COVID.",
           "method": "",
@@ -2772,35 +2801,6 @@
           ],
           "abstract": "Regular, systematic, and independent assessments of computational tools that are used to predict the pathogenicity of missense variants are necessary to evaluate their clinical and research utility and guide future improvements. The Critical Assessment of Genome Interpretation (CAGI) conducts the ongoing Annotate-All-Missense (Missense Marathon) challenge, in which missense variant effect predictors (also called variant impact predictors) are evaluated on missense variants added to disease-relevant databases following the prediction submission deadline. Here we assess predictors submitted to the CAGI 6 Annotate-All-Missense challenge, predictors commonly used in clinical genetics, and recently developed deep learning methods. We examine performance across a range of settings relevant for clinical and research applications, focusing on different subsets of the evaluation data as well as high-specificity and high-sensitivity regimes. Our evaluations reveal notable advances in current methods relative to older, well-cited tools in the field. While meta-predictors tend to outperform their constituent individual predictors, several newer individual predictors perform comparably to commonly used meta-predictors. Predictor performance varies between high-specificity and high-sensitivity regimes, highlighting that different methods may be optimal for different use cases. We also characterize two potential sources of bias. Predictors that incorporate allele frequency as a predictive feature tend to have reduced performance when distinguishing pathogenic variants from very rare benign variants, and predictors trained on pathogenicity labels from curated variant databases often inherit gene-level label imbalances. Our findings help illuminate the clinical and research utility of modern missense variant effect predictors and identify potential areas for future development.",
           "url": "https://doi.org/10.1007/s00439-025-02732-2"
-        },
-        {
-          "id": "MED:42237039",
-          "title": "Consensus meta-analysis of genome-wide association studies for Alzheimer's disease and related dementias.",
-          "method": "",
-          "authors": "EADB, EADI, Bonn, ADGC, CHARGE, FinnGen, GERAD, GR@ACE/DEGESCO, PGC-ALZ.",
-          "journal": "Nature genetics",
-          "year": "2026",
-          "date": "2026-06-03",
-          "doi": "10.1038/s41588-026-02583-1",
-          "cited": 40,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13263136?pdf=render",
-          "keywords": [
-            "Dementia",
-            "Alzheimer Disease",
-            "Genome-Wide Association Study"
-          ],
-          "tasks": [
-            "gwas",
-            "ancestry",
-            "polygenic"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "To better characterize the genetic architecture underlying Alzheimer's disease (AD) and related dementias (ADRD), we performed a meta-analysis of European-ancestry genome-wide association studies in 128,681 cases or proxy cases of ADRD and 849,833 (proxy) controls. We identified 91 genetic loci associated with ADRD risk, of which 16 are new and 56 are specifically detected in clinically diagnosed AD cases. We also provide a list of 18 loci (15 new) requiring further external validation. A polygenic score combining the effects of ADRD loci other than APOE was primarily associated with AD rather than non-AD pathology. Individuals in the tenth decile of the score exhibited a twofold increased risk of presenting with Braak neurofibrillary tangles stage of >4 and moderate-to-severe neuritic amyloid plaque pathology at death compared to individuals in the median score group. In conclusion, our study validated a large number of loci associated with the risk of clinically diagnosed AD, while further investigations are required to confirm the impact of the other loci on AD clinical diagnosis and of each locus on AD pathology.",
-          "url": "https://doi.org/10.1038/s41588-026-02583-1"
         },
         {
           "id": "MED:40921788",
@@ -3767,6 +3767,34 @@
           "url": "https://doi.org/10.1038/s41467-021-22801-0"
         },
         {
+          "id": "MED:25501392",
+          "title": "Pan-cancer network analysis identifies combinations of rare somatic mutations across pathways and protein complexes.",
+          "method": "",
+          "authors": "Leiserson MD, Vandin F, Wu HT, Dobson JR, Eldridge JV, Thomas JL, Papoutsaki A, Kim Y, Niu B, McLellan M, Lawrence MS, Gonzalez-Perez A, Tamborero D, Cheng Y, Ryslik GA, Lopez-Bigas N, Getz G, Ding L, Raphael BJ.",
+          "journal": "Nature genetics",
+          "year": "2015",
+          "date": "2014-12-15",
+          "doi": "10.1038/ng.3168",
+          "cited": 745,
+          "license": "",
+          "pdf": "https://europepmc.org/articles/PMC4444046?pdf=render",
+          "keywords": [
+            "Algorithms"
+          ],
+          "tasks": [
+            "somatic",
+            "heterogeneity"
+          ],
+          "datasets": [
+            "db:gdc"
+          ],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Cancers exhibit extensive mutational heterogeneity, and the resulting long-tail phenomenon complicates the discovery of genes and pathways that are significantly mutated in cancer. We perform a pan-cancer analysis of mutated networks in 3,281 samples from 12 cancer types from The Cancer Genome Atlas (TCGA) using HotNet2, a new algorithm to find mutated subnetworks that overcomes the limitations of existing single-gene, pathway and network approaches. We identify 16 significantly mutated subnetworks that comprise well-known cancer signaling pathways as well as subnetworks with less characterized roles in cancer, including cohesin, condensin and others. Many of these subnetworks exhibit co-occurring mutations across samples. These subnetworks contain dozens of genes with rare somatic mutations across multiple cancers; many of these genes have additional evidence supporting a role in cancer. By illuminating these rare combinations of mutations, pan-cancer network analyses provide a roadmap to investigate new diagnostic and therapeutic opportunities across cancer types.",
+          "url": "https://doi.org/10.1038/ng.3168"
+        },
+        {
           "id": "MED:26525104",
           "title": "RNA-Seq of Tumor-Educated Platelets Enables Blood-Based Pan-Cancer, Multiclass, and Molecular Pathway Cancer Diagnostics.",
           "method": "",
@@ -3786,34 +3814,6 @@
           ],
           "abstract": "Tumor-educated blood platelets (TEPs) are implicated as central players in the systemic and local responses to tumor growth, thereby altering their RNA profile. We determined the diagnostic potential of TEPs by mRNA sequencing of 283 platelet samples. We distinguished 228 patients with localized and metastasized tumors from 55 healthy individuals with 96% accuracy. Across six different tumor types, the location of the primary tumor was correctly identified with 71% accuracy. Also, MET or HER2-positive, and mutant KRAS, EGFR, or PIK3CA tumors were accurately distinguished using surrogate TEP mRNA profiles. Our results indicate that blood platelets provide a valuable platform for pan-cancer, multiclass cancer, and companion diagnostics, possibly enabling clinical advances in blood-based \"liquid biopsies\".",
           "url": "https://doi.org/10.1016/j.ccell.2015.09.018"
-        },
-        {
-          "id": "MED:25501392",
-          "title": "Pan-cancer network analysis identifies combinations of rare somatic mutations across pathways and protein complexes.",
-          "method": "",
-          "authors": "Leiserson MD, Vandin F, Wu HT, Dobson JR, Eldridge JV, Thomas JL, Papoutsaki A, Kim Y, Niu B, McLellan M, Lawrence MS, Gonzalez-Perez A, Tamborero D, Cheng Y, Ryslik GA, Lopez-Bigas N, Getz G, Ding L, Raphael BJ.",
-          "journal": "Nature genetics",
-          "year": "2015",
-          "date": "2014-12-15",
-          "doi": "10.1038/ng.3168",
-          "cited": 725,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC4444046?pdf=render",
-          "keywords": [
-            "Algorithms"
-          ],
-          "tasks": [
-            "somatic",
-            "heterogeneity"
-          ],
-          "datasets": [
-            "db:gdc"
-          ],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Cancers exhibit extensive mutational heterogeneity, and the resulting long-tail phenomenon complicates the discovery of genes and pathways that are significantly mutated in cancer. We perform a pan-cancer analysis of mutated networks in 3,281 samples from 12 cancer types from The Cancer Genome Atlas (TCGA) using HotNet2, a new algorithm to find mutated subnetworks that overcomes the limitations of existing single-gene, pathway and network approaches. We identify 16 significantly mutated subnetworks that comprise well-known cancer signaling pathways as well as subnetworks with less characterized roles in cancer, including cohesin, condensin and others. Many of these subnetworks exhibit co-occurring mutations across samples. These subnetworks contain dozens of genes with rare somatic mutations across multiple cancers; many of these genes have additional evidence supporting a role in cancer. By illuminating these rare combinations of mutations, pan-cancer network analyses provide a roadmap to investigate new diagnostic and therapeutic opportunities across cancer types.",
-          "url": "https://doi.org/10.1038/ng.3168"
         },
         {
           "id": "MED:23093486",
@@ -4556,6 +4556,47 @@
           "url": "https://doi.org/10.1016/j.trecan.2025.04.004"
         },
         {
+          "id": "MED:40517231",
+          "title": "Artificial Intelligence in cancer epigenomics: a review on advances in pan-cancer detection and precision medicine.",
+          "method": "",
+          "authors": "Sahoo K, Lingasamy P, Khatun M, Sudhakaran SL, Salumets A, Sundararajan V, Modhukur V.",
+          "journal": "Epigenetics & chromatin",
+          "year": "2025",
+          "date": "2025-06-14",
+          "doi": "10.1186/s13072-025-00595-5",
+          "cited": 33,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12166640?pdf=render",
+          "keywords": [
+            "Artificial intelligence",
+            "DNA methylation",
+            "Early Detection",
+            "Machine Learning",
+            "Deep Learning",
+            "Multi-omics",
+            "Pan-cancer",
+            "Liquid Biopsy",
+            "Precision Oncology",
+            "Cancer Epigenomics",
+            "Multi-cancer Diagnostics",
+            "Neoplasms",
+            "Artificial Intelligence",
+            "Epigenomics",
+            "Precision Medicine"
+          ],
+          "tasks": [
+            "heterogeneity",
+            "subtyping",
+            "prognosis"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "DNA methylation is a fundamental epigenetic modification that regulates gene expression and maintains genomic stability. Consequently, DNA methylation remains a key biomarker in cancer research, playing a vital role in diagnosis, prognosis, and tailored treatment strategies. Aberrant methylation patterns enable early cancer detection and therapeutic stratification; however, their complex patterns necessitates advanced analytical tools. Recent advances in artificial intelligence (AI) and machine learning (ML), including deep learning networks and graph-based models, have revolutionized cancer epigenomics by enabling rapid, high-resolution analysis of DNA methylation profiles. Moreover, these technologies are accelerating the development of Multi-Cancer Early Detection (MCED) tests, such as GRAIL's Galleri and CancerSEEK, which improve diagnostic accuracy across diverse cancer types. In this review, we explore the synergy between AI and DNA methylation profiling to advance precision oncology. We first examine the role of DNA methylation as a biomarker in cancer, followed by an overview of DNA profiling technologies. We then assess how AI-driven approaches transform clinical practice by enabling early detection and accurate classification. Despite their promise, challenges remain, including limited sensitivity for early-stage cancers, the black-box nature of many AI algorithms, and the need for validation across diverse populations to ensure equitable implementation. Future directions include integrating multi-omics data, developing explainable AI frameworks, and addressing ethical concerns, such as data privacy and algorithmic bias. By overcoming these gaps, AI-powered epigenetic diagnostics can enable earlier detection, more effective treatments, and improved patient outcomes, globally. In summary, this review synthesizes current advancements in the field and envisions a future where AI and epigenomics converge to redefine cancer diagnostics and therapy.",
+          "url": "https://doi.org/10.1186/s13072-025-00595-5"
+        },
+        {
           "id": "MED:40406148",
           "title": "Decoding multiple myeloma: single-cell insights into tumor heterogeneity, immune dynamics, and disease progression.",
           "method": "Decoding multiple myeloma",
@@ -5001,47 +5042,6 @@
           ],
           "abstract": "Background Tumor heterogeneity and antigen escape are mechanisms of resistance to chimeric antigen receptor (CAR)-T cell therapy, especially in solid tumors. Targeting multiple antigens with a unique CAR construct could be a strategy for a better tumor control than monospecific CAR-T cells on heterogeneous models. To overcome tumor heterogeneity, we targeted mesothelin (meso) and Mucin 16 (MUC16), two antigens commonly expressed in solid tumors, using a tandem CAR design. Methods We designed a series of tandem CAR constructs based on various anti-meso (SS1) and anti-MUC16 ectodomain (MUC16ecto) (4H11) single-chain variable fragment (scFv) arrangements and G4S linker lengths. Then we determined the best tandem CAR design based on binding of soluble antigens, steric hindrance, avidity and functionality against cell lines expressing one or both antigens in vitro. Finally, we compared the tandem CAR to monospecific CAR-T cells in mixed tumor models in vitro (two-dimensional and three-dimensional models) and in vivo. Results We show that the scFv arrangement and linker length impacted antigen binding and CAR expression in T cells. Tandem CAR configuration (TanCAR1) (with SS1 scFv located distally and one G4S repeat as the linker between scFvs) had the best binding and activation profile in vitro and outperformed SS1 and 4H11 monospecific CAR-T cells in mixed tumor models in vitro and in vivo, showing an antigen-driven killing of tumor cells based on antigen density. Moreover, acoustic force microscopy, using tumor cells with different levels of antigen expression, revealed that TanCAR1-T cells likely bind to one antigen at a time rather than simultaneously. Conclusions This is the first time using a tandem CAR design targeting meso and MUC16, and demonstrating a benefit on tumor control over monospecific CAR-T cells. Tandem CAR-T cells targeting meso and MUC16ecto could be employed as a strategy to overcome tumor cell heterogeneity in ovarian and pancreatic tumors, and may help to design therapeutic approaches relying on its one-antigen-at-a-time binding properties and on its antigen-driven killing of tumor cells based on antigen density.",
           "url": "https://doi.org/10.1136/jitc-2025-012822"
-        },
-        {
-          "id": "MED:40517231",
-          "title": "Artificial Intelligence in cancer epigenomics: a review on advances in pan-cancer detection and precision medicine.",
-          "method": "",
-          "authors": "Sahoo K, Lingasamy P, Khatun M, Sudhakaran SL, Salumets A, Sundararajan V, Modhukur V.",
-          "journal": "Epigenetics & chromatin",
-          "year": "2025",
-          "date": "2025-06-14",
-          "doi": "10.1186/s13072-025-00595-5",
-          "cited": 24,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12166640?pdf=render",
-          "keywords": [
-            "Artificial intelligence",
-            "DNA methylation",
-            "Early Detection",
-            "Machine Learning",
-            "Deep Learning",
-            "Multi-omics",
-            "Pan-cancer",
-            "Liquid Biopsy",
-            "Precision Oncology",
-            "Cancer Epigenomics",
-            "Multi-cancer Diagnostics",
-            "Neoplasms",
-            "Artificial Intelligence",
-            "Epigenomics",
-            "Precision Medicine"
-          ],
-          "tasks": [
-            "heterogeneity",
-            "subtyping",
-            "prognosis"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "DNA methylation is a fundamental epigenetic modification that regulates gene expression and maintains genomic stability. Consequently, DNA methylation remains a key biomarker in cancer research, playing a vital role in diagnosis, prognosis, and tailored treatment strategies. Aberrant methylation patterns enable early cancer detection and therapeutic stratification; however, their complex patterns necessitates advanced analytical tools. Recent advances in artificial intelligence (AI) and machine learning (ML), including deep learning networks and graph-based models, have revolutionized cancer epigenomics by enabling rapid, high-resolution analysis of DNA methylation profiles. Moreover, these technologies are accelerating the development of Multi-Cancer Early Detection (MCED) tests, such as GRAIL's Galleri and CancerSEEK, which improve diagnostic accuracy across diverse cancer types. In this review, we explore the synergy between AI and DNA methylation profiling to advance precision oncology. We first examine the role of DNA methylation as a biomarker in cancer, followed by an overview of DNA profiling technologies. We then assess how AI-driven approaches transform clinical practice by enabling early detection and accurate classification. Despite their promise, challenges remain, including limited sensitivity for early-stage cancers, the black-box nature of many AI algorithms, and the need for validation across diverse populations to ensure equitable implementation. Future directions include integrating multi-omics data, developing explainable AI frameworks, and addressing ethical concerns, such as data privacy and algorithmic bias. By overcoming these gaps, AI-powered epigenetic diagnostics can enable earlier detection, more effective treatments, and improved patient outcomes, globally. In summary, this review synthesizes current advancements in the field and envisions a future where AI and epigenomics converge to redefine cancer diagnostics and therapy.",
-          "url": "https://doi.org/10.1186/s13072-025-00595-5"
         },
         {
           "id": "MED:40897851",
@@ -5628,7 +5628,7 @@
           "year": "2015",
           "date": "2015-12-30",
           "doi": "10.12688/f1000research.7563.2",
-          "cited": 3927,
+          "cited": 3959,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC4712774?pdf=render",
           "keywords": [
@@ -5937,7 +5937,7 @@
           "year": "2025",
           "date": "2025-01-08",
           "doi": "10.1038/s41588-024-02053-6",
-          "cited": 270,
+          "cited": 373,
           "license": "cc by-nc-nd",
           "pdf": "https://europepmc.org/articles/PMC11985352?pdf=render",
           "keywords": [
@@ -5984,6 +5984,32 @@
           "url": "https://doi.org/10.1038/s41588-025-02080-x"
         },
         {
+          "id": "MED:41145665",
+          "title": "Improved reconstruction of single-cell developmental potential with CytoTRACE 2.",
+          "method": "",
+          "authors": "Kang M, Gulati GS, Brown EL, Qi Z, Avagyan S, Armenteros JJA, Gleyzer R, Zhang W, Steen CB, D'Silva JP, Schwab J, Clarke MF, Chaudhuri AA, Newman AM.",
+          "journal": "Nature methods",
+          "year": "2025",
+          "date": "2025-10-27",
+          "doi": "10.1038/s41592-025-02857-2",
+          "cited": 189,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12615260?pdf=render",
+          "keywords": [
+            "Sequence Analysis, RNA",
+            "Cell Differentiation",
+            "Single-Cell Analysis",
+            "Deep Learning"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "While single-cell RNA sequencing has advanced our understanding of cell fate, identifying molecular hallmarks of potency-a cell's ability to differentiate into other cell types-remains a challenge. Here we introduce CytoTRACE 2, an interpretable deep learning framework for predicting absolute developmental potential from single-cell RNA sequencing data. Across diverse platforms and tissues, CytoTRACE 2 outperformed previous methods in predicting developmental hierarchies, enabling detailed mapping of single-cell differentiation landscapes and expanding insights into cell potency.",
+          "url": "https://doi.org/10.1038/s41592-025-02857-2"
+        },
+        {
           "id": "MED:41168487",
           "title": "Nicheformer: a foundation model for single-cell and spatial omics.",
           "method": "Nicheformer",
@@ -6012,32 +6038,6 @@
           ],
           "abstract": "Tissue makeup depends on the local cellular microenvironment. Spatial single-cell genomics enables scalable and unbiased interrogation of these interactions. Here we introduce Nicheformer, a transformer-based foundation model trained on both human and mouse dissociated single-cell and targeted spatial transcriptomics data. Pretrained on SpatialCorpus-110M, a curated collection of over 57 million dissociated and 53 million spatially resolved cells across 73 tissues on cellular reconstruction, Nicheformer learns cell representations that capture spatial context. It excels in linear-probing and fine-tuning scenarios for a newly designed set of downstream tasks, in particular spatial composition prediction and spatial label prediction. Critically, we show that models trained only on dissociated data fail to recover the complexity of spatial microenvironments, underscoring the need for multiscale integration. Nicheformer enables the prediction of the spatial context of dissociated cells, allowing the transfer of rich spatial information to scRNA-seq datasets. Overall, Nicheformer sets the stage for the next generation of machine-learning models in spatial single-cell analysis.",
           "url": "https://doi.org/10.1038/s41592-025-02814-z"
-        },
-        {
-          "id": "MED:41145665",
-          "title": "Improved reconstruction of single-cell developmental potential with CytoTRACE 2.",
-          "method": "",
-          "authors": "Kang M, Gulati GS, Brown EL, Qi Z, Avagyan S, Armenteros JJA, Gleyzer R, Zhang W, Steen CB, D'Silva JP, Schwab J, Clarke MF, Chaudhuri AA, Newman AM.",
-          "journal": "Nature methods",
-          "year": "2025",
-          "date": "2025-10-27",
-          "doi": "10.1038/s41592-025-02857-2",
-          "cited": 157,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12615260?pdf=render",
-          "keywords": [
-            "Sequence Analysis, RNA",
-            "Cell Differentiation",
-            "Single-Cell Analysis",
-            "Deep Learning"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "While single-cell RNA sequencing has advanced our understanding of cell fate, identifying molecular hallmarks of potency-a cell's ability to differentiate into other cell types-remains a challenge. Here we introduce CytoTRACE 2, an interpretable deep learning framework for predicting absolute developmental potential from single-cell RNA sequencing data. Across diverse platforms and tissues, CytoTRACE 2 outperformed previous methods in predicting developmental hierarchies, enabling detailed mapping of single-cell differentiation landscapes and expanding insights into cell potency.",
-          "url": "https://doi.org/10.1038/s41592-025-02857-2"
         },
         {
           "id": "MED:40251685",
@@ -8262,6 +8262,32 @@
           "url": "https://doi.org/10.3390/foods14050906"
         },
         {
+          "id": "MED:42754580",
+          "title": "Accelerating protein design by scaling experimental characterization.",
+          "method": "",
+          "authors": "Qian J, Milles LF, Wicky BIM, Ragotte RJ, Motmaen A, Borst AJ, Skotheim R, Ols S, Coventry B, Li X, Kibler RD, Goreshnik I, Expòsit M, Loré K, Stewart L, Baker D.",
+          "journal": "Nature communications",
+          "year": "2026",
+          "date": "2026-08-20",
+          "doi": "10.1038/s41467-026-76740-9",
+          "cited": 16,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC13586242?pdf=render",
+          "keywords": [
+            "Proteins",
+            "Protein Engineering"
+          ],
+          "tasks": [
+            "design"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Recent advances in de novo protein design have greatly outpaced standard protein biochemistry workflows, making experimental validation a bottleneck. Here, we describe workflows to address the scale, speed and reproducibility of common in vitro protein testing methods, enabling at least an order of magnitude increase in throughput while reducing wetlab time. Semi-Automated Protein Production (SAPP) is a rapid, modular, scalable and cost-effective protocol, enabling up to milligram-scale protein production and standardized characterization - including yield, dispersity, and oligomeric state - of hundreds of designs per day, at the cost-equivalent of a few DNA oligos per construct. End-to-end protocol execution takes 48 hours, with ~6 hours spent benchside using standard laboratory equipment. We showcase the platform by rapidly screening redesigned fluorescent proteins, as well as identifying de novo binders that potently neutralize respiratory syncytial virus. We also developed a barcoding and demultiplexing protocol (DMX) to further reduce gene synthesis cost 5-fold by leveraging oligo pools as input DNA for the generation of thousands of sequence-verified arrayed clones. These protocols which combine optimized molecular biology, automated analysis, and optional open-source robotics should be widely adoptable, accelerating protein design.",
+          "url": "https://doi.org/10.1038/s41467-026-76740-9"
+        },
+        {
           "id": "MED:41674557",
           "title": "Artificial intelligence driven protein design and sustainable nanomedicine for advanced theranostics.",
           "method": "",
@@ -8293,32 +8319,6 @@
           ],
           "abstract": "The integration of artificial intelligence, protein engineering, and sustainable nanomedicine is driving a paradigm shift in theranostics by enabling highly precise disease diagnosis and targeted therapy. AI-driven methodologies, including machine learning and deep learning, facilitate the rapid analysis of complex biological and chemical datasets, accelerating protein structure prediction, molecular docking, and structure-activity relationship modeling. These capabilities support the rational design of proteins and peptides with enhanced specificity, therapeutic efficacy, and safety, while enabling personalized treatment strategies tailored to individual molecular profiles. In parallel, sustainable nanomedicine focuses on the development of biodegradable, biocompatible, and environmentally benign nanomaterials to improve drug bioavailability, stability, and controlled release. AI-assisted optimization further refines nanocarrier design by balancing therapeutic performance with safety and environmental impact. Advanced intelligent nanocarriers capable of real-time monitoring, adaptive drug release, and degradation into non-toxic by-products represent a significant advancement over conventional static systems. The theranostic paradigm has become central to precision medicine, particularly in oncology, especially where AI-designed nanoplatforms enable targeted delivery of imaging agents and therapeutics to tumors, while allowing continuous treatment monitoring and minimizing off-target effects. Emerging applications in neurological, infectious, and cardiovascular diseases further highlight the broad clinical potential of this approach. Accordingly, this review summarizes AI-driven protein design strategies, sustainable nanocarrier engineering, and their convergence in next-generation theranostic systems, critically discussing mechanistic insights, translational challenges, and design principles required for developing safe, scalable, and clinically adaptable intelligent nanomedicines.",
           "url": "https://doi.org/10.1016/j.bioactmat.2026.01.036"
-        },
-        {
-          "id": "MED:42754580",
-          "title": "Accelerating protein design by scaling experimental characterization.",
-          "method": "",
-          "authors": "Qian J, Milles LF, Wicky BIM, Ragotte RJ, Motmaen A, Borst AJ, Skotheim R, Ols S, Coventry B, Li X, Kibler RD, Goreshnik I, Expòsit M, Loré K, Stewart L, Baker D.",
-          "journal": "Nature communications",
-          "year": "2026",
-          "date": "2026-08-20",
-          "doi": "10.1038/s41467-026-76740-9",
-          "cited": 15,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC13586242?pdf=render",
-          "keywords": [
-            "Proteins",
-            "Protein Engineering"
-          ],
-          "tasks": [
-            "design"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Recent advances in de novo protein design have greatly outpaced standard protein biochemistry workflows, making experimental validation a bottleneck. Here, we describe workflows to address the scale, speed and reproducibility of common in vitro protein testing methods, enabling at least an order of magnitude increase in throughput while reducing wetlab time. Semi-Automated Protein Production (SAPP) is a rapid, modular, scalable and cost-effective protocol, enabling up to milligram-scale protein production and standardized characterization - including yield, dispersity, and oligomeric state - of hundreds of designs per day, at the cost-equivalent of a few DNA oligos per construct. End-to-end protocol execution takes 48 hours, with ~6 hours spent benchside using standard laboratory equipment. We showcase the platform by rapidly screening redesigned fluorescent proteins, as well as identifying de novo binders that potently neutralize respiratory syncytial virus. We also developed a barcoding and demultiplexing protocol (DMX) to further reduce gene synthesis cost 5-fold by leveraging oligo pools as input DNA for the generation of thousands of sequence-verified arrayed clones. These protocols which combine optimized molecular biology, automated analysis, and optional open-source robotics should be widely adoptable, accelerating protein design.",
-          "url": "https://doi.org/10.1038/s41467-026-76740-9"
         },
         {
           "id": "MED:41028845",
@@ -11708,6 +11708,38 @@
           "url": "https://doi.org/10.3389/fphar.2025.1547131"
         },
         {
+          "id": "MED:41012523",
+          "title": "Machine Learning for Multi-Target Drug Discovery: Challenges and Opportunities in Systems Pharmacology.",
+          "method": "",
+          "authors": "Bi X, Wang Y, Wang J, Liu C.",
+          "journal": "Pharmaceutics",
+          "year": "2025",
+          "date": "2025-09-12",
+          "doi": "10.3390/pharmaceutics17091186",
+          "cited": 36,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12473769?pdf=render",
+          "keywords": [
+            "Pharmacokinetics",
+            "Machine Learning",
+            "Drug Repurposing",
+            "Systems Pharmacology",
+            "Network Pharmacology",
+            "Deep Learning",
+            "Multi-target Drug Discovery",
+            "Graph Neural Networks"
+          ],
+          "tasks": [
+            "generation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Multi-target drug discovery has become an essential strategy for treating complex diseases involving multiple molecular pathways. Traditional single-target approaches often fall short in addressing the multifactorial nature of conditions such as cancer and neurodegenerative disorders. With the rise in large-scale biological data and algorithmic advances, machine learning (ML) has emerged as a powerful tool to accelerate and optimize multi-target drug development. This review presents a comprehensive overview of ML techniques, including advanced deep learning (DL) approaches like attention-based models, and highlights their application in multi-target prediction, from traditional supervised learning to modern graph-based and multi-task learning frameworks. We highlight real-world applications in oncology, central nervous system disorders, and drug repurposing, showcasing the translational potential of ML in systems pharmacology. Major challenges are discussed, such as data sparsity, lack of interpretability, limited generalizability, and integration into experimental workflows. We also address ethical and regulatory considerations surrounding model transparency, fairness, and reproducibility. Looking forward, we explore promising directions such as generative modeling, federated learning, and patient-specific therapy design. Together, these advances point toward a future of precision polypharmacology driven by biologically informed and interpretable ML models. This review aims to provide researchers and practitioners with a roadmap for leveraging ML in the development of safer and more effective multi-target therapeutics.",
+          "url": "https://doi.org/10.3390/pharmaceutics17091186"
+        },
+        {
           "id": "MED:41096653",
           "title": "AI-Integrated QSAR Modeling for Enhanced Drug Discovery: From Classical Approaches to Deep Learning and Structural Insight.",
           "method": "",
@@ -11980,38 +12012,6 @@
           ],
           "abstract": "The integration of large language models (LLMs) into the drug discovery and development field marks a significant paradigm shift, offering novel methodologies for understanding disease mechanisms, facilitating de novo drug discovery, and optimizing clinical trial processes. This review highlights the expanding role of LLMs in revolutionizing various stages of the drug development pipeline. We investigate how these advanced computational models can uncover target-disease linkage, interpret complex biomedical data, enhance drug molecule design, predict drug efficacy and safety profiles, and facilitate clinical trial processes. In this paper, we aim to provide a comprehensive overview for researchers and practitioners in computational biology, pharmacology, and AI4Science by offering insights into the potential transformative impact of LLMs on drug discovery and development.",
           "url": "https://doi.org/10.1016/j.patter.2025.101346"
-        },
-        {
-          "id": "MED:41012523",
-          "title": "Machine Learning for Multi-Target Drug Discovery: Challenges and Opportunities in Systems Pharmacology.",
-          "method": "",
-          "authors": "Bi X, Wang Y, Wang J, Liu C.",
-          "journal": "Pharmaceutics",
-          "year": "2025",
-          "date": "2025-09-12",
-          "doi": "10.3390/pharmaceutics17091186",
-          "cited": 31,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12473769?pdf=render",
-          "keywords": [
-            "Pharmacokinetics",
-            "Machine Learning",
-            "Drug Repurposing",
-            "Systems Pharmacology",
-            "Network Pharmacology",
-            "Deep Learning",
-            "Multi-target Drug Discovery",
-            "Graph Neural Networks"
-          ],
-          "tasks": [
-            "generation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Multi-target drug discovery has become an essential strategy for treating complex diseases involving multiple molecular pathways. Traditional single-target approaches often fall short in addressing the multifactorial nature of conditions such as cancer and neurodegenerative disorders. With the rise in large-scale biological data and algorithmic advances, machine learning (ML) has emerged as a powerful tool to accelerate and optimize multi-target drug development. This review presents a comprehensive overview of ML techniques, including advanced deep learning (DL) approaches like attention-based models, and highlights their application in multi-target prediction, from traditional supervised learning to modern graph-based and multi-task learning frameworks. We highlight real-world applications in oncology, central nervous system disorders, and drug repurposing, showcasing the translational potential of ML in systems pharmacology. Major challenges are discussed, such as data sparsity, lack of interpretability, limited generalizability, and integration into experimental workflows. We also address ethical and regulatory considerations surrounding model transparency, fairness, and reproducibility. Looking forward, we explore promising directions such as generative modeling, federated learning, and patient-specific therapy design. Together, these advances point toward a future of precision polypharmacology driven by biologically informed and interpretable ML models. This review aims to provide researchers and practitioners with a roadmap for leveraging ML in the development of safer and more effective multi-target therapeutics.",
-          "url": "https://doi.org/10.3390/pharmaceutics17091186"
         },
         {
           "id": "MED:40732273",
@@ -12333,7 +12333,7 @@
           "year": "2013",
           "date": "2012-11-21",
           "doi": "10.1093/bioinformatics/bts680",
-          "cited": 1452,
+          "cited": 1490,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC3546795?pdf=render",
           "keywords": [
@@ -12374,6 +12374,39 @@
           ],
           "abstract": "Although it is known that the methylation of DNA in 5' promoters suppresses gene expression, the role of DNA methylation in gene bodies is unclear. In mammals, tissue- and cell type-specific methylation is present in a small percentage of 5' CpG island (CGI) promoters, whereas a far greater proportion occurs across gene bodies, coinciding with highly conserved sequences. Tissue-specific intragenic methylation might reduce, or, paradoxically, enhance transcription elongation efficiency. Capped analysis of gene expression (CAGE) experiments also indicate that transcription commonly initiates within and between genes. To investigate the role of intragenic methylation, we generated a map of DNA methylation from the human brain encompassing 24.7 million of the 28 million CpG sites. From the dense, high-resolution coverage of CpG islands, the majority of methylated CpG islands were shown to be in intragenic and intergenic regions, whereas less than 3% of CpG islands in 5' promoters were methylated. The CpG islands in all three locations overlapped with RNA markers of transcription initiation, and unmethylated CpG islands also overlapped significantly with trimethylation of H3K4, a histone modification enriched at promoters. The general and CpG-island-specific patterns of methylation are conserved in mouse tissues. An in-depth investigation of the human SHANK3 locus and its mouse homologue demonstrated that this tissue-specific DNA methylation regulates intragenic promoter activity in vitro and in vivo. These methylation-regulated, alternative transcripts are expressed in a tissue- and cell type-specific manner, and are expressed differentially within a single cell type from distinct brain regions. These results support a major role for intragenic methylation in regulating cell context-specific alternative promoters in gene bodies.",
           "url": "https://doi.org/10.1038/nature09165"
+        },
+        {
+          "id": "MED:27717381",
+          "title": "Critical evaluation of the Illumina MethylationEPIC BeadChip microarray for whole-genome DNA methylation profiling.",
+          "method": "",
+          "authors": "Pidsley R, Zotenko E, Peters TJ, Lawrence MG, Risbridger GP, Molloy P, Van Djik S, Muhlhausler B, Stirzaker C, Clark SJ.",
+          "journal": "Genome biology",
+          "year": "2016",
+          "date": "2016-10-07",
+          "doi": "10.1186/s13059-016-1066-1",
+          "cited": 1296,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC5055731?pdf=render",
+          "keywords": [
+            "DNA methylation",
+            "Validation",
+            "Microarray",
+            "Enhancers",
+            "Epic",
+            "Hm450",
+            "Whole-genome Bisulphite Sequencing (Wgbs)",
+            "Genome, Human"
+          ],
+          "tasks": [
+            "methylation",
+            "enhancers"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Background In recent years the Illumina HumanMethylation450 (HM450) BeadChip has provided a user-friendly platform to profile DNA methylation in human samples. However, HM450 lacked coverage of distal regulatory elements. Illumina have now released the MethylationEPIC (EPIC) BeadChip, with new content specifically designed to target these regions. We have used HM450 and whole-genome bisulphite sequencing (WGBS) to perform a critical evaluation of the new EPIC array platform. Results EPIC covers over 850,000 CpG sites, including >90 % of the CpGs from the HM450 and an additional 413,743 CpGs. Even though the additional probes improve the coverage of regulatory elements, including 58 % of FANTOM5 enhancers, only 7 % distal and 27 % proximal ENCODE regulatory elements are represented. Detailed comparisons of regulatory elements from EPIC and WGBS show that a single EPIC probe is not always informative for those distal regulatory elements showing variable methylation across the region. However, overall data from the EPIC array at single loci are highly reproducible across technical and biological replicates and demonstrate high correlation with HM450 and WGBS data. We show that the HM450 and EPIC arrays distinguish differentially methylated probes, but the absolute agreement depends on the threshold set for each platform. Finally, we provide an annotated list of probes whose signal could be affected by cross-hybridisation or underlying genetic variation. Conclusion The EPIC array is a significant improvement over the HM450 array, with increased genome coverage of regulatory regions and high reproducibility and reliability, providing a valuable tool for high-throughput human methylome analyses from diverse clinical samples.",
+          "url": "https://doi.org/10.1186/s13059-016-1066-1"
         },
         {
           "id": "MED:31784727",
@@ -12431,39 +12464,6 @@
           ],
           "abstract": "JASPAR (https://jaspar.elixir.no/) is a widely-used open-access database presenting manually curated high-quality and non-redundant DNA-binding profiles for transcription factors (TFs) across taxa. In this 10th release and 20th-anniversary update, the CORE collection has expanded with 329 new profiles. We updated three existing profiles and provided orthogonal support for 72 profiles from the previous release's UNVALIDATED collection. Altogether, the JASPAR 2024 update provides a 20% increase in CORE profiles from the previous release. A trimming algorithm enhanced profiles by removing low information content flanking base pairs, which were likely uninformative (within the capacity of the PFM models) for TFBS predictions and modelling TF-DNA interactions. This release includes enhanced metadata, featuring a refined classification for plant TFs' structural DNA-binding domains. The new JASPAR collections prompt updates to the genomic tracks of predicted TF binding sites (TFBSs) in 8 organisms, with human and mouse tracks available as native tracks in the UCSC Genome browser. All data are available through the JASPAR web interface and programmatically through its API and the updated Bioconductor and pyJASPAR packages. Finally, a new TFBS extraction tool enables users to retrieve predicted JASPAR TFBSs intersecting their genomic regions of interest.",
           "url": "https://doi.org/10.1093/nar/gkad1059"
-        },
-        {
-          "id": "MED:27717381",
-          "title": "Critical evaluation of the Illumina MethylationEPIC BeadChip microarray for whole-genome DNA methylation profiling.",
-          "method": "",
-          "authors": "Pidsley R, Zotenko E, Peters TJ, Lawrence MG, Risbridger GP, Molloy P, Van Djik S, Muhlhausler B, Stirzaker C, Clark SJ.",
-          "journal": "Genome biology",
-          "year": "2016",
-          "date": "2016-10-07",
-          "doi": "10.1186/s13059-016-1066-1",
-          "cited": 1187,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC5055731?pdf=render",
-          "keywords": [
-            "DNA methylation",
-            "Validation",
-            "Microarray",
-            "Enhancers",
-            "Epic",
-            "Hm450",
-            "Whole-genome Bisulphite Sequencing (Wgbs)",
-            "Genome, Human"
-          ],
-          "tasks": [
-            "methylation",
-            "enhancers"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Background In recent years the Illumina HumanMethylation450 (HM450) BeadChip has provided a user-friendly platform to profile DNA methylation in human samples. However, HM450 lacked coverage of distal regulatory elements. Illumina have now released the MethylationEPIC (EPIC) BeadChip, with new content specifically designed to target these regions. We have used HM450 and whole-genome bisulphite sequencing (WGBS) to perform a critical evaluation of the new EPIC array platform. Results EPIC covers over 850,000 CpG sites, including >90 % of the CpGs from the HM450 and an additional 413,743 CpGs. Even though the additional probes improve the coverage of regulatory elements, including 58 % of FANTOM5 enhancers, only 7 % distal and 27 % proximal ENCODE regulatory elements are represented. Detailed comparisons of regulatory elements from EPIC and WGBS show that a single EPIC probe is not always informative for those distal regulatory elements showing variable methylation across the region. However, overall data from the EPIC array at single loci are highly reproducible across technical and biological replicates and demonstrate high correlation with HM450 and WGBS data. We show that the HM450 and EPIC arrays distinguish differentially methylated probes, but the absolute agreement depends on the threshold set for each platform. Finally, we provide an annotated list of probes whose signal could be affected by cross-hybridisation or underlying genetic variation. Conclusion The EPIC array is a significant improvement over the HM450 array, with increased genome coverage of regulatory regions and high reproducibility and reliability, providing a valuable tool for high-throughput human methylome analyses from diverse clinical samples.",
-          "url": "https://doi.org/10.1186/s13059-016-1066-1"
         },
         {
           "id": "MED:33290554",
@@ -13955,7 +13955,7 @@
           "year": "2004",
           "date": "2004-10-05",
           "doi": "10.1371/journal.pbio.0020363",
-          "cited": 2978,
+          "cited": 3008,
           "license": "cc by",
           "pdf": "https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.0020363&type=printable",
           "keywords": [
@@ -14637,7 +14637,7 @@
           "year": "2025",
           "date": "2025-01-01",
           "doi": "10.1093/nar/gkae1094",
-          "cited": 83,
+          "cited": 94,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC11701709?pdf=render",
           "keywords": [
@@ -14754,7 +14754,7 @@
           "year": "2025",
           "date": "2025-05-07",
           "doi": "10.1136/gutjnl-2024-333522",
-          "cited": 47,
+          "cited": 56,
           "license": "cc by-nc",
           "pdf": "https://europepmc.org/articles/PMC12229063?pdf=render",
           "keywords": [
@@ -16729,6 +16729,30 @@
           "url": "https://doi.org/10.4014/jmb.2412.12001"
         },
         {
+          "id": "MED:40155609",
+          "title": "The regulatory framework for microbiome-based therapies: insights into European regulatory developments.",
+          "method": "",
+          "authors": "Rodriguez J, Cordaillat-Simmons M, Pot B, Druart C.",
+          "journal": "NPJ biofilms and microbiomes",
+          "year": "2025",
+          "date": "2025-03-28",
+          "doi": "10.1038/s41522-025-00683-0",
+          "cited": 62,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC11953238?pdf=render",
+          "keywords": [
+            "Biological Therapy",
+            "Microbiota"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The emergence of a broad spectrum of microbiome-based therapies has triggered changes in European regulatory frameworks. The first part of the review describes these innovative therapies. The second part provides an overview of the current framework and key changes introduced by the Regulation on substances of human origin (SoHO) for the development of microbiome-based therapies, highlighting the need of microbiome regulatory science to unlock the full potential of microbiome-based therapies.",
+          "url": "https://doi.org/10.1038/s41522-025-00683-0"
+        },
+        {
           "id": "MED:39916516",
           "title": "Early life gut microbiome and its impact on childhood health and chronic conditions.",
           "method": "",
@@ -16856,6 +16880,36 @@
           ],
           "abstract": "The current discovery that the gut microbiome, which contains roughly 100 trillion microbes, affects health and disease has catalyzed a boom in multidisciplinary research efforts focused on understanding this relationship. Also, it is commonly demonstrated that the gut and the CNS are closely related in a bidirectional pathway. A balanced gut microbiome is essential for regular brain activities and emotional responses. On the other hand, the CNS regulates the majority of GI physiology. Any disruption in this bidirectional pathway led to a progression of health problems in both directions, neurological and gastrointestinal diseases. In this review, we hope to shed light on the complicated connections of the microbiome-gut-brain axis and the critical roles of gut microbiome in the early development of the brain in order to get a deeper knowledge of microbiome-mediated pathological conditions and management options through rebalancing of gut microbiome.",
           "url": "https://doi.org/10.1007/s12035-025-04846-0"
+        },
+        {
+          "id": "MED:40140705",
+          "title": "Seed-borne bacteria drive wheat rhizosphere microbiome assembly via niche partitioning and facilitation.",
+          "method": "",
+          "authors": "Garrido-Sanz D, Keel C.",
+          "journal": "Nature microbiology",
+          "year": "2025",
+          "date": "2025-03-26",
+          "doi": "10.1038/s41564-025-01973-1",
+          "cited": 59,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12055584?pdf=render",
+          "keywords": [
+            "Bacteria",
+            "Triticum",
+            "Seeds",
+            "Soil Microbiology",
+            "Rhizosphere",
+            "Microbiota"
+          ],
+          "tasks": [
+            "amplicon"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Microbial communities play a crucial role in supporting plant health and productivity. Reproducible, natural plant-associated microbiomes can help disentangle microbial dynamics across time and space. Here, using a sequential propagation strategy, we generated a complex and reproducible wheat rhizosphere microbiome (RhizCom) to study successional dynamics and interactions between the soil and heritable seed-borne rhizosphere microbiomes (SbRB) in a microcosm. Using 16S rRNA sequencing and genome-resolved shotgun metagenomics, we find that SbRB surpassed native soil microbes as the dominant rhizosphere-associated microbiome source. SbRB genomes were enriched in host-associated traits including degradation of key saccharide (niche partitioning) and cross-feeding interactions that supported partner strains (niche facilitation). In vitro co-culture experiments confirmed that helper SbRB strains facilitated the growth of partner bacteria on disaccharides as sole carbon source. These results reveal the importance of seed microbiota dynamics in microbial succession and community assembly, which could inform strategies for crop microbiome manipulation.",
+          "url": "https://doi.org/10.1038/s41564-025-01973-1"
         },
         {
           "id": "MED:40927228",
@@ -17089,36 +17143,6 @@
           "url": "https://doi.org/10.3390/microorganisms13040814"
         },
         {
-          "id": "MED:40140705",
-          "title": "Seed-borne bacteria drive wheat rhizosphere microbiome assembly via niche partitioning and facilitation.",
-          "method": "",
-          "authors": "Garrido-Sanz D, Keel C.",
-          "journal": "Nature microbiology",
-          "year": "2025",
-          "date": "2025-03-26",
-          "doi": "10.1038/s41564-025-01973-1",
-          "cited": 54,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12055584?pdf=render",
-          "keywords": [
-            "Bacteria",
-            "Triticum",
-            "Seeds",
-            "Soil Microbiology",
-            "Rhizosphere",
-            "Microbiota"
-          ],
-          "tasks": [
-            "amplicon"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Microbial communities play a crucial role in supporting plant health and productivity. Reproducible, natural plant-associated microbiomes can help disentangle microbial dynamics across time and space. Here, using a sequential propagation strategy, we generated a complex and reproducible wheat rhizosphere microbiome (RhizCom) to study successional dynamics and interactions between the soil and heritable seed-borne rhizosphere microbiomes (SbRB) in a microcosm. Using 16S rRNA sequencing and genome-resolved shotgun metagenomics, we find that SbRB surpassed native soil microbes as the dominant rhizosphere-associated microbiome source. SbRB genomes were enriched in host-associated traits including degradation of key saccharide (niche partitioning) and cross-feeding interactions that supported partner strains (niche facilitation). In vitro co-culture experiments confirmed that helper SbRB strains facilitated the growth of partner bacteria on disaccharides as sole carbon source. These results reveal the importance of seed microbiota dynamics in microbial succession and community assembly, which could inform strategies for crop microbiome manipulation.",
-          "url": "https://doi.org/10.1038/s41564-025-01973-1"
-        },
-        {
           "id": "MED:40027489",
           "title": "EasyMetagenome: A user-friendly and flexible pipeline for shotgun metagenomic analysis in microbiome research.",
           "method": "EasyMetagenome",
@@ -17178,30 +17202,6 @@
           ],
           "abstract": "Microbiome research, the study of microbial communities in diverse environments, has seen significant advances due to the integration of deep learning (DL) methods. These computational techniques have become essential for addressing the inherent complexity and high-dimensionality of microbiome data, which consist of different types of omics datasets. Deep learning algorithms have shown remarkable capabilities in pattern recognition, feature extraction, and predictive modeling, enabling researchers to uncover hidden relationships within microbial ecosystems. By automating the detection of functional genes, microbial interactions, and host-microbiome dynamics, DL methods offer unprecedented precision in understanding microbiome composition and its impact on health, disease, and the environment. However, despite their potential, deep learning approaches face significant challenges in microbiome research. Additionally, the biological variability in microbiome datasets requires tailored approaches to ensure robust and generalizable outcomes. As microbiome research continues to generate vast and complex datasets, addressing these challenges will be crucial for advancing microbiological insights and translating them into practical applications with DL. This review provides an overview of different deep learning models in microbiome research, discussing their strengths, practical uses, and implications for future studies. We examine how these models are being applied to solve key problems and highlight potential pathways to overcome current limitations, emphasizing the transformative impact DL could have on the field moving forward.",
           "url": "https://doi.org/10.3389/fmicb.2024.1516667"
-        },
-        {
-          "id": "MED:40155609",
-          "title": "The regulatory framework for microbiome-based therapies: insights into European regulatory developments.",
-          "method": "",
-          "authors": "Rodriguez J, Cordaillat-Simmons M, Pot B, Druart C.",
-          "journal": "NPJ biofilms and microbiomes",
-          "year": "2025",
-          "date": "2025-03-28",
-          "doi": "10.1038/s41522-025-00683-0",
-          "cited": 53,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC11953238?pdf=render",
-          "keywords": [
-            "Biological Therapy",
-            "Microbiota"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The emergence of a broad spectrum of microbiome-based therapies has triggered changes in European regulatory frameworks. The first part of the review describes these innovative therapies. The second part provides an overview of the current framework and key changes introduced by the Regulation on substances of human origin (SoHO) for the development of microbiome-based therapies, highlighting the need of microbiome regulatory science to unlock the full potential of microbiome-based therapies.",
-          "url": "https://doi.org/10.1038/s41522-025-00683-0"
         }
       ]
     },
