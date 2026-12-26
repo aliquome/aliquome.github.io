@@ -37,6 +37,11 @@ say(`${pages.length} pages on disk`);
 // 1. paths <-> routes
 let roundTrip = 0;
 for (const p of pages) {
+  // The catalog uses ordinary document navigation outside the SPA.
+  if (p.startsWith("/catalog/")) {
+    ok(fromPath(p, "") === null, `${p} opens as a standalone document`);
+    continue;
+  }
   const r = fromPath(p, "");
   ok(r, `${p} is a route`);
   if (!r) continue;
@@ -120,7 +125,26 @@ const missing = locs.filter((l) => !l.startsWith(BASE + "/") || !exists(l.slice(
 ok(missing.length === 0, `sitemap addresses without a page: ${missing.slice(0, 5).join(", ")}`);
 ok(!locs.some((l) => l.includes("/saved/") || l.includes("404")), "the sitemap leaves out saved items and 404");
 ok(!sm.includes("<lastmod>"), "the sitemap has no build-wide modification date");
-ok(fs.readFileSync(path.join(SITE, "robots.txt"), "utf8").includes(`Sitemap: ${BASE}/sitemap.xml`), "robots.txt names the sitemap");
+ok(fs.readFileSync(path.join(SITE, "robots.txt"), "utf8").includes(`Sitemap: ${BASE}/sitemap-index.xml`), "robots.txt names the sitemap index");
+const locations = file => [...fs.readFileSync(path.join(SITE, file), "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(/&amp;/g, "&"));
+const maps = locations("sitemap-index.xml");
+ok(new Set(maps).size === 6, "six section maps");
+const listed = maps.flatMap(url => {
+  ok(url.startsWith(BASE + "/sitemap-"), "same site map");
+  return locations(new URL(url).pathname);
+});
+const expected = pages.filter(p => p !== "/saved/").map(p => BASE + p).sort();
+ok(JSON.stringify(listed.sort()) === JSON.stringify(expected), "each public page appears once in section maps");
+ok(JSON.stringify([...locs].sort()) === JSON.stringify(expected), "legacy sitemap covers all public pages");
+const reached = new Set(["/"]);
+for (const p of reached) {
+  if (p !== "/" && !p.startsWith("/catalog/")) continue;
+  const html = fs.readFileSync(path.join(SITE, p, "index.html"), "utf8");
+  for (const [, href] of html.matchAll(/<a [^>]*href="(\/[^"#?]*)"/g)) {
+    if (p !== "/" || href === "/catalog/") reached.add(href);
+  }
+}
+ok(expected.every(u => reached.has(new URL(u).pathname)), "all public pages reachable from home through HTML catalog links");
 say(`sitemap: ${locs.length} addresses, all with a page`);
 ok(fs.existsSync(path.join(SITE, "404.html")) && /noindex/.test(fs.readFileSync(path.join(SITE, "404.html"), "utf8")), "404.html exists and is not indexed");
 

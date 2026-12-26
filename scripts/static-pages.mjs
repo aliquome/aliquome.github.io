@@ -69,7 +69,7 @@ function page({ url, title, description, h1, crumb = [], body, schema = [], inde
   html = sub(html, /<meta property="og:description" content="[^"]*">/, () => `<meta property="og:description" content="${esc(clip(description, 200))}">`);
   html = sub(html, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => [...breadcrumbLd, ...schema].map(ld).join("\n  "));
   html = sub(html, /(<main id="view"[^>]*>)[\s\S]*?(<\/main>)/, (_, open, close) => `${open}\n<div class="page static-page" data-for="${esc(url.endsWith(".html") ? "" : url)}">\n${crumbs}\n<h1>${esc(h1)}</h1>\n${body}\n</div>\n  ${close}`);
-  pages.push({ url, html, index });
+  pages.push({ url, html, index, h1 });
 }
 
 const table = (head, rows) => `<div class="table-wrap"><table class="static-table"><thead><tr>${head.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
@@ -278,6 +278,63 @@ page({ url: toPath(["about"]), title: "Cite and reproduce | Aliquome", descripti
 page({ url: toPath(["saved"]), title: "Saved items | Aliquome", description: "Databases, releases, datasets and papers you saved in this browser.", h1: "Saved", crumb: [["Saved", toPath(["saved"])]], body: `<p class="lede">Items you save are kept in this browser.</p>`, index: false });
 page({ url: "/404.html", title: "Not found | Aliquome", description: "This page does not exist.", h1: "Not found", body: `<p class="lede">That page does not exist. <a href="/">Back to the start</a>.</p>`, index: false });
 
+// Standalone HTML navigation. The interactive router does not own /catalog/.
+const sections = {
+  db: "Databases", datasets: "Datasets", benchmarks: "Benchmarks",
+  models: "Models", papers: "Papers", general: "Site information",
+};
+const sectionOf = (url) => {
+  if (/^\/benchmarks\/papers?\//.test(url)) return "papers";
+  if (url.startsWith("/benchmarks/dataset/")) return "datasets";
+  const key = url.split("/")[1];
+  return Object.hasOwn(sections, key) ? key : "general";
+};
+function directory(url, heading, description, body) {
+  const html = `<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(heading)} | Aliquome catalog</title>
+<meta name="description" content="${esc(clip(description, 158))}">
+<link rel="canonical" href="${BASE}${url.slice(1)}">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/static.css">
+</head><body>
+<main class="wrap"><div class="page static-page" style="overflow-wrap:anywhere">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Aliquome</a> /
+${url === "/catalog/" ? "Catalog" : '<a href="/catalog/">Catalog</a>'}</nav>
+<h1>${esc(heading)}</h1><p class="lede">${esc(description)}</p>
+${body}</div></main></body></html>\n`;
+  pages.push({ url, html, index: true });
+}
+const entries = pages.filter(p => p.index);
+const catalog = [];
+const size = 75;
+for (const [section, label] of Object.entries(sections)) {
+  const items = entries.filter(p => sectionOf(p.url) === section)
+    .sort((a, b) => a.h1.localeCompare(b.h1, "en", { numeric: true }));
+  const ranges = [];
+  const href = n => `/catalog/${section}/${n}/`;
+  for (let start = 0; start < items.length; start += size) {
+    const chunk = items.slice(start, start + size);
+    const n = start / size + 1;
+    const range = `${start + 1}–${start + chunk.length}`;
+    const names = `${clip(chunk[0].h1, 38)} to ${clip(chunk.at(-1).h1, 38)}`;
+    ranges.push(`<li><a href="${href(n)}">${range} · ${esc(names)}</a></li>`);
+    const nav = `<nav class="crumbs" aria-label="Catalog pages">
+      ${n > 1 ? `<a rel="prev" href="${href(n - 1)}">Previous</a>` : ""}
+      <a href="/catalog/#${section}">All ${esc(label.toLowerCase())}</a>
+      ${start + size < items.length ? `<a rel="next" href="${href(n + 1)}">Next</a>` : ""}
+    </nav>`;
+    directory(href(n), `${label} · ${range}`,
+      `Browse ${label.toLowerCase()} in the Aliquome bioinformatics catalog, entries ${range} of ${items.length}. From ${names}.`,
+      `${nav}<ol start="${start + 1}" class="static-links">${chunk.map(p => `<li><a href="${esc(p.url)}">${esc(p.h1)}</a></li>`).join("")}</ol>${nav}`);
+  }
+  if (ranges.length) catalog.push(`<h2 id="${section}">${label} (${num(items.length)})</h2><ul class="static-links">${ranges.join("")}</ul>`);
+}
+directory("/catalog/", "Bioinformatics catalog", "Browse all Aliquome databases, datasets, benchmark tables, models and research papers by name.", catalog.join("\n"));
+OUTPUT.push("catalog");
+
 // ---------- write ----------
 for (const o of OUTPUT) fs.rmSync(path.join(SITE_DIR, o), { recursive: true, force: true });
 const seen = new Set();
@@ -295,9 +352,27 @@ ${urls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join("\n")}
 </urlset>
 `);
 fs.writeFileSync(path.join(SITE_DIR, "sitemap.txt"), `${urls.join("\n")}\n`);
+// Root-level files cover URLs across folders, including benchmark profiles.
+const maps = [];
+for (const key of Object.keys(sections)) {
+  const subset = urls.filter(u => sectionOf(new URL(u).pathname) === key);
+  if (!subset.length) continue;
+  const file = `sitemap-${key}.xml`;
+  maps.push(BASE + file);
+  fs.writeFileSync(path.join(SITE_DIR, file), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${subset.map(u => `  <url><loc>${esc(u)}</loc></url>`).join("\n")}
+</urlset>
+`);
+}
+fs.writeFileSync(path.join(SITE_DIR, "sitemap-index.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${maps.map(u => `  <sitemap><loc>${esc(u)}</loc></sitemap>`).join("\n")}
+</sitemapindex>
+`);
 // the list of results-table files, so the site asks only for files that exist
 const tableFiles = fs.readdirSync(path.join(SITE_DIR, "data/benchmarks")).filter((f) => /^pwc-.+\.json$/.test(f)).sort().map((f) => f.replace(/\.json$/, ""));
 fs.writeFileSync(path.join(SITE_DIR, "data/benchmarks/index.json"), `${JSON.stringify({ files: tableFiles })}\n`);
-fs.writeFileSync(path.join(SITE_DIR, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
+fs.writeFileSync(path.join(SITE_DIR, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap-index.xml\n`);
 const n = (pre) => pages.filter((p) => p.url.startsWith(pre)).length;
 console.log(`pages: ${pages.length} (${n("/db/") - 1} databases, ${n("/datasets/") - 1} datasets, ${n("/models/") - 1} models, ${n("/benchmarks/paper/")} papers, ${n("/benchmarks/dataset/")} benchmark datasets); sitemap with ${urls.length} URLs`);
