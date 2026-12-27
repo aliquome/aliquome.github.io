@@ -1165,8 +1165,8 @@ Everything on [aliquome.github.io](https://aliquome.github.io/), as plain lists.
 - [Versatile genome assembly evaluation with QUAST-LG](https://doi.org/10.1093/bioinformatics/bty266). Mikheenko A et al. *Bioinformatics (Oxford, England)*, 2018.
 - [A draft human pangenome reference](https://doi.org/10.1038/s41586-023-05896-x). Liao WW et al. *Nature*, 2023.
 - [DFAST: a flexible prokaryotic genome annotation pipeline for faster genome publication](https://doi.org/10.1093/bioinformatics/btx713). Tanizawa Y et al. *Bioinformatics (Oxford, England)*, 2018.
-- [The TIGR Rice Genome Annotation Resource: improvements and new features](https://doi.org/10.1093/nar/gkl976). Ouyang S et al. *Nucleic acids research*, 2007.
 - [Improved maize reference genome with single-molecule technologies](https://doi.org/10.1038/nature22971). Jiao Y et al. *Nature*, 2017.
+- [The TIGR Rice Genome Annotation Resource: improvements and new features](https://doi.org/10.1093/nar/gkl976). Ouyang S et al. *Nucleic acids research*, 2007.
 - [MitoZ: a toolkit for animal mitochondrial genome assembly, annotation and visualization](https://doi.org/10.1093/nar/gkz173). Meng G et al. *Nucleic acids research*, 2019.
 - [NCBI Reference Sequences (RefSeq): current status, new features and genome annotation policy](https://doi.org/10.1093/nar/gkr1079). Pruitt KD et al. *Nucleic acids research*, 2012.
 - [A reference genome for common bean and genome-wide analysis of dual domestications](https://doi.org/10.1038/ng.3008). Schmutz J et al. *Nature genetics*, 2014.
@@ -1204,10 +1204,10 @@ Everything on [aliquome.github.io](https://aliquome.github.io/), as plain lists.
 - [Long-read sequencing and genome assembly of natural history collection samples and challenging specimens](https://doi.org/10.1186/s13059-025-03487-9). Bein B et al. *Genome biology*, 2025.
 - [Decomposition of the pangenome matrix reveals a structure in gene distribution in the Escherichia coli species](https://doi.org/10.1128/msphere.00532-24). Chauhan SM et al. *mSphere*, 2025.
 - [Taurine pangenome uncovers a segmental duplication upstream of KIT associated with depigmentation in white-headed cattle](https://doi.org/10.1101/gr.279064.124). Milia S et al. *Genome research*, 2025.
+- [Lake Malawi cichlid pangenome graph reveals extensive structural variation driven by transposable elements](https://doi.org/10.1101/gr.279674.124). Quah FX et al. *Genome research*, 2025.
 - [CGC1, a new reference genome for Caenorhabditis elegans](https://doi.org/10.1101/gr.280274.124). Ichikawa K et al. *Genome research*, 2025.
 - [Pangenome analysis reveals yield- and fiber-related diversity and interspecific gene flow in Gossypium barbadense L](https://doi.org/10.1038/s41467-025-60254-x). Meng Q et al. *Nature communications*, 2025.
 - [Genome assembly of the maize B chromosome provides insight into its epigenetic characteristics and effects on the host genome](https://doi.org/10.1186/s13059-025-03517-6). Liu Q et al. *Genome biology*, 2025.
-- [Pangenome and genome variation analyses of pigs unveil genomic facets for their adaptation and agronomic characteristics](https://doi.org/10.1002/imt2.257). Li D et al. *iMeta*, 2024.
 
 </details>
 
@@ -1663,13 +1663,13 @@ Everything on [aliquome.github.io](https://aliquome.github.io/), as plain lists.
 - [Mapping enhancer-gene regulatory interactions from single-cell data](https://doi.org/10.1038/s41588-026-02695-8). Sheth MU et al. *Nature genetics*, 2026.
 - [From concept to clinic: a roadmap for DNA methylation biomarkers in liquid biopsies](https://doi.org/10.1038/s41388-025-03624-5). Pharo H et al. *Oncogene*, 2025.
 - [Impact of disease-associated chromatin accessibility QTLs across immune cell types and contexts](https://doi.org/10.1016/j.xgen.2025.101061). Mu Z et al. *Cell genomics*, 2026.
+- [Fluctuating DNA methylation tracks cancer evolution at clinical scale](https://doi.org/10.1038/s41586-025-09374-4). Gabbutt C et al. *Nature*, 2025.
 - [Enhancer transcription profiling reveals an enhancer RNA-driven ferroptosis and new therapeutic opportunities in prostate cancer](https://doi.org/10.1038/s41392-025-02170-6). Ma S et al. *Signal transduction and targeted therapy*, 2025.
 - [The DNA methylation landscape of primary triple-negative breast cancer](https://doi.org/10.1038/s41467-025-58158-x). Aine M et al. *Nature communications*, 2025.
 - [DNA methylation cooperates with genomic alterations during non-small cell lung cancer evolution](https://doi.org/10.1038/s41588-025-02307-x). Gimeno-Valiente F et al. *Nature genetics*, 2025.
 - [DNA methylation in breast cancer: early detection and biomarker discovery through current and emerging approaches](https://doi.org/10.1186/s12967-025-06495-2). Hum M et al. *Journal of translational medicine*, 2025.
 - [Long-range enhancer-controlled genes are hypersensitive to regulatory factor perturbations](https://doi.org/10.1016/j.xgen.2025.100778). Tjalsma SJD et al. *Cell genomics*, 2025.
 - [Explainable artificial intelligence of DNA methylation-based brain tumor diagnostics](https://doi.org/10.1038/s41467-025-57078-0). Benfatto S et al. *Nature communications*, 2025.
-- [Fluctuating DNA methylation tracks cancer evolution at clinical scale](https://doi.org/10.1038/s41586-025-09374-4). Gabbutt C et al. *Nature*, 2025.
 
 </details>
 
@@ -1775,10 +1775,10 @@ Everything on [aliquome.github.io](https://aliquome.github.io/), as plain lists.
 - [CoverM: read alignment statistics for metagenomics](https://doi.org/10.1093/bioinformatics/btaf147). Aroney STN et al. *Bioinformatics (Oxford, England)*, 2025.
 - [A Review of the Influence of Prebiotics, Probiotics, Synbiotics, and Postbiotics on the Human Gut Microbiome and Intestinal Integrity](https://doi.org/10.3390/jcm14113673). Smolinska S et al. *Journal of clinical medicine*, 2025.
 - [Gut microbiome signatures of vegan, vegetarian and omnivore diets and associated health outcomes across 21,561 individuals](https://doi.org/10.1038/s41564-024-01870-z). Fackelmann G et al. *Nature microbiology*, 2025.
+- [Metabolic dysfunction-associated steatotic liver disease and the gut microbiome: pathogenic insights and therapeutic innovations](https://doi.org/10.1172/jci186423). Schnabl B et al. *The Journal of clinical investigation*, 2025.
 - [The Detrimental Impact of Ultra-Processed Foods on the Human Gut Microbiome and Gut Barrier](https://doi.org/10.3390/nu17050859). Rondinella D et al. *Nutrients*, 2025.
 - [Plant exudates-driven microbiome recruitment and assembly facilitates plant health management](https://doi.org/10.1093/femsre/fuaf008). Yang CX et al. *FEMS microbiology reviews*, 2025.
 - [Understanding dysbiosis and resilience in the human gut microbiome: biomarkers, interventions, and challenges](https://doi.org/10.3389/fmicb.2025.1559521). Safarchi A et al. *Frontiers in microbiology*, 2025.
-- [Metabolic dysfunction-associated steatotic liver disease and the gut microbiome: pathogenic insights and therapeutic innovations](https://doi.org/10.1172/jci186423). Schnabl B et al. *The Journal of clinical investigation*, 2025.
 - [The microbiome in cancer](https://doi.org/10.1002/imt2.70070). Lin A et al. *iMeta*, 2025.
 - [Probiotics in Poultry: Unlocking Productivity Through Microbiome Modulation and Gut Health](https://doi.org/10.3390/microorganisms13020257). Naeem M et al. *Microorganisms*, 2025.
 - [Expanding the human gut microbiome atlas of Africa](https://doi.org/10.1038/s41586-024-08485-8). Maghini DG et al. *Nature*, 2025.
@@ -1786,6 +1786,7 @@ Everything on [aliquome.github.io](https://aliquome.github.io/), as plain lists.
 - [The gut microbiome and cancer response to immune checkpoint inhibitors](https://doi.org/10.1172/jci184321). Gazzaniga FS et al. *The Journal of clinical investigation*, 2025.
 - [Gut microbiome-mediated health effects of fiber and polyphenol-rich dietary interventions](https://doi.org/10.3389/fnut.2025.1647740). Meiners F et al. *Frontiers in nutrition*, 2025.
 - [Advancing Gut Microbiome Research: The Shift from Metagenomics to Multi-Omics and Future Perspectives](https://doi.org/10.4014/jmb.2412.12001). Yang SY et al. *Journal of microbiology and biotechnology*, 2025.
+- [Metabolic modeling reveals a multi-level deregulation of host-microbiome metabolic networks in IBD](https://doi.org/10.1038/s41467-025-60233-2). Taubenheim J et al. *Nature communications*, 2025.
 - [The regulatory framework for microbiome-based therapies: insights into European regulatory developments](https://doi.org/10.1038/s41522-025-00683-0). Rodriguez J et al. *NPJ biofilms and microbiomes*, 2025.
 - [Early life gut microbiome and its impact on childhood health and chronic conditions](https://doi.org/10.1080/19490976.2025.2463567). Nunez H et al. *Gut microbes*, 2025.
 - [Microbiome-metabolome dynamics associated with impaired glucose control and responses to lifestyle changes](https://doi.org/10.1038/s41591-025-03642-6). Wu H et al. *Nature medicine*, 2025.
@@ -1801,7 +1802,6 @@ Everything on [aliquome.github.io](https://aliquome.github.io/), as plain lists.
 - [Gut microbiome-driven colorectal cancer via immune, metabolic, neural, and endocrine axes reprogramming](https://doi.org/10.1038/s41522-025-00883-8). Bautista J et al. *NPJ biofilms and microbiomes*, 2026.
 - [The Oral-Gut Microbiome-Brain Axis in Cognition](https://doi.org/10.3390/microorganisms13040814). Adil NA et al. *Microorganisms*, 2025.
 - [EasyMetagenome: A user-friendly and flexible pipeline for shotgun metagenomic analysis in microbiome research](https://doi.org/10.1002/imt2.70001). Bai D et al. *iMeta*, 2025.
-- [Deep learning in microbiome analysis: a comprehensive review of neural network models](https://doi.org/10.3389/fmicb.2024.1516667). Przymus P et al. *Frontiers in microbiology*, 2024.
 
 </details>
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:20:14Z",
+  "generated_at": "2026-12-27T10:34:20Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -445,6 +445,30 @@
           "url": "https://doi.org/10.1093/bioinformatics/btx713"
         },
         {
+          "id": "MED:28605751",
+          "title": "Improved maize reference genome with single-molecule technologies.",
+          "method": "",
+          "authors": "Jiao Y, Peluso P, Shi J, Liang T, Stitzer MC, Wang B, Campbell MS, Stein JC, Wei X, Chin CS, Guill K, Regulski M, Kumari S, Olson A, Gent J, Schneider KL, Wolfgruber TK, May MR, Springer NM, Antoniou E, McCombie WR, Presting GG, McMullen M, Ross-Ibarra J, Dawe RK, Hastie A, Rank DR, Ware D.",
+          "journal": "Nature",
+          "year": "2017",
+          "date": "2017-06-12",
+          "doi": "10.1038/nature22971",
+          "cited": 998,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC7052699?pdf=render",
+          "keywords": [],
+          "tasks": [
+            "assembly",
+            "annotation"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Complete and accurate reference genomes and annotations provide fundamental tools for characterization of genetic and functional variation. These resources facilitate the determination of biological processes and support translation of research findings into improved and sustainable agricultural technologies. Many reference genomes for crop plants have been generated over the past decade, but these genomes are often fragmented and missing complex repeat regions. Here we report the assembly and annotation of a reference genome of maize, a genetic and agricultural model species, using single-molecule real-time sequencing and high-resolution optical mapping. Relative to the previous reference genome, our assembly features a 52-fold increase in contig length and notable improvements in the assembly of intergenic spaces and centromeres. Characterization of the repetitive portion of the genome revealed more than 130,000 intact transposable elements, allowing us to identify transposable element lineage expansions that are unique to maize. Gene annotations were updated using 111,000 full-length transcripts obtained by single-molecule real-time sequencing. In addition, comparative optical mapping of two other inbred maize lines revealed a prevalence of deletions in regions of low gene density and maize lineage-specific genes.",
+          "url": "https://doi.org/10.1038/nature22971"
+        },
+        {
           "id": "MED:17145706",
           "title": "The TIGR Rice Genome Annotation Resource: improvements and new features.",
           "method": "",
@@ -469,30 +493,6 @@
           ],
           "abstract": "In The Institute for Genomic Research Rice Genome Annotation project (http://rice.tigr.org), we have continued to update the rice genome sequence with new data and improve the quality of the annotation. In our current release of annotation (Release 4.0; January 12, 2006), we have identified 42,653 non-transposable element-related genes encoding 49,472 gene models as a result of the detection of alternative splicing. We have refined our identification methods for transposable element-related genes resulting in 13,237 genes that are related to transposable elements. Through incorporation of multiple transcript and proteomic expression data sets, we have been able to annotate 24 799 genes (31,739 gene models), representing approximately 50% of the total gene models, as expressed in the rice genome. All structural and functional annotation is viewable through our Rice Genome Browser which currently supports 59 tracks. Enhanced data access is available through web interfaces, FTP downloads and a Data Extractor tool developed in order to support discrete dataset downloads.",
           "url": "https://doi.org/10.1093/nar/gkl976"
-        },
-        {
-          "id": "MED:28605751",
-          "title": "Improved maize reference genome with single-molecule technologies.",
-          "method": "",
-          "authors": "Jiao Y, Peluso P, Shi J, Liang T, Stitzer MC, Wang B, Campbell MS, Stein JC, Wei X, Chin CS, Guill K, Regulski M, Kumari S, Olson A, Gent J, Schneider KL, Wolfgruber TK, May MR, Springer NM, Antoniou E, McCombie WR, Presting GG, McMullen M, Ross-Ibarra J, Dawe RK, Hastie A, Rank DR, Ware D.",
-          "journal": "Nature",
-          "year": "2017",
-          "date": "2017-06-12",
-          "doi": "10.1038/nature22971",
-          "cited": 978,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC7052699?pdf=render",
-          "keywords": [],
-          "tasks": [
-            "assembly",
-            "annotation"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Complete and accurate reference genomes and annotations provide fundamental tools for characterization of genetic and functional variation. These resources facilitate the determination of biological processes and support translation of research findings into improved and sustainable agricultural technologies. Many reference genomes for crop plants have been generated over the past decade, but these genomes are often fragmented and missing complex repeat regions. Here we report the assembly and annotation of a reference genome of maize, a genetic and agricultural model species, using single-molecule real-time sequencing and high-resolution optical mapping. Relative to the previous reference genome, our assembly features a 52-fold increase in contig length and notable improvements in the assembly of intergenic spaces and centromeres. Characterization of the repetitive portion of the genome revealed more than 130,000 intact transposable elements, allowing us to identify transposable element lineage expansions that are unique to maize. Gene annotations were updated using 111,000 full-length transcripts obtained by single-molecule real-time sequencing. In addition, comparative optical mapping of two other inbred maize lines revealed a prevalence of deletions in regions of low gene density and maize lineage-specific genes.",
-          "url": "https://doi.org/10.1038/nature22971"
         },
         {
           "id": "MED:30864657",
@@ -1574,6 +1574,36 @@
           "url": "https://doi.org/10.1101/gr.279064.124"
         },
         {
+          "id": "MED:40210437",
+          "title": "Lake Malawi cichlid pangenome graph reveals extensive structural variation driven by transposable elements.",
+          "method": "",
+          "authors": "Quah FX, Almeida MV, Blumer M, Yuan CU, Fischer B, See K, Jackson B, Zatha R, Rusuwa B, Turner GF, Santos ME, Svardal H, Hemberg M, Durbin R, Miska E.",
+          "journal": "Genome research",
+          "year": "2025",
+          "date": "2025-05-02",
+          "doi": "10.1101/gr.279674.124",
+          "cited": 23,
+          "license": "cc by-nc",
+          "pdf": "http://genome.cshlp.org/content/early/2025/04/02/gr.279674.124.full.pdf",
+          "keywords": [
+            "Cichlids",
+            "DNA Transposable Elements",
+            "Genome",
+            "Genomic Structural Variation"
+          ],
+          "tasks": [
+            "assembly",
+            "pangenome",
+            "long-read"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Pangenome methods have the potential to uncover hitherto undiscovered sequences missing from established reference genomes, making them useful to study evolutionary and speciation processes in diverse organisms. The cichlid fishes of the East African Rift Lakes represent one of nature's most phenotypically diverse vertebrate radiations, but single-nucleotide polymorphism (SNP)-based studies have revealed little sequence difference, with 0.1%-0.25% pairwise divergence between Lake Malawi species. These were based on aligning short reads to a single linear reference genome and ignored the contribution of larger-scale structural variants (SVs). We constructed a pangenome graph that integrates six new and two existing long-read genome assemblies of Lake Malawi haplochromine cichlids. This graph intuitively represents complex and nested variation between the genomes and reveals that the SV landscape is dominated by large insertions, many exclusive to individual assemblies. The graph incorporates a substantial amount of extra sequence across seven species, the total size of which is 33.1% longer than that of a single cichlid genome. Approximately 4.73% to 9.86% of the assembly lengths are estimated as interspecies structural variation between cichlids, suggesting substantial genomic diversity underappreciated in SNP studies. Although coding regions remain highly conserved, our analysis uncovers a significant proportion of SV sequences as transposable element (TE) insertions, especially DNA, LINE, and LTR TEs. These findings underscore that the cichlid genome is shaped both by small-nucleotide mutations and large, TE-derived sequence alterations, both of which merit study to understand their interplay in cichlid evolution.",
+          "url": "https://doi.org/10.1101/gr.279674.124"
+        },
+        {
           "id": "MED:40664475",
           "title": "CGC1, a new reference genome for Caenorhabditis elegans.",
           "method": "",
@@ -1663,30 +1693,6 @@
           ],
           "abstract": "Background B chromosomes contribute to the genetic variation in numerous eukaryotes. Yet their genetic and epigenetic characteristics, as well as their effects on the host genome remain poorly understood. Results Here, we present a comprehensive genome assembly of diploid maize B73 with two copies of B chromosomes using long-read sequencing. We annotate a total of 1124 high-confidence protein-coding genes and 119,579,190 bp repeat elements representing 88.55% of the B chromosome assembly. Using CENH3 ChIP-seq data, we accurately determined the position of the B chromosome centromere, which features a unique monomer-composed satellite array distinct from that found on the chromosome arms. Our research provides detailed genetic and epigenetic maps of the B chromosome, shedding light on its molecular landscape, including DNA sequence composition, DNA methylation patterns, histone modifications, and R-loop distributions across various chromatin regions. Consistent with the cytological morphology of the B chromosome, the less condensed euchromatin regions displayed high levels of H3K4me3, H3K9ac, gene expression, and dense R-loop distributions. DNA methylation on the B chromosome was primarily observed at CG sites. The centromeric region is notably enriched with H3K4me3 and H3K9ac histone modifications and has lower CHG methylation compared to the pericentromeric regions. Moreover, our findings reveal that B chromosome accumulation affects R-loop formation on A chromosomes, and exerts tissue-specific influences on A chromosome gene expression. Conclusions The accurate assembly and detailed epigenetic maps of the maize B chromosome will help understand the drive mechanism, reveal its conflict with the host genome, and accelerate the construction of artificial chromosomes.",
           "url": "https://doi.org/10.1186/s13059-025-03517-6"
-        },
-        {
-          "id": "MED:39742300",
-          "title": "Pangenome and genome variation analyses of pigs unveil genomic facets for their adaptation and agronomic characteristics.",
-          "method": "",
-          "authors": "Li D, Wang Y, Yuan T, Cao M, He Y, Zhang L, Li X, Jiang Y, Li K, Sun J, Lv G, Su G, Wang Q, Pan Y, Li X, Jiang Y, Yang G, Groenen MAM, Derks MFL, Ding R, Ding X, Yu T.",
-          "journal": "iMeta",
-          "year": "2024",
-          "date": "2024-12-26",
-          "doi": "10.1002/imt2.257",
-          "cited": 22,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11683468?pdf=render",
-          "keywords": [],
-          "tasks": [
-            "assembly",
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "The development of a comprehensive pig graph pangenome assembly encompassing 27 genomes represents the most extensive collection of pig genomic data to date. Analysis of this pangenome reveals the critical role of structural variations in driving adaptation and defining breed-specific traits. Notably, the study identifies BTF3 as a key candidate gene governing intramuscular fat deposition and meat quality in pigs. These findings underscore the power of pangenome approaches in uncovering novel genomic features underlying economically important agricultural traits. Collectively, these results demonstrate the value of leveraging large-scale, multi-genome analyses for advancing our understanding of livestock genomes and accelerating genetic improvement.",
-          "url": "https://doi.org/10.1002/imt2.257"
         }
       ]
     },
@@ -13554,6 +13560,33 @@
           "url": "https://doi.org/10.1016/j.xgen.2025.101061"
         },
         {
+          "id": "MED:40931062",
+          "title": "Fluctuating DNA methylation tracks cancer evolution at clinical scale.",
+          "method": "",
+          "authors": "Gabbutt C, Duran-Ferrer M, Grant HE, Mallo D, Nadeu F, Househam J, Villamor N, Müller M, Heath S, Raineri E, Krali O, Nordlund J, Zenz T, Gut IG, Campo E, Lopez-Guillermo A, Fitzgibbon J, Barnes CP, Shibata D, Martin-Subero JI, Graham TA.",
+          "journal": "Nature",
+          "year": "2025",
+          "date": "2025-09-10",
+          "doi": "10.1038/s41586-025-09374-4",
+          "cited": 34,
+          "license": "cc by-nc-nd",
+          "pdf": "https://www.nature.com/articles/s41586-025-09374-4.pdf",
+          "keywords": [
+            "Neoplasms",
+            "Evolution, Molecular",
+            "DNA Methylation"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Cancer development and response to treatment are evolutionary processes 1,2 , but characterizing evolutionary dynamics at a clinically meaningful scale has remained challenging 3 . Here we develop a new methodology called EVOFLUx, based on natural DNA methylation barcodes fluctuating over time 4 , that quantitatively infers evolutionary dynamics using only a bulk tumour methylation profile as input. We apply EVOFLUx to 1,976 well-characterized lymphoid cancer samples spanning a broad spectrum of diseases and show that initial tumour growth rate, malignancy age and epimutation rates vary by orders of magnitude across disease types. We measure that subclonal selection occurs only infrequently within bulk samples and detect occasional examples of multiple independent primary tumours. Clinically, we observe faster initial tumour growth in more aggressive disease subtypes, and that evolutionary histories are strong independent prognostic factors in two series of chronic lymphocytic leukaemia. Using EVOFLUx for phylogenetic analyses of aggressive Richter-transformed chronic lymphocytic leukaemia samples detected that the seed of the transformed clone existed decades before presentation. Orthogonal verification of EVOFLUx inferences is provided using additional genetic data, including long-read nanopore sequencing, and clinical variables. Collectively, we show how widely available, low-cost bulk DNA methylation data precisely measure cancer evolutionary dynamics, and provides new insights into cancer biology and clinical behaviour.",
+          "url": "https://doi.org/10.1038/s41586-025-09374-4"
+        },
+        {
           "id": "MED:40082405",
           "title": "Enhancer transcription profiling reveals an enhancer RNA-driven ferroptosis and new therapeutic opportunities in prostate cancer.",
           "method": "",
@@ -13733,33 +13766,6 @@
           ],
           "abstract": "We have recently developed a machine learning classifier that enables fast, accurate, and affordable classification of brain tumors based on genome-wide DNA methylation profiles that is widely employed in the clinic. Neuro-oncology research would benefit greatly from understanding the underlying artificial intelligence decision process, which currently remains unclear. Here, we describe an interpretable framework to explain the classifier's decisions. We show that functional genomic regions of various sizes are predominantly employed to distinguish between different tumor classes, ranging from enhancers and CpG islands to large-scale heterochromatic domains. We detect a high degree of genomic redundancy, with many genes distinguishing individual tumor classes, explaining the robustness of the classifier and revealing potential targets for further therapeutic investigation. We anticipate that our resource will build up trust in machine learning in clinical settings, foster biomarker discovery and development of compact point-of-care assays, and enable further epigenome research of brain tumors. Our interpretable framework is accessible to the research community via an interactive web application ( https://hovestadtlab.shinyapps.io/shinyMNP/ ).",
           "url": "https://doi.org/10.1038/s41467-025-57078-0"
-        },
-        {
-          "id": "MED:40931062",
-          "title": "Fluctuating DNA methylation tracks cancer evolution at clinical scale.",
-          "method": "",
-          "authors": "Gabbutt C, Duran-Ferrer M, Grant HE, Mallo D, Nadeu F, Househam J, Villamor N, Müller M, Heath S, Raineri E, Krali O, Nordlund J, Zenz T, Gut IG, Campo E, Lopez-Guillermo A, Fitzgibbon J, Barnes CP, Shibata D, Martin-Subero JI, Graham TA.",
-          "journal": "Nature",
-          "year": "2025",
-          "date": "2025-09-10",
-          "doi": "10.1038/s41586-025-09374-4",
-          "cited": 30,
-          "license": "cc by-nc-nd",
-          "pdf": "https://www.nature.com/articles/s41586-025-09374-4.pdf",
-          "keywords": [
-            "Neoplasms",
-            "Evolution, Molecular",
-            "DNA Methylation"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Cancer development and response to treatment are evolutionary processes 1,2 , but characterizing evolutionary dynamics at a clinically meaningful scale has remained challenging 3 . Here we develop a new methodology called EVOFLUx, based on natural DNA methylation barcodes fluctuating over time 4 , that quantitatively infers evolutionary dynamics using only a bulk tumour methylation profile as input. We apply EVOFLUx to 1,976 well-characterized lymphoid cancer samples spanning a broad spectrum of diseases and show that initial tumour growth rate, malignancy age and epimutation rates vary by orders of magnitude across disease types. We measure that subclonal selection occurs only infrequently within bulk samples and detect occasional examples of multiple independent primary tumours. Clinically, we observe faster initial tumour growth in more aggressive disease subtypes, and that evolutionary histories are strong independent prognostic factors in two series of chronic lymphocytic leukaemia. Using EVOFLUx for phylogenetic analyses of aggressive Richter-transformed chronic lymphocytic leukaemia samples detected that the seed of the transformed clone existed decades before presentation. Orthogonal verification of EVOFLUx inferences is provided using additional genetic data, including long-read nanopore sequencing, and clinical variables. Collectively, we show how widely available, low-cost bulk DNA methylation data precisely measure cancer evolutionary dynamics, and provides new insights into cancer biology and clinical behaviour.",
-          "url": "https://doi.org/10.1038/s41586-025-09374-4"
         }
       ]
     },
@@ -16410,6 +16416,33 @@
           "url": "https://doi.org/10.1038/s41564-024-01870-z"
         },
         {
+          "id": "MED:40166938",
+          "title": "Metabolic dysfunction-associated steatotic liver disease and the gut microbiome: pathogenic insights and therapeutic innovations.",
+          "method": "",
+          "authors": "Schnabl B, Damman CJ, Carr RM.",
+          "journal": "The Journal of clinical investigation",
+          "year": "2025",
+          "date": "2025-04-01",
+          "doi": "10.1172/jci186423",
+          "cited": 118,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11957707?pdf=render",
+          "keywords": [
+            "Fatty Liver",
+            "Dysbiosis",
+            "Gastrointestinal Microbiome"
+          ],
+          "tasks": [
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a major cause of liver disease worldwide, and our understanding of its pathogenesis continues to evolve. MASLD progresses from steatosis to steatohepatitis, fibrosis, and cirrhosis, and this Review explores how the gut microbiome and their metabolites contribute to MASLD pathogenesis. We explore the complexity and importance of the intestinal barrier function and how disruptions of the intestinal barrier and dysbiosis work in concert to promote the onset and progression of MASLD. The Review focuses on specific bacterial, viral, and fungal communities that impact the trajectory of MASLD and how specific metabolites (including ethanol, bile acids, short chain fatty acids, and other metabolites) contribute to disease pathogenesis. Finally, we underscore how knowledge of the interaction between gut microbes and the intestinal barrier may be leveraged for MASLD microbial-based therapeutics. Here, we include a discussion of the therapeutic potential of prebiotics, probiotics, postbiotics, and microbial-derived metabolites.",
+          "url": "https://doi.org/10.1172/jci186423"
+        },
+        {
           "id": "MED:40077728",
           "title": "The Detrimental Impact of Ultra-Processed Foods on the Human Gut Microbiome and Gut Barrier.",
           "method": "",
@@ -16499,33 +16532,6 @@
           ],
           "abstract": "The healthy gut microbiome is important in maintaining health and preventing various chronic and metabolic diseases through interactions with the host via different gut-organ axes, such as the gut-brain, gut-liver, gut-immune, and gut-lung axes. The human gut microbiome is relatively stable, yet can be influenced by numerous factors, such as diet, infections, chronic diseases, and medications which may disrupt its composition and function. Therefore, microbial resilience is suggested as one of the key characteristics of a healthy gut microbiome in humans. However, our understanding of its definition and indicators remains unclear due to insufficient experimental data. Here, we review the impact of key drivers including intrinsic and extrinsic factors such as diet and antibiotics on the human gut microbiome. Additionally, we discuss the concept of a resilient gut microbiome and highlight potential biomarkers including diversity indices and some bacterial taxa as recovery-associated bacteria, resistance genes, antimicrobial peptides, and functional flexibility. These biomarkers can facilitate the identification and prediction of healthy and resilient microbiomes, particularly in precision medicine, through diagnostic tools or machine learning approaches especially after antimicrobial medications that may cause stable dysbiosis. Furthermore, we review current nutrition intervention strategies to maximize microbial resilience, the challenges in investigating microbiome resilience, and future directions in this field of research.",
           "url": "https://doi.org/10.3389/fmicb.2025.1559521"
-        },
-        {
-          "id": "MED:40166938",
-          "title": "Metabolic dysfunction-associated steatotic liver disease and the gut microbiome: pathogenic insights and therapeutic innovations.",
-          "method": "",
-          "authors": "Schnabl B, Damman CJ, Carr RM.",
-          "journal": "The Journal of clinical investigation",
-          "year": "2025",
-          "date": "2025-04-01",
-          "doi": "10.1172/jci186423",
-          "cited": 103,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11957707?pdf=render",
-          "keywords": [
-            "Fatty Liver",
-            "Dysbiosis",
-            "Gastrointestinal Microbiome"
-          ],
-          "tasks": [
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a major cause of liver disease worldwide, and our understanding of its pathogenesis continues to evolve. MASLD progresses from steatosis to steatohepatitis, fibrosis, and cirrhosis, and this Review explores how the gut microbiome and their metabolites contribute to MASLD pathogenesis. We explore the complexity and importance of the intestinal barrier function and how disruptions of the intestinal barrier and dysbiosis work in concert to promote the onset and progression of MASLD. The Review focuses on specific bacterial, viral, and fungal communities that impact the trajectory of MASLD and how specific metabolites (including ethanol, bile acids, short chain fatty acids, and other metabolites) contribute to disease pathogenesis. Finally, we underscore how knowledge of the interaction between gut microbes and the intestinal barrier may be leveraged for MASLD microbial-based therapeutics. Here, we include a discussion of the therapeutic potential of prebiotics, probiotics, postbiotics, and microbial-derived metabolites.",
-          "url": "https://doi.org/10.1172/jci186423"
         },
         {
           "id": "MED:41112042",
@@ -16727,6 +16733,35 @@
           ],
           "abstract": "The gut microbiome, a dynamic and integral component of human health, has co-evolved with its host, playing essential roles in metabolism, immunity, and disease prevention. Traditional microbiome studies, primarily focused on microbial composition, have provided limited insights into the functional and mechanistic interactions between microbiota and their host. The advent of multi-omics technologies has transformed microbiome research by integrating genomics, transcriptomics, proteomics, and metabolomics, offering a comprehensive, systems-level understanding of microbial ecology and host-microbiome interactions. These advances have propelled innovations in personalized medicine, enabling more precise diagnostics and targeted therapeutic strategies. This review highlights recent breakthroughs in microbiome research, demonstrating how these approaches have elucidated microbial functions and their implications for health and disease. Additionally, it underscores the necessity of standardizing multi-omics methodologies, conducting large-scale cohort studies, and developing novel platforms for mechanistic studies, which are critical steps toward translating microbiome research into clinical applications and advancing precision medicine.",
           "url": "https://doi.org/10.4014/jmb.2412.12001"
+        },
+        {
+          "id": "MED:40456745",
+          "title": "Metabolic modeling reveals a multi-level deregulation of host-microbiome metabolic networks in IBD.",
+          "method": "IBD",
+          "authors": "Taubenheim J, Kadibalban AS, Zimmermann J, Taubenheim C, Tran F, Schreiber S, Rosenstiel P, Aden K, Kaleta C.",
+          "journal": "Nature communications",
+          "year": "2025",
+          "date": "2025-06-02",
+          "doi": "10.1038/s41467-025-60233-2",
+          "cited": 66,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12130198?pdf=render",
+          "keywords": [
+            "Inflammatory Bowel Diseases",
+            "Metabolic Networks and Pathways",
+            "Gastrointestinal Microbiome",
+            "Host Microbial Interactions"
+          ],
+          "tasks": [
+            "profiling",
+            "functional"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Inflammatory bowel diseases (IBDs) are chronic disorders involving dysregulated immune responses. Despite the role of disrupted host-microbial interaction in the pathophysiology of IBD, the underlying metabolic principles are not fully understood. We densely profiled microbiome, transcriptome and metabolome signatures from longitudinal IBD cohorts before and after advanced drug therapy initiation and reconstructed metabolic models of the gut microbiome and the host intestine to study host-microbiome metabolic cross-talk in the context of inflammation. Here, we identified concomitant changes in metabolic activity across data layers involving NAD, amino acid, one-carbon and phospholipid metabolism. In particular on the host level, elevated tryptophan catabolism depleted circulating tryptophan, thereby impairing NAD biosynthesis. Reduced host transamination reactions disrupted nitrogen homeostasis and polyamine/glutathione metabolism. The suppressed one-carbon cycle in patient tissues altered phospholipid profiles due to limited choline availability. Simultaneously, microbiome metabolic shifts in NAD, amino acid and polyamine metabolism exacerbated these host metabolic imbalances. Leveraging host and microbe metabolic models, we predicted dietary interventions remodeling the microbiome to restore metabolic homeostasis, suggesting novel therapeutic strategies for IBD.",
+          "url": "https://doi.org/10.1038/s41467-025-60233-2"
         },
         {
           "id": "MED:40155609",
@@ -17172,36 +17207,6 @@
           ],
           "abstract": "Shotgun metagenomics has become a pivotal technology in microbiome research, enabling in-depth analysis of microbial communities at both the high-resolution taxonomic and functional levels. This approach provides valuable insights of microbial diversity, interactions, and their roles in health and disease. However, the complexity of data processing and the need for reproducibility pose significant challenges to researchers. To address these challenges, we developed EasyMetagenome, a user-friendly pipeline that supports multiple analysis methods, including quality control and host removal, read-based, assembly-based, and binning, along with advanced genome analysis. The pipeline also features customizable settings, comprehensive data visualizations, and detailed parameter explanations, ensuring its adaptability across a wide range of data scenarios. Looking forward, we aim to refine the pipeline by addressing host contamination issues, optimizing workflows for third-generation sequencing data, and integrating emerging technologies like deep learning and network analysis, to further enhance microbiome insights and data accuracy. EasyMetageonome is freely available at https://github.com/YongxinLiu/EasyMetagenome.",
           "url": "https://doi.org/10.1002/imt2.70001"
-        },
-        {
-          "id": "MED:39911715",
-          "title": "Deep learning in microbiome analysis: a comprehensive review of neural network models.",
-          "method": "",
-          "authors": "Przymus P, Rykaczewski K, Martín-Segura A, Truu J, Carrillo De Santa Pau E, Kolev M, Naskinova I, Gruca A, Sampri A, Frohme M, Nechyporenko A.",
-          "journal": "Frontiers in microbiology",
-          "year": "2024",
-          "date": "2025-01-22",
-          "doi": "10.3389/fmicb.2024.1516667",
-          "cited": 54,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11794229?pdf=render",
-          "keywords": [
-            "Classification",
-            "Clustering",
-            "Microbiome",
-            "Natural Language Processing",
-            "Deep Learning"
-          ],
-          "tasks": [
-            "profiling",
-            "functional"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Microbiome research, the study of microbial communities in diverse environments, has seen significant advances due to the integration of deep learning (DL) methods. These computational techniques have become essential for addressing the inherent complexity and high-dimensionality of microbiome data, which consist of different types of omics datasets. Deep learning algorithms have shown remarkable capabilities in pattern recognition, feature extraction, and predictive modeling, enabling researchers to uncover hidden relationships within microbial ecosystems. By automating the detection of functional genes, microbial interactions, and host-microbiome dynamics, DL methods offer unprecedented precision in understanding microbiome composition and its impact on health, disease, and the environment. However, despite their potential, deep learning approaches face significant challenges in microbiome research. Additionally, the biological variability in microbiome datasets requires tailored approaches to ensure robust and generalizable outcomes. As microbiome research continues to generate vast and complex datasets, addressing these challenges will be crucial for advancing microbiological insights and translating them into practical applications with DL. This review provides an overview of different deep learning models in microbiome research, discussing their strengths, practical uses, and implications for future studies. We examine how these models are being applied to solve key problems and highlight potential pathways to overcome current limitations, emphasizing the transformative impact DL could have on the field moving forward.",
-          "url": "https://doi.org/10.3389/fmicb.2024.1516667"
         }
       ]
     },
@@ -17302,7 +17307,7 @@
           "year": "2007",
           "date": "2007-10-02",
           "doi": "10.1186/1472-6807-7-64",
-          "cited": 169,
+          "cited": 173,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC2174481?pdf=render",
           "keywords": [
