@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:16:43Z",
+  "generated_at": "2027-01-01T11:24:57Z",
   "source": "Europe PMC REST API",
   "rule": "For each field, the 30 most cited open-access papers of all time and the 30 most cited of the last 24 months that match the field query. Tasks come from keyword patterns; datasets are databases and datasets named in the title, abstract or keywords.",
   "fields": [
@@ -696,8 +696,8 @@
             "De Novo Assembly",
             "Structural Variations",
             "Third-generation Sequencing",
-            "Molecular Clinical Diagnostics",
             "Oxford Nanopore Minion Device",
+            "Molecular Clinical Diagnostics",
             "Genome, Human"
           ],
           "tasks": [
@@ -1513,38 +1513,6 @@
           "url": "https://doi.org/10.1186/s13059-025-03487-9"
         },
         {
-          "id": "MED:39745367",
-          "title": "Decomposition of the pangenome matrix reveals a structure in gene distribution in the Escherichia coli species.",
-          "method": "",
-          "authors": "Chauhan SM, Ardalani O, Hyun JC, Monk JM, Phaneuf PV, Palsson BO.",
-          "journal": "mSphere",
-          "year": "2025",
-          "date": "2024-12-31",
-          "doi": "10.1128/msphere.00532-24",
-          "cited": 25,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11774025?pdf=render",
-          "keywords": [
-            "Shigella",
-            "Genome analysis",
-            "Genomics",
-            "computational biology",
-            "typing",
-            "Escherichia Coli",
-            "Escherichia coli",
-            "Genome, Bacterial"
-          ],
-          "tasks": [
-            "pangenome"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Thousands of complete genome sequences for strains of a species that are now available enable the advancement of pangenome analytics to a new level of sophistication. We collected 2,377 publicly available complete genomes of Escherichia coli for detailed pangenome analysis. The core genome and accessory genomes consisted of 2,398 and 5,182 genes, respectively. We developed a machine learning approach to define the accessory genes characterizing the major phylogroups of E. coli plus Shigella : A, B1, B2, C, D, E, F, G, and Shigella . The analysis resulted in a detailed structure of the genetic basis of the phylogroups' differential traits. This pangenome structure was largely consistent with a housekeeping-gene-based MLST distribution, sequence-based Mash distance, and the Clermont quadruplex classification. The rare genome (consisting of genes found in Importance The comprehensive analysis of the pangenome of Escherichia coli presented in this study marks a significant advancement in understanding bacterial genetic diversity. By employing machine learning techniques to analyze 2,377 complete E. coli genomes, the study provides a detailed mapping of core, accessory, and rare genes. This approach reveals the genetic basis for differential traits across phylogroups, offering insights into pathogenicity, antibiotic resistance, and evolutionary adaptations. The findings enhance the potential for genome-based diagnostics and pave the way for future studies aimed at achieving a global genetic definition of bacterial phylogeny.",
-          "url": "https://doi.org/10.1128/msphere.00532-24"
-        },
-        {
           "id": "MED:39694857",
           "title": "Taurine pangenome uncovers a segmental duplication upstream of KIT associated with depigmentation in white-headed cattle.",
           "method": "",
@@ -1693,6 +1661,40 @@
           ],
           "abstract": "Background B chromosomes contribute to the genetic variation in numerous eukaryotes. Yet their genetic and epigenetic characteristics, as well as their effects on the host genome remain poorly understood. Results Here, we present a comprehensive genome assembly of diploid maize B73 with two copies of B chromosomes using long-read sequencing. We annotate a total of 1124 high-confidence protein-coding genes and 119,579,190 bp repeat elements representing 88.55% of the B chromosome assembly. Using CENH3 ChIP-seq data, we accurately determined the position of the B chromosome centromere, which features a unique monomer-composed satellite array distinct from that found on the chromosome arms. Our research provides detailed genetic and epigenetic maps of the B chromosome, shedding light on its molecular landscape, including DNA sequence composition, DNA methylation patterns, histone modifications, and R-loop distributions across various chromatin regions. Consistent with the cytological morphology of the B chromosome, the less condensed euchromatin regions displayed high levels of H3K4me3, H3K9ac, gene expression, and dense R-loop distributions. DNA methylation on the B chromosome was primarily observed at CG sites. The centromeric region is notably enriched with H3K4me3 and H3K9ac histone modifications and has lower CHG methylation compared to the pericentromeric regions. Moreover, our findings reveal that B chromosome accumulation affects R-loop formation on A chromosomes, and exerts tissue-specific influences on A chromosome gene expression. Conclusions The accurate assembly and detailed epigenetic maps of the maize B chromosome will help understand the drive mechanism, reveal its conflict with the host genome, and accelerate the construction of artificial chromosomes.",
           "url": "https://doi.org/10.1186/s13059-025-03517-6"
+        },
+        {
+          "id": "MED:40910469",
+          "title": "The Mycobacterium tuberculosis complex pangenome is small and shaped by sub-lineage-specific regions of difference.",
+          "method": "",
+          "authors": "Behruznia M, Marin M, Whiley DJ, Farhat MR, Thomas JC, Domingo-Sananes MR, Meehan CJ.",
+          "journal": "eLife",
+          "year": "2025",
+          "date": "2025-09-05",
+          "doi": "10.7554/elife.97870",
+          "cited": 21,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12413193?pdf=render",
+          "keywords": [
+            "Mycobacterium tuberculosis",
+            "Microbiology",
+            "Virulence",
+            "Infectious disease",
+            "Evolutionary Biology",
+            "Lineages",
+            "Pangenome",
+            "Mycobacterium tuberculosis",
+            "Genome, Bacterial",
+            "Genetic Variation"
+          ],
+          "tasks": [
+            "pangenome"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "The Mycobacterium tuberculosis complex (MTBC) is a group of bacteria causing tuberculosis (TB) in humans and animals. Understanding MTBC genetic diversity is crucial for insights into its adaptation and traits related to survival, virulence, and antibiotic resistance. While it is known that within-MTBC diversity is characterised by large deletions found only in certain lineages (regions of difference [RDs]), a comprehensive pangenomic analysis incorporating both coding and non-coding regions remains unexplored. We utilised a curated dataset representing various MTBC genomes, including under-represented lineages, to quantify the full diversity of the MTBC pangenome. The MTBC was found to have a small, closed pangenome with distinct genomic features and RDs both between lineages (as previously known) and between sub-lineages. The accessory genome was identified to be a product of genome reduction, showing both divergent and convergent deletions. This variation has implications for traits like virulence, drug resistance, and metabolism. The study provides a comprehensive understanding of the MTBC pangenome, highlighting the importance of genome reduction in its evolution, and underlines the significance of genomic variations in determining the pathogenic traits of different MTBC lineages.",
+          "url": "https://doi.org/10.7554/elife.97870"
         }
       ]
     },
@@ -4165,29 +4167,34 @@
           "url": "https://doi.org/10.1186/s13045-019-0818-2"
         },
         {
-          "id": "MED:36973407",
-          "title": "Nucleotide metabolism: a pan-cancer metabolic dependency.",
-          "method": "Nucleotide metabolism",
-          "authors": "Mullen NJ, Singh PK.",
-          "journal": "Nature reviews. Cancer",
-          "year": "2023",
-          "date": "2023-03-27",
-          "doi": "10.1038/s41568-023-00557-7",
-          "cited": 477,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC10041518?pdf=render",
+          "id": "MED:21930502",
+          "title": "International Cancer Genome Consortium Data Portal--a one-stop shop for cancer genomics data.",
+          "method": "",
+          "authors": "Zhang J, Baran J, Cros A, Guberman JM, Haider S, Hsu J, Liang Y, Rivkin E, Wang J, Whitty B, Wong-Erasmus M, Yao L, Kasprzyk A.",
+          "journal": "Database : the journal of biological databases and curation",
+          "year": "2011",
+          "date": "2011-09-19",
+          "doi": "10.1093/database/bar026",
+          "cited": 479,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC3263593?pdf=render",
           "keywords": [
-            "Neoplasms"
+            "Genomics",
+            "Database Management Systems",
+            "Databases, Factual"
           ],
           "tasks": [
-            "drug-response"
+            "somatic",
+            "subtyping"
           ],
-          "datasets": [],
+          "datasets": [
+            "db:gdc"
+          ],
           "lists": [
             "classic"
           ],
-          "abstract": "Metabolic alterations are a key hallmark of cancer cells, and the augmented synthesis and use of nucleotide triphosphates is a critical and universal metabolic dependency of cancer cells across different cancer types and genetic backgrounds. Many of the aggressive behaviours of cancer cells, including uncontrolled proliferation, chemotherapy resistance, immune evasion and metastasis, rely heavily on augmented nucleotide metabolism. Furthermore, most of the known oncogenic drivers upregulate nucleotide biosynthetic capacity, suggesting that this phenotype is a prerequisite for cancer initiation and progression. Despite the wealth of data demonstrating the efficacy of nucleotide synthesis inhibitors in preclinical cancer models and the well-established clinical use of these drugs in certain cancer settings, the full potential of these agents remains unrealized. In this Review, we discuss recent studies that have generated mechanistic insights into the diverse biological roles of hyperactive cancer cell nucleotide metabolism. We explore opportunities for combination therapies that are highlighted by these recent advances and detail key questions that remain to be answered, with the goal of informing urgently warranted future studies.",
-          "url": "https://doi.org/10.1038/s41568-023-00557-7"
+          "abstract": "The International Cancer Genome Consortium (ICGC) is a collaborative effort to characterize genomic abnormalities in 50 different cancer types. To make this data available, the ICGC has created the ICGC Data Portal. Powered by the BioMart software, the Data Portal allows each ICGC member institution to manage and maintain its own databases locally, while seamlessly presenting all the data in a single access point for users. The Data Portal currently contains data from 24 cancer projects, including ICGC, The Cancer Genome Atlas (TCGA), Johns Hopkins University, and the Tumor Sequencing Project. It consists of 3478 genomes and 13 cancer types and subtypes. Available open access data types include simple somatic mutations, copy number alterations, structural rearrangements, gene expression, microRNAs, DNA methylation and exon junctions. Additionally, simple germline variations are available as controlled access data. The Data Portal uses a web-based graphical user interface (GUI) to offer researchers multiple ways to quickly and easily search and analyze the available data. The web interface can assist in constructing complicated queries across multiple data sets. Several application programming interfaces are also available for programmatic access. Here we describe the organization, functionality, and capabilities of the ICGC Data Portal.",
+          "url": "https://doi.org/10.1093/database/bar026"
         },
         {
           "id": "MED:40236779",
@@ -5783,6 +5790,33 @@
           "url": "https://doi.org/10.15252/msb.20188746"
         },
         {
+          "id": "MED:34321199",
+          "title": "A single-cell type transcriptomics map of human tissues.",
+          "method": "",
+          "authors": "Karlsson M, Zhang C, Méar L, Zhong W, Digre A, Katona B, Sjöstedt E, Butler L, Odeberg J, Dusart P, Edfors F, Oksvold P, von Feilitzen K, Zwahlen M, Arif M, Altay O, Li X, Ozcan M, Mardinoglu A, Fagerberg L, Mulder J, Luo Y, Ponten F, Uhlén M, Lindskog C.",
+          "journal": "Science advances",
+          "year": "2021",
+          "date": "2021-07-28",
+          "doi": "10.1126/sciadv.abh2169",
+          "cited": 1858,
+          "license": "cc by-nc",
+          "pdf": "https://europepmc.org/articles/PMC8318366?pdf=render",
+          "keywords": [
+            "Proteome",
+            "Transcriptome"
+          ],
+          "tasks": [
+            "clustering",
+            "spatial"
+          ],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Advances in molecular profiling have opened up the possibility to map the expression of genes in cells, tissues, and organs in the human body. Here, we combined single-cell transcriptomics analysis with spatial antibody-based protein profiling to create a high-resolution single-cell type map of human tissues. An open access atlas has been launched to allow researchers to explore the expression of human protein-coding genes in 192 individual cell type clusters. An expression specificity classification was performed to determine the number of genes elevated in each cell type, allowing comparisons with bulk transcriptomics data. The analysis highlights distinct expression clusters corresponding to cell types sharing similar functions, both within the same organs and between organs.",
+          "url": "https://doi.org/10.1126/sciadv.abh2169"
+        },
+        {
           "id": "MED:33367645",
           "title": "SoupX removes ambient RNA contamination from droplet-based single-cell RNA sequencing data.",
           "method": "",
@@ -5887,31 +5921,6 @@
           ],
           "abstract": "Motivation Single-cell RNA sequencing (scRNA-seq) is increasingly used to study gene expression at the level of individual cells. However, preparing raw sequence data for further analysis is not a straightforward process. Biases, artifacts and other sources of unwanted variation are present in the data, requiring substantial time and effort to be spent on pre-processing, quality control (QC) and normalization. Results We have developed the R/Bioconductor package scater to facilitate rigorous pre-processing, quality control, normalization and visualization of scRNA-seq data. The package provides a convenient, flexible workflow to process raw sequencing reads into a high-quality expression dataset ready for downstream analysis. scater provides a rich suite of plotting tools for single-cell data and a flexible data structure that is compatible with existing tools and can be used as infrastructure for future software development. Availability and implementation The open-source code, along with installation instructions, vignettes and case studies, is available through Bioconductor at http://bioconductor.org/packages/scater . Contact davis@ebi.ac.uk. Supplementary information Supplementary data are available at Bioinformatics online.",
           "url": "https://doi.org/10.1093/bioinformatics/btw777"
-        },
-        {
-          "id": "MED:31597160",
-          "title": "Resolving the fibrotic niche of human liver cirrhosis at single-cell level.",
-          "method": "",
-          "authors": "Ramachandran P, Dobie R, Wilson-Kanamori JR, Dora EF, Henderson BEP, Luu NT, Portman JR, Matchett KP, Brice M, Marwick JA, Taylor RS, Efremova M, Vento-Tormo R, Carragher NO, Kendall TJ, Fallowfield JA, Harrison EM, Mole DJ, Wigmore SJ, Newsome PN, Weston CJ, Iredale JP, Tacke F, Pollard JW, Ponting CP, Marioni JC, Teichmann SA, Henderson NC.",
-          "journal": "Nature",
-          "year": "2019",
-          "date": "2019-10-09",
-          "doi": "10.1038/s41586-019-1631-3",
-          "cited": 1753,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC6876711?pdf=render",
-          "keywords": [
-            "Single-Cell Analysis"
-          ],
-          "tasks": [
-            "trajectory"
-          ],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Liver cirrhosis is a major cause of death worldwide and is characterized by extensive fibrosis. There are currently no effective antifibrotic therapies available. To obtain a better understanding of the cellular and molecular mechanisms involved in disease pathogenesis and enable the discovery of therapeutic targets, here we profile the transcriptomes of more than 100,000 single human cells, yielding molecular definitions for non-parenchymal cell types that are found in healthy and cirrhotic human liver. We identify a scar-associated TREM2 + CD9 + subpopulation of macrophages, which expands in liver fibrosis, differentiates from circulating monocytes and is pro-fibrogenic. We also define ACKR1 + and PLVAP + endothelial cells that expand in cirrhosis, are topographically restricted to the fibrotic niche and enhance the transmigration of leucocytes. Multi-lineage modelling of ligand and receptor interactions between the scar-associated macrophages, endothelial cells and PDGFRα + collagen-producing mesenchymal cells reveals intra-scar activity of several pro-fibrogenic pathways including TNFRSF12A, PDGFR and NOTCH signalling. Our work dissects unanticipated aspects of the cellular and molecular basis of human organ fibrosis at a single-cell level, and provides a conceptual framework for the discovery of rational therapeutic targets in liver cirrhosis.",
-          "url": "https://doi.org/10.1038/s41586-019-1631-3"
         },
         {
           "id": "MED:39607691",
@@ -6200,6 +6209,36 @@
           "url": "https://doi.org/10.1038/s41592-024-02558-2"
         },
         {
+          "id": "MED:40442373",
+          "title": "A visual-omics foundation model to bridge histopathology with spatial transcriptomics.",
+          "method": "",
+          "authors": "Chen W, Zhang P, Tran TN, Xiao Y, Li S, Shah VV, Cheng H, Brannan KW, Youker K, Lai L, Fang L, Yang Y, Le NT, Abe JI, Chen SH, Ma Q, Chen K, Song Q, Cooke JP, Wang G.",
+          "journal": "Nature methods",
+          "year": "2025",
+          "date": "2025-05-29",
+          "doi": "10.1038/s41592-025-02707-1",
+          "cited": 125,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12240810?pdf=render",
+          "keywords": [
+            "Gene Expression Profiling",
+            "Computational Biology",
+            "Genomics",
+            "Transcriptome"
+          ],
+          "tasks": [
+            "integration",
+            "spatial",
+            "foundation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Artificial intelligence has revolutionized computational biology. Recent developments in omics technologies, including single-cell RNA sequencing and spatial transcriptomics, provide detailed genomic data alongside tissue histology. However, current computational models focus on either omics or image analysis, lacking their integration. To address this, we developed OmiCLIP, a visual-omics foundation model linking hematoxylin and eosin images and transcriptomics using tissue patches from Visium data. We transformed transcriptomic data into 'sentences' by concatenating top-expressed gene symbols from each patch. We curated a dataset of 2.2 million paired tissue images and transcriptomic data across 32 organs to train OmiCLIP integrating histology and transcriptomics. Building on OmiCLIP, our Loki platform offers five key functions: tissue alignment, annotation via bulk RNA sequencing or marker genes, cell-type decomposition, image-transcriptomics retrieval and spatial transcriptomics gene expression prediction from hematoxylin and eosin-stained images. Compared with 22 state-of-the-art models on 5 simulations, and 19 public and 4 in-house experimental datasets, Loki demonstrated consistent accuracy and robustness.",
+          "url": "https://doi.org/10.1038/s41592-025-02707-1"
+        },
+        {
           "id": "MED:41107232",
           "title": "Systematic benchmarking of high-throughput subcellular spatial transcriptomics platforms across human tumors.",
           "method": "",
@@ -6338,36 +6377,6 @@
           ],
           "abstract": "The evolution of isocitrate dehydrogenase (IDH)-wildtype glioblastoma (GBM) after standard-of-care therapy remains poorly understood. Here we analyzed matched primary and recurrent GBMs from 59 patients using single-nucleus RNA sequencing and bulk DNA sequencing, assessing the longitudinal evolution of the GBM ecosystem across layers of cellular and molecular heterogeneity. The most consistent change was a lower malignant cell fraction at recurrence and a reciprocal increase in glial and neuronal cell types in the tumor microenvironment (TME). The predominant malignant cell state differed between most matched pairs, but no states were exclusive or highly enriched in either time point, nor was there a consistent longitudinal trajectory across the cohort. Nevertheless, specific trajectories were enriched in subsets of patients. Changes in malignant state abundances mirrored changes in TME composition and baseline profiles, reflecting the co-evolution of the GBM ecosystem. Our study provides a blueprint of GBM's diverse longitudinal trajectories and highlights the treatment and TME modifiers that shape them.",
           "url": "https://doi.org/10.1038/s41588-025-02168-4"
-        },
-        {
-          "id": "MED:40442373",
-          "title": "A visual-omics foundation model to bridge histopathology with spatial transcriptomics.",
-          "method": "",
-          "authors": "Chen W, Zhang P, Tran TN, Xiao Y, Li S, Shah VV, Cheng H, Brannan KW, Youker K, Lai L, Fang L, Yang Y, Le NT, Abe JI, Chen SH, Ma Q, Chen K, Song Q, Cooke JP, Wang G.",
-          "journal": "Nature methods",
-          "year": "2025",
-          "date": "2025-05-29",
-          "doi": "10.1038/s41592-025-02707-1",
-          "cited": 109,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12240810?pdf=render",
-          "keywords": [
-            "Gene Expression Profiling",
-            "Computational Biology",
-            "Genomics",
-            "Transcriptome"
-          ],
-          "tasks": [
-            "integration",
-            "spatial",
-            "foundation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Artificial intelligence has revolutionized computational biology. Recent developments in omics technologies, including single-cell RNA sequencing and spatial transcriptomics, provide detailed genomic data alongside tissue histology. However, current computational models focus on either omics or image analysis, lacking their integration. To address this, we developed OmiCLIP, a visual-omics foundation model linking hematoxylin and eosin images and transcriptomics using tissue patches from Visium data. We transformed transcriptomic data into 'sentences' by concatenating top-expressed gene symbols from each patch. We curated a dataset of 2.2 million paired tissue images and transcriptomic data across 32 organs to train OmiCLIP integrating histology and transcriptomics. Building on OmiCLIP, our Loki platform offers five key functions: tissue alignment, annotation via bulk RNA sequencing or marker genes, cell-type decomposition, image-transcriptomics retrieval and spatial transcriptomics gene expression prediction from hematoxylin and eosin-stained images. Compared with 22 state-of-the-art models on 5 simulations, and 19 public and 4 in-house experimental datasets, Loki demonstrated consistent accuracy and robustness.",
-          "url": "https://doi.org/10.1038/s41592-025-02707-1"
         },
         {
           "id": "MED:40369074",
@@ -6717,6 +6726,37 @@
           "url": "https://doi.org/10.1016/j.cell.2025.06.031"
         },
         {
+          "id": "MED:40830271",
+          "title": "A single-cell, spatial transcriptomic atlas of the Arabidopsis life cycle.",
+          "method": "",
+          "authors": "Lee TA, Illouz-Eliaz N, Nobori T, Xu J, Jow B, Nery JR, Ecker JR.",
+          "journal": "Nature plants",
+          "year": "2025",
+          "date": "2025-08-19",
+          "doi": "10.1038/s41477-025-02072-z",
+          "cited": 77,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC12416547?pdf=render",
+          "keywords": [
+            "Arabidopsis",
+            "Gene Expression Regulation, Plant",
+            "Transcriptome",
+            "Single-Cell Gene Expression Analysis"
+          ],
+          "tasks": [
+            "integration",
+            "clustering",
+            "spatial",
+            "perturbation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Arabidopsis has been pivotal in uncovering fundamental principles of plant biology, yet a comprehensive, high-resolution understanding of its cellular identities throughout the entire life cycle remains incomplete. Here we present a single-nucleus and spatial transcriptomic atlas spanning ten developmental stages, encompassing over 400,000 nuclei from all organ systems and tissues-from seeds to developing siliques. Leveraging paired single-nucleus and spatial transcriptomic datasets, we annotate 75% of identified cell clusters, revealing striking molecular diversity in cell types and states across development. Our integrated approach identified conserved transcriptional signatures among recurrent cell types, organ-specific heterogeneity and previously uncharacterized cell-type-specific markers validated spatially. Moreover, we uncover dynamic transcriptional programs governing secondary metabolite production and differential growth patterns, exemplified by detailed spatial profiling of the compact yet complex apical hook structure; this profiling revealed transient cellular states linked to developmental progression and hormonal regulation, highlighting the hidden complexity underlying plant morphogenesis. Functional validation of genes uniquely expressed within specific cell contexts confirmed their essential developmental roles, underscoring the predictive power of our atlas. Collectively, this comprehensive resource provides an invaluable foundation for exploring cellular differentiation, environmental responses and genetic perturbations at high resolution, advancing our understanding of plant biology.",
+          "url": "https://doi.org/10.1038/s41477-025-02072-z"
+        },
+        {
           "id": "MED:40577285",
           "title": "scRepertoire 2: Enhanced and efficient toolkit for single-cell immune profiling.",
           "method": "scRepertoire 2",
@@ -6773,48 +6813,6 @@
           ],
           "abstract": "Background The determinants of the response to checkpoint immunotherapy in hepatocellular carcinoma (HCC) remain poorly understood. The organisation of the immune response in the tumour microenvironment (TME) is expected to govern immunotherapy outcomes but spatial immunotypes remain poorly defined. Objective We hypothesised that the deconvolution of spatial immune network architectures could identify clinically relevant immunotypes in HCC. Design We conducted highly multiplexed imaging mass cytometry on HCC tissues from 101 patients. We performed in-depth spatial single-cell analysis in a discovery and validation cohort to deconvolute the determinants of the heterogeneity of HCC immune architecture and develop a spatial immune classification that was tested for the prediction of immune checkpoint inhibitor (ICI) therapy. Results Bioinformatic analysis identified 23 major immune, stroma, parenchymal and tumour cell types in the HCC TME. Unsupervised neighbourhood detection based on the spatial interaction of immune cells identified three immune architectures with differing involvement of immune cells and immune checkpoints dominated by either CD8 T-cells, myeloid immune cells or B- and CD4 T-cells. We used these to define three major spatial HCC immunotypes that reflect a higher level of intratumour immune cell organisation: depleted, compartmentalised and enriched. Progression-free survival under ICI therapy differed significantly between the spatial immune types with improved survival of enriched patients. In patients with intratumour heterogeneity, the presence of one enriched area governed long-term survival.",
           "url": "https://doi.org/10.1136/gutjnl-2024-332837"
-        },
-        {
-          "id": "MED:40627366",
-          "title": "SeuratExtend: streamlining single-cell RNA-seq analysis through an integrated and intuitive framework.",
-          "method": "SeuratExtend",
-          "authors": "Hua Y, Weng L, Zhao F, Rambow F.",
-          "journal": "GigaScience",
-          "year": "2025",
-          "date": "2025-01-01",
-          "doi": "10.1093/gigascience/giaf076",
-          "cited": 74,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC12236070?pdf=render",
-          "keywords": [
-            "Bioinformatics",
-            "Visualization",
-            "Education",
-            "Pathway analysis",
-            "R Package",
-            "Single-cell Rna-seq",
-            "Seurat Framework",
-            "Multitool Integration",
-            "Sequence Analysis, RNA",
-            "Computational Biology",
-            "Software",
-            "Single-Cell Analysis",
-            "RNA-Seq"
-          ],
-          "tasks": [
-            "integration",
-            "clustering",
-            "trajectory"
-          ],
-          "datasets": [
-            "db:go",
-            "db:reactome"
-          ],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Single-cell RNA sequencing (scRNA-seq) has revolutionized the study of cellular heterogeneity, but the rapid expansion of analytical tools has proven to be both a blessing and a curse, presenting researchers with significant challenges. Here, we present SeuratExtend, a comprehensive R package built upon the widely adopted Seurat framework, which streamlines scRNA-seq data analysis by strategically integrating essential tools and databases. SeuratExtend offers a user-friendly and intuitive interface for performing a wide range of analyses, including functional enrichment, trajectory inference, gene regulatory network reconstruction, and denoising. The package integrates multiple databases, such as Gene Ontology and Reactome, and incorporates popular Python tools like scVelo, Palantir, and SCENIC through a unified R interface. We illustrate SeuratExtend's capabilities through case studies investigating tumor-associated high-endothelial venules and autoinflammatory diseases, as well as showcase its novel applications in pathway-level analysis and cluster annotation. SeuratExtend enhances data visualization with optimized plotting functions and carefully curated color schemes, ensuring both aesthetic appeal and scientific rigor. The package's effectiveness has been demonstrated through successful workshops and training programs, establishing its value in both research and educational contexts. SeuratExtend empowers researchers to harness the full potential of scRNA-seq data, making complex analyses accessible to a wider audience. The package, along with comprehensive documentation, tutorials, and educational resources, is freely available at GitHub, providing a valuable resource for the single-cell genomics community.",
-          "url": "https://doi.org/10.1093/gigascience/giaf076"
         }
       ]
     },
@@ -6859,7 +6857,7 @@
           "year": "2022",
           "date": "2022-01-01",
           "doi": "10.1093/nar/gkab1061",
-          "cited": 6766,
+          "cited": 7420,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC8728224?pdf=render",
           "keywords": [
@@ -7650,7 +7648,7 @@
           "year": "2009",
           "date": "2009-06-30",
           "doi": "10.1186/1472-6750-9-61",
-          "cited": 324,
+          "cited": 328,
           "license": "cc by",
           "pdf": "http://www.biomedcentral.com/content/pdf/1472-6750-9-61.pdf",
           "keywords": [],
@@ -9419,7 +9417,7 @@
           "year": "2026",
           "date": "2026-01-01",
           "doi": "10.1093/nar/gkaf1292",
-          "cited": 411,
+          "cited": 449,
           "license": "cc by",
           "pdf": "https://europepmc.org/articles/PMC12807639?pdf=render",
           "keywords": [
@@ -10768,6 +10766,31 @@
           "url": "https://doi.org/10.1021/acscentsci.7b00512"
         },
         {
+          "id": "MED:33099022",
+          "title": "Artificial intelligence in drug discovery and development.",
+          "method": "",
+          "authors": "Paul D, Sanap G, Shenoy S, Kalyane D, Kalia K, Tekade RK.",
+          "journal": "Drug discovery today",
+          "year": "2021",
+          "date": "2020-10-21",
+          "doi": "10.1016/j.drudis.2020.10.010",
+          "cited": 763,
+          "license": "",
+          "pdf": "https://europepmc.org/articles/PMC7577280?pdf=render",
+          "keywords": [
+            "Artificial Intelligence",
+            "Drug Discovery",
+            "Pharmaceutical Research"
+          ],
+          "tasks": [],
+          "datasets": [],
+          "lists": [
+            "classic"
+          ],
+          "abstract": "Artificial intelligence-integrated drug discovery and development has accelerated the growth of the pharmaceutical sector, leading to a revolutionary change in the pharma industry. Here, we discuss areas of integration, tools, and techniques utilized in enforcing AI, ongoing challenges, and ways to overcome them.",
+          "url": "https://doi.org/10.1016/j.drudis.2020.10.010"
+        },
+        {
           "id": "MED:34815532",
           "title": "Anti-obesity drug discovery: advances and challenges.",
           "method": "Anti-obesity drug discovery",
@@ -10816,31 +10839,6 @@
           ],
           "abstract": "Androgens and androgen receptors (AR) play a pivotal role in expression of the male phenotype. Several diseases, such as androgen insensitivity syndrome (AIS) and prostate cancer, are associated with alterations in AR functions. Indeed, androgen blockade by drugs that prevent the production of androgens and/or block the action of the AR inhibits prostate cancer growth. However, resistance to these drugs often occurs after 2-3 years as the patients develop castration-resistant prostate cancer (CRPC). In CRPC, a functional AR remains a key regulator. Early studies focused on the functional domains of the AR and its crucial role in the pathology. The elucidation of the structures of the AR DNA binding domain (DBD) and ligand binding domain (LBD) provides a new framework for understanding the functions of this receptor and leads to the development of rational drug design for the treatment of prostate cancer. An overview of androgen receptor structure and activity, its actions in prostate cancer, and how structural information and high-throughput screening have been or can be used for drug discovery are provided herein.",
           "url": "https://doi.org/10.1038/aps.2014.18"
-        },
-        {
-          "id": "MED:33099022",
-          "title": "Artificial intelligence in drug discovery and development.",
-          "method": "",
-          "authors": "Paul D, Sanap G, Shenoy S, Kalyane D, Kalia K, Tekade RK.",
-          "journal": "Drug discovery today",
-          "year": "2021",
-          "date": "2020-10-21",
-          "doi": "10.1016/j.drudis.2020.10.010",
-          "cited": 715,
-          "license": "",
-          "pdf": "https://europepmc.org/articles/PMC7577280?pdf=render",
-          "keywords": [
-            "Artificial Intelligence",
-            "Drug Discovery",
-            "Pharmaceutical Research"
-          ],
-          "tasks": [],
-          "datasets": [],
-          "lists": [
-            "classic"
-          ],
-          "abstract": "Artificial intelligence-integrated drug discovery and development has accelerated the growth of the pharmaceutical sector, leading to a revolutionary change in the pharma industry. Here, we discuss areas of integration, tools, and techniques utilized in enforcing AI, ongoing challenges, and ways to overcome them.",
-          "url": "https://doi.org/10.1016/j.drudis.2020.10.010"
         },
         {
           "id": "MED:37592012",
@@ -13376,6 +13374,41 @@
           "url": "https://doi.org/10.1093/nar/gkaf223"
         },
         {
+          "id": "MED:40269936",
+          "title": "DNA methylation in breast cancer: early detection and biomarker discovery through current and emerging approaches.",
+          "method": "",
+          "authors": "Hum M, Lee ASG.",
+          "journal": "Journal of translational medicine",
+          "year": "2025",
+          "date": "2025-04-23",
+          "doi": "10.1186/s12967-025-06495-2",
+          "cited": 37,
+          "license": "cc by-nc-nd",
+          "pdf": "https://europepmc.org/articles/PMC12020129?pdf=render",
+          "keywords": [
+            "DNA methylation",
+            "Breast cancer",
+            "Biomarker",
+            "Early Detection",
+            "Machine Learning",
+            "Multi-omics",
+            "Liquid Biopsy",
+            "Breast Neoplasms",
+            "DNA Methylation",
+            "Early Detection of Cancer",
+            "Biomarkers, Tumor"
+          ],
+          "tasks": [
+            "methylation"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Breast cancer remains one of the most common cancers in women worldwide. Early detection is critical for improving patient outcomes, yet current screening methods have limitations. Therefore, there is a pressing need for more sensitive and specific approaches to detect breast cancer in its earliest stages. Liquid biopsy has emerged as a promising non-invasive method for early cancer detection and management. DNA methylation, an epigenetic alteration that often precedes genetic changes, has been observed in precancerous or early cancer stages, making it a valuable biomarker. This review explores the role of DNA methylation in breast cancer and its potential for developing blood-based tests. We discuss advancements in DNA methylation detection methods, recent discoveries of potential DNA methylation biomarkers from both single-omics and multi-omics integration studies, and the role of machine learning in enhancing diagnostic accuracy. Challenges and future directions are also addressed. Although challenges remain, advances in multi-omics integration and machine learning continue to enhance the clinical potential of methylation-based biomarkers. Ongoing research is crucial to further refine these approaches and improve early detection and patient outcomes.",
+          "url": "https://doi.org/10.1186/s12967-025-06495-2"
+        },
+        {
           "id": "MED:40360814",
           "title": "CTCF depletion decouples enhancer-mediated gene activation from chromatin hub formation.",
           "method": "",
@@ -13695,41 +13728,6 @@
           ],
           "abstract": "Aberrant DNA methylation has been described in nearly all human cancers, yet its interplay with genomic alterations during tumor evolution is poorly understood. To explore this, we performed reduced representation bisulfite sequencing on 217 tumor and matched normal regions from 59 patients with non-small cell lung cancer from the TRACERx study to deconvolve tumor methylation. We developed two metrics for integrative evolutionary analysis with DNA and RNA sequencing data. Intratumoral methylation distance quantifies intratumor DNA methylation heterogeneity. M R /M N classifies genes based on the rate of hypermethylation at regulatory (M R ) versus nonregulatory (M N ) CpGs to identify driver genes exhibiting recurrent functional hypermethylation. We identified DNA methylation-linked dosage compensation of essential genes co-amplified with neighboring oncogenes. We propose two complementary mechanisms that converge for copy number alteration-affected chromatin to undergo the epigenetic equivalent of an allosteric activity transition. Hypermethylated driver genes under positive selection may open avenues for therapeutic stratification of patients.",
           "url": "https://doi.org/10.1038/s41588-025-02307-x"
-        },
-        {
-          "id": "MED:40269936",
-          "title": "DNA methylation in breast cancer: early detection and biomarker discovery through current and emerging approaches.",
-          "method": "",
-          "authors": "Hum M, Lee ASG.",
-          "journal": "Journal of translational medicine",
-          "year": "2025",
-          "date": "2025-04-23",
-          "doi": "10.1186/s12967-025-06495-2",
-          "cited": 31,
-          "license": "cc by-nc-nd",
-          "pdf": "https://europepmc.org/articles/PMC12020129?pdf=render",
-          "keywords": [
-            "DNA methylation",
-            "Breast cancer",
-            "Biomarker",
-            "Early Detection",
-            "Machine Learning",
-            "Multi-omics",
-            "Liquid Biopsy",
-            "Breast Neoplasms",
-            "DNA Methylation",
-            "Early Detection of Cancer",
-            "Biomarkers, Tumor"
-          ],
-          "tasks": [
-            "methylation"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Breast cancer remains one of the most common cancers in women worldwide. Early detection is critical for improving patient outcomes, yet current screening methods have limitations. Therefore, there is a pressing need for more sensitive and specific approaches to detect breast cancer in its earliest stages. Liquid biopsy has emerged as a promising non-invasive method for early cancer detection and management. DNA methylation, an epigenetic alteration that often precedes genetic changes, has been observed in precancerous or early cancer stages, making it a valuable biomarker. This review explores the role of DNA methylation in breast cancer and its potential for developing blood-based tests. We discuss advancements in DNA methylation detection methods, recent discoveries of potential DNA methylation biomarkers from both single-omics and multi-omics integration studies, and the role of machine learning in enhancing diagnostic accuracy. Challenges and future directions are also addressed. Although challenges remain, advances in multi-omics integration and machine learning continue to enhance the clinical potential of methylation-based biomarkers. Ongoing research is crucial to further refine these approaches and improve early detection and patient outcomes.",
-          "url": "https://doi.org/10.1186/s12967-025-06495-2"
         },
         {
           "id": "MED:40010352",
@@ -14814,6 +14812,35 @@
           "url": "https://doi.org/10.1093/bib/bbaf404"
         },
         {
+          "id": "MED:40057850",
+          "title": "Electrochemical Biosensors for the Detection of Exosomal microRNA Biomarkers for Early Diagnosis of Neurodegenerative Diseases.",
+          "method": "",
+          "authors": "Yu J, Zhou R, Liu S, Zheng J, Yan H, Su S, Chai N, Segal E, Jiang C, Guo K, Li CZ.",
+          "journal": "Analytical chemistry",
+          "year": "2025",
+          "date": "2025-03-09",
+          "doi": "10.1021/acs.analchem.4c02619",
+          "cited": 44,
+          "license": "cc by",
+          "pdf": "https://europepmc.org/articles/PMC11923972?pdf=render",
+          "keywords": [
+            "Neurodegenerative Diseases",
+            "MicroRNAs",
+            "Biosensing Techniques",
+            "Exosomes",
+            "Electrochemical Techniques"
+          ],
+          "tasks": [
+            "mirna"
+          ],
+          "datasets": [],
+          "lists": [
+            "recent"
+          ],
+          "abstract": "Early and precise diagnosis of neurodegenerative disorders like Alzheimer's (AD) and Parkinson's (PD) is crucial for slowing their progression and enhancing patient outcomes. Exosomal microRNAs (miRNAs) are emerging as promising biomarkers due to their ability to reflect the diseases' pathology, yet their low abundance poses significant detection hurdles. This review article delves into the burgeoning field of electrochemical biosensors, designed for the precise detection of exosomal miRNA biomarkers. Electrochemical biosensors offer a compelling solution, combining the sensitivity required to detect low-abundance biomarkers with the specificity needed to discern miRNA profiles distinctive to neural pathological states. We explore the operational principles of these biosensors, including the electrochemical transduction mechanisms that facilitate miRNA detection. The review also summarizes advancements in nanotechnology, signal enhancement, bioreceptor anchoring, and microfluidic integration that improve sensor accuracy. The evidence of their use in neurodegenerative disease diagnosis is analyzed, focusing on the clinical impact, diagnostic precision, and obstacles faced in practical applications. Their potential integration into point-of-care testing and regulatory considerations for their market entry are discussed. Looking toward the future, the article highlights forthcoming innovations that might revolutionize early diagnostic processes. Electrochemical biosensors, with their impressive sensitivity, specificity, and point-of-care compatibility, are on track to become instrumental in the early diagnosis of neurodegenerative diseases, possibly transforming patient care and prognosis.",
+          "url": "https://doi.org/10.1021/acs.analchem.4c02619"
+        },
+        {
           "id": "MED:40683866",
           "title": "Single cell and spatial alternative splicing analysis with Nanopore long read sequencing.",
           "method": "",
@@ -14907,35 +14934,6 @@
           ],
           "abstract": "Reactive oxygen species (ROS) play a dual role in cancer progression, acting as both signaling molecules and drivers of oxidative damage. Emerging evidence highlights the intricate interplay between ROS, microRNAs (miRNAs), and exosomes within the tumor microenvironment (TME), forming a regulatory axis that modulates immune responses, angiogenesis, and therapeutic resistance. In particular, oxidative stress not only stimulates exosome biogenesis but also influences the selective packaging of redox-sensitive miRNAs (miR-21, miR-155, and miR-210) via RNA-binding proteins such as hnRNPA2B1 and SYNCRIP. These miRNAs, delivered through exosomes, alter gene expression in recipient cells and promote tumor-supportive phenotypes such as M2 macrophage polarization, CD8 + T-cell suppression, and endothelial remodeling. This review systematically explores how this ROS-miRNA-exosome axis orchestrates communication across immune and stromal cell populations under hypoxic and inflammatory conditions. Particular emphasis is placed on the role of NADPH oxidases, hypoxia-inducible factors, and autophagy-related mechanisms in regulating exosomal output. In addition, we analyze the therapeutic relevance of natural products and herbal compounds-such as curcumin, resveratrol, and ginsenosides-which have demonstrated promising capabilities to modulate ROS levels, miRNA expression, and exosome dynamics. We further discuss the clinical potential of leveraging this axis for cancer therapy, including strategies involving mesenchymal stem cell-derived exosomes, ferroptosis regulation, and miRNA-based immune modulation. Incorporating insights from spatial transcriptomics and single-cell analysis, this review provides a mechanistic foundation for the development of exosome-centered, redox-modulating therapeutics. Ultimately, this work aims to guide future research and drug discovery efforts toward integrating herbal medicine and redox biology in the fight against cancer.",
           "url": "https://doi.org/10.3390/antiox14050501"
-        },
-        {
-          "id": "MED:40057850",
-          "title": "Electrochemical Biosensors for the Detection of Exosomal microRNA Biomarkers for Early Diagnosis of Neurodegenerative Diseases.",
-          "method": "",
-          "authors": "Yu J, Zhou R, Liu S, Zheng J, Yan H, Su S, Chai N, Segal E, Jiang C, Guo K, Li CZ.",
-          "journal": "Analytical chemistry",
-          "year": "2025",
-          "date": "2025-03-09",
-          "doi": "10.1021/acs.analchem.4c02619",
-          "cited": 36,
-          "license": "cc by",
-          "pdf": "https://europepmc.org/articles/PMC11923972?pdf=render",
-          "keywords": [
-            "Neurodegenerative Diseases",
-            "MicroRNAs",
-            "Biosensing Techniques",
-            "Exosomes",
-            "Electrochemical Techniques"
-          ],
-          "tasks": [
-            "mirna"
-          ],
-          "datasets": [],
-          "lists": [
-            "recent"
-          ],
-          "abstract": "Early and precise diagnosis of neurodegenerative disorders like Alzheimer's (AD) and Parkinson's (PD) is crucial for slowing their progression and enhancing patient outcomes. Exosomal microRNAs (miRNAs) are emerging as promising biomarkers due to their ability to reflect the diseases' pathology, yet their low abundance poses significant detection hurdles. This review article delves into the burgeoning field of electrochemical biosensors, designed for the precise detection of exosomal miRNA biomarkers. Electrochemical biosensors offer a compelling solution, combining the sensitivity required to detect low-abundance biomarkers with the specificity needed to discern miRNA profiles distinctive to neural pathological states. We explore the operational principles of these biosensors, including the electrochemical transduction mechanisms that facilitate miRNA detection. The review also summarizes advancements in nanotechnology, signal enhancement, bioreceptor anchoring, and microfluidic integration that improve sensor accuracy. The evidence of their use in neurodegenerative disease diagnosis is analyzed, focusing on the clinical impact, diagnostic precision, and obstacles faced in practical applications. Their potential integration into point-of-care testing and regulatory considerations for their market entry are discussed. Looking toward the future, the article highlights forthcoming innovations that might revolutionize early diagnostic processes. Electrochemical biosensors, with their impressive sensitivity, specificity, and point-of-care compatibility, are on track to become instrumental in the early diagnosis of neurodegenerative diseases, possibly transforming patient care and prognosis.",
-          "url": "https://doi.org/10.1021/acs.analchem.4c02619"
         },
         {
           "id": "MED:39874962",

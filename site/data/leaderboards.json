@@ -17,7 +17,7 @@
         "Organismal fitness",
         "Stability"
       ],
-      "fetched_at": "2026-12-31T11:17:00Z",
+      "fetched_at": "2027-01-01T11:25:06Z",
       "rows": [
         {
           "rank": 1,
@@ -1492,7 +1492,7 @@
         "Organismal fitness",
         "Stability"
       ],
-      "fetched_at": "2026-12-31T11:17:00Z",
+      "fetched_at": "2027-01-01T11:25:06Z",
       "rows": [
         {
           "rank": 1,
@@ -1847,7 +1847,7 @@
         "Modulo split",
         "Contiguous split"
       ],
-      "fetched_at": "2026-12-31T11:17:01Z",
+      "fetched_at": "2027-01-01T11:25:07Z",
       "rows": [
         {
           "rank": 1,
@@ -2005,7 +2005,7 @@
       "metric_label": "AUC (mean)",
       "higher": true,
       "columns": [],
-      "fetched_at": "2026-12-31T11:17:01Z",
+      "fetched_at": "2027-01-01T11:25:07Z",
       "rows": [
         {
           "rank": 1,
